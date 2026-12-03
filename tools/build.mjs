@@ -131,19 +131,69 @@ const PROJECTS = [
   {
     slug: "trade",
     title: "중소기업 해외 무역 서비스",
-    tagline: "사진 한 장에서 시작하는 수출.",
+    kind: "무역 업무 서비스",
+    tagline: "작은 제조사의 수출과 수입을, 한 화면에서.",
     stage: 2,
-    why: "작은 제조사에게 수출은 서류와 관세, 물류가 얽힌 높은 벽입니다. 부품 사진 한 장으로 품목 분류부터 서류, 관세, 배송까지 한 흐름으로 잇고, 해외 바이어는 같은 자리에서 모든 진행을 확인합니다.",
+    why: "작은 제조사에게 수출은 서류와 관세, 물류가 얽힌 높은 벽입니다. 담당자 한두 사람이 메일과 엑셀, 전화로 관세사와 포워더, 바이어 사이를 잇습니다. 문의부터 서류, 통관, 선적, 대금까지를 한 흐름으로 묶고, 해외 바이어는 같은 거래를 자기 나라의 도착 원가로 확인하게 합니다.",
     tests: [
-      "AI가 제안한 분류와 서류를 실무자가 믿고 쓸 수 있는가",
+      "자동으로 만든 서류와 계산을 실무자가 믿고 쓸 수 있는가",
       "같은 화면을 보는 것만으로 오가는 메일과 전화가 줄어드는가",
       "바뀌는 관세와 규제를 얼마나 빨리 담아낼 수 있는가",
     ],
     next: "시연용 프로토타입으로 제조사·바이어 인터뷰를 진행합니다.",
-    link: {
-      href: "https://raw.githack.com/leessilab-web/leessilab-showcase/main/index.html",
-      label: "프로토타입 보기",
-      note: "시연용 예시 데이터로 동작합니다.",
+    app: {
+      frame: "browser",
+      url: "LEESSI LAB · 무역 업무 시연판",
+      intro: "견적 문의부터 서류, 수출신고, 선적, 대금까지. 기한이 가까운 일부터 알려 주고, 서류는 한 번 적은 거래 정보로 만듭니다. 해외 바이어는 같은 거래를 자기 나라 기준의 도착 원가와 준비 상태로 봅니다.",
+      demo: {
+        href: "https://raw.githack.com/leessilab-web/leessilab-showcase/main/index.html",
+        label: "프로토타입 직접 써 보기",
+        note: "브라우저에서 바로 동작하는 시연판입니다. 로그인 화면의 시연용 계정으로 들어갈 수 있습니다.",
+      },
+      heroScreen: "lane",
+      flowTitle: "문의에서 대금까지",
+      flow: [
+        { title: "받는다", text: "여러 나라 말로 온 바이어 문의를, 버튼 하나로 수출 건으로 옮깁니다." },
+        { title: "챙긴다", text: "단계마다 누가, 무엇을, 언제까지. 관세사와 포워더의 일까지 기한으로 보입니다." },
+        { title: "마친다", text: "서류는 자동으로, 선적과 대금 확인까지 한 흐름 안에서 끝냅니다." },
+      ],
+      screensNote: "시연용 프로토타입 화면입니다. 회사명, 금액, 세율은 모두 예시 데이터입니다.",
+      screenGroups: [
+        {
+          title: "수출 — 한국 제조사",
+          screens: [
+            { file: "today.jpg", title: "오늘 할 일", caption: "수출과 수입의 할 일을 기한이 가까운 순서로. 누르면 그 단계로 바로 갑니다." },
+            { file: "inquiry.jpg", title: "바이어 문의", caption: "영어, 중국어, 독일어로 온 문의를 그대로 수출 건으로 옮깁니다." },
+            { file: "lane.jpg", title: "수출 건", caption: "우리 쪽과 바이어 쪽, 바다를 사이에 둔 한 줄의 진행 상황." },
+            { file: "docs.jpg", title: "서류", caption: "상업송장과 포장명세서를 자동으로 작성하고, 빠진 칸은 짚어 줍니다." },
+          ],
+        },
+        {
+          title: "수입 — 해외 바이어와 국내 제조사",
+          screens: [
+            { file: "catalog.jpg", title: "제품 찾기", caption: "한국 공급사의 제품을 자기 나라에 도착하는 가격으로 봅니다." },
+            { file: "verdict.jpg", title: "수입 판정", caption: "지금 사는 단가와 비교해, 수입할 만한지를 한 줄로 답합니다." },
+            { file: "cost.jpg", title: "도착 원가", caption: "운임, 보험, 관세, 수수료까지 항목마다 근거를 붙여 나눕니다." },
+            { file: "sourcing.jpg", title: "소싱", caption: "해외 부품을 한국 도착 원가와 수입 규제까지 함께 비교합니다." },
+          ],
+        },
+      ],
+      features: [
+        { title: "기한을 먼저", text: "선적 기한, 관세 납부일처럼 놓치기 쉬운 날짜를 할 일로 바꿉니다." },
+        { title: "서류는 한 번만", text: "한 번 적은 거래 정보로 여러 서류를 만들고, 서류 사이의 불일치를 찾아냅니다." },
+        { title: "양쪽이 같은 사실을", text: "제조사와 바이어가 같은 거래를 각자의 언어와 기준으로 봅니다." },
+        { title: "근거를 밝히는 계산", text: "세율과 비용마다 기준일과 출처를 남기고, 확인이 필요한 값은 그렇게 표시합니다." },
+      ],
+      roadmap: [
+        { title: "기획", text: "수출입 업무 흐름과 나라별 규정 정리" },
+        { title: "프로토타입", text: "수출 · 수입 양방향 시연판, 예시 데이터로 동작" },
+        { title: "현장 검증", text: "제조사 · 바이어 인터뷰와 시범 운영" },
+        { title: "연동", text: "관세사 · 포워더 · 은행 시스템과 연결" },
+      ],
+      roadmapNow: 1,
+      ctaTitle: "함께 시험해 볼 제조사와 바이어를 찾습니다.",
+      ctaText: "수출입 업무를 맡고 계신 실무자라면 시범 사용으로, 이 서비스의 다음 단계를 함께 그리고 싶다면 투자 · 제휴로 연락 주세요.",
+      ctaButtons: ["시범 사용 신청", "투자 · 제휴 문의"],
     },
   },
 ];
@@ -424,7 +474,7 @@ ${pageHead("연구실", "지하 1층, 검은 소파 옆에서.")}
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><h2>세 가지 원칙</h2></div>
-    <ol class="steps reveal" style="grid-template-columns:repeat(3,1fr)">
+    <ol class="steps reveal" style="--cols:3">
       <li><span class="n">01</span><h3>작게 만든다</h3><p>가장 작은 형태로 빨리 만들어, 생각이 아니라 실물로 이야기합니다.</p></li>
       <li><span class="n">02</span><h3>그대로 공개한다</h3><p>프로젝트가 지금 어느 단계인지, 무엇을 시험하는지 숨기지 않습니다.</p></li>
       <li><span class="n">03</span><h3>알 때까지 한다</h3><p>될 때까지가 아니라 알 때까지. 접은 실험도 하나의 결과입니다.</p></li>
@@ -461,30 +511,47 @@ ${pageHead("프로젝트", `지금 연구실에서 만들고 있는 ${["한", "�
 const phone = (src, alt, eager = false) =>
   `<figure class="phone"><img src="${src}" alt="${alt}" width="853" height="1844"${eager ? "" : ' loading="lazy"'} decoding="async"></figure>`;
 
+// 데스크톱 웹 서비스용 브라우저 프레임 (캡처: 1280×800 @1.5x)
+const browser = (url) => (src, alt, eager = false) =>
+  `<figure class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">${url}</span></span><img src="${src}" alt="${alt}" width="1920" height="1200"${eager ? "" : ' loading="lazy"'} decoding="async"></figure>`;
+
 const mailto = (subject) => `mailto:${INFO.email}?subject=${encodeURIComponent(subject)}`;
 
 function appPage(p, nextP) {
   const a = p.app;
+  const wide = a.frame === "browser";
+  const frame = wide ? browser(a.url) : phone;
   const img = (s) => `/assets/projects/${p.slug}/${s.file}`;
-  const hero = a.screens[a.heroScreen ?? 0];
+  const groups = a.screenGroups ?? [{ screens: a.screens }];
+  const all = groups.flatMap((g) => g.screens);
+  const hero = typeof a.heroScreen === "string" ? all.find((s) => s.file.startsWith(a.heroScreen)) : all[a.heroScreen ?? 0];
+  const [cta1, cta2] = a.ctaButtons ?? ["베타 테스터 신청", "투자 · 제휴 문의"];
+  const demoBtn = a.demo
+    ? `<p class="demo"><a class="btn" href="${a.demo.href}" target="_blank" rel="noopener">${a.demo.label} ${ARROW.replace('class="arrow"', "")}</a></p>`
+    : "";
   return `
-<section class="dark app-hero">
+<section class="dark app-hero${wide ? " wide" : ""}">
   <div class="wrap">
     <div class="copy">
-      <p class="eyebrow">LEESSI LAB · ${p.kind ?? "Project"}</p>
-      <h1>${p.title}</h1>
-      <p class="tag">${p.tagline}</p>
-      <p class="intro">${a.intro}</p>
-      ${stageBar(p.stage)}
+      <div>
+        <p class="eyebrow">LEESSI LAB · ${p.kind ?? "Project"}</p>
+        <h1>${p.title}</h1>
+        <p class="tag">${p.tagline}</p>
+      </div>
+      <div>
+        <p class="intro">${a.intro}</p>
+        ${stageBar(p.stage)}
+        ${demoBtn}
+      </div>
     </div>
-    <div class="visual">${phone(img(hero), `${p.title} ${hero.title} 화면`, true)}</div>
+    <div class="visual">${frame(img(hero), `${p.title} ${hero.title} 화면`, true)}</div>
   </div>
 </section>
 
 <section class="section app-flow">
   <div class="wrap split">
     <div class="label reveal"><h2>${a.flowTitle}</h2></div>
-    <ol class="steps reveal" style="grid-template-columns:repeat(${a.flow.length},1fr)">
+    <ol class="steps reveal" style="--cols:${a.flow.length}">
       ${a.flow.map((f, i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
     </ol>
   </div>
@@ -493,16 +560,18 @@ function appPage(p, nextP) {
 <section class="section">
   <div class="wrap">
     <div class="label reveal" style="margin-bottom:clamp(48px,6vw,80px)"><h2 style="font-family:var(--serif-display);font-weight:400;font-size:clamp(21px,2vw,26px);margin:0">화면</h2><p>${a.screensNote ?? "실제 개발 중인 앱 화면입니다."}</p></div>
-    <ul class="screens reveal">
-      ${a.screens.map((s) => `<li>${phone(img(s), `${p.title} ${s.title} 화면`)}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("\n      ")}
-    </ul>
+    ${groups.map((g) => `${g.title ? `<h3 class="screens-group reveal">${g.title}</h3>` : ""}
+    <ul class="screens${wide ? " wide" : ""} reveal">
+      ${g.screens.map((s) => `<li>${wide ? `<a class="zoom" href="${img(s)}" target="_blank" rel="noopener" title="크게 보기">` : ""}${frame(img(s), `${p.title} ${s.title} 화면`)}${wide ? "</a>" : ""}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("\n      ")}
+    </ul>`).join("\n")}
+    ${a.demo ? `<p class="screens-demo reveal"><a href="${a.demo.href}" target="_blank" rel="noopener">${a.demo.label} ${ARROW}</a><span>${a.demo.note}</span></p>` : ""}
   </div>
 </section>
 
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><h2>핵심 경험</h2></div>
-    <ol class="steps reveal" style="grid-template-columns:repeat(${a.features.length},1fr)">
+    <ol class="steps reveal${a.features.length === 4 ? ` two"` : `" style="--cols:${a.features.length}"`}>
       ${a.features.map((f) => `<li><h3 style="margin-top:0">${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
     </ol>
   </div>
@@ -548,8 +617,8 @@ ${a.plans ? `
       <p>${a.ctaText}</p>
     </div>
     <div class="actions">
-      <a class="btn" href="${mailto(`[${p.title}] 베타 테스터 신청`)}">베타 테스터 신청</a>
-      <a class="btn" href="${mailto(`[${p.title}] 투자·제휴 문의`)}">투자 · 제휴 문의</a>
+      <a class="btn" href="${mailto(`[${p.title}] ${cta1.replace(/ · /g, "·")}`)}">${cta1}</a>
+      <a class="btn" href="${mailto(`[${p.title}] ${cta2.replace(/ · /g, "·")}`)}">${cta2}</a>
     </div>
   </div>
 </section>
