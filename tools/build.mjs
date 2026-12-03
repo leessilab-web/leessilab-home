@@ -25,16 +25,47 @@ const STAGES = ["기획", "만드는 중", "시험 중", "사업화"];
 const PROJECTS = [
   {
     slug: "saju",
-    title: "사주 앱",
-    tagline: "오래된 지혜를, 오늘의 언어로.",
+    title: "인연록 人緣錄",
+    kind: "사주 앱",
+    tagline: "태어난 순간에 새겨진 기운, 그리고 두 사람의 인연.",
     stage: 2,
-    why: "사주는 오랫동안 사람들이 자신을 이해해 온 방식입니다. 길고 어려운 풀이 대신, 하루에 한 번 조용히 펼쳐 보는 짧은 문장으로 다시 씁니다.",
+    why: "사주는 오래도록 사람들이 자신과 인연을 이해해 온 방식입니다. 그러나 많은 풀이는 어렵거나, 지나치게 단정적입니다. 인연록은 계산은 명리의 원칙대로, 말은 쉽고 조심스럽게 전하는 사주를 지향합니다.",
     tests: [
       "하루 한 번, 다시 펼치고 싶은 글이 되는가",
-      "오늘, 인연, 한 해 — 어떤 이야기에 가장 오래 머무는가",
+      "나의 사주와 두 사람의 궁합 중, 어디에 더 오래 머무는가",
       "기꺼이 값을 치를 만한 깊이는 어디서 시작되는가",
     ],
     next: "소수의 테스터와 함께 첫 버전을 다듬습니다.",
+    app: {
+      intro: "생년월일과 태어난 시간으로 사주를 세우고, 타고난 기질과 오행의 균형을 차분한 언어로 보여 줍니다. 친구, 연인과의 궁합도 함께 읽을 수 있습니다.",
+      heroScreen: 0,
+      flowTitle: "세 번의 손길로",
+      flow: [
+        { title: "적는다", text: "이름 또는 별명, 생년월일, 태어난 시각. 시각을 모르면 모른다고 두어도 괜찮습니다." },
+        { title: "읽는다", text: "명식을 세우고, 오행의 균형과 타고난 기질을 풀어 냅니다." },
+        { title: "잇는다", text: "친구, 연인과의 궁합을 보고, 낯선 한자는 명리사전에서 바로 찾습니다." },
+      ],
+      screens: [
+        { file: "home.jpg", title: "처음", caption: "태어난 순간에 새겨진 나의 기운." },
+        { file: "input.jpg", title: "입력", caption: "생년월일과 시간이면 충분합니다. 입력한 정보는 암호화해 저장합니다." },
+        { file: "dictionary.jpg", title: "명리사전", caption: "천간, 지지, 오행, 십성. 명식의 글자를 한 장의 카드로." },
+        { file: "entry.jpg", title: "풀이", caption: "어려운 글자 하나에도, 쉬운 문장 하나." },
+      ],
+      features: [
+        { title: "시간까지 담은 명식", text: "양력과 음력, 시각 또는 시진. 아는 만큼만 적어도 계산합니다." },
+        { title: "쉬운 문장", text: "한자 하나하나에 일상의 언어로 쓴 설명을 붙였습니다." },
+        { title: "정직한 표기", text: "일반 설명인지, 전문가 검수를 거쳤는지 해석마다 밝힙니다." },
+      ],
+      roadmap: [
+        { title: "기획", text: "명리 계산 원칙과 해석의 어조 정의" },
+        { title: "시제품", text: "사주 · 궁합 · 명리사전 웹 버전 동작" },
+        { title: "베타 테스트", text: "전문가 검수, 기기 간 기록 복구" },
+        { title: "정식 출시", text: "웹과 앱 마켓 공개" },
+      ],
+      roadmapNow: 1,
+      ctaTitle: "당신의 기운을 먼저 읽어 보세요.",
+      ctaText: "베타 테스터로 함께하거나, 인연록의 다음 단계를 함께 그리고 싶다면 연락 주세요.",
+    },
   },
   {
     slug: "pet",
@@ -272,7 +303,7 @@ const projectRows = (list) => `
 <ul class="rows">
   ${list
     .map(
-      (p) => `<li><a href="/projects/${p.slug}/"><span class="t">${p.title}<span class="d">${p.tagline}</span></span>${stageBar(p.stage)}${ARROW}</a></li>`
+      (p) => `<li><a href="/projects/${p.slug}/"><span class="t">${p.title}${p.kind ? `<span class="k"> · ${p.kind}</span>` : ""}<span class="d">${p.tagline}</span></span>${stageBar(p.stage)}${ARROW}</a></li>`
     )
     .join("\n  ")}
 </ul>`;
@@ -420,7 +451,7 @@ function appPage(p, nextP) {
 <section class="dark app-hero">
   <div class="wrap">
     <div class="copy">
-      <p class="eyebrow">LEESSI LAB · Project</p>
+      <p class="eyebrow">LEESSI LAB · ${p.kind ?? "Project"}</p>
       <h1>${p.title}</h1>
       <p class="tag">${p.tagline}</p>
       <p class="intro">${a.intro}</p>
