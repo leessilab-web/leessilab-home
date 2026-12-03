@@ -45,16 +45,22 @@ const PROJECTS = [
         { title: "읽는다", text: "명식을 세우고, 오행의 균형과 타고난 기질을 풀어 냅니다." },
         { title: "잇는다", text: "친구, 연인과의 궁합을 보고, 낯선 한자는 명리사전에서 바로 찾습니다." },
       ],
+      screensNote: "실제 개발 중인 앱 화면입니다. 결과 화면은 가상의 정보로 만든 예시입니다.",
       screens: [
         { file: "home.jpg", title: "처음", caption: "태어난 순간에 새겨진 나의 기운." },
-        { file: "input.jpg", title: "입력", caption: "생년월일과 시간이면 충분합니다. 입력한 정보는 암호화해 저장합니다." },
-        { file: "dictionary.jpg", title: "명리사전", caption: "천간, 지지, 오행, 십성. 명식의 글자를 한 장의 카드로." },
-        { file: "entry.jpg", title: "풀이", caption: "어려운 글자 하나에도, 쉬운 문장 하나." },
+        { file: "analysis.jpg", title: "명식 세우기", caption: "생년월일을 태양시로 바꾸고, 절기를 기준으로 네 기둥을 세웁니다." },
+        { file: "daymaster.jpg", title: "일간", caption: "나를 이루는 한 글자. 癸水, 이슬과 빗물." },
+        { file: "elements.jpg", title: "오행의 균형", caption: "다섯 기운의 세력을 한눈에." },
+        { file: "tengods.jpg", title: "타고난 성향", caption: "열 가지 역할을 다섯 갈래로 묶어 읽습니다." },
+        { file: "year.jpg", title: "올해의 흐름", caption: "한 해를 달마다. 세 달은 무료로, 나머지는 심층 풀이에서." },
+        { file: "next.jpg", title: "그다음", caption: "전체 리포트, 질문하기, 궁합으로 이어집니다." },
+        { file: "dictionary.jpg", title: "명리사전", caption: "명식의 글자를 한 장의 카드로." },
       ],
       features: [
-        { title: "시간까지 담은 명식", text: "양력과 음력, 시각 또는 시진. 아는 만큼만 적어도 계산합니다." },
-        { title: "쉬운 문장", text: "한자 하나하나에 일상의 언어로 쓴 설명을 붙였습니다." },
+        { title: "시간까지 담은 명식", text: "양력과 음력, 태어난 시각과 지역의 태양시까지 반영해 명식을 세웁니다." },
+        { title: "일곱 장의 이야기", text: "일간, 오행, 성향, 올해의 흐름을 한 장씩 넘겨 보는 카드로 전합니다." },
         { title: "정직한 표기", text: "일반 설명인지, 전문가 검수를 거쳤는지 해석마다 밝힙니다." },
+        { title: "조심스러운 정보", text: "입력한 정보는 암호화해 저장하고, 분석 외의 목적으로 쓰지 않습니다." },
       ],
       roadmap: [
         { title: "기획", text: "명리 계산 원칙과 해석의 어조 정의" },
@@ -472,7 +478,7 @@ function appPage(p, nextP) {
 
 <section class="section">
   <div class="wrap">
-    <div class="label reveal" style="margin-bottom:clamp(48px,6vw,80px)"><h2 style="font-family:var(--serif-display);font-weight:400;font-size:clamp(21px,2vw,26px);margin:0">화면</h2><p>실제 개발 중인 앱 화면입니다.</p></div>
+    <div class="label reveal" style="margin-bottom:clamp(48px,6vw,80px)"><h2 style="font-family:var(--serif-display);font-weight:400;font-size:clamp(21px,2vw,26px);margin:0">화면</h2><p>${a.screensNote ?? "실제 개발 중인 앱 화면입니다."}</p></div>
     <ul class="screens reveal">
       ${a.screens.map((s) => `<li>${phone(img(s), `${p.title} ${s.title} 화면`)}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("\n      ")}
     </ul>
