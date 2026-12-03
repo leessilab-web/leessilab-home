@@ -4,6 +4,7 @@ import { readFileSync as __read } from "node:fs";
 const ver = (f) => __hash("md5").update(__read(new URL(`../assets/${f}`, import.meta.url))).digest("hex").slice(0, 8);
 const CSS_V = ver("site.css");
 const TASTE_V = ver("taste.js");
+const PET_V = ver("pet.js");
 // 이씨연구실 홈페이지 생성기
 // 사용법: node tools/build.mjs   → 저장소 루트에 HTML 파일을 만듭니다.
 // 새 프로젝트를 추가하려면 아래 PROJECTS 배열에 항목 하나를 추가하고 다시 실행하세요.
@@ -102,6 +103,7 @@ const PROJECTS = [
       "사진 한 장으로 '우리 아이 같다'는 마음이 생기는가",
       "하루 몇 분의 돌봄이 다음 날 다시 찾게 만드는가",
       "앨범에 쌓인 기억이 오래 머무는 이유가 되는가",
+      "어떤 꾸미기 아이템에 기꺼이 값을 치르는가",
     ],
     next: "핵심 돌봄 흐름을 완성하고 내부 시험을 시작합니다.",
     app: {
@@ -124,6 +126,13 @@ const PROJECTS = [
         { title: "꼭 닮은 얼굴", text: "어디에도 없는, 내 아이를 닮은 단 하나의 캐릭터." },
         { title: "짧고 다정한 하루", text: "몇 번의 손길이면 충분합니다. 부담 없이 매일 돌아오는 리듬." },
         { title: "쌓이는 기억", text: "함께한 날수와 순간들이 앨범에 조용히 남습니다." },
+        { title: "입히는 즐거움", text: "모자, 안경, 목도리. 돌봄으로 모은 발자국과 친밀도로 얻고, 특별한 옷은 직접 골라 소장합니다." },
+      ],
+      // 앱 안의 꾸미기 아이템으로 수익을 냅니다. price에 "1,200원"처럼 적으면 표시됩니다.
+      plans: [
+        { title: "기본 돌봄", price: "0원", text: "캐릭터 만들기, 돌봄, 산책, 앨범. 발자국과 친밀도로 얻는 기본 아이템." },
+        { title: "프리미엄 아이템", price: null, text: "왕관, 화관처럼 특별한 꾸미기 아이템을 하나씩 구매해 소장합니다. 구매 전 미리 입혀 볼 수 있습니다." },
+        { title: "시즌 한정 의상", price: null, text: "계절마다 바뀌는 한정 의상 묶음. 겨울 목도리부터 시작합니다." },
       ],
       roadmap: [
         { title: "기획", text: "사진에서 캐릭터로, 핵심 경험 정의" },
@@ -364,7 +373,7 @@ ${body}
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
-${body.includes("data-taste") ? `<script src="/assets/taste.js?v=${TASTE_V}" defer></script>\n` : ""}</body>
+${body.includes('data-taste="saju"') ? `<script src="/assets/taste.js?v=${TASTE_V}" defer></script>\n` : ""}${body.includes('data-taste="pet"') ? `<script src="/assets/pet.js?v=${PET_V}" defer></script>\n` : ""}</body>
 </html>
 `;
 }
@@ -404,24 +413,13 @@ const tasteSaju = (more) => `
 const tastePet = (more) => `
 <div class="taste-card taste-pet" data-taste="pet">
   <p class="taste-kicker">펫 키우기 · 맛보기</p>
-  <h3>보리와 인사하기</h3>
-  <p class="taste-lead">앱 속 예시 캐릭터 보리입니다. 간식을 건네고, 이름을 부르고, 쓰다듬어 보세요.</p>
-  <div class="pet-screen">
-    <div class="pet-top"><div><b class="pet-name">보리</b><span class="pet-days">함께한 지 1일</span></div><span class="pet-dots" title="오늘의 간식"><i></i><i></i><i></i></span></div>
-    <div class="pet-stage">
-      <span class="pet-bubble" hidden></span>
-      <span class="pet-hearts" aria-hidden="true"></span>
-      <button type="button" class="pet-dog pose-call" aria-label="쓰다듬기"></button>
-      <span class="pet-bone" aria-hidden="true"><svg viewBox="0 0 14 6" shape-rendering="crispEdges"><path fill="#e7c48d" d="M1 0h2v1h1v1h6V1h1V0h2v1h1v1h-1v2h1v1h-1v1h-2V5h-1V4H4v1H3v1H1V5H0V4h1V2H0V1h1z"/><path fill="#b98b52" d="M4 4h6v1H4zM1 5h2v1H1zm10 0h2v1h-2z"/></svg></span>
-    </div>
-    <p class="pet-status" aria-live="polite">꼬리를 살랑이며 당신을 보고 있어요.</p>
-    <div class="pet-actions"><button type="button" data-act="treat">간식 주기</button><button type="button" data-act="call">보리야</button></div>
-  </div>
-  <label class="pet-rename">이름 지어 주기 <input type="text" maxlength="6" value="보리" autocomplete="off"></label>
-  <p class="taste-note">앱에서는 사진 한 장으로, 우리 아이를 꼭 닮은 캐릭터가 태어납니다. 간식은 하루 세 번까지입니다.</p>
+  <h3>보리와 하루 보내기</h3>
+  <p class="taste-lead">간식을 주고 공놀이를 하며 발자국을 모으고, 옷장에서 아이템을 입혀 보세요. 친밀도가 오르면 선물도 받습니다.</p>
+  <div class="pet-screen pet-app"><noscript><img src="/assets/projects/pet/care.webp" alt="펫 키우기 돌봄 화면"></noscript></div>
+  <div class="pet-rename"><label>이름 지어 주기 <input type="text" maxlength="6" value="보리" autocomplete="off"></label><button type="button" class="pet-reset">처음부터</button></div>
+  <p class="taste-note">진행 상황은 이 브라우저에만 저장되어, 다음에 와도 이어서 돌볼 수 있습니다. 앱에서는 사진 한 장으로 우리 아이를 꼭 닮은 캐릭터가 태어나고, 꾸미기 아이템은 앱 안에서 구매합니다.</p>
   ${more ? `<p class="taste-more"><a href="/projects/pet/">펫 키우기 자세히 보기 ${ARROW}</a></p>` : ""}
 </div>`;
-
 const TASTES = { saju: tasteSaju, pet: tastePet };
 
 const steps = `
