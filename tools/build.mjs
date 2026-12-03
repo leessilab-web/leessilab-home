@@ -436,12 +436,12 @@ ${pageHead("문의", "협업, 테스터 참여, 제휴 모두 반갑습니다.")
   <div class="wrap split">
     <div class="label reveal"><h2>연락처</h2></div>
     <div class="reveal">
-      <p style="margin:0 0 6px;color:var(--ink-soft);font-size:15px">대표번호</p>
+      <p class="meta-label">대표번호</p>
       <a class="big-line" href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a>
-      ${INFO.email ? `<p style="margin:28px 0 6px;color:var(--ink-soft);font-size:15px">이메일</p><a class="big-line" href="mailto:${INFO.email}">${INFO.email}</a>` : ""}
-      <p style="margin:34px 0 6px;color:var(--ink-soft);font-size:15px">찾아오는 길</p>
-      <p style="margin:0;font-family:var(--serif-display);font-size:clamp(20px,2.2vw,26px);font-weight:700">${INFO.address}</p>
-      <p style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+      ${INFO.email ? `<p class="meta-label" style="margin-top:44px">이메일</p><a class="big-line" href="mailto:${INFO.email}">${INFO.email}</a>` : ""}
+      <p class="meta-label" style="margin-top:44px">찾아오는 길</p>
+      <p class="big-line" style="margin:0">${INFO.address}</p>
+      <p style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
         <a class="btn" href="https://map.naver.com/p/search/${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">네이버 지도</a>
         <a class="btn" href="https://map.kakao.com/?q=${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">카카오맵</a>
       </p>
