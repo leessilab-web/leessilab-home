@@ -1,3 +1,6 @@
+import { createHash as __hash } from "node:crypto";
+import { readFileSync as __read } from "node:fs";
+const CSS_V = __hash("md5").update(__read(new URL("../assets/site.css", import.meta.url))).digest("hex").slice(0, 8);
 // 이씨연구실 홈페이지 생성기
 // 사용법: node tools/build.mjs   → 저장소 루트에 HTML 파일을 만듭니다.
 // 새 프로젝트를 추가하려면 아래 PROJECTS 배열에 항목 하나를 추가하고 다시 실행하세요.
@@ -327,7 +330,7 @@ function layout({ path, title, description, current, body }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=${CSS_V}">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
