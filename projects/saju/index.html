@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=c06cc3f1">
+<link rel="stylesheet" href="/assets/site.css?v=f99a7437">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
@@ -48,6 +48,26 @@
       </div>
     </div>
     <div class="visual"><figure class="phone"><img src="/assets/projects/saju/home.jpg" alt="인연록 人緣錄 처음 화면" width="853" height="1844" decoding="async"></figure></div>
+  </div>
+</section>
+
+
+<section class="section taste taste-one">
+  <div class="wrap split">
+    <div class="label reveal"><h2>맛보기</h2><p>앱의 한 장면을 이 자리에서 직접 써 보세요.</p></div>
+    <div class="reveal">
+<div class="taste-card taste-saju" data-taste="saju">
+  <p class="taste-kicker">인연록 · 맛보기</p>
+  <h3>나의 일주 읽어 보기</h3>
+  <p class="taste-lead">태어난 날의 기둥, 일주(日柱)는 사주에서 ‘나’를 뜻합니다. 양력 생년월일을 골라 보세요.</p>
+  <form class="saju-form">
+    <select name="y" aria-label="태어난 해"></select><select name="m" aria-label="태어난 달"></select><select name="d" aria-label="태어난 날"></select>
+    <button class="btn" type="submit">읽어 보기</button>
+  </form>
+  <div class="saju-out" aria-live="polite" hidden></div>
+  <p class="taste-note">입력한 날짜는 이 화면 안에서만 계산되며, 어디에도 저장하거나 보내지 않습니다. 일주 계산은 실제 명리 방식이고, 풀이는 맛보기용 예시 문장입니다. 인연록 앱은 태어난 시각과 절기까지 반영해 네 기둥 전체를 읽습니다.</p>
+  
+</div></div>
   </div>
 </section>
 
@@ -168,5 +188,6 @@
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
+<script src="/assets/taste.js?v=4ec230e8" defer></script>
 </body>
 </html>

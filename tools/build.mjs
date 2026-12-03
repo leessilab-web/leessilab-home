@@ -1,6 +1,9 @@
 import { createHash as __hash } from "node:crypto";
 import { readFileSync as __read } from "node:fs";
-const CSS_V = __hash("md5").update(__read(new URL("../assets/site.css", import.meta.url))).digest("hex").slice(0, 8);
+// 정적 파일이 바뀌면 주소 뒤 ?v= 값도 바뀌어, 방문자 브라우저가 옛 파일을 쓰지 않습니다.
+const ver = (f) => __hash("md5").update(__read(new URL(`../assets/${f}`, import.meta.url))).digest("hex").slice(0, 8);
+const CSS_V = ver("site.css");
+const TASTE_V = ver("taste.js");
 // 이씨연구실 홈페이지 생성기
 // 사용법: node tools/build.mjs   → 저장소 루트에 HTML 파일을 만듭니다.
 // 새 프로젝트를 추가하려면 아래 PROJECTS 배열에 항목 하나를 추가하고 다시 실행하세요.
@@ -48,6 +51,7 @@ const PROJECTS = [
     app: {
       intro: "생년월일과 태어난 시간으로 사주를 세우고, 타고난 기질과 오행의 균형을 차분한 언어로 보여 줍니다. 친구, 연인과의 궁합도 함께 읽을 수 있습니다.",
       heroScreen: 0,
+      taste: "saju",
       flowTitle: "세 번의 손길로",
       flow: [
         { title: "적는다", text: "이름 또는 별명, 생년월일, 태어난 시각. 시각을 모르면 모른다고 두어도 괜찮습니다." },
@@ -103,6 +107,7 @@ const PROJECTS = [
     app: {
       intro: "강아지 사진을 찍으면, 그 아이를 꼭 닮은 픽셀 캐릭터가 태어납니다. 간식을 건네고, 함께 걷고, 이름을 부르며 하루 몇 분의 다정함을 쌓아 갑니다.",
       heroScreen: 0,
+      taste: "pet",
       flowTitle: "사진 한 장에서",
       flow: [
         { title: "찍는다", text: "함께 사는 아이, 보호소에서 만난 아이. 사진 한 장이면 충분합니다." },
@@ -359,7 +364,7 @@ ${body}
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
-</body>
+${body.includes("data-taste") ? `<script src="/assets/taste.js?v=${TASTE_V}" defer></script>\n` : ""}</body>
 </html>
 `;
 }
@@ -380,6 +385,44 @@ const projectRows = (list) => `
     )
     .join("\n  ")}
 </ul>`;
+
+// ---------------------------------------------------------------- 맛보기 (동작은 assets/taste.js)
+const tasteSaju = (more) => `
+<div class="taste-card taste-saju" data-taste="saju">
+  <p class="taste-kicker">인연록 · 맛보기</p>
+  <h3>나의 일주 읽어 보기</h3>
+  <p class="taste-lead">태어난 날의 기둥, 일주(日柱)는 사주에서 ‘나’를 뜻합니다. 양력 생년월일을 골라 보세요.</p>
+  <form class="saju-form">
+    <select name="y" aria-label="태어난 해"></select><select name="m" aria-label="태어난 달"></select><select name="d" aria-label="태어난 날"></select>
+    <button class="btn" type="submit">읽어 보기</button>
+  </form>
+  <div class="saju-out" aria-live="polite" hidden></div>
+  <p class="taste-note">입력한 날짜는 이 화면 안에서만 계산되며, 어디에도 저장하거나 보내지 않습니다. 일주 계산은 실제 명리 방식이고, 풀이는 맛보기용 예시 문장입니다. 인연록 앱은 태어난 시각과 절기까지 반영해 네 기둥 전체를 읽습니다.</p>
+  ${more ? `<p class="taste-more"><a href="/projects/saju/">인연록 자세히 보기 ${ARROW}</a></p>` : ""}
+</div>`;
+
+const tastePet = (more) => `
+<div class="taste-card taste-pet" data-taste="pet">
+  <p class="taste-kicker">펫 키우기 · 맛보기</p>
+  <h3>보리와 인사하기</h3>
+  <p class="taste-lead">앱 속 예시 캐릭터 보리입니다. 간식을 건네고, 이름을 부르고, 쓰다듬어 보세요.</p>
+  <div class="pet-screen">
+    <div class="pet-top"><div><b class="pet-name">보리</b><span class="pet-days">함께한 지 1일</span></div><span class="pet-dots" title="오늘의 간식"><i></i><i></i><i></i></span></div>
+    <div class="pet-stage">
+      <span class="pet-bubble" hidden></span>
+      <span class="pet-hearts" aria-hidden="true"></span>
+      <button type="button" class="pet-dog pose-call" aria-label="쓰다듬기"></button>
+      <span class="pet-bone" aria-hidden="true"><svg viewBox="0 0 14 6" shape-rendering="crispEdges"><path fill="#e7c48d" d="M1 0h2v1h1v1h6V1h1V0h2v1h1v1h-1v2h1v1h-1v1h-2V5h-1V4H4v1H3v1H1V5H0V4h1V2H0V1h1z"/><path fill="#b98b52" d="M4 4h6v1H4zM1 5h2v1H1zm10 0h2v1h-2z"/></svg></span>
+    </div>
+    <p class="pet-status" aria-live="polite">꼬리를 살랑이며 당신을 보고 있어요.</p>
+    <div class="pet-actions"><button type="button" data-act="treat">간식 주기</button><button type="button" data-act="call">보리야</button></div>
+  </div>
+  <label class="pet-rename">이름 지어 주기 <input type="text" maxlength="6" value="보리" autocomplete="off"></label>
+  <p class="taste-note">앱에서는 사진 한 장으로, 우리 아이를 꼭 닮은 캐릭터가 태어납니다. 간식은 하루 세 번까지입니다.</p>
+  ${more ? `<p class="taste-more"><a href="/projects/pet/">펫 키우기 자세히 보기 ${ARROW}</a></p>` : ""}
+</div>`;
+
+const TASTES = { saju: tasteSaju, pet: tastePet };
 
 const steps = `
 <ol class="steps">
@@ -435,6 +478,13 @@ pages["/"] = layout({
   <div class="wrap split">
     <div class="label reveal"><h2>지금 만드는 것</h2><p>연구실에서 진행 중인 프로젝트와 단계입니다.</p></div>
     <div class="reveal">${projectRows(PROJECTS)}</div>
+  </div>
+</section>
+
+<section class="section taste">
+  <div class="wrap">
+    <div class="label reveal"><h2>직접 만져 보기</h2><p>개발 중인 두 앱의 한 장면을 이 자리에서 써 볼 수 있습니다.</p></div>
+    <div class="taste-grid reveal">${tasteSaju(true)}${tastePet(true)}</div>
   </div>
 </section>
 
@@ -551,6 +601,14 @@ function appPage(p, nextP) {
   </div>
 </section>
 
+${a.taste ? `
+<section class="section taste taste-one">
+  <div class="wrap split">
+    <div class="label reveal"><h2>맛보기</h2><p>앱의 한 장면을 이 자리에서 직접 써 보세요.</p></div>
+    <div class="reveal">${TASTES[a.taste](false)}</div>
+  </div>
+</section>
+` : ""}
 <section class="section app-flow">
   <div class="wrap split">
     <div class="label reveal"><h2>${a.flowTitle}</h2></div>

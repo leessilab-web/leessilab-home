@@ -222,7 +222,7 @@ a { color: inherit; }
 .dark .stage i { background: #3a332b; }
 .dark .stage i.on { background: var(--amber); }
 
-.app-flow { padding-top: calc(var(--section) + 60px); }
+.app-hero + .app-flow, .app-hero + .taste { padding-top: calc(var(--section) + 60px); }
 
 .screens { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(20px, 3vw, 44px); margin: 0; padding: 0; list-style: none; }
 .screens li { margin: 0; }
@@ -381,4 +381,97 @@ a { color: inherit; }
   .facts strong { font-size: 20px; }
   .kv { grid-template-columns: 1fr; gap: 2px; }
   .kv dd { margin-bottom: 14px; }
+}
+
+/* ---------- 맛보기 (assets/taste.js) ---------- */
+.section.taste { background: var(--cream-2); }
+.taste > .wrap > .label { margin-bottom: clamp(40px, 5vw, 64px); }
+.taste > .wrap > .label h2 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(21px, 2vw, 26px); margin: 0; }
+.taste-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 40px); align-items: stretch; }
+.taste-card { background: var(--cream); border: 1px solid var(--line); padding: clamp(28px, 3.4vw, 44px); display: flex; flex-direction: column; }
+.taste-one .taste-card { max-width: 560px; }
+.taste-kicker { font-size: 11px; letter-spacing: .28em; color: var(--walnut); margin: 0 0 14px; }
+.taste-card h3 { font-family: var(--serif-display); font-weight: 400; font-size: 22px; margin: 0 0 10px; letter-spacing: .02em; }
+.taste-lead { font-size: 14px; color: var(--ink-soft); margin: 0 0 28px; line-height: 1.9; }
+.taste-note { font-size: 12px; color: var(--ink-soft); line-height: 1.85; margin: auto 0 0; padding-top: 24px; }
+.taste-more { margin: 18px 0 0; }
+.taste-more a { font-family: var(--serif-display); font-size: 15px; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
+.taste-more a:hover { color: var(--walnut); }
+.taste-more svg { width: 18px; }
+
+.saju-form { display: flex; flex-wrap: wrap; gap: 8px; }
+.saju-form select {
+  appearance: none; -webkit-appearance: none; font: inherit; font-size: 14px; color: var(--ink); -webkit-text-stroke: 0;
+  padding: 10px 30px 10px 14px; border: 1px solid var(--line); border-radius: 0; cursor: pointer;
+  background: #fffdf9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2314110e' stroke-width='1.2'/%3E%3C/svg%3E") no-repeat right 11px center / 10px;
+}
+.saju-form select:focus-visible { outline: 1px solid var(--ink); outline-offset: 1px; }
+.saju-form .btn { font: inherit; font-size: 13px; padding: 10px 22px; background: var(--ink); color: var(--cream); border-color: var(--ink); cursor: pointer; }
+.saju-form .btn:hover { background: var(--walnut); border-color: var(--walnut); }
+.saju-out { margin-top: 26px; background: var(--black-2); color: var(--cream-on-black); padding: clamp(22px, 2.6vw, 30px); animation: taste-in .7s ease both; }
+.saju-head { display: flex; gap: 22px; align-items: center; }
+.saju-hanja { margin: 0; display: flex; flex-direction: column; align-items: center; font-family: var(--serif-display); font-size: 38px; line-height: 1.2; color: var(--amber); border: 1px solid #3d352c; padding: 10px 16px; }
+.saju-name { margin: 0; font-size: 12px; letter-spacing: .2em; color: var(--muted-on-black); }
+.saju-img { margin: 4px 0 10px; font-family: var(--serif-display); font-size: 20px; line-height: 1.5; }
+.saju-words { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+.saju-words li { font-size: 11.5px; line-height: 1.7; border: 1px solid #4a4037; padding: 1px 10px; border-radius: 99px; color: #e3d9c9; }
+.saju-text { margin: 22px 0 0; font-size: 14px; line-height: 1.95; color: #e3d9c9; }
+.saju-today { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid #2e2822; font-size: 13px; line-height: 1.85; color: #e3d9c9; }
+.saju-today b { display: block; font-weight: 400; color: var(--amber); font-size: 12px; letter-spacing: .12em; margin-bottom: 2px; }
+
+.pet-screen {
+  --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  font-family: var(--sans); -webkit-text-stroke: 0; color: #222;
+  background: #fff; border-radius: 24px; border: 1px solid var(--line); padding: 20px 20px 18px;
+  box-shadow: 0 24px 44px -28px rgba(40, 30, 20, .45);
+}
+.pet-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.pet-name { display: block; font-size: 20px; font-weight: 700; line-height: 1.3; }
+.pet-days { display: block; font-size: 12px; color: #6f6f6f; }
+.pet-dots { padding-top: 8px; }
+.pet-dots i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #e8e2d8; margin-left: 5px; transition: background .4s; }
+.pet-dots i.on { background: #d9a55c; }
+.pet-stage { position: relative; height: 228px; display: flex; align-items: flex-end; justify-content: center; }
+.pet-dog {
+  width: 140px; aspect-ratio: 224 / 320; border: 0; padding: 0; margin: 0 0 4px; cursor: pointer; transform-origin: 50% 100%;
+  background: #fff url(/assets/projects/pet/call.webp) no-repeat; background-size: 380.8% auto; background-position: 46.1% 46.72%;
+  clip-path: polygon(0 0, 100% 0, 100% 86%, 92% 86%, 92% 100%, 0 100%);
+}
+.pet-dog.pose-care { background-image: url(/assets/projects/pet/care.webp); background-position: 46.1% 46.46%; }
+.pet-dog:focus-visible { outline: 2px solid #d9a55c; outline-offset: 2px; }
+.pet-dog.hop { animation: pet-hop .6s ease; }
+.pet-dog.turn { transform: scaleX(-1); }
+.pet-bone { position: absolute; bottom: 10px; left: calc(50% + 58px); width: 32px; opacity: 0; }
+.pet-bone svg { width: 100%; display: block; }
+.pet-bone.drop { animation: pet-drop .65s cubic-bezier(.35, 0, .6, 1) forwards; }
+.pet-bone.drop.eat { animation: pet-eat .45s .55s both; }
+.pet-hearts { position: absolute; inset: 0; pointer-events: none; }
+.pet-hearts span { position: absolute; bottom: 150px; color: #e58c8c; font-size: 16px; animation: pet-heart 1.6s ease-out both; }
+.pet-bubble { position: absolute; top: 4px; left: calc(50% + 34px); background: #fff; border: 1px solid #222; border-radius: 14px 14px 14px 3px; padding: 2px 12px; font-size: 13px; animation: taste-in .3s ease both; }
+.pet-status { text-align: center; font-size: 13px; color: #555; margin: 12px 0 14px; min-height: 3.2em; line-height: 1.6; }
+.pet-actions { display: flex; gap: 8px; }
+.pet-actions button { flex: 1; font: inherit; font-size: 14px; padding: 11px 0; border-radius: 99px; border: 1px solid #222; background: #fff; color: #222; cursor: pointer; transition: background .2s; }
+.pet-actions button:hover { background: #f6f2eb; }
+.pet-actions button:disabled { color: #a9a9a9; border-color: #ddd; background: #fff; cursor: default; }
+.pet-rename { display: flex; align-items: center; gap: 12px; margin-top: 20px; font-size: 13px; color: var(--ink-soft); }
+.pet-rename input { font: inherit; font-size: 14px; color: var(--ink); border: 0; border-bottom: 1px solid var(--line); background: transparent; padding: 4px 2px; width: 8em; border-radius: 0; }
+.pet-rename input:focus { outline: none; border-color: var(--ink); }
+
+@keyframes taste-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes pet-hop { 0% { transform: none; } 30% { transform: translateY(-14px); } 55% { transform: none; } 72% { transform: translateY(-5px); } 100% { transform: none; } }
+@keyframes pet-drop { 0% { transform: translateY(-170px); opacity: 0; } 15% { opacity: 1; } 78% { transform: translateY(0); } 90% { transform: translateY(-6px); } 100% { transform: translateY(0); opacity: 1; } }
+@keyframes pet-eat { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateX(-34px) scale(.4); } }
+@keyframes pet-heart { 0% { opacity: 0; transform: translateY(10px) scale(.6); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-64px) scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .saju-out, .pet-bubble, .pet-dog.hop, .pet-hearts span { animation: none; }
+  .pet-bone.drop { animation: none; opacity: 1; }
+  .pet-bone.drop.eat { animation: none; opacity: 0; }
+}
+@media (max-width: 900px) {
+  .taste-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .taste-card { padding: 26px 20px; }
+  .saju-hanja { font-size: 32px; padding: 8px 12px; }
+  .saju-head { gap: 16px; }
 }

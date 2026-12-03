@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=c06cc3f1">
+<link rel="stylesheet" href="/assets/site.css?v=f99a7437">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
@@ -93,6 +93,44 @@
   <li><a href="/projects/pet/"><span class="t">펫 키우기 앱<span class="d">사진 한 장에서 태어나는, 손안의 작은 친구.</span></span><span class="stage" aria-label="단계: 만드는 중"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><b>만드는 중</b></span><svg class="arrow" viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></li>
   <li><a href="/projects/trade/"><span class="t">중소기업 해외 무역 서비스<span class="k"> · 무역 업무 서비스</span><span class="d">작은 제조사의 수출과 수입을, 한 화면에서.</span></span><span class="stage" aria-label="단계: 만드는 중"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><b>만드는 중</b></span><svg class="arrow" viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></li>
 </ul></div>
+  </div>
+</section>
+
+<section class="section taste">
+  <div class="wrap">
+    <div class="label reveal"><h2>직접 만져 보기</h2><p>개발 중인 두 앱의 한 장면을 이 자리에서 써 볼 수 있습니다.</p></div>
+    <div class="taste-grid reveal">
+<div class="taste-card taste-saju" data-taste="saju">
+  <p class="taste-kicker">인연록 · 맛보기</p>
+  <h3>나의 일주 읽어 보기</h3>
+  <p class="taste-lead">태어난 날의 기둥, 일주(日柱)는 사주에서 ‘나’를 뜻합니다. 양력 생년월일을 골라 보세요.</p>
+  <form class="saju-form">
+    <select name="y" aria-label="태어난 해"></select><select name="m" aria-label="태어난 달"></select><select name="d" aria-label="태어난 날"></select>
+    <button class="btn" type="submit">읽어 보기</button>
+  </form>
+  <div class="saju-out" aria-live="polite" hidden></div>
+  <p class="taste-note">입력한 날짜는 이 화면 안에서만 계산되며, 어디에도 저장하거나 보내지 않습니다. 일주 계산은 실제 명리 방식이고, 풀이는 맛보기용 예시 문장입니다. 인연록 앱은 태어난 시각과 절기까지 반영해 네 기둥 전체를 읽습니다.</p>
+  <p class="taste-more"><a href="/projects/saju/">인연록 자세히 보기 <svg class="arrow" viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></p>
+</div>
+<div class="taste-card taste-pet" data-taste="pet">
+  <p class="taste-kicker">펫 키우기 · 맛보기</p>
+  <h3>보리와 인사하기</h3>
+  <p class="taste-lead">앱 속 예시 캐릭터 보리입니다. 간식을 건네고, 이름을 부르고, 쓰다듬어 보세요.</p>
+  <div class="pet-screen">
+    <div class="pet-top"><div><b class="pet-name">보리</b><span class="pet-days">함께한 지 1일</span></div><span class="pet-dots" title="오늘의 간식"><i></i><i></i><i></i></span></div>
+    <div class="pet-stage">
+      <span class="pet-bubble" hidden></span>
+      <span class="pet-hearts" aria-hidden="true"></span>
+      <button type="button" class="pet-dog pose-call" aria-label="쓰다듬기"></button>
+      <span class="pet-bone" aria-hidden="true"><svg viewBox="0 0 14 6" shape-rendering="crispEdges"><path fill="#e7c48d" d="M1 0h2v1h1v1h6V1h1V0h2v1h1v1h-1v2h1v1h-1v1h-2V5h-1V4H4v1H3v1H1V5H0V4h1V2H0V1h1z"/><path fill="#b98b52" d="M4 4h6v1H4zM1 5h2v1H1zm10 0h2v1h-2z"/></svg></span>
+    </div>
+    <p class="pet-status" aria-live="polite">꼬리를 살랑이며 당신을 보고 있어요.</p>
+    <div class="pet-actions"><button type="button" data-act="treat">간식 주기</button><button type="button" data-act="call">보리야</button></div>
+  </div>
+  <label class="pet-rename">이름 지어 주기 <input type="text" maxlength="6" value="보리" autocomplete="off"></label>
+  <p class="taste-note">앱에서는 사진 한 장으로, 우리 아이를 꼭 닮은 캐릭터가 태어납니다. 간식은 하루 세 번까지입니다.</p>
+  <p class="taste-more"><a href="/projects/pet/">펫 키우기 자세히 보기 <svg class="arrow" viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></p>
+</div></div>
   </div>
 </section>
 
@@ -190,5 +228,6 @@
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
+<script src="/assets/taste.js?v=4ec230e8" defer></script>
 </body>
 </html>
