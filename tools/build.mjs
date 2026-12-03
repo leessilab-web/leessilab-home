@@ -5,6 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { terms, privacy, refund } from "./legal.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
@@ -13,8 +14,13 @@ const INFO = {
   name: "이씨연구실",
   en: "LEESSI LAB",
   tel: "1668-4355",
-  address: "경기 수원시 칠보로129번길 7, 지하 1층",
-  addressQuery: "수원시 칠보로129번길 7",
+  // 사업자등록증과 글자 그대로 일치해야 PG 심사를 통과합니다.
+  address: "경기도 수원시 권선구 칠보로129번길 4, 지하1층 (호매실동)",
+  addressQuery: "수원시 권선구 칠보로129번길 4",
+  ceo: "이준연",
+  privacyOfficer: "이준연", // 개인정보 보호책임자
+  mailOrderNo: "", // 통신판매업 신고번호. 신고증을 받으면 입력하세요 (예: 제2026-수원권선-0000호)
+  lawEffective: "2026년 12월 3일", // 약관·방침 시행일
   email: "leessilab@gmail.com", // 비워 두면 표시하지 않습니다.
   bizNo: "776-49-01255",
 };
@@ -61,6 +67,12 @@ const PROJECTS = [
         { title: "일곱 장의 이야기", text: "일간, 오행, 성향, 올해의 흐름을 한 장씩 넘겨 보는 카드로 전합니다." },
         { title: "정직한 표기", text: "일반 설명인지, 전문가 검수를 거쳤는지 해석마다 밝힙니다." },
         { title: "조심스러운 정보", text: "입력한 정보는 암호화해 저장하고, 분석 외의 목적으로 쓰지 않습니다." },
+      ],
+      // price에 "4,900원"처럼 적으면 표시됩니다. null이면 "출시 시 공개".
+      plans: [
+        { title: "무료 요약", price: "0원", text: "일간, 오행의 균형, 타고난 성향 등 요약 카드 7장과 올해 흐름 3개월." },
+        { title: "전체 풀이 리포트", price: null, text: "오행 하나하나의 의미, 성향, 대운까지 정리한 리포트." },
+        { title: "궁합 풀이", price: null, text: "친구, 연인과 두 사람의 명식을 함께 읽는 풀이." },
       ],
       roadmap: [
         { title: "기획", text: "명리 계산 원칙과 해석의 어조 정의" },
@@ -283,9 +295,11 @@ ${body}
   <div class="wrap">
     <div>
       <a class="brand" href="/">${logo()}<span>${INFO.name}</span></a>
+      <p>상호 ${INFO.name} <i class="sep"></i> 대표 ${INFO.ceo} <i class="sep"></i> 사업자등록번호 ${INFO.bizNo}</p>
+      ${INFO.mailOrderNo ? `<p>통신판매업신고 ${INFO.mailOrderNo} <a class="u" href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener">사업자정보 확인</a></p>` : ""}
       <p>${INFO.address}</p>
-      <p>대표번호 <a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a>${INFO.email ? ` · <a href="mailto:${INFO.email}">${INFO.email}</a>` : ""}</p>
-      <p>사업자등록번호 ${INFO.bizNo}</p>
+      <p>대표번호 <a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a>${INFO.email ? ` <i class="sep"></i> <a href="mailto:${INFO.email}">${INFO.email}</a>` : ""} <i class="sep"></i> 개인정보 보호책임자 ${INFO.privacyOfficer}</p>
+      <p class="legal"><a href="/terms/">이용약관</a><a href="/privacy/"><b>개인정보처리방침</b></a><a href="/refund/">환불정책</a></p>
       <p style="margin-top:14px">©${new Date().getFullYear()} ${INFO.name} ${INFO.en}</p>
     </div>
     <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/contact/">문의</a></nav>
@@ -494,6 +508,19 @@ function appPage(p, nextP) {
   </div>
 </section>
 
+${a.plans ? `
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><h2>요금</h2><p>부가세 포함 가격입니다.</p></div>
+    <div class="reveal">
+      <ul class="plans">
+        ${a.plans.map((pl) => `<li><h3>${pl.title}</h3><p class="price">${pl.price ?? "출시 시 공개"}</p><p>${pl.text}</p></li>`).join("\n        ")}
+      </ul>
+      <p class="plans-note">유료 상품의 내용, 가격, 청약철회 제한 여부는 결제 전에 결제 화면에서 다시 안내합니다. 환불 기준은 <a href="/refund/">환불정책</a>을 따릅니다.</p>
+    </div>
+  </div>
+</section>` : ""}
+
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><h2>왜 만드는가</h2></div>
@@ -618,6 +645,27 @@ ${pageHead("문의", "협업, 테스터 참여, 제휴 모두 반갑습니다.")
   </div>
 </section>`,
 });
+
+for (const [slug, title, sub, fn] of [
+  ["terms", "이용약관", "서비스 이용에 관한 약속입니다.", terms],
+  ["privacy", "개인정보처리방침", "입력하신 정보를 어떻게 다루는지 알려 드립니다.", privacy],
+  ["refund", "환불정책", "디지털 콘텐츠의 청약철회와 환불 기준입니다.", refund],
+]) {
+  pages[`/${slug}/`] = layout({
+    path: `/${slug}/`,
+    title,
+    description: `${INFO.name} ${title}`,
+    current: "",
+    body: `
+${pageHead(title, sub)}
+<section class="section">
+  <div class="wrap split">
+    <div class="label"><h2>${title}</h2><p>${INFO.name} · ${INFO.en}</p></div>
+    <article class="doc">${fn(INFO)}</article>
+  </div>
+</section>`,
+  });
+}
 
 pages["/404.html"] = layout({
   path: "/404.html",
