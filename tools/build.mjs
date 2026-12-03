@@ -39,15 +39,45 @@ const PROJECTS = [
   {
     slug: "pet",
     title: "펫 키우기 앱",
-    tagline: "손안의 작은 생명, 하루 몇 분의 다정함.",
+    tagline: "사진 한 장에서 태어나는, 손안의 작은 친구.",
     stage: 2,
-    why: "바쁜 하루 사이, 잠시 들여다보고 돌보는 시간은 마음을 쉬게 합니다. 부담은 덜고 애정은 오래 남는, 돌봄의 리듬을 찾습니다.",
+    why: "곁에 있는 아이와의 시간은 늘 모자라고, 보호소의 많은 아이들은 아직 이름을 기다립니다. 사진 한 장으로 시작하는 작은 돌봄이 곁의 아이를 더 자주 떠올리게 하고, 기다리는 아이에게 한 번 더 눈길이 머물게 하기를 바랍니다.",
     tests: [
-      "하루 몇 분이면 '돌보고 있다'고 느끼는가",
-      "성장과 꾸밈 중 무엇이 다시 돌아오게 하는가",
-      "함께 키우는 일이 부담이 아닌 기쁨이 되는가",
+      "사진 한 장으로 '우리 아이 같다'는 마음이 생기는가",
+      "하루 몇 분의 돌봄이 다음 날 다시 찾게 만드는가",
+      "앨범에 쌓인 기억이 오래 머무는 이유가 되는가",
     ],
     next: "핵심 돌봄 흐름을 완성하고 내부 시험을 시작합니다.",
+    app: {
+      intro: "강아지 사진을 찍으면, 그 아이를 꼭 닮은 픽셀 캐릭터가 태어납니다. 간식을 건네고, 함께 걷고, 이름을 부르며 하루 몇 분의 다정함을 쌓아 갑니다.",
+      heroScreen: 0,
+      flowTitle: "사진 한 장에서",
+      flow: [
+        { title: "찍는다", text: "함께 사는 아이, 보호소에서 만난 아이. 사진 한 장이면 충분합니다." },
+        { title: "태어난다", text: "털 색과 무늬, 귀 모양까지 닮은 픽셀 캐릭터로 다시 그려집니다." },
+        { title: "함께한다", text: "돌봄, 산책, 앨범. 함께한 날이 하루하루 쌓여 갑니다." },
+      ],
+      screens: [
+        { file: "care.webp", title: "돌봄", caption: "간식을 건네면, 꼬리로 답합니다." },
+        { file: "call.webp", title: "부르기", caption: "이름을 부르면 고개를 돌려 바라봅니다." },
+        { file: "walk.webp", title: "산책", caption: "사진관 앞 골목처럼, 익숙한 동네를 함께 걷습니다." },
+        { file: "album.webp", title: "앨범", caption: "함께한 순간은 한 장의 사진으로 남습니다." },
+      ],
+      features: [
+        { title: "꼭 닮은 얼굴", text: "어디에도 없는, 내 아이를 닮은 단 하나의 캐릭터." },
+        { title: "짧고 다정한 하루", text: "몇 번의 손길이면 충분합니다. 부담 없이 매일 돌아오는 리듬." },
+        { title: "쌓이는 기억", text: "함께한 날수와 순간들이 앨범에 조용히 남습니다." },
+      ],
+      roadmap: [
+        { title: "기획", text: "사진에서 캐릭터로, 핵심 경험 정의" },
+        { title: "시제품", text: "돌봄 · 산책 · 앨범 화면과 흐름 구현" },
+        { title: "베타 테스트", text: "소수의 보호자와 함께 다듬기" },
+        { title: "정식 출시", text: "앱 마켓 공개" },
+      ],
+      roadmapNow: 1,
+      ctaTitle: "가장 먼저 만나 보세요.",
+      ctaText: "베타 테스터로 함께하거나, 이 프로젝트의 다음 단계를 함께 그리고 싶다면 연락 주세요.",
+    },
   },
   {
     slug: "trade",
@@ -377,6 +407,97 @@ ${pageHead("프로젝트", `지금 연구실에서 만들고 있는 ${["한", "�
 </section>`,
 });
 
+const phone = (src, alt, eager = false) =>
+  `<figure class="phone"><img src="${src}" alt="${alt}" width="853" height="1844"${eager ? "" : ' loading="lazy"'} decoding="async"></figure>`;
+
+const mailto = (subject) => `mailto:${INFO.email}?subject=${encodeURIComponent(subject)}`;
+
+function appPage(p, nextP) {
+  const a = p.app;
+  const img = (s) => `/assets/projects/${p.slug}/${s.file}`;
+  const hero = a.screens[a.heroScreen ?? 0];
+  return `
+<section class="dark app-hero">
+  <div class="wrap">
+    <div class="copy">
+      <p class="eyebrow">LEESSI LAB · Project</p>
+      <h1>${p.title}</h1>
+      <p class="tag">${p.tagline}</p>
+      <p class="intro">${a.intro}</p>
+      ${stageBar(p.stage)}
+    </div>
+    <div class="visual">${phone(img(hero), `${p.title} ${hero.title} 화면`, true)}</div>
+  </div>
+</section>
+
+<section class="section app-flow">
+  <div class="wrap split">
+    <div class="label reveal"><h2>${a.flowTitle}</h2></div>
+    <ol class="steps reveal" style="grid-template-columns:repeat(${a.flow.length},1fr)">
+      ${a.flow.map((f, i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="label reveal" style="margin-bottom:clamp(48px,6vw,80px)"><h2 style="font-family:var(--serif-display);font-weight:400;font-size:clamp(21px,2vw,26px);margin:0">화면</h2><p>실제 개발 중인 앱 화면입니다.</p></div>
+    <ul class="screens reveal">
+      ${a.screens.map((s) => `<li>${phone(img(s), `${p.title} ${s.title} 화면`)}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("\n      ")}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><h2>핵심 경험</h2></div>
+    <ol class="steps reveal" style="grid-template-columns:repeat(${a.features.length},1fr)">
+      ${a.features.map((f) => `<li><h3 style="margin-top:0">${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><h2>왜 만드는가</h2></div>
+    <div class="prose reveal">
+      <p>${p.why}</p>
+      <h2>무엇을 확인하려 하는가</h2>
+      <ul>${p.tests.map((t) => `<li>${t}</li>`).join("")}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><h2>로드맵</h2><p>지금 위치를 표시했습니다.</p></div>
+    <ol class="roadmap reveal">
+      ${a.roadmap.map((r, i) => `<li class="${i < a.roadmapNow ? "done" : i === a.roadmapNow ? "now" : ""}"><span class="k">${i < a.roadmapNow ? "완료" : i === a.roadmapNow ? "진행 중" : "예정"}</span><h3>${r.title}</h3><p>${r.text}</p></li>`).join("\n      ")}
+    </ol>
+  </div>
+</section>
+
+<section class="dark app-cta">
+  <div class="wrap reveal">
+    <div>
+      <h2>${a.ctaTitle}</h2>
+      <p>${a.ctaText}</p>
+    </div>
+    <div class="actions">
+      <a class="btn" href="${mailto(`[${p.title}] 베타 테스터 신청`)}">베타 테스터 신청</a>
+      <a class="btn" href="${mailto(`[${p.title}] 투자·제휴 문의`)}">투자 · 제휴 문의</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label"><h2>다음 프로젝트</h2></div>
+    ${projectRows([nextP])}
+  </div>
+</section>`;
+}
+
 for (const p of PROJECTS) {
   const idx = PROJECTS.indexOf(p);
   const nextP = PROJECTS[(idx + 1) % PROJECTS.length];
@@ -385,7 +506,7 @@ for (const p of PROJECTS) {
     title: p.title,
     description: `${p.title} — ${p.tagline} 이씨연구실 프로젝트.`,
     current: "projects",
-    body: `
+    body: p.app ? appPage(p, nextP) : `
 ${pageHead(p.title, p.tagline)}
 
 <section class="section">
@@ -417,7 +538,7 @@ ${pageHead(p.title, p.tagline)}
 
 <section class="section" style="padding-top:0;border-top:0">
   <div class="wrap split">
-    <div class="label"><h2 style="font-size:20px">다음 프로젝트</h2></div>
+    <div class="label"><h2>다음 프로젝트</h2></div>
     ${projectRows([nextP])}
   </div>
 </section>`,
