@@ -1010,3 +1010,14 @@ a.c-card:hover { transform: translateY(-4px); box-shadow: 0 40px 70px -46px rgba
 @media (min-width: 701px) {
   .hl-grid > .hl-wide:not(.hl-main):last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: 1.1fr 1fr; align-items: center; }
 }
+
+/* 보리 상단 (PC 영상 하나): 제목은 위 한 줄, 아래는 영상 크게 + 오른쪽 소개 — 영상 아래 빈 공간이 생기지 않게 */
+@media (min-width: 901px) {
+  .presale-hero:has(.pv.show-pc) { padding-top: 150px; }
+  .presale-hero:has(.pv.show-pc) .wrap { grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr); grid-template-areas: "head head" "vis body"; column-gap: clamp(36px, 4.4vw, 64px); row-gap: clamp(28px, 3vw, 40px); align-items: center; }
+  .presale-hero:has(.pv.show-pc) .ph-head h1 { margin-top: 10px; }
+  .presale-hero .pv.show-pc { align-items: stretch; }
+  .presale-hero .pv.show-pc .pv-screen { width: 100%; }
+  .presale-hero .pv.show-pc figcaption { text-align: left; }
+  .presale-hero:has(.pv.show-pc) .intro { margin-top: 0; }
+}
