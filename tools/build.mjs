@@ -356,7 +356,7 @@ function layout({ path, title, description, current, body }) {
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/" aria-label="${INFO.name} 홈">${logo()}<span>${INFO.name}</span></a>
-    <nav class="nav" aria-label="주 메뉴">${nav}</nav>
+    <nav class="nav" aria-label="주 메뉴">${nav}${path.startsWith("/store/bori") ? "" : '<a class="nav-cta" href="/store/bori/#notify">보리 사전예약</a>'}</nav>
   </div>
 </header>
 <main id="main">
@@ -467,52 +467,128 @@ const spaceBand = (heading = "h2") => `
 
 const pages = {};
 
-pages["/"] = layout({
-  path: "/",
-  title: "",
-  description: "이씨연구실은 지하 1층 작은 공간에서 아이디어를 직접 만들고 시험해, 될 것만 사업으로 키우는 연구실입니다.",
-  current: "",
-  body: `
-<section class="dark hero">
+// ---------------------------------------------------------------- 첫 화면 (2026-12 개편: 실제 화면을 크게, 출시 예정인 보리를 맨 앞에)
+const B = "/assets/store/bori/pc/";
+const BORI_SLIDES = ["pc-gift", "pc-made", "pc-coffee", "pc-party", "pc-closet"];
+const homeHero = `
+<section class="dark hero hero2">
   <div class="wrap">
-    <div>
-      <p class="eyebrow">LEESSI LAB · Since 2026</p>
-      <h1>지하 1층에서,<br>작은 것들을<br><em>시험합니다.</em></h1>
-      <p class="lead">이씨연구실은 아이디어를 직접 만들어 보고, 써 보고, 반응이 확인된 것만 사업으로 키우는 작은 연구실입니다.</p>
+    <div class="h-copy">
+      <p class="eyebrow">LEESSI LAB · B1 Studio</p>
+      <h1>작게 만들고,<br>직접 써 보고,<br><em>될 것만 키웁니다.</em></h1>
+      <p class="lead">이씨연구실은 지하 1층 작은 공간에서 앱과 서비스를 직접 만들고 시험하는 연구실입니다. 지금 네 가지를 만들고 있고, 그중 하나가 곧 세상에 나갑니다.</p>
+      <div class="h-acts">
+        <a class="btn lamp" href="/store/bori/#notify">보리와 하루 무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a>
+        <a class="h-link" href="#now">만들고 있는 것 보기</a>
+      </div>
     </div>
     ${heroScene}
   </div>
-</section>
+  <a class="h-now" href="/store/bori/">
+    <img src="${B}pc-gift.webp" alt="" width="1200" height="900" decoding="async">
+    <span><small>곧 출시 · 설치 무료</small><b>보리와 하루</b><em>PC 바탕화면에 사는 작은 강아지</em></span>
+    ${ARROW}
+  </a>
+</section>`;
 
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>지금 만드는 것</h2><p>연구실에서 진행 중인 프로젝트와 단계입니다.</p></div>
-    <div class="reveal">${projectRows(PROJECTS)}</div>
+const featBori = `
+<article class="feat feat-bori reveal">
+  <a class="feat-media" href="/store/bori/" aria-label="보리와 하루 자세히 보기">
+    <span class="monitor"><span class="slides">${BORI_SLIDES.map((n, i) => `<img src="${B}${n}.webp" alt="" width="1200" height="900"${i ? ' loading="lazy"' : ""} decoding="async">`).join("")}</span></span>
+  </a>
+  <div class="feat-copy">
+    <p class="feat-tag"><i></i>곧 출시 · 설치 · 기본 이용 무료</p>
+    <h3>보리와 하루</h3>
+    <p class="feat-sub">PC 바탕화면에 사는 작은 강아지</p>
+    <p>엑셀을 켜면 커피를 타 오고, 회의가 끝나면 수고했다고 말해 주는 강아지. 대화로 부탁하면 세상에 하나뿐인 아이템을 만들어 선물할 수 있어요. 안드로이드 휴대폰에서도 같이 지냅니다.</p>
+    <ul class="feat-points"><li><b>AI 대화</b>갖고 싶은 걸 직접 만들어 줘요</li><li><b>눈치</b>하는 일에 따라 반응해요</li><li><b>기록</b>도감 · 미션 · 다이어리</li></ul>
+    <div class="feat-acts"><a class="btn lamp" href="/store/bori/#notify">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a><a class="h-link" href="/store/bori/">영상으로 보기</a></div>
+  </div>
+</article>`;
+
+const featSaju = (p) => `
+<article class="feat feat-card reveal">
+  <a class="feat-media phones" href="/projects/saju/" aria-label="인연록 자세히 보기">
+    <img src="/assets/projects/saju/c-home.webp" alt="인연록 첫 화면" width="780" height="1688" loading="lazy" decoding="async">
+    <img src="/assets/projects/saju/c-color.webp" alt="인연록 컬러칩 화면" width="375" height="812" loading="lazy" decoding="async">
+  </a>
+  <div class="feat-copy">
+    ${stageBar(p.stage)}
+    <h3>인연록 <span class="han">人緣錄</span></h3>
+    <p>${p.tagline}</p>
+    <div class="feat-acts"><a class="h-link" href="/projects/saju/">프로젝트 보기</a><a class="h-link" href="/store/saju/">스토어</a></div>
+  </div>
+</article>`;
+
+const featTrade = (p) => `
+<article class="feat feat-card reveal">
+  <a class="feat-media browserish" href="/projects/trade/" aria-label="무역 서비스 자세히 보기">
+    <span class="bar"><i></i><i></i><i></i></span>
+    <img src="/assets/projects/trade/lane.jpg" alt="무역 업무 시연판 수출 건 화면" width="1920" height="1200" loading="lazy" decoding="async">
+  </a>
+  <div class="feat-copy">
+    ${stageBar(p.stage)}
+    <h3>중소기업 해외 무역 서비스</h3>
+    <p>${p.tagline}</p>
+    <div class="feat-acts"><a class="h-link" href="/projects/trade/">프로젝트 보기</a><a class="h-link" href="${p.app.demo.href}" target="_blank" rel="noopener">시연판 써 보기</a></div>
+  </div>
+</article>`;
+
+const featPet = (p) => `
+<a class="feat-row reveal" href="/projects/pet/">
+  <img src="/assets/projects/pet/care.webp" alt="" width="853" height="1844" loading="lazy" decoding="async">
+  <span class="t">${p.title}<span class="d">${p.tagline}</span></span>
+  ${stageBar(p.stage)}
+  ${ARROW}
+</a>`;
+
+const homeSteps = `
+<ol class="h-steps">
+  <li><span class="n">01</span><h3>떠올린다</h3><p>소파에 앉아 나눈 이야기 중, 직접 써 보고 싶은 것을 고릅니다.</p></li>
+  <li><span class="n">02</span><h3>만든다</h3><p>계획서보다 먼저, 손에 잡히는 시제품을 짧게 만듭니다.</p></li>
+  <li><span class="n">03</span><h3>써 본다</h3><p>실제 사람에게 써 보게 하고, 숫자와 반응을 그대로 기록합니다.</p></li>
+  <li><span class="n">04</span><h3>키운다</h3><p>반응이 확인된 것만 사업으로 키우고, 나머지는 배움으로 남깁니다.</p></li>
+</ol>`;
+
+const P_ = (slug) => PROJECTS.find((p) => p.slug === slug);
+pages["/"] = layout({
+  path: "/",
+  title: "",
+  description: "이씨연구실은 지하 1층 작은 공간에서 앱과 서비스를 직접 만들고 시험해, 될 것만 사업으로 키우는 연구실입니다. 곧 출시: PC 바탕화면 강아지 보리와 하루.",
+  current: "",
+  body: `
+${homeHero}
+
+<section class="section h-now-sec" id="now">
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">Now in the Lab</p><h2>지금 연구실에서<br>만들고 있는 것</h2><p>모두 실제로 동작하는 화면입니다.</p></header>
+    ${featBori}
+    <div class="feat-pair">${featSaju(P_("saju"))}${featTrade(P_("trade"))}</div>
+    ${featPet(P_("pet"))}
   </div>
 </section>
 
 <section class="section taste">
   <div class="wrap">
-    <div class="label reveal"><h2>직접 만져 보기</h2><p>개발 중인 앱을 이 자리에서 직접 써 볼 수 있습니다.</p></div>
+    <header class="h-head reveal"><p class="kicker">Try it here</p><h2>직접 만져 보기</h2><p>개발 중인 앱을 이 자리에서 바로 써 볼 수 있습니다.</p></header>
     <div class="reveal">${tastePet(true)}</div>
     <div class="taste-row reveal">${tasteSaju(true)}</div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>일하는 방식</h2><p>크게 계획하기보다 작게 만들어 확인합니다.</p></div>
-    <div class="reveal">${steps}</div>
+<section class="section h-way">
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">How we work</p><h2>크게 계획하기보다,<br>작게 만들어 확인합니다.</h2></header>
+    <div class="reveal">${homeSteps}</div>
   </div>
 </section>
 
 ${spaceBand()}
 
-<section class="cta">
-  <div class="wrap reveal">
-    <h2>함께 시험해 볼 것이 있다면.</h2>
-    <p>협업 제안, 테스터 참여, 제휴 문의 모두 반갑습니다. 연구실에 들러 소파에 앉아 이야기해도 좋습니다.</p>
-    <a class="btn" href="/contact/">문의하기 ${ARROW.replace('class="arrow"', "")}</a>
+<section class="h-cta">
+  <div class="wrap">
+    <a class="h-cta-card dark-card reveal" href="/store/bori/#notify"><p class="kicker">Coming soon</p><h2>보리와 하루,<br>가장 먼저 만나기</h2><p>설치와 기본 이용은 무료예요. 사전예약하시면 출시하는 날 가장 먼저 알려 드립니다.</p><span class="btn lamp">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</span></a>
+    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>함께 시험해 볼<br>것이 있다면</h2><p>협업 제안, 테스터 참여, 제휴 문의 모두 반갑습니다. 연구실 소파에 앉아 이야기해도 좋습니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
   </div>
 </section>`,
 });
@@ -559,15 +635,18 @@ ${spaceBand()}`,
 pages["/projects/"] = layout({
   path: "/projects/",
   title: "프로젝트",
-  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — 사주 앱, 펫 키우기 앱, 중소기업 해외 무역 서비스.",
+  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — 보리와 하루, 사주 앱, 펫 키우기 앱, 중소기업 해외 무역 서비스.",
   current: "projects",
   body: `
-${pageHead("프로젝트", `지금 연구실에서 만들고 있는 ${["한", "두", "세", "네", "다섯"][PROJECTS.length - 1] ?? PROJECTS.length} 가지.`)}
+${pageHead("프로젝트", `지금 연구실에서 만들고 있는 ${["한", "두", "세", "네", "다섯"][PROJECTS.length] ?? PROJECTS.length + 1} 가지.`)}
 
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><h2>개발 중</h2><p>단계: ${STAGES.join(" → ")}</p></div>
-    <div class="reveal">${projectRows(PROJECTS)}</div>
+    <div class="reveal">
+      <a class="proj-launch" href="/store/bori/"><img src="/assets/store/bori/pc/pc-gift.webp" alt="보리와 하루 PC 화면" width="1200" height="900" loading="lazy"><span><small>곧 출시 · 설치 무료</small><b>보리와 하루</b><em>PC 바탕화면과 휴대폰 홈 화면에 사는 작은 강아지</em></span>${ARROW}</a>
+      ${projectRows(PROJECTS)}
+    </div>
   </div>
 </section>`,
 });
