@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=066ccede">
+<link rel="stylesheet" href="/assets/site.css?v=61a7cd0b">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
@@ -40,7 +40,7 @@
       <h1>인연록 人緣錄</h1>
       <p class="tag">사주로 찾는 나의 색.</p>
     </div>
-    <div class="ph-visual"><figure class="pv" data-pv><div class="pv-screen"><div class="pv-scenes" data-scenes='[{"img":"/assets/projects/saju/c-home.webp","cap":"생년월일만 넣으면","tap":[50,88.5],"ms":2600},{"form":true,"cap":"태어난 시간까지 담아서","ms":3400},{"loading":true,"cap":"명리의 원칙대로 네 기둥을 세우고","ms":2400},{"img":"/assets/projects/saju/c-color.webp","cap":"나만의 사주 컬러칩 한 장","ms":3400},{"img":"/assets/projects/saju/c-elements.webp","cap":"오행의 균형과 곁에 두면 좋은 색","ms":3000},{"img":"/assets/projects/saju/c-tengods.webp","cap":"타고난 성향까지 쉽게","ms":3000},{"img":"/assets/projects/saju/c-dict.webp","cap":"낯선 한자는 명리사전으로","ms":2800}]'></div><div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button></div><figcaption>실제 앱 화면 · 입력 장면은 예시로 재현</figcaption></figure></div>
+    <div class="ph-visual"><figure class="pv" data-pv><div class="pv-screen"><div class="pv-scenes" data-scenes='[{"img":"/assets/projects/saju/c-home.webp","cap":"생년월일만 넣으면","tap":[50,88.5],"ms":2600},{"form":true,"cap":"태어난 시간까지 담아서","ms":3400},{"loading":true,"cap":"명리의 원칙대로 네 기둥을 세우고","ms":2400},{"img":"/assets/projects/saju/c-color.webp","cap":"나만의 사주 컬러칩 한 장","ms":3400},{"img":"/assets/projects/saju/c-elements.webp","cap":"오행의 균형과 곁에 두면 좋은 색","ms":3000},{"img":"/assets/projects/saju/c-tengods.webp","cap":"타고난 성향까지 쉽게","ms":3000},{"img":"/assets/projects/saju/c-dict.webp","cap":"낯선 한자는 명리사전으로","ms":2800}]'></div><div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button></div><figcaption data-m="실제 앱 화면 · 입력 장면은 예시로 재현">실제 앱 화면 · 입력 장면은 예시로 재현</figcaption></figure></div>
     <div class="ph-body">
       <p class="intro">생년월일과 태어난 시각으로 사주를 세우고, 그 기운을 나만의 컬러칩 한 장으로 보여 줍니다. 나의 색, 가까이하면 좋은 색, 멀리하면 좋은 색까지. 기본 풀이는 무료이고, 더 깊이 보고 싶은 주제만 골라 엽니다.</p>
       <p class="demo"><a class="btn buy" href="#notify" data-go="notify">오픈 알림 받기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></p>
@@ -48,6 +48,7 @@
     </div>
   </div>
 </section>
+
 
 
 
@@ -134,7 +135,7 @@
 <section class="section">
   <div class="wrap split">
     <div class="label"><h2>스토어</h2></div>
-    <ul class="rows"><li><a href="/store/bori/"><span class="t">보리와 하루<span class="k"> · 데스크톱 · 안드로이드 앱</span><span class="d">내 휴대폰 화면 위에 사는 작은 강아지. 2,900원</span></span><svg class="arrow" viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></li></ul>
+    <ul class="rows"><li><a href="/store/bori/"><span class="t">보리와 하루<span class="k"> · 데스크톱 · 안드로이드 앱</span><span class="d">내 화면 위에 사는 작은 강아지. 2,900원</span></span><svg class="arrow" viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></li></ul>
   </div>
 </section>
 
@@ -189,14 +190,23 @@
     const cap = fig.querySelector(".pv-cap span"), bar = fig.querySelector(".pv-bar i");
     const setCap = (t) => { if (cap.textContent === t) return; cap.parentNode.classList.remove("on"); void cap.offsetWidth; cap.textContent = t; if (t) cap.parentNode.classList.add("on"); };
     const seen = (fn) => new IntersectionObserver(([e]) => fn(e.isIntersecting), { threshold: 0.3 }).observe(fig);
-    const v = fig.querySelector("video");
-    if (v) {
-      const cues = JSON.parse(v.dataset.cues);
-      v.addEventListener("timeupdate", () => { const t = v.currentTime; let c = ""; for (const [s, x] of cues) if (t >= s) c = x; setCap(c); bar.style.width = (t / (v.duration || 1)) * 100 + "%"; });
-      seen((on) => { if (on) v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused")); else v.pause(); });
-      fig.querySelector(".pv-play").addEventListener("click", () => v.play().then(() => fig.classList.remove("paused")));
+    const vids = [...fig.querySelectorAll("video")];
+    if (vids.length) {
+      let v = vids[0], visible = false;
+      const play = () => v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused"));
+      vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("timeupdate", () => { if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
+      seen((on) => { visible = on; if (on) play(); else v.pause(); });
+      fig.querySelector(".pv-play").addEventListener("click", play);
+      fig.querySelectorAll(".pv-tabs button").forEach((b) => b.addEventListener("click", () => {
+        const pc = b.dataset.tab === "pc", nv = vids[pc ? 1 : 0]; if (nv === v) return;
+        fig.querySelectorAll(".pv-tabs button").forEach((x) => x.setAttribute("aria-selected", x === b));
+        v.pause(); v = nv; fig.classList.toggle("show-pc", pc); setCap(""); bar.style.width = "0%";
+        const fc = fig.querySelector("figcaption"); fc.textContent = pc ? fc.dataset.pc : fc.dataset.m;
+        if (pc) v.preload = "auto"; v.currentTime = 0; if (visible) play();
+      }));
       const snd = fig.querySelector(".pv-sound");
       if (snd) { // 배경 음악: 자동 재생은 소리 없이, 누르면 소리 켜기
+        const v = vids[0];
         const set = (on) => { v.muted = !on; snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
         snd.addEventListener("click", (e) => { e.stopPropagation(); set(v.muted); });
         v.addEventListener("click", () => { if (v.muted) set(true); });

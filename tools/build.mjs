@@ -869,7 +869,9 @@ const demoHtml = (p) => {
   const inner = d.video
     ? `<video class="pv-video" src="${d.video}" poster="${d.poster}" muted loop playsinline preload="metadata" data-cues='${attr(d.cues)}'></video>`
     : `<div class="pv-scenes" data-scenes='${attr(d.scenes)}'></div>`;
-  return `<figure class="pv${d.video ? " cap-top is-video" : ""}" data-pv><div class="pv-screen">${inner}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${d.video && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption>${d.note}</figcaption></figure>`;
+  const pc = d.pc ? `<video class="pv-video pv-pc" src="${d.pc.video}" poster="${d.pc.poster}" muted loop playsinline preload="none" data-cues='${attr(d.pc.cues)}'></video>` : "";
+  const tabs = d.pc ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">📱 휴대폰</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC</button></div>' : "";
+  return `<figure class="pv${d.video ? " cap-top is-video" : ""}" data-pv>${tabs}<div class="pv-screen">${inner}${pc}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${d.video && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption data-m="${d.note}"${d.pc ? ` data-pc="${d.pc.note}"` : ""}>${d.note}</figcaption></figure>`;
 };
 const presaleHero = (p) => `<section class="dark app-hero product-hero presale-hero">
   <div class="wrap">
@@ -886,6 +888,14 @@ const presaleHero = (p) => `<section class="dark app-hero product-hero presale-h
     </div>
   </div>
 </section>`;
+const highlightsHtml = (p) => `<section class="section hl-sec">
+  <div class="wrap">
+    <div class="label reveal"><h2>보리랑 할 수 있는 것</h2><p>아래 장면은 모두 실제 앱에서 녹화한 화면이에요.</p></div>
+    <ul class="hl-grid reveal">
+      ${p.highlights.map((h, i) => `<li class="hl${i === 0 ? " hl-main" : ""}"><div class="hl-imgs">${h.imgs.map((src) => `<img src="${src}" alt="${p.name} ${h.tag} 장면" width="720" height="1280" loading="lazy" decoding="async">`).join("")}</div><div class="hl-copy"><span class="hl-tag">${h.tag}</span><h3>${h.title}</h3><p>${h.text}</p></div></li>`).join("\n      ")}
+    </ul>
+  </div>
+</section>`;
 const stickyCta = (p) => `
 <div class="sticky-cta" aria-hidden="true"><div><b>${p.name}</b><span>출시 알림 · 무료로 신청</span></div><a class="btn buy" href="#notify" data-go="notify" tabindex="-1">알림 받기</a></div>`;
 const DEMO_SCRIPT = `
@@ -895,14 +905,23 @@ const DEMO_SCRIPT = `
     const cap = fig.querySelector(".pv-cap span"), bar = fig.querySelector(".pv-bar i");
     const setCap = (t) => { if (cap.textContent === t) return; cap.parentNode.classList.remove("on"); void cap.offsetWidth; cap.textContent = t; if (t) cap.parentNode.classList.add("on"); };
     const seen = (fn) => new IntersectionObserver(([e]) => fn(e.isIntersecting), { threshold: 0.3 }).observe(fig);
-    const v = fig.querySelector("video");
-    if (v) {
-      const cues = JSON.parse(v.dataset.cues);
-      v.addEventListener("timeupdate", () => { const t = v.currentTime; let c = ""; for (const [s, x] of cues) if (t >= s) c = x; setCap(c); bar.style.width = (t / (v.duration || 1)) * 100 + "%"; });
-      seen((on) => { if (on) v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused")); else v.pause(); });
-      fig.querySelector(".pv-play").addEventListener("click", () => v.play().then(() => fig.classList.remove("paused")));
+    const vids = [...fig.querySelectorAll("video")];
+    if (vids.length) {
+      let v = vids[0], visible = false;
+      const play = () => v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused"));
+      vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("timeupdate", () => { if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
+      seen((on) => { visible = on; if (on) play(); else v.pause(); });
+      fig.querySelector(".pv-play").addEventListener("click", play);
+      fig.querySelectorAll(".pv-tabs button").forEach((b) => b.addEventListener("click", () => {
+        const pc = b.dataset.tab === "pc", nv = vids[pc ? 1 : 0]; if (nv === v) return;
+        fig.querySelectorAll(".pv-tabs button").forEach((x) => x.setAttribute("aria-selected", x === b));
+        v.pause(); v = nv; fig.classList.toggle("show-pc", pc); setCap(""); bar.style.width = "0%";
+        const fc = fig.querySelector("figcaption"); fc.textContent = pc ? fc.dataset.pc : fc.dataset.m;
+        if (pc) v.preload = "auto"; v.currentTime = 0; if (visible) play();
+      }));
       const snd = fig.querySelector(".pv-sound");
       if (snd) { // 배경 음악: 자동 재생은 소리 없이, 누르면 소리 켜기
+        const v = vids[0];
         const set = (on) => { v.muted = !on; snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
         snd.addEventListener("click", (e) => { e.stopPropagation(); set(v.muted); });
         v.addEventListener("click", () => { if (v.muted) set(true); });
@@ -984,6 +1003,7 @@ for (const p of PRODUCTS) {
 ${p.demo ? presaleHero(p) : classicHero}
 
 ${p.demo ? "" : itemsHtml}
+${p.highlights ? highlightsHtml(p) : ""}
 
 <section class="section">
   <div class="wrap">

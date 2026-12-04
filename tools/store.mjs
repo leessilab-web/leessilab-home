@@ -15,13 +15,21 @@ export const PRODUCTS = [
     name: "보리와 하루",
     en: "A Day with Bori",
     kind: "데스크톱 · 안드로이드 앱",
-    tagline: "내 휴대폰 화면 위에 사는 작은 강아지.",
-    intro: "휴대폰 홈 화면 위를, PC에선 작업표시줄 위를 걸어 다니는 작은 강아지 보리. 톡 누르면 반기고, 흔들면 깜짝 놀라고, 걸은 만큼 같이 산책해요. PC에선 25분 · 50분 집중을 곁에서 지켜 주고, 하루가 끝나면 함께한 일이 일기처럼 남습니다.",
+    tagline: "내 화면 위에 사는 작은 강아지.",
+    intro: "휴대폰 홈 화면 위를, PC에선 바탕화면 위를 걸어 다니는 작은 강아지 보리. 보리와 수다를 떨다 \"갖고 싶은 거 있어?\" 물어보면, 보리가 말한 그 아이템을 직접 만들어 선물할 수 있어요. 깜짝 이벤트와 미니게임 6가지, 옷 58가지까지 — 하루가 끝나면 함께한 일이 일기처럼 남습니다.",
     cover: "/assets/store/bori/cover.webp",
     from: "2,900원",
     presale: true,
     // 상품 페이지 맨 위 플레이 영상 (안드로이드 에뮬레이터 실제 녹화, android/test/demo-record.mjs)
-    demo: { video: "/assets/store/bori/demo.mp4", poster: "/assets/store/bori/demo-poster.png", note: "실제 앱 화면 녹화 · 배경 화면은 연출 · 음악은 이씨연구실 자체 제작", sound: true, cues: [] },
+    demo: { video: "/assets/store/bori/demo.mp4", poster: "/assets/store/bori/demo-poster.webp", note: "실제 앱 화면 녹화 · 배경 화면은 연출 · 대화 장면은 실제 AI 답변을 다시 재생 · 음악은 자체 제작", sound: true, cues: [],
+      pc: { video: "/assets/store/bori/demo-pc.mp4", poster: "/assets/store/bori/demo-pc-poster.webp", note: "실제 PC 버전 화면 녹화 · 바탕화면 꾸밈은 연출", cues: [[0, "꾸민 바탕화면 위에 사는 보리"], [5.6, "영상을 틀면 팝콘 냠냠"], [12.7, "쇼핑하면 택배 상자가 쿵"], [20.4, "SNS를 보면 하트 뿅뿅"], [26.9, "음악을 틀면 같이 들썩"], [34, "집중할 땐 옆에서 응원"]] } },
+    // 기능 소개 카드 (사진은 홍보 영상에서 뽑은 장면)
+    highlights: [
+      { tag: "핵심 기능", title: "보리랑 대화하면, 갖고 싶은 걸 만들어 줘요", text: "\"보리야, 요즘 갖고 싶은 거 있어?\" 물어보면 보리가 자기 말로 대답해요. \"그거 만들어 줘\" 한마디면 세상에 하나뿐인 모자 · 안경 · 목도리 · 소품이 그려지고, 선물하면 보리가 바로 써요. (만들기는 하루 5번까지)", imgs: ["/assets/store/bori/hl-chat.webp", "/assets/store/bori/hl-hat.webp"] },
+      { tag: "깜짝 이벤트", title: "가만히 둬도 일이 생겨요", text: "생일 파티, 동네 친구 방문, 비눗방울, 나비 잡기, 보물 찾기, 택배 상자. 잊고 지내다 보면 보리 쪽에서 먼저 일이 벌어집니다.", imgs: ["/assets/store/bori/hl-event.webp"] },
+      { tag: "미니게임 6가지", title: "손가락으로 같이 놀아요", text: "발도장 콩콩, 간식 받아먹기, 퇴근길 달리기, 보리 노래방, 숨바꼭질, 공 통통. 짧게 한 판씩, 최고 기록과 보상이 남아요.", imgs: ["/assets/store/bori/hl-game.webp"] },
+      { tag: "PC 바탕화면", title: "내가 뭘 하는지 눈치채요", text: "영상을 틀면 팝콘을 먹고, 쇼핑하면 택배가 오고, 음악엔 들썩여요. 프로그램 '종류'만 알아채고 화면 내용은 보지 않아요.", imgs: ["/assets/store/bori/hl-pc.webp"] },
+    ],
     notify: {
       title: "출시 알림 받기",
       lead: "보리가 곧 이사 갈 준비를 마쳐요. 출시하는 날, 이메일로 가장 먼저 알려 드릴게요.",

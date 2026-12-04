@@ -915,3 +915,38 @@ a.u { text-underline-offset: 3px; }
   .presale-hero { padding-top: 100px; }
   .presale-hero .tag { margin-top: 14px; }
 }
+
+/* ---------- 보리: 휴대폰 / PC 영상 탭 ---------- */
+.pv-tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); }
+.pv-tabs button { border: 0; border-radius: 999px; padding: 9px 18px; background: transparent; color: var(--muted-on-black); font: 600 14px/1 "Pretendard", system-ui, sans-serif; cursor: pointer; letter-spacing: 0; }
+.pv-tabs button[aria-selected="true"] { background: var(--cream-on-black); color: var(--ink); }
+.pv-pc { display: none; }
+.pv.show-pc .pv-video { display: none; }
+.pv.show-pc .pv-pc { display: block; object-fit: cover; object-position: 50% 0; }
+.pv.show-pc .pv-screen { aspect-ratio: 1600 / 845; width: min(620px, 46vw); border-radius: 14px; }
+.pv.show-pc .pv-sound { display: none; }
+.pv.is-video.show-pc .pv-cap { display: block; top: 7%; }
+@media (max-width: 900px) { .pv.show-pc .pv-screen { width: min(620px, 92vw); border-width: 4px; } .pv.show-pc .pv-cap span { font-size: 13px; padding: 7px 12px; } }
+
+/* ---------- 보리: 기능 소개 카드 ---------- */
+.hl-sec .label h2 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(21px, 2vw, 26px); margin: 0; }
+.hl-sec .label p { max-width: none; }
+.hl-grid { list-style: none; margin: clamp(32px, 5vw, 60px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(14px, 2.2vw, 26px); }
+.hl { display: grid; grid-template-columns: auto 1fr; gap: clamp(16px, 2vw, 26px); align-items: center; padding: clamp(14px, 1.8vw, 22px); border-radius: 22px; background: #fffaf3; border: 1px solid var(--line); }
+.hl-main { grid-column: 1 / -1; background: linear-gradient(135deg, #fde9ef, #efe7fb); border-color: #e9c9d6; }
+.hl-imgs { display: flex; gap: 10px; }
+.hl-imgs img { display: block; width: clamp(108px, 11vw, 140px); height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 14px; box-shadow: 0 14px 26px -16px rgba(60,30,20,.5); }
+.hl-main .hl-imgs img { width: clamp(124px, 15vw, 190px); }
+.hl-tag { display: inline-block; padding: 4px 11px; border-radius: 999px; background: #ff6f96; color: #fff; font: 700 12.5px/1.5 "Pretendard", system-ui, sans-serif; letter-spacing: 0; }
+.hl-main .hl-tag { background: var(--walnut); }
+.hl h3 { margin: 10px 0 8px; font-family: var(--serif-display); font-weight: 700; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.45; }
+.hl-main h3 { font-size: clamp(21px, 2.4vw, 30px); }
+.hl p { margin: 0; font-size: 14px; line-height: 1.8; color: var(--ink-soft); }
+@media (max-width: 760px) {
+  .hl-grid { grid-template-columns: 1fr; }
+  .hl { grid-template-columns: 100px 1fr; gap: 14px; align-items: start; }
+  .hl-imgs img { width: 100px; }
+  .hl-main { grid-template-columns: 1fr; }
+  .hl-main .hl-imgs img { width: calc(50% - 5px); }
+}
+.presale-hero { overflow-x: clip; }
