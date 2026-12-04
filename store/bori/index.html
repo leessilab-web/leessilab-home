@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=54e0eb7c">
+<link rel="stylesheet" href="/assets/site.css?v=d48a79c1">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
@@ -43,8 +43,8 @@
       </div>
       <div>
         <p class="intro">바탕화면 아래를 걸어 다니는 작은 강아지 보리. 일할 땐 옆에서 조용히, 쉴 땐 같이 놀아요. 지금 무엇을 하는지 슬쩍 알아채고, 25분 · 50분 집중을 곁에서 지켜 줍니다. 하루가 끝나면 함께한 일이 일기처럼 남습니다.</p>
-        <p class="hero-price">2,900원<small>한 번 구매, 계속 소장</small></p>
-        <p class="demo"><a class="btn buy" href="/store/order/?item=bori">구매하기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></p>
+        <p class="hero-price"><span class="soon">출시 예정</span>2,900원<small>한 번 구매, 계속 소장</small></p>
+        <p class="demo"><a class="btn buy" href="#notify" data-go="notify">출시 알림 받기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></p>
       </div>
     </div>
     <div class="visual"><img class="cover" src="/assets/store/bori/cover.webp" alt="보리와 하루 대표 이미지" width="1260" height="1000"></div>
@@ -53,9 +53,9 @@
 
 <section class="section" id="items">
   <div class="wrap split">
-    <div class="label reveal"><h2>상품 구성</h2><p>부가세 포함 가격입니다.</p></div>
+    <div class="label reveal"><h2>상품 구성</h2><p>출시 예정 가격입니다. 부가세 포함.</p></div>
     <ul class="items reveal">
-      <li><div><h3>보리와 하루</h3><p>PC(Windows)와 안드로이드 휴대폰에서 모두 쓸 수 있습니다. 옷 58가지, 놀이 6가지, 업적 53개까지 모두 포함, 추가 결제는 없습니다.</p></div><div class="buy-col"><p class="price">2,900원</p><p class="unit">한 번 구매, 계속 소장</p><a class="btn buy" href="/store/order/?item=bori">구매하기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></div></li>
+      <li><div><h3>보리와 하루</h3><p>PC(Windows)와 안드로이드 휴대폰에서 모두 쓸 수 있습니다. 옷 58가지, 놀이 6가지, 업적 53개까지 모두 포함, 추가 결제는 없습니다.</p></div><div class="buy-col"><p class="price">2,900원</p><p class="unit">한 번 구매, 계속 소장</p><span class="free">출시 예정</span></div></li>
     </ul>
   </div>
 </section>
@@ -79,6 +79,20 @@
   </div>
 </section>
 
+
+<section class="section notify-sec" id="notify">
+  <div class="wrap split">
+    <div class="label reveal"><h2>출시 알림 받기</h2><p>보리가 곧 이사 갈 준비를 마쳐요. 출시하는 날, 이메일로 가장 먼저 알려 드릴게요.</p></div>
+    <form class="notify reveal" id="notifyForm" novalidate>
+      <label class="field"><span>이메일</span><input type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required></label>
+      <fieldset class="chips"><legend>어디서 쓰고 싶으세요?</legend><label><input type="radio" name="platform" value="Windows PC"><span>Windows PC</span></label><label><input type="radio" name="platform" value="안드로이드 휴대폰"><span>안드로이드 휴대폰</span></label><label><input type="radio" name="platform" value="둘 다"><span>둘 다</span></label><label><input type="radio" name="platform" value="아이폰 (아직 준비 중)"><span>아이폰 (아직 준비 중)</span></label></fieldset>
+      <fieldset class="chips"><legend>얼마면 쓰시겠어요? <em>선택</em></legend><label><input type="radio" name="price" value="무료라면 써 볼래요"><span>무료라면 써 볼래요</span></label><label><input type="radio" name="price" value="1,900원"><span>1,900원</span></label><label><input type="radio" name="price" value="2,900원도 괜찮아요"><span>2,900원도 괜찮아요</span></label><label><input type="radio" name="price" value="4,900원 이상이어도 좋아요"><span>4,900원 이상이어도 좋아요</span></label></fieldset>
+      <label class="check"><input type="checkbox" name="consent"><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>항목: 이메일, 고른 답 · 목적: 출시 알림 발송 · 보유: 알림을 보낸 뒤 바로 파기 (신청일로부터 최대 1년) · <a href="/privacy/">개인정보처리방침</a></small></span></label>
+      <div class="notify-acts"><button class="btn buy" type="submit">알림 신청하기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></button><button class="btn heart" type="button" data-heart>♥ 기다릴게요<span class="n"></span></button></div>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><h2>상품 정보</h2><p>「전자상거래법」에 따른 정보 제공 고시입니다.</p></div>
@@ -102,9 +116,9 @@
   <div class="wrap reveal">
     <div>
       <h2>오늘부터, 보리와 하루.</h2>
-      <p>2,900원, 한 번 구매, 계속 소장.</p>
+      <p>곧 출시합니다. 알림을 신청하면 가장 먼저 알려 드릴게요.</p>
     </div>
-    <div class="actions"><a class="btn buy" href="/store/order/?item=bori">구매하기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></div>
+    <div class="actions"><a class="btn buy" href="#notify" data-go="notify">출시 알림 받기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></div>
   </div>
 </section>
 
@@ -114,6 +128,47 @@
     <ul class="rows"><li><a href="/store/saju/"><span class="t">인연록 人緣錄<span class="k"> · 사주 웹 서비스</span><span class="d">사주로 찾는 나의 색. 무료 · 990원부터</span></span><svg class="arrow" viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></li></ul>
   </div>
 </section>
+
+<script>
+(() => {
+  const API = "https://leessilab-signal.bori-ai-server.workers.dev", P = "bori";
+  const q = new URLSearchParams(location.search), ua = navigator.userAgent, ref = document.referrer;
+  let src = (q.get("utm_source") || q.get("src") || sessionStorage.getItem("lsrc") || "").toLowerCase();
+  if (!src) src = /Instagram/i.test(ua) ? "instagram" : /KAKAOTALK/i.test(ua) ? "kakao" : /NAVER\(/i.test(ua) ? "naver"
+    : ref && !ref.includes(location.host) ? ((ref.match(/instagram|threads|naver|kakao|google|facebook|youtube/) || [])[0] || new URL(ref).hostname.replace(/^www\./, "")) : "direct";
+  if (src === "ig") src = "instagram";
+  sessionStorage.setItem("lsrc", src);
+  const send = (kind) => { try { fetch(API + "/e", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ product: P, kind, src }), keepalive: true }).catch(() => {}); } catch (e) {} };
+  send("view");
+  let scrolled = false, shot = false;
+  addEventListener("scroll", () => { if (!scrolled && scrollY + innerHeight > document.documentElement.scrollHeight * 0.7) { scrolled = true; send("scroll"); } }, { passive: true });
+  document.querySelectorAll("[data-go=notify]").forEach((a) => a.addEventListener("click", () => send("buy")));
+  document.querySelectorAll(".shots a, .screens li").forEach((a) => a.addEventListener("click", () => { if (!shot) { shot = true; send("shot"); } }));
+
+  const f = document.getElementById("notifyForm"); if (!f) return;
+  const msg = f.querySelector(".msg"), hb = f.querySelector("[data-heart]"), hn = hb.querySelector(".n");
+  const HK = "lheart_" + P;
+  const paintHeart = () => { if (localStorage.getItem(HK)) { hb.classList.add("on"); hb.firstChild.textContent = "♥ 기다리는 중"; } };
+  paintHeart();
+  fetch(API + "/count?product=" + P).then((r) => r.json()).then((c) => { const n = (c.heart || 0) + (c.signup || 0); if (n >= 20) hn.textContent = " · " + n.toLocaleString("ko-KR") + "명"; }).catch(() => {});
+  hb.addEventListener("click", () => { if (localStorage.getItem(HK)) return; localStorage.setItem(HK, "1"); send("heart"); paintHeart(); msg.textContent = "고마워요. 출시하는 날 바로 알고 싶다면 이메일도 남겨 주세요."; });
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const email = f.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = "이메일 주소를 확인해 주세요."; f.email.focus(); return; }
+    if (!f.consent.checked) { msg.textContent = "개인정보 수집 · 이용에 동의해 주세요."; return; }
+    const pick = (n) => (f.querySelector("input[name=" + n + "]:checked") || {}).value || "";
+    const btn = f.querySelector("[type=submit]"); btn.disabled = true; msg.textContent = "보내는 중…";
+    try {
+      const r = await fetch(API + "/signup", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email, product: P, platform: pick("platform"), price: pick("price"), consent: true, src }) });
+      const d = await r.json();
+      if (!d.ok) throw 0;
+      f.classList.add("done");
+      msg.textContent = d.isNew ? "신청됐어요. 출시하는 날 " + email + " 으로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
+    } catch (e2) { btn.disabled = false; msg.textContent = "잠시 연결이 안 됐어요. 조금 뒤에 다시 눌러 주세요."; }
+  });
+})();
+</script>
 </main>
 <footer class="site-footer">
   <div class="wrap">

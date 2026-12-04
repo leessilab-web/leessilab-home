@@ -14,7 +14,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
-import { PRODUCTS, PAY_READY } from "./store.mjs";
+import { PRODUCTS, PAY_READY, SIGNAL } from "./store.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
@@ -760,7 +760,7 @@ const storeCard = (p) => `
     <p class="k">${p.kind}</p>
     <h2><a href="/store/${p.slug}/">${p.name}</a></h2>
     <p class="d">${p.tagline}</p>
-    <p class="price">${p.from}</p>
+    <p class="price">${p.presale ? `<small class="soon">출시 예정</small> ` : ""}${p.from}</p>
     <p class="acts"><a class="btn" href="/store/${p.slug}/">자세히 보기 ${ARROW.replace('class="arrow"', "")}</a></p>
   </div>
 </li>`;
@@ -794,6 +794,65 @@ ${pageHead("스토어", "연구실에서 만든 것을, 쓰는 분께.")}
 </section>`,
 });
 
+// 출시 전: 알림 신청 버튼 · 기다릴게요 · 반응 기록 (서버: leessilab-signal)
+const notifyBtn = (label = "출시 알림 받기") => `<a class="btn buy" href="#notify" data-go="notify">${label} ${ARROW.replace('class="arrow"', "")}</a>`;
+const chipSet = (name, legend, opts, hint) => opts.length ? `<fieldset class="chips"><legend>${legend}${hint ? ` <em>${hint}</em>` : ""}</legend>${opts.map((o) => `<label><input type="radio" name="${name}" value="${o}"><span>${o}</span></label>`).join("")}</fieldset>` : "";
+const notifySection = (p) => `
+<section class="section notify-sec" id="notify">
+  <div class="wrap split">
+    <div class="label reveal"><h2>${p.notify.title}</h2><p>${p.notify.lead}</p></div>
+    <form class="notify reveal" id="notifyForm" novalidate>
+      <label class="field"><span>이메일</span><input type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required></label>
+      ${chipSet("platform", "어디서 쓰고 싶으세요?", p.notify.platforms, "")}
+      ${chipSet("price", "얼마면 쓰시겠어요?", p.notify.prices, "선택")}
+      <label class="check"><input type="checkbox" name="consent"><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>항목: 이메일, 고른 답 · 목적: 출시 알림 발송 · 보유: 알림을 보낸 뒤 바로 파기 (신청일로부터 최대 1년) · <a href="/privacy/">개인정보처리방침</a></small></span></label>
+      <div class="notify-acts"><button class="btn buy" type="submit">알림 신청하기 ${ARROW.replace('class="arrow"', "")}</button><button class="btn heart" type="button" data-heart>♥ 기다릴게요<span class="n"></span></button></div>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>`;
+const signalScript = (slug) => `
+<script>
+(() => {
+  const API = ${JSON.stringify(SIGNAL)}, P = ${JSON.stringify(slug)};
+  const q = new URLSearchParams(location.search), ua = navigator.userAgent, ref = document.referrer;
+  let src = (q.get("utm_source") || q.get("src") || sessionStorage.getItem("lsrc") || "").toLowerCase();
+  if (!src) src = /Instagram/i.test(ua) ? "instagram" : /KAKAOTALK/i.test(ua) ? "kakao" : /NAVER\\(/i.test(ua) ? "naver"
+    : ref && !ref.includes(location.host) ? ((ref.match(/instagram|threads|naver|kakao|google|facebook|youtube/) || [])[0] || new URL(ref).hostname.replace(/^www\\./, "")) : "direct";
+  if (src === "ig") src = "instagram";
+  sessionStorage.setItem("lsrc", src);
+  const send = (kind) => { try { fetch(API + "/e", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ product: P, kind, src }), keepalive: true }).catch(() => {}); } catch (e) {} };
+  send("view");
+  let scrolled = false, shot = false;
+  addEventListener("scroll", () => { if (!scrolled && scrollY + innerHeight > document.documentElement.scrollHeight * 0.7) { scrolled = true; send("scroll"); } }, { passive: true });
+  document.querySelectorAll("[data-go=notify]").forEach((a) => a.addEventListener("click", () => send("buy")));
+  document.querySelectorAll(".shots a, .screens li").forEach((a) => a.addEventListener("click", () => { if (!shot) { shot = true; send("shot"); } }));
+
+  const f = document.getElementById("notifyForm"); if (!f) return;
+  const msg = f.querySelector(".msg"), hb = f.querySelector("[data-heart]"), hn = hb.querySelector(".n");
+  const HK = "lheart_" + P;
+  const paintHeart = () => { if (localStorage.getItem(HK)) { hb.classList.add("on"); hb.firstChild.textContent = "♥ 기다리는 중"; } };
+  paintHeart();
+  fetch(API + "/count?product=" + P).then((r) => r.json()).then((c) => { const n = (c.heart || 0) + (c.signup || 0); if (n >= 20) hn.textContent = " · " + n.toLocaleString("ko-KR") + "명"; }).catch(() => {});
+  hb.addEventListener("click", () => { if (localStorage.getItem(HK)) return; localStorage.setItem(HK, "1"); send("heart"); paintHeart(); msg.textContent = "고마워요. 출시하는 날 바로 알고 싶다면 이메일도 남겨 주세요."; });
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const email = f.email.value.trim();
+    if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(email)) { msg.textContent = "이메일 주소를 확인해 주세요."; f.email.focus(); return; }
+    if (!f.consent.checked) { msg.textContent = "개인정보 수집 · 이용에 동의해 주세요."; return; }
+    const pick = (n) => (f.querySelector("input[name=" + n + "]:checked") || {}).value || "";
+    const btn = f.querySelector("[type=submit]"); btn.disabled = true; msg.textContent = "보내는 중…";
+    try {
+      const r = await fetch(API + "/signup", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email, product: P, platform: pick("platform"), price: pick("price"), consent: true, src }) });
+      const d = await r.json();
+      if (!d.ok) throw 0;
+      f.classList.add("done");
+      msg.textContent = d.isNew ? "신청됐어요. 출시하는 날 " + email + " 으로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
+    } catch (e2) { btn.disabled = false; msg.textContent = "잠시 연결이 안 됐어요. 조금 뒤에 다시 눌러 주세요."; }
+  });
+})();
+</script>`;
+
 for (const p of PRODUCTS) {
   const one = p.items.length === 1 ? p.items[0] : null;
   const shotsHtml = p.phone
@@ -815,8 +874,8 @@ for (const p of PRODUCTS) {
       </div>
       <div>
         <p class="intro">${p.intro}</p>
-        <p class="hero-price">${one ? `${one.price}<small>${one.unit}</small>` : `${p.from}<small>기본 풀이 무료</small>`}</p>
-        <p class="demo">${one ? buyBtn(one.id) : `<a class="btn buy" href="#items">상품 고르기 ${ARROW.replace('class="arrow"', "")}</a>`}</p>
+        <p class="hero-price">${p.presale ? '<span class="soon">출시 예정</span>' : ""}${one ? `${one.price}<small>${one.unit}</small>` : `${p.from}<small>기본 풀이 무료</small>`}</p>
+        <p class="demo">${p.presale ? notifyBtn(p.notify.title) : one ? buyBtn(one.id) : `<a class="btn buy" href="#items">상품 고르기 ${ARROW.replace('class="arrow"', "")}</a>`}</p>
       </div>
     </div>
     <div class="visual">${p.phone ? phone(p.cover, `${p.name} 화면`, true) : `<img class="cover" src="${p.cover}" alt="${p.name} 대표 이미지" width="1260" height="1000">`}</div>
@@ -825,9 +884,9 @@ for (const p of PRODUCTS) {
 
 <section class="section" id="items">
   <div class="wrap split">
-    <div class="label reveal"><h2>상품 구성</h2><p>부가세 포함 가격입니다.</p></div>
+    <div class="label reveal"><h2>상품 구성</h2><p>${p.presale ? "출시 예정 가격입니다. 부가세 포함." : "부가세 포함 가격입니다."}</p></div>
     <ul class="items reveal">
-      ${p.items.map((it) => `<li><div><h3>${it.title}</h3><p>${it.text}</p></div><div class="buy-col"><p class="price">${it.price}${it.sub ? "<small>/월</small>" : ""}</p><p class="unit">${it.unit}</p>${it.amount ? buyBtn(it.id, it.sub ? "구독하기" : "구매하기") : `<span class="free">회원가입 없이 바로</span>`}</div></li>`).join("\n      ")}
+      ${p.items.map((it) => `<li><div><h3>${it.title}</h3><p>${it.text}</p></div><div class="buy-col"><p class="price">${it.price}${it.sub ? "<small>/월</small>" : ""}</p><p class="unit">${it.unit}</p>${p.presale ? `<span class="free">출시 예정</span>` : it.amount ? buyBtn(it.id, it.sub ? "구독하기" : "구매하기") : `<span class="free">회원가입 없이 바로</span>`}</div></li>`).join("\n      ")}
     </ul>
   </div>
 </section>
@@ -848,6 +907,7 @@ for (const p of PRODUCTS) {
   </div>
 </section>
 
+${p.presale ? notifySection(p) : ""}
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><h2>상품 정보</h2><p>「전자상거래법」에 따른 정보 제공 고시입니다.</p></div>
@@ -866,9 +926,9 @@ for (const p of PRODUCTS) {
   <div class="wrap reveal">
     <div>
       <h2>${p.slug === "bori" ? "오늘부터, 보리와 하루." : "나의 색을 먼저 찾아보세요."}</h2>
-      <p>${one ? `${one.price}, ${one.unit}.` : "기본 풀이는 무료입니다. 더 깊이 보고 싶은 주제만 990원부터."}</p>
+      <p>${p.presale ? "곧 출시합니다. 알림을 신청하면 가장 먼저 알려 드릴게요." : one ? `${one.price}, ${one.unit}.` : "기본 풀이는 무료입니다. 더 깊이 보고 싶은 주제만 990원부터."}</p>
     </div>
-    <div class="actions">${one ? buyBtn(one.id) : buyBtn("saju-1", "1회권 구매하기") + buyBtn("saju-sub", "월 구독하기")}</div>
+    <div class="actions">${p.presale ? notifyBtn(p.notify.title) : one ? buyBtn(one.id) : buyBtn("saju-1", "1회권 구매하기") + buyBtn("saju-sub", "월 구독하기")}</div>
   </div>
 </section>
 
@@ -877,8 +937,17 @@ for (const p of PRODUCTS) {
     <div class="label"><h2>스토어</h2></div>
     <ul class="rows">${PRODUCTS.filter((q) => q !== p).map((q) => `<li><a href="/store/${q.slug}/"><span class="t">${q.name}<span class="k"> · ${q.kind}</span><span class="d">${q.tagline} ${q.from}</span></span>${ARROW}</a></li>`).join("")}</ul>
   </div>
-</section>`,
+</section>
+${p.presale ? signalScript(p.slug) : ""}`,
   });
+}
+
+// 인스타그램 프로필 링크용 짧은 주소: www.leessilab.com/bori → 보리 상품 페이지 (경로 표시 ?src=instagram 은 그대로 넘긴다)
+for (const p of PRODUCTS) {
+  pages[`/${p.slug}/`] = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${p.name} — ${INFO.name}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="${SITE}/store/${p.slug}/">
+<script>(() => { const q = new URLSearchParams(location.search); if (!q.get("src") && !q.get("utm_source")) q.set("src", /Instagram/i.test(navigator.userAgent) ? "instagram" : "link"); location.replace("/store/${p.slug}/?" + q + location.hash); })();</script>
+</head><body><a href="/store/${p.slug}/">${p.name}</a></body></html>`;
 }
 
 // 주문 페이지 — 상품 확인, 구매자 정보, 필수 동의, 결제
@@ -1076,7 +1145,7 @@ for (const [route, html] of Object.entries(pages)) {
 }
 
 const today = new Date().toISOString().slice(0, 10);
-const urls = Object.keys(pages).filter((r) => !r.endsWith(".html"));
+const urls = Object.keys(pages).filter((r) => !r.endsWith(".html") && !PRODUCTS.some((p) => r === `/${p.slug}/`));
 writeFileSync(
   join(ROOT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

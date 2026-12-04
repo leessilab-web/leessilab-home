@@ -792,3 +792,26 @@ a.u { text-underline-offset: 3px; }
   .nav { gap: 18px; }
 }
 .order .check[hidden] { display: none; }
+
+/* ---------- 출시 전: 알림 신청 · 기다릴게요 ---------- */
+.shop-body .price .soon { font-family: var(--serif-body); font-size: 11px; letter-spacing: .2em; color: var(--walnut); border: 1px solid currentColor; padding: 3px 8px 2px; margin-right: 8px; vertical-align: 3px; }
+.product-hero .hero-price .soon { display: block; font-family: var(--serif-body); font-size: 11px; letter-spacing: .3em; color: var(--amber); margin-bottom: 8px; }
+.notify-sec { background: var(--cream-2, #efe6d7); }
+.notify { max-width: 560px; }
+.chips { border: 0; margin: 6px 0 26px; padding: 0; }
+.chips legend { font-size: 12px; letter-spacing: .12em; color: var(--ink-soft); margin-bottom: 12px; padding: 0; }
+.chips legend em { font-style: normal; color: var(--walnut); margin-left: 4px; }
+.chips label { display: inline-block; margin: 0 6px 8px 0; cursor: pointer; }
+.chips input { position: absolute; opacity: 0; pointer-events: none; }
+.chips span { display: inline-block; padding: 9px 15px; border: 1px solid var(--line-strong, #cfc4b2); font-size: 14px; transition: background .2s, color .2s, border-color .2s; }
+.chips label:hover span { border-color: var(--ink); }
+.chips input:checked + span { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+.chips input:focus-visible + span { outline: 2px solid var(--walnut); outline-offset: 2px; }
+.notify .check { margin-bottom: 26px; }
+.notify-acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.notify-acts .btn { font: inherit; font-size: 14px; letter-spacing: .1em; cursor: pointer; }
+.btn.heart { background: transparent; }
+.btn.heart.on { background: var(--walnut); border-color: var(--walnut); color: var(--cream); cursor: default; }
+.notify .msg { min-height: 1.6em; margin: 18px 0 0; font-size: 14px; color: var(--walnut); line-height: 1.8; }
+.notify.done .field, .notify.done .chips, .notify.done .check, .notify.done [type=submit] { opacity: .45; pointer-events: none; }
+@media (max-width: 600px) { .notify-acts .btn { flex: 1 1 100%; justify-content: center; } .chips span { padding: 8px 12px; font-size: 13.5px; } }

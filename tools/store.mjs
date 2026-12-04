@@ -4,6 +4,11 @@
 
 export const PAY_READY = false;
 
+// 출시 전 반응 보기: presale 인 상품은 '구매하기' 대신 '출시 알림 받기' · '기다릴게요'를 보여 주고,
+// 방문 · 버튼 · 알림 신청을 아래 서버에 기록한다 (사람을 알아볼 수 없는 값만, 이메일은 알림 신청 때만).
+// 반응 보기: SIGNAL/stats?key=(leessilab-signal/.secrets.txt 의 ADMIN_KEY)
+export const SIGNAL = "https://leessilab-signal.bori-ai-server.workers.dev";
+
 export const PRODUCTS = [
   {
     slug: "bori",
@@ -14,6 +19,13 @@ export const PRODUCTS = [
     intro: "바탕화면 아래를 걸어 다니는 작은 강아지 보리. 일할 땐 옆에서 조용히, 쉴 땐 같이 놀아요. 지금 무엇을 하는지 슬쩍 알아채고, 25분 · 50분 집중을 곁에서 지켜 줍니다. 하루가 끝나면 함께한 일이 일기처럼 남습니다.",
     cover: "/assets/store/bori/cover.webp",
     from: "2,900원",
+    presale: true,
+    notify: {
+      title: "출시 알림 받기",
+      lead: "보리가 곧 이사 갈 준비를 마쳐요. 출시하는 날, 이메일로 가장 먼저 알려 드릴게요.",
+      platforms: ["Windows PC", "안드로이드 휴대폰", "둘 다", "아이폰 (아직 준비 중)"],
+      prices: ["무료라면 써 볼래요", "1,900원", "2,900원도 괜찮아요", "4,900원 이상이어도 좋아요"],
+    },
     items: [
       { id: "bori", title: "보리와 하루", price: "2,900원", amount: 2900, unit: "한 번 구매, 계속 소장", text: "PC(Windows)와 안드로이드 휴대폰에서 모두 쓸 수 있습니다. 옷 58가지, 놀이 6가지, 업적 53개까지 모두 포함, 추가 결제는 없습니다." },
     ],
@@ -49,6 +61,13 @@ export const PRODUCTS = [
     cover: "/assets/projects/saju/c-color.webp",
     phone: true,
     from: "무료 · 990원부터",
+    presale: true,
+    notify: {
+      title: "오픈 알림 받기",
+      lead: "인연록이 문을 여는 날, 이메일로 가장 먼저 알려 드릴게요.",
+      platforms: [],
+      prices: ["무료 풀이만 볼래요", "990원 1회권", "3 · 5회권", "월 구독도 좋아요"],
+    },
     items: [
       { id: "saju-free", title: "기본 사주 풀이", price: "무료", amount: 0, unit: "회원가입 없이", text: "나의 컬러칩, 명식(8글자), 일간 성향, 오행 균형, 십성, 대운, 재물 · 연애 · 일 · 관계, 신년운세 12개월까지 카드로 전부." },
       { id: "saju-1", title: "주제별 사주 1회권", price: "990원", amount: 990, unit: "1장", text: "주제 하나를 엽니다. 연애 타이밍, 이직 · 커리어, 재물, 체질과 컨디션, 결혼, 재회, 인간관계, 적성, 학업, 창업, 이사, 자녀운, 평생 대운, 개운법 중에서." },
