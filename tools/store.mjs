@@ -22,14 +22,20 @@ export const PRODUCTS = [
     presale: true,
     // 상품 페이지 맨 위 플레이 영상: 릴스를 보고 들어온 사람용 상세 영상 (장면마다 설명 자막이 영상에 들어 있어 cues 는 비움)
     // 만드는 곳: leessilab-desktop-pet/android/test/promo/detail.src.html (?v=m 휴대폰, ?v=pc PC). 예전 영상: reel-office.mp4, demo.mp4, demo-pc.mp4
-    demo: { video: "/assets/store/bori/detail-m.mp4", poster: "/assets/store/bori/detail-m-poster.webp", note: "실제 안드로이드 앱 화면 녹화 · 배경 화면은 연출 · 음악은 자체 제작", sound: true, cues: [],
+    // first: "pc" → PC 탭이 먼저 (데스크톱이 주력, 휴대폰으로 들어와도 PC 영상부터)
+    demo: { first: "pc", video: "/assets/store/bori/detail-m.mp4", poster: "/assets/store/bori/detail-m-poster.webp", note: "실제 안드로이드 앱 화면 녹화 · 배경 화면은 연출 · 음악은 자체 제작", sound: true, cues: [],
       pc: { video: "/assets/store/bori/detail-pc.mp4", poster: "/assets/store/bori/detail-pc-poster.webp", note: "실제 PC 버전 화면 녹화 · 바탕화면과 업무 창은 연출 · 음악은 자체 제작", cues: [] } },
     // 기능 소개 카드 (사진은 홍보 영상에서 뽑은 장면)
+    // wide: PC 화면을 4:3 으로 크게 자른 사진 (휴대폰에서도 잘 보이게), main: 한 줄 전체 카드
     highlights: [
-      { tag: "핵심 기능", title: "보리랑 대화하면, 갖고 싶은 걸 만들어 줘요", text: "\"보리야, 요즘 갖고 싶은 거 있어?\" 물어보면 보리가 자기 말로 대답해요. \"그거 만들어 줘\" 한마디면 세상에 하나뿐인 모자 · 안경 · 목도리 · 소품이 그려지고, 선물하면 보리가 바로 써요. (만들기는 하루 5번까지)", imgs: ["/assets/store/bori/hl-chat.webp", "/assets/store/bori/hl-hat.webp"] },
-      { tag: "깜짝 이벤트", title: "가만히 둬도 일이 생겨요", text: "생일 파티, 동네 친구 방문, 비눗방울, 나비 잡기, 보물 찾기, 택배 상자. 잊고 지내다 보면 보리 쪽에서 먼저 일이 벌어집니다.", imgs: ["/assets/store/bori/hl-event.webp"] },
-      { tag: "미니게임 6가지", title: "손가락으로 같이 놀아요", text: "발도장 콩콩, 간식 받아먹기, 퇴근길 달리기, 보리 노래방, 숨바꼭질, 공 통통. 짧게 한 판씩, 최고 기록과 보상이 남아요.", imgs: ["/assets/store/bori/hl-game.webp"] },
-      { tag: "PC 바탕화면", title: "내가 뭘 하는지 눈치채요", text: "영상을 틀면 팝콘을 먹고, 쇼핑하면 택배가 오고, 음악엔 들썩여요. 프로그램 '종류'만 알아채고 화면 내용은 보지 않아요.", imgs: ["/assets/store/bori/hl-pc.webp"] },
+      { tag: "PC 첫 실행", main: true, wide: true, title: "PC를 켜면, 선물 상자에서 보리가 짠", text: "바탕화면의 보리 아이콘을 두 번 누르면 다이어리가 펼쳐져요. 한 줄씩 써지는 손편지를 읽고 선물 상자를 열면 보리가 튀어나오고, 부르는 호칭까지 정하면 오늘부터 1일이에요.", imgs: ["/assets/store/bori/pc/pc-diary.webp", "/assets/store/bori/pc/pc-gift.webp", "/assets/store/bori/pc/pc-name.webp"] },
+      { tag: "핵심 기능", main: true, wide: true, title: "보리랑 대화하면, 갖고 싶은 걸 만들어 줘요", text: "\"보리야, 요즘 갖고 싶은 거 있어?\" 물어보면 보리가 자기 말로 대답해요. \"그거 만들어 줘\" 한마디면 세상에 하나뿐인 모자 · 안경 · 목도리 · 소품이 그려지고, 선물하면 보리가 바로 써요. (만들기는 하루 5번까지)", imgs: ["/assets/store/bori/pc/pc-chat.webp", "/assets/store/bori/pc/pc-made.webp", "/assets/store/bori/pc/pc-wear.webp"] },
+      { tag: "일하는 동안", wide: true, title: "내가 뭘 하는지 눈치채요", text: "엑셀을 켜면 커피를 타 오고, 메일함엔 편지를 배달하고, 집중 타이머를 켜면 조용히 응원해요. 프로그램 '종류'만 알아채고 화면 내용은 보지 않아요.", imgs: ["/assets/store/bori/pc/pc-coffee.webp"] },
+      { tag: "집중 타이머", wide: true, title: "일할 땐 옆에서 조용히", text: "25분 · 50분 집중 타이머를 켜면 방해하지 않고 곁을 지켜요. 다 끝내면 같이 기뻐해요.", imgs: ["/assets/store/bori/pc/pc-focus.webp"] },
+      { tag: "보리 옷장", wide: true, title: "모자 · 옷 · 안경, 마음대로 꾸미기", text: "옷장에서 골라 입히면 바탕화면의 보리도 바로 입어요. AI로 만든 아이템도 여기에 남아요.", imgs: ["/assets/store/bori/pc/pc-closet.webp"] },
+      { tag: "친구 · 파티", wide: true, title: "가만히 둬도 일이 생겨요", text: "동네 친구들이 놀러 오고, 생일엔 케이크를 들고 모여 파티를 열어요.", imgs: ["/assets/store/bori/pc/pc-party.webp"] },
+      { tag: "도감 · 미션", wide: true, title: "모을수록 채워지는 다이어리", text: "도감, 매일 미션, 업적, 놀이 기록까지. 함께한 시간이 다이어리에 차곡차곡 쌓여요.", imgs: ["/assets/store/bori/pc/pc-book.webp"] },
+      { tag: "휴대폰에서도", title: "안드로이드 홈 화면에서도 같이 살아요", text: "휴대폰에선 홈 화면 위를 걸어 다녀요. 깜짝 이벤트와 발도장 콩콩 · 간식 받아먹기 · 퇴근길 달리기 같은 미니게임 6가지도 있어요.", imgs: ["/assets/store/bori/hl-event.webp", "/assets/store/bori/hl-game.webp"] },
     ],
     notify: {
       title: "무료로 사전예약하기",
@@ -42,12 +48,14 @@ export const PRODUCTS = [
     items: [
       { id: "bori", title: "보리와 하루", price: "무료", unit: "앱 안 구매는 선택", text: "PC(Windows)와 안드로이드 휴대폰에서 모두 무료로 설치해 쓸 수 있습니다. 더 꾸미고 싶을 때만 앱 안에서 원하는 아이템을 골라 살 수 있어요 (선택)." },
     ],
+    // m: 휴대폰 화면에서는 이 사진(보리 쪽을 확대한 것)을 대신 보여 준다
     shots: [
-      { file: "/assets/store/bori/intro.webp", title: "처음 만나는 날", caption: "다이어리를 펼치면 선물 상자 하나. 톡 열면 보리가 튀어나옵니다." },
-      { file: "/assets/store/bori/play.webp", title: "눈치 빠른 강아지", caption: "쇼핑하면 택배가, 영상을 보면 팝콘이. 하는 일에 따라 다른 일이 생깁니다." },
-      { file: "/assets/store/bori/focus.webp", title: "곁을 지키는 집중", caption: "25분 · 50분 집중 타이머. 오래 일하면 쉬어 가자고 말합니다." },
-      { file: "/assets/store/bori/closet.webp", title: "보리 옷장", caption: "모자, 안경, 목도리까지 58가지. 입히면 바탕화면의 보리도 바로 입습니다." },
-      { file: "/assets/store/bori/record.webp", title: "보리 다이어리", caption: "함께한 시간과 집중, 오늘의 일기. 기록은 5초마다 자동으로 저장됩니다." },
+      { file: "/assets/store/bori/pc/full-gift.webp", m: "/assets/store/bori/pc/pc-gift.webp", title: "처음 만나는 날", caption: "다이어리를 펼치면 선물 상자 하나. 톡 열면 보리가 튀어나옵니다." },
+      { file: "/assets/store/bori/pc/full-coffee.webp", m: "/assets/store/bori/pc/pc-coffee.webp", title: "눈치 빠른 강아지", caption: "엑셀을 켜면 커피를, 메일함을 열면 편지를. 하는 일에 따라 다른 일이 생깁니다." },
+      { file: "/assets/store/bori/pc/full-chat.webp", m: "/assets/store/bori/pc/pc-made.webp", title: "대화로 만드는 아이템", caption: "보리가 갖고 싶다고 한 걸 \"만들어 줘\" 한마디로. 세상에 하나뿐인 아이템이 됩니다." },
+      { file: "/assets/store/bori/pc/full-closet.webp", m: "/assets/store/bori/pc/pc-closet.webp", title: "보리 옷장", caption: "모자, 안경, 목도리까지. 입히면 바탕화면의 보리도 바로 입습니다." },
+      { file: "/assets/store/bori/pc/full-party.webp", m: "/assets/store/bori/pc/pc-party.webp", title: "친구들과 파티", caption: "생일엔 친구들이 케이크를 들고 찾아옵니다." },
+      { file: "/assets/store/bori/pc/full-book.webp", m: "/assets/store/bori/pc/pc-book.webp", title: "보리 다이어리", caption: "도감, 미션, 업적, 놀이 기록. 함께한 시간이 쌓입니다." },
     ],
     features: [
       { title: "하루와 같이 흐르는", text: "출근 인사, 점심 메뉴, 오후 세 시의 간식, 퇴근 축하. 보리의 하루는 나의 하루를 따라 흐릅니다." },

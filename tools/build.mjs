@@ -870,9 +870,11 @@ const demoHtml = (p) => {
   const inner = d.video
     ? `<video class="pv-video" src="${d.video}" poster="${d.poster}" muted loop playsinline preload="metadata" data-cues='${attr(d.cues)}'></video>`
     : `<div class="pv-scenes" data-scenes='${attr(d.scenes)}'></div>`;
-  const pc = d.pc ? `<video class="pv-video pv-pc" src="${d.pc.video}" poster="${d.pc.poster}" muted loop playsinline preload="none" data-cues='${attr(d.pc.cues)}'></video>` : "";
+  const pf = d.pc && d.first === "pc";
+  const pc = d.pc ? `<video class="pv-video pv-pc" src="${d.pc.video}" poster="${d.pc.poster}" muted loop playsinline preload="${pf ? "metadata" : "none"}" data-cues='${attr(d.pc.cues)}'></video>` : "";
   const tabs = d.pc ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">📱 휴대폰 앱</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 버전</button></div>' : "";
-  return `<figure class="pv${d.video ? " cap-top is-video" : ""}" data-pv>${tabs}<div class="pv-screen">${inner}${pc}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${d.video && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption data-m="${d.note}"${d.pc ? ` data-pc="${d.pc.note}"` : ""}>${d.note}</figcaption></figure>`;
+  const tabsHtml = pf ? tabs.replace('aria-selected="true" data-tab="m">📱 휴대폰 앱</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 버전</button>', 'aria-selected="true" data-tab="pc">💻 PC 버전</button><button type="button" role="tab" aria-selected="false" data-tab="m">📱 휴대폰 앱</button>') : tabs;
+  return `<figure class="pv${d.video ? " cap-top is-video" : ""}${pf ? " show-pc" : ""}" data-pv>${tabsHtml}<div class="pv-screen">${inner}${pc}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${d.video && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption data-m="${d.note}"${d.pc ? ` data-pc="${d.pc.note}"` : ""}>${pf ? d.pc.note : d.note}</figcaption></figure>`;
 };
 const presaleHero = (p) => `<section class="dark app-hero product-hero presale-hero">
   <div class="wrap">
@@ -893,7 +895,7 @@ const highlightsHtml = (p) => `<section class="section hl-sec">
   <div class="wrap">
     <div class="label reveal"><h2>보리랑 할 수 있는 것</h2><p>아래 장면은 모두 실제 앱에서 녹화한 화면이에요.</p></div>
     <ul class="hl-grid reveal">
-      ${p.highlights.map((h, i) => `<li class="hl${i === 0 ? " hl-main" : ""}"><div class="hl-imgs">${h.imgs.map((src) => `<img src="${src}" alt="${p.name} ${h.tag} 장면" width="720" height="1280" loading="lazy" decoding="async">`).join("")}</div><div class="hl-copy"><span class="hl-tag">${h.tag}</span><h3>${h.title}</h3><p>${h.text}</p></div></li>`).join("\n      ")}
+      ${p.highlights.map((h, i) => `<li class="hl${(h.main ?? i === 0) ? " hl-main" : ""}${h.wide ? " hl-wide" : ""}"><div class="hl-imgs">${h.imgs.map((src) => `<img src="${src}" alt="${p.name} ${h.tag} 장면" width="${h.wide ? 1200 : 720}" height="${h.wide ? 900 : 1280}" loading="lazy" decoding="async">`).join("")}</div><div class="hl-copy"><span class="hl-tag">${h.tag}</span><h3>${h.title}</h3><p>${h.text}</p></div></li>`).join("\n      ")}
     </ul>
   </div>
 </section>`;
@@ -908,7 +910,7 @@ const DEMO_SCRIPT = `
     const seen = (fn) => new IntersectionObserver(([e]) => fn(e.isIntersecting), { threshold: 0.3 }).observe(fig);
     const vids = [...fig.querySelectorAll("video")];
     if (vids.length) {
-      let v = vids[0], visible = false;
+      let v = fig.classList.contains("show-pc") && vids[1] ? vids[1] : vids[0], visible = false;
       const play = () => v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused"));
       const ping = (k) => { try { window.lsSend && window.lsSend(k); } catch (e) {} }, sent = {};
       vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("playing", () => { if (!sent.play) { sent.play = 1; ping("play"); } }); x.addEventListener("timeupdate", () => { if (!sent.w && x.duration && x.currentTime / x.duration > .9) { sent.w = 1; ping("watched"); } if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
@@ -969,7 +971,7 @@ for (const p of PRODUCTS) {
   const one = p.items.length === 1 ? p.items[0] : null;
   const shotsHtml = p.phone
     ? `<ul class="screens reveal">${p.shots.map((s) => `<li>${phone(s.file, `${p.name} ${s.title} 화면`)}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`
-    : `<ul class="shots reveal">${p.shots.map((s, i) => `<li${i === 0 ? ' class="wide"' : ""}><a class="zoom" href="${s.file}" target="_blank" rel="noopener" title="크게 보기"><img src="${s.file}" alt="${p.name} ${s.title}" width="1920" height="1080" loading="lazy" decoding="async"></a><h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`;
+    : `<ul class="shots reveal">${p.shots.map((s, i) => `<li${i === 0 ? ' class="wide"' : ""}><a class="zoom" href="${s.file}" target="_blank" rel="noopener" title="크게 보기">${s.m ? `<picture><source media="(max-width: 700px)" srcset="${s.m}" width="1200" height="900">` : ""}<img src="${s.file}" alt="${p.name} ${s.title}" width="1920" height="1080" loading="lazy" decoding="async">${s.m ? "</picture>" : ""}</a><h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`;
   const itemsHtml = `<section class="section" id="items">
   <div class="wrap split">
     <div class="label reveal"><h2>상품 구성</h2><p>${p.presale ? "출시 예정 가격입니다. 부가세 포함." : "부가세 포함 가격입니다."}</p></div>

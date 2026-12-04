@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=0f620c05">
+<link rel="stylesheet" href="/assets/site.css?v=5eab946c">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
@@ -193,7 +193,7 @@
     const seen = (fn) => new IntersectionObserver(([e]) => fn(e.isIntersecting), { threshold: 0.3 }).observe(fig);
     const vids = [...fig.querySelectorAll("video")];
     if (vids.length) {
-      let v = vids[0], visible = false;
+      let v = fig.classList.contains("show-pc") && vids[1] ? vids[1] : vids[0], visible = false;
       const play = () => v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused"));
       const ping = (k) => { try { window.lsSend && window.lsSend(k); } catch (e) {} }, sent = {};
       vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("playing", () => { if (!sent.play) { sent.play = 1; ping("play"); } }); x.addEventListener("timeupdate", () => { if (!sent.w && x.duration && x.currentTime / x.duration > .9) { sent.w = 1; ping("watched"); } if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
