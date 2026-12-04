@@ -1025,3 +1025,75 @@ a.c-card:hover { transform: translateY(-4px); box-shadow: 0 40px 70px -46px rgba
   .presale-hero:has(.pv.show-pc) .wrap { max-width: 1320px; grid-template-columns: minmax(0, 2.15fr) minmax(260px, 1fr); }
   .presale-hero:has(.pv.show-pc) .ph-visual::before { width: 110%; top: -10%; }
 }
+
+/* ================================================================ 움직임 (site.js) */
+/* --- 커서: 빛 점 + 따라오는 고리 + 고리에서 퍼지는 울림 --- */
+.cur-dot, .cur-ring { position: fixed; left: 0; top: 0; z-index: 9999; pointer-events: none; opacity: 0; transition: opacity .3s; will-change: transform; }
+html.cur-on .cur-dot, html.cur-on .cur-ring { opacity: 1; }
+html.cur-text .cur-dot, html.cur-text .cur-ring { opacity: 0; }
+.cur-dot::before { content: ""; position: absolute; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--walnut); transition: transform .25s, background .25s; }
+.cur-dot.on-dark::before { background: var(--amber); box-shadow: 0 0 10px 2px rgba(224,169,91,.55); }
+.cur-ring > i, .cur-ring::before, .cur-ring::after { content: ""; position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 1px solid rgba(94,63,42,.55); }
+.cur-ring::before { transition: transform .35s cubic-bezier(.2,.7,.2,1), background .35s, border-color .35s; }
+.cur-ring::after { border-color: rgba(94,63,42,.35); animation: curPulse 2.4s cubic-bezier(.2,.6,.3,1) infinite; }
+.cur-ring.on-dark::before { border-color: rgba(224,169,91,.65); }
+.cur-ring.on-dark::after { border-color: rgba(224,169,91,.45); }
+.cur-ring.hot::before { transform: scale(1.65); background: rgba(224,169,91,.12); border-color: rgba(224,169,91,.8); }
+.cur-ring.hot::after { animation-duration: 1.2s; border-color: rgba(224,169,91,.6); }
+.cur-ring.press::before { transform: scale(.75); }
+@keyframes curPulse { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(2.6); opacity: 0; } }
+.cur-wave { position: fixed; z-index: 9998; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; border: 1.5px solid rgba(94,63,42,.5); pointer-events: none; animation: curWave 1.1s cubic-bezier(.15,.6,.3,1) both; }
+.cur-wave.on-dark { border-color: rgba(224,169,91,.7); box-shadow: 0 0 18px rgba(224,169,91,.25) inset; }
+@keyframes curWave { 0% { transform: scale(.3); opacity: 1; } 100% { transform: scale(4.2); opacity: 0; } }
+html.has-cursor.cur-on, html.has-cursor.cur-on body, html.has-cursor.cur-on a, html.has-cursor.cur-on button, html.has-cursor.cur-on label, html.has-cursor.cur-on summary, html.has-cursor.cur-on video, html.has-cursor.cur-on .zoom, html.has-cursor.cur-on [role=tab], html.has-cursor.cur-on select, html.has-cursor.cur-on .check, html.has-cursor.cur-on .chips label { cursor: none; }
+
+/* --- 어두운 구역: 마우스를 따라오는 조명, 떠다니는 먼지 빛 --- */
+.dark > .spot { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .8s ease;
+  background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgba(224,169,91,.13), transparent 62%); }
+.dark.lit > .spot { opacity: 1; }
+.dark > .dust { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.dark > .dust i { position: absolute; width: var(--s); height: var(--s); border-radius: 50%; background: #f3cf95; box-shadow: 0 0 8px 1px rgba(224,169,91,.6); opacity: 0; animation: mote var(--d) linear infinite; }
+@keyframes mote { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: .55; } 50% { transform: translate(14px, -60px); } 85% { opacity: .35; } 100% { opacity: 0; transform: translate(-8px, -130px); } }
+
+/* --- 페이지 첫 화면 제목: 열리면서 한 줄씩 올라옴 --- */
+.page-head h1, .page-head .eyebrow, .page-head .lead, .page-head p, .presale-hero .intro > * { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+.page-head .eyebrow { animation-delay: .05s; }
+.page-head h1 { animation-delay: .15s; }
+.page-head h1 ~ * { animation-delay: .3s; }
+.presale-hero .intro > *:nth-child(2) { animation-delay: .12s; }
+.presale-hero .intro > *:nth-child(3) { animation-delay: .22s; }
+.presale-hero .intro > *:nth-child(n+4) { animation-delay: .32s; }
+.hero2 h1 em, .page-head h1 em { background: linear-gradient(100deg, currentColor 40%, #f6d6a0 50%, currentColor 60%) 0 0 / 250% 100% no-repeat; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: glint 7s ease-in-out 1.4s infinite; }
+@keyframes glint { 0% { background-position: 100% 0; } 30%, 100% { background-position: 0 0; } }
+
+/* --- 목록 한 칸씩 차례로 --- */
+.reveal .st { opacity: 0; transform: translateY(16px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * 90ms + 120ms); }
+.reveal.in .st { opacity: 1; transform: none; }
+/* 스크롤로 보일 때 소제목 앞 선이 그어짐 */
+.reveal .kicker { position: relative; }
+.reveal .kicker::after { content: ""; display: inline-block; vertical-align: middle; width: 0; height: 1px; margin-left: 12px; background: currentColor; opacity: .6; transition: width 1.1s cubic-bezier(.2,.7,.2,1) .35s; }
+.reveal.in .kicker::after { width: 34px; }
+
+/* --- 카드: 마우스 쪽으로 살짝 기울고 빛이 비침 --- */
+.tilt { position: relative; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .4s; }
+.tilt.tilting { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px); transition: transform .12s linear, box-shadow .4s; }
+.tilt::selection { background: rgba(224,169,91,.3); }
+.tilt > .sheen { position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 2; opacity: 0; transition: opacity .4s;
+  background: radial-gradient(420px circle at var(--px, 50%) var(--py, 50%), rgba(255,236,200,.22), transparent 60%); mix-blend-mode: soft-light; }
+.tilt.tilting > .sheen { opacity: 1; }
+
+/* 사진: 마우스 올리면 천천히 다가옴 */
+.feat-card img, .shop-img img, .space img, .lab-intro img { transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.feat-card:hover img, .space:hover img, .lab-intro figure:hover img { transform: scale(1.03); }
+
+/* --- 버튼: 커서 쪽으로 살짝 끌려오고, 램프 버튼엔 빛이 지나감 --- */
+.btn, .nav-cta { transform: translate(var(--bx, 0px), var(--by, 0px)); transition: background .3s, color .3s, border-color .3s, transform .35s cubic-bezier(.2,.7,.2,1); }
+.btn.lamp { background-image: linear-gradient(110deg, transparent 35%, rgba(255,247,230,.55) 50%, transparent 65%); background-size: 250% 100%; background-position: 130% 0; background-repeat: no-repeat; animation: lampShine 5s ease-in-out 2s infinite; }
+@keyframes lampShine { 0% { background-position: 130% 0; } 25%, 100% { background-position: -30% 0; } }
+.btn.lamp:hover { box-shadow: 0 0 0 6px rgba(224,169,91,.14), 0 14px 40px -10px rgba(224,169,91,.85); }
+
+@media (prefers-reduced-motion: reduce) {
+  .page-head h1, .page-head .eyebrow, .page-head .lead, .page-head p, .presale-hero .intro > *, .btn.lamp, .hero2 h1 em, .page-head h1 em { animation: none; }
+  .hero2 h1 em, .page-head h1 em { -webkit-text-fill-color: currentColor; background: none; }
+  .reveal .st { opacity: 1; transform: none; transition: none; }
+}

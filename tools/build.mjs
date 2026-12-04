@@ -332,7 +332,7 @@ ${body}
     <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/store/">스토어</a><a href="/contact/">문의</a></nav>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=${ver("site.js")}" defer></script>
 ${body.includes('data-taste="saju"') ? `<script src="/assets/taste.js?v=${TASTE_V}" defer></script>\n` : ""}</body>
 </html>
 `;
