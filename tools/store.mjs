@@ -16,7 +16,7 @@ export const PRODUCTS = [
     en: "A Day with Bori",
     kind: "데스크톱 · 안드로이드 앱",
     tagline: "내 화면 위에 사는 작은 강아지.",
-    intro: "휴대폰 홈 화면 위를, PC에선 바탕화면 위를 걸어 다니는 작은 강아지 보리. 보리와 수다를 떨다 \"갖고 싶은 거 있어?\" 물어보면, 보리가 말한 그 아이템을 직접 만들어 선물할 수 있어요. 깜짝 이벤트와 미니게임 6가지, 옷 58가지까지 — 하루가 끝나면 함께한 일이 일기처럼 남습니다.",
+    intro: "PC 바탕화면 위를, 휴대폰에선 홈 화면 위를 걸어 다니는 작은 강아지 보리. 보리와 수다를 떨다 \"갖고 싶은 거 있어?\" 물어보면, 보리가 말한 그 아이템을 직접 만들어 선물할 수 있어요. 깜짝 이벤트와 미니게임 6가지, 옷 58가지까지 — 하루가 끝나면 함께한 일이 일기처럼 남습니다.",
     cover: "/assets/store/bori/cover.webp",
     from: "무료",
     presale: true,
@@ -49,6 +49,7 @@ export const PRODUCTS = [
       { id: "bori", title: "보리와 하루", price: "무료", unit: "앱 안 구매는 선택", text: "PC(Windows)와 안드로이드 휴대폰에서 모두 무료로 설치해 쓸 수 있습니다. 더 꾸미고 싶을 때만 앱 안에서 원하는 아이템을 골라 살 수 있어요 (선택)." },
     ],
     // m: 휴대폰 화면에서는 이 사진(보리 쪽을 확대한 것)을 대신 보여 준다
+    shotsNote: "실제 PC 버전 화면입니다. 휴대폰으로 보시면 보리 쪽을 크게 보여 드려요.",
     shots: [
       { file: "/assets/store/bori/pc/full-gift.webp", m: "/assets/store/bori/pc/pc-gift.webp", title: "처음 만나는 날", caption: "다이어리를 펼치면 선물 상자 하나. 톡 열면 보리가 튀어나옵니다." },
       { file: "/assets/store/bori/pc/full-coffee.webp", m: "/assets/store/bori/pc/pc-coffee.webp", title: "눈치 빠른 강아지", caption: "엑셀을 켜면 커피를, 메일함을 열면 편지를. 하는 일에 따라 다른 일이 생깁니다." },
