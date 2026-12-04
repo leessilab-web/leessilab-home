@@ -21,8 +21,7 @@ export const PRODUCTS = [
     from: "2,900원",
     presale: true,
     // 상품 페이지 맨 위 플레이 영상 (안드로이드 에뮬레이터 실제 녹화, android/test/demo-record.mjs)
-    demo: { video: "/assets/store/bori/demo.mp4", poster: "/assets/store/bori/demo-poster.png", note: "실제 앱 녹화 · 배경 화면은 연출 · 소리 없음",
-      cues: [[0.6,"휴대폰 화면 위에 사는 강아지"],[3.5,"톡 누르면 \"멍!\""],[6.2,"손가락으로 집어서 옮기고"],[11.1,"재주도 부려요"],[14.2,"휴대폰을 흔들면 깜짝!"],[18.9,"충전기를 꽂으면 같이 쉬고"],[23,"걸은 만큼 같이 산책해요"],[27.1,"간식도 공놀이도 같이"]] },
+    demo: { video: "/assets/store/bori/demo.mp4", poster: "/assets/store/bori/demo-poster.png", note: "실제 앱 화면 녹화 · 배경 화면은 연출 · 음악은 이씨연구실 자체 제작", sound: true, cues: [] },
     notify: {
       title: "출시 알림 받기",
       lead: "보리가 곧 이사 갈 준비를 마쳐요. 출시하는 날, 이메일로 가장 먼저 알려 드릴게요.",

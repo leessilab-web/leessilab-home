@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=435c0438">
+<link rel="stylesheet" href="/assets/site.css?v=066ccede">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
@@ -40,7 +40,7 @@
       <h1>보리와 하루</h1>
       <p class="tag">내 휴대폰 화면 위에 사는 작은 강아지.</p>
     </div>
-    <div class="ph-visual"><figure class="pv cap-top is-video" data-pv><div class="pv-screen"><video class="pv-video" src="/assets/store/bori/demo.mp4" poster="/assets/store/bori/demo-poster.png" muted loop playsinline preload="metadata" data-cues='[[0.6,"휴대폰 화면 위에 사는 강아지"],[3.5,"톡 누르면 \"멍!\""],[6.2,"손가락으로 집어서 옮기고"],[11.1,"재주도 부려요"],[14.2,"휴대폰을 흔들면 깜짝!"],[18.9,"충전기를 꽂으면 같이 쉬고"],[23,"걸은 만큼 같이 산책해요"],[27.1,"간식도 공놀이도 같이"]]'></video><div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button></div><figcaption>실제 앱 녹화 · 배경 화면은 연출 · 소리 없음</figcaption></figure></div>
+    <div class="ph-visual"><figure class="pv cap-top is-video" data-pv><div class="pv-screen"><video class="pv-video" src="/assets/store/bori/demo.mp4" poster="/assets/store/bori/demo-poster.png" muted loop playsinline preload="metadata" data-cues='[]'></video><div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button><button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button></div><figcaption>실제 앱 화면 녹화 · 배경 화면은 연출 · 음악은 이씨연구실 자체 제작</figcaption></figure></div>
     <div class="ph-body">
       <p class="intro">휴대폰 홈 화면 위를, PC에선 작업표시줄 위를 걸어 다니는 작은 강아지 보리. 톡 누르면 반기고, 흔들면 깜짝 놀라고, 걸은 만큼 같이 산책해요. PC에선 25분 · 50분 집중을 곁에서 지켜 주고, 하루가 끝나면 함께한 일이 일기처럼 남습니다.</p>
       <p class="demo"><a class="btn buy" href="#notify" data-go="notify">출시 알림 받기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></a></p>
@@ -190,6 +190,12 @@
       v.addEventListener("timeupdate", () => { const t = v.currentTime; let c = ""; for (const [s, x] of cues) if (t >= s) c = x; setCap(c); bar.style.width = (t / (v.duration || 1)) * 100 + "%"; });
       seen((on) => { if (on) v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused")); else v.pause(); });
       fig.querySelector(".pv-play").addEventListener("click", () => v.play().then(() => fig.classList.remove("paused")));
+      const snd = fig.querySelector(".pv-sound");
+      if (snd) { // 배경 음악: 자동 재생은 소리 없이, 누르면 소리 켜기
+        const set = (on) => { v.muted = !on; snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
+        snd.addEventListener("click", (e) => { e.stopPropagation(); set(v.muted); });
+        v.addEventListener("click", () => { if (v.muted) set(true); });
+      }
       return;
     }
     const box = fig.querySelector(".pv-scenes"), S = JSON.parse(box.dataset.scenes);

@@ -869,7 +869,7 @@ const demoHtml = (p) => {
   const inner = d.video
     ? `<video class="pv-video" src="${d.video}" poster="${d.poster}" muted loop playsinline preload="metadata" data-cues='${attr(d.cues)}'></video>`
     : `<div class="pv-scenes" data-scenes='${attr(d.scenes)}'></div>`;
-  return `<figure class="pv${d.video ? " cap-top is-video" : ""}" data-pv><div class="pv-screen">${inner}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button></div><figcaption>${d.note}</figcaption></figure>`;
+  return `<figure class="pv${d.video ? " cap-top is-video" : ""}" data-pv><div class="pv-screen">${inner}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${d.video && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption>${d.note}</figcaption></figure>`;
 };
 const presaleHero = (p) => `<section class="dark app-hero product-hero presale-hero">
   <div class="wrap">
@@ -901,6 +901,12 @@ const DEMO_SCRIPT = `
       v.addEventListener("timeupdate", () => { const t = v.currentTime; let c = ""; for (const [s, x] of cues) if (t >= s) c = x; setCap(c); bar.style.width = (t / (v.duration || 1)) * 100 + "%"; });
       seen((on) => { if (on) v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused")); else v.pause(); });
       fig.querySelector(".pv-play").addEventListener("click", () => v.play().then(() => fig.classList.remove("paused")));
+      const snd = fig.querySelector(".pv-sound");
+      if (snd) { // 배경 음악: 자동 재생은 소리 없이, 누르면 소리 켜기
+        const set = (on) => { v.muted = !on; snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
+        snd.addEventListener("click", (e) => { e.stopPropagation(); set(v.muted); });
+        v.addEventListener("click", () => { if (v.muted) set(true); });
+      }
       return;
     }
     const box = fig.querySelector(".pv-scenes"), S = JSON.parse(box.dataset.scenes);

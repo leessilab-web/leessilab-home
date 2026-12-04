@@ -839,7 +839,12 @@ a.u { text-underline-offset: 3px; }
 .pv-scenes .pv-bar, .pv-cap + .pv-play {}
 .pv-cap { position: absolute; left: 10px; right: 10px; bottom: 9%; margin: 0; z-index: 3; text-align: center; opacity: 0; transform: translateY(10px); pointer-events: none; }
 .pv.cap-top .pv-cap { top: 9%; bottom: auto; }
-.pv.is-video .pv-cap { top: 56.5%; bottom: auto; }
+.pv.is-video .pv-cap { display: none; }
+.pv-sound { position: absolute; right: 12px; bottom: 16px; z-index: 4; border: 0; border-radius: 999px; padding: 9px 14px 9px 36px; background: rgba(22,19,16,.78) no-repeat 12px 50% / 17px; color: #fff; font: 600 13.5px/1 var(--sans, "Pretendard", sans-serif); cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.25);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H2v6h4l5 4z'/%3E%3Cpath d='m23 9-6 6M17 9l6 6'/%3E%3C/svg%3E"); }
+.pv-sound:not(.used) { animation: pvPulse 1.8s ease-in-out infinite; }
+.pv.sound-on .pv-sound { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H2v6h4l5 4z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14'/%3E%3C/svg%3E"); }
+@keyframes pvPulse { 50% { transform: scale(1.07); } }
 .pv-cap span { display: inline-block; max-width: 100%; padding: 9px 15px; border-radius: 999px; background: rgba(22,19,16,.84); color: #fff; font-family: var(--sans, "Pretendard", sans-serif); font-size: 15.5px; font-weight: 600; line-height: 1.35; letter-spacing: -.01em; word-break: keep-all; box-shadow: 0 8px 20px rgba(0,0,0,.25); }
 .pv-cap.on { animation: pvCap .45s ease forwards; }
 @keyframes pvCap { to { opacity: 1; transform: none; } }
@@ -897,9 +902,9 @@ a.u { text-underline-offset: 3px; }
   .notify .check { font-size: 14px; }
 }
 /* 보리 영상: 휴대폰 화면 아래쪽(보리가 노는 곳)만 크게 */
-.pv.is-video .pv-screen { aspect-ratio: 9 / 18.4; width: min(320px, 30vw); border-radius: 26px; border-width: 6px; }
-.pv.is-video .pv-video { object-position: 50% 45%; }
-@media (max-width: 900px) { .pv.is-video .pv-screen { width: min(300px, 74vw); } }
+.pv.is-video .pv-screen { aspect-ratio: 9 / 16; width: min(340px, 30vw); border-radius: 26px; border-width: 6px; }
+.pv.is-video .pv-video { object-position: 50% 50%; cursor: pointer; }
+@media (max-width: 900px) { .pv.is-video .pv-screen { width: min(340px, 84vw); } }
 /* 좁은 휴대폰: 로고 글자와 메뉴가 붙어 보이지 않게 */
 @media (max-width: 430px) {
   .site-header .brand span { display: none; }
