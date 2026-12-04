@@ -822,3 +822,91 @@ a.u { text-underline-offset: 3px; }
 .notify .msg small { display: block; margin-top: 6px; font-size: 12.5px; opacity: .85; }
 .notify.done .field-row { opacity: .45; pointer-events: none; }
 @media (max-width: 600px) { .notify .field-row { grid-template-columns: 1fr; } }
+
+/* ── 출시 예정 상품 페이지: 플레이 영상 · 휴대폰 우선 ───────────────── */
+.presale-hero { padding: 170px 0 clamp(72px, 9vw, 120px); }
+.presale-hero .wrap { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "head vis" "body vis"; column-gap: clamp(40px, 7vw, 110px); align-items: start; }
+.presale-hero .ph-head { grid-area: head; align-self: end; }
+.presale-hero .ph-visual { grid-area: vis; position: relative; }
+.presale-hero .ph-visual::before { content: ""; position: absolute; left: 50%; top: 8%; width: 140%; aspect-ratio: 1; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(224,169,91,.22), transparent 70%); pointer-events: none; }
+.presale-hero .ph-body { grid-area: body; }
+.presale-hero .ph-note { font-size: 12.5px; color: var(--muted-on-black); margin: 14px 0 0; letter-spacing: .02em; }
+.pv { position: relative; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.pv-screen { position: relative; width: min(300px, 72vw); aspect-ratio: 9 / 19.5; border-radius: 36px; overflow: hidden; background: #0d0c0b; border: 8px solid #1b1815; box-shadow: 0 0 0 1px rgba(255,255,255,.1), 0 40px 80px -30px rgba(0,0,0,.8); isolation: isolate; }
+.pv-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.pv-bar { position: absolute; top: 12px; left: 16px; right: 16px; height: 3px; border-radius: 2px; background: rgba(255,255,255,.28); z-index: 3; overflow: hidden; }
+.pv-bar i { display: block; height: 100%; width: 0; background: #fff; transition: width .35s linear; }
+.pv-scenes .pv-bar, .pv-cap + .pv-play {}
+.pv-cap { position: absolute; left: 10px; right: 10px; bottom: 9%; margin: 0; z-index: 3; text-align: center; opacity: 0; transform: translateY(10px); pointer-events: none; }
+.pv.cap-top .pv-cap { top: 9%; bottom: auto; }
+.pv.is-video .pv-cap { top: 56.5%; bottom: auto; }
+.pv-cap span { display: inline-block; max-width: 100%; padding: 9px 15px; border-radius: 999px; background: rgba(22,19,16,.84); color: #fff; font-family: var(--sans, "Pretendard", sans-serif); font-size: 15.5px; font-weight: 600; line-height: 1.35; letter-spacing: -.01em; word-break: keep-all; box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+.pv-cap.on { animation: pvCap .45s ease forwards; }
+@keyframes pvCap { to { opacity: 1; transform: none; } }
+.pv-play { display: none; position: absolute; inset: 0; margin: auto; width: 68px; height: 68px; border-radius: 50%; border: 0; background: rgba(0,0,0,.55); color: #fff; font-size: 22px; z-index: 4; cursor: pointer; }
+.pv.paused .pv-play { display: block; }
+.pv figcaption { font-size: 11.5px; letter-spacing: .06em; color: var(--muted-on-black); }
+.pv-scenes { position: absolute; inset: 0; background: #fbf8f1; }
+.pv-scenes .scene { position: absolute; inset: 0; opacity: 0; transition: opacity .55s ease; overflow: hidden; }
+.pv-scenes .scene.on { opacity: 1; }
+.pv-scenes img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.pv-scenes .scene.go img { animation: pvKb 4.2s ease-out both; }
+@keyframes pvKb { from { transform: scale(1.07) translateY(1.5%); } to { transform: none; } }
+.pv-scenes .tap { position: absolute; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; background: rgba(255,255,255,.6); box-shadow: 0 0 0 2px rgba(0,0,0,.28); opacity: 0; }
+.pv-scenes .scene.go .tap { animation: pvTap 1s 1.3s ease-out both; }
+@keyframes pvTap { 0% { opacity: 0; transform: scale(1.7); } 35% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(.85); } }
+.s-form { height: 100%; box-sizing: border-box; padding: 44px 20px 20px; background: #fbf8f1; color: #2a241d; font-family: var(--sans, "Pretendard", sans-serif); }
+.s-form b { font-size: 16px; font-weight: 800; }
+.s-form h4 { font-size: 22px; font-weight: 800; margin: 22px 0 16px; letter-spacing: -.02em; }
+.s-form label { display: block; padding: 9px 0 7px; border-bottom: 1px solid #e2dccf; color: #8a8073; font-size: 11px; }
+.s-form label span { display: block; min-height: 23px; margin-top: 2px; color: #1c1a17; font-size: 16.5px; }
+.s-form label span.typing::after { content: ""; display: inline-block; width: 1.5px; height: 17px; margin-left: 2px; vertical-align: -3px; background: #1c1a17; animation: pvBlink .8s steps(1) infinite; }
+@keyframes pvBlink { 50% { opacity: 0; } }
+.s-form em { display: block; margin-top: 24px; padding: 13px; border-radius: 10px; background: #2a241d; color: #fff; font-style: normal; font-weight: 700; font-size: 14px; text-align: center; }
+.s-load { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; background: #fbf8f1; }
+.s-load .pillars { display: grid; grid-template-columns: repeat(4, 48px); gap: 7px; }
+.s-load .pillars span { height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 5px; color: #221d18; font: 700 23px "Noto Serif KR", serif; opacity: 0; transform: scale(.6); }
+.pv-scenes .scene.go .pillars span { animation: pvPop .35s calc(var(--i) * .2s) ease-out both; }
+@keyframes pvPop { to { opacity: 1; transform: none; } }
+.s-load p { margin: 0; font-size: 13px; color: #7a7064; }
+.sticky-cta { display: none; }
+@media (max-width: 900px) {
+  .presale-hero { padding: 116px 0 64px; }
+  .presale-hero .wrap { grid-template-columns: 1fr; grid-template-areas: "head" "vis" "body"; }
+  .presale-hero .ph-visual { margin: 26px 0 4px; }
+  .pv-screen { width: min(252px, 66vw); border-radius: 30px; border-width: 7px; }
+  .pv-cap span { font-size: 14.5px; padding: 8px 13px; }
+  .presale-hero .intro { margin: 22px 0 24px; }
+  .presale-hero .demo .btn { width: 100%; justify-content: center; }
+  .presale-hero .ph-note { text-align: center; }
+  .sticky-cta { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; align-items: center; gap: 12px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(16,14,12,.94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-top: 1px solid rgba(255,255,255,.08); transform: translateY(110%); transition: transform .3s ease; }
+  .sticky-cta.show { transform: none; }
+  body:has(.sticky-cta) footer { padding-bottom: 84px; }
+  .sticky-cta div { flex: 1; min-width: 0; line-height: 1.35; }
+  .sticky-cta b { display: block; color: var(--cream-on-black); font-family: var(--serif-display); font-weight: 400; font-size: 15px; }
+  .sticky-cta span { color: var(--muted-on-black); font-size: 12px; }
+  .sticky-cta .btn { flex: none; padding: 13px 20px; font-size: 14px; }
+  /* 화면 목록은 옆으로 넘겨 보기 */
+  .shots, .screens { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; margin: 0 calc(-1 * var(--gutter, 20px)); padding: 0 var(--gutter, 20px) 8px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .shots::-webkit-scrollbar, .screens::-webkit-scrollbar { display: none; }
+  .shots li, .screens li { flex: 0 0 84%; scroll-snap-align: center; }
+  .screens li { flex-basis: 62%; }
+  /* 신청 칸: 확대 방지(16px) · 누르기 쉬운 크기 */
+  .field input, .field select { font-size: 16px; }
+  .chips span { padding: 11px 15px; }
+  .notify .check { font-size: 14px; }
+}
+/* 보리 영상: 휴대폰 화면 아래쪽(보리가 노는 곳)만 크게 */
+.pv.is-video .pv-screen { aspect-ratio: 9 / 18.4; width: min(320px, 30vw); border-radius: 26px; border-width: 6px; }
+.pv.is-video .pv-video { object-position: 50% 45%; }
+@media (max-width: 900px) { .pv.is-video .pv-screen { width: min(300px, 74vw); } }
+/* 좁은 휴대폰: 로고 글자와 메뉴가 붙어 보이지 않게 */
+@media (max-width: 430px) {
+  .site-header .brand span { display: none; }
+  .site-header .nav { gap: 16px; }
+}
+@media (max-width: 900px) {
+  .pv:not(.is-video) .pv-screen { width: min(236px, 63vw); }
+  .presale-hero { padding-top: 100px; }
+  .presale-hero .tag { margin-top: 14px; }
+}

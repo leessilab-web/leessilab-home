@@ -15,11 +15,14 @@ export const PRODUCTS = [
     name: "보리와 하루",
     en: "A Day with Bori",
     kind: "데스크톱 · 안드로이드 앱",
-    tagline: "일하는 내 옆, 작업표시줄 위에 사는 강아지.",
-    intro: "바탕화면 아래를 걸어 다니는 작은 강아지 보리. 일할 땐 옆에서 조용히, 쉴 땐 같이 놀아요. 지금 무엇을 하는지 슬쩍 알아채고, 25분 · 50분 집중을 곁에서 지켜 줍니다. 하루가 끝나면 함께한 일이 일기처럼 남습니다.",
+    tagline: "내 휴대폰 화면 위에 사는 작은 강아지.",
+    intro: "휴대폰 홈 화면 위를, PC에선 작업표시줄 위를 걸어 다니는 작은 강아지 보리. 톡 누르면 반기고, 흔들면 깜짝 놀라고, 걸은 만큼 같이 산책해요. PC에선 25분 · 50분 집중을 곁에서 지켜 주고, 하루가 끝나면 함께한 일이 일기처럼 남습니다.",
     cover: "/assets/store/bori/cover.webp",
     from: "2,900원",
     presale: true,
+    // 상품 페이지 맨 위 플레이 영상 (안드로이드 에뮬레이터 실제 녹화, android/test/demo-record.mjs)
+    demo: { video: "/assets/store/bori/demo.mp4", poster: "/assets/store/bori/demo-poster.png", note: "실제 앱 녹화 · 배경 화면은 연출 · 소리 없음",
+      cues: [[0.6,"휴대폰 화면 위에 사는 강아지"],[3.5,"톡 누르면 \"멍!\""],[6.2,"손가락으로 집어서 옮기고"],[11.1,"재주도 부려요"],[14.2,"휴대폰을 흔들면 깜짝!"],[18.9,"충전기를 꽂으면 같이 쉬고"],[23,"걸은 만큼 같이 산책해요"],[27.1,"간식도 공놀이도 같이"]] },
     notify: {
       title: "출시 알림 받기",
       lead: "보리가 곧 이사 갈 준비를 마쳐요. 출시하는 날, 이메일로 가장 먼저 알려 드릴게요.",
@@ -62,6 +65,16 @@ export const PRODUCTS = [
     phone: true,
     from: "무료 · 990원부터",
     presale: true,
+    // 상품 페이지 맨 위 미리 보기 (실제 앱 화면을 순서대로 보여 주는 재생기)
+    demo: { note: "실제 앱 화면 · 입력 장면은 예시로 재현", scenes: [
+      { img: "/assets/projects/saju/c-home.webp", cap: "생년월일만 넣으면", tap: [50, 88.5], ms: 2600 },
+      { form: true, cap: "태어난 시간까지 담아서", ms: 3400 },
+      { loading: true, cap: "명리의 원칙대로 네 기둥을 세우고", ms: 2400 },
+      { img: "/assets/projects/saju/c-color.webp", cap: "나만의 사주 컬러칩 한 장", ms: 3400 },
+      { img: "/assets/projects/saju/c-elements.webp", cap: "오행의 균형과 곁에 두면 좋은 색", ms: 3000 },
+      { img: "/assets/projects/saju/c-tengods.webp", cap: "타고난 성향까지 쉽게", ms: 3000 },
+      { img: "/assets/projects/saju/c-dict.webp", cap: "낯선 한자는 명리사전으로", ms: 2800 },
+    ] },
     notify: {
       title: "오픈 알림 받기",
       lead: "인연록이 문을 여는 날, 이메일로 가장 먼저 알려 드릴게요.",

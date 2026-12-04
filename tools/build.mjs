@@ -862,18 +862,97 @@ const signalScript = (slug) => `
 })();
 </script>`;
 
+// ── 출시 예정 상품: 맨 위 플레이 영상 · 휴대폰 아래 고정 버튼 ───────────
+const attr = (o) => JSON.stringify(o).replace(/&/g, "&amp;").replace(/'/g, "&#39;");
+const demoHtml = (p) => {
+  const d = p.demo;
+  const inner = d.video
+    ? `<video class="pv-video" src="${d.video}" poster="${d.poster}" muted loop playsinline preload="metadata" data-cues='${attr(d.cues)}'></video>`
+    : `<div class="pv-scenes" data-scenes='${attr(d.scenes)}'></div>`;
+  return `<figure class="pv${d.video ? " cap-top is-video" : ""}" data-pv><div class="pv-screen">${inner}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button></div><figcaption>${d.note}</figcaption></figure>`;
+};
+const presaleHero = (p) => `<section class="dark app-hero product-hero presale-hero">
+  <div class="wrap">
+    <div class="ph-head">
+      <p class="eyebrow">LEESSI LAB · ${p.kind} · 출시 예정</p>
+      <h1>${p.name}</h1>
+      <p class="tag">${p.tagline}</p>
+    </div>
+    <div class="ph-visual">${demoHtml(p)}</div>
+    <div class="ph-body">
+      <p class="intro">${p.intro}</p>
+      <p class="demo">${notifyBtn(p.notify.title)}</p>
+      <p class="ph-note">출시하는 날 이메일이나 문자로 가장 먼저 알려 드려요. 신청은 무료예요.</p>
+    </div>
+  </div>
+</section>`;
+const stickyCta = (p) => `
+<div class="sticky-cta" aria-hidden="true"><div><b>${p.name}</b><span>출시 알림 · 무료로 신청</span></div><a class="btn buy" href="#notify" data-go="notify" tabindex="-1">알림 받기</a></div>`;
+const DEMO_SCRIPT = `
+<script>
+(() => {
+  document.querySelectorAll("[data-pv]").forEach((fig) => {
+    const cap = fig.querySelector(".pv-cap span"), bar = fig.querySelector(".pv-bar i");
+    const setCap = (t) => { if (cap.textContent === t) return; cap.parentNode.classList.remove("on"); void cap.offsetWidth; cap.textContent = t; if (t) cap.parentNode.classList.add("on"); };
+    const seen = (fn) => new IntersectionObserver(([e]) => fn(e.isIntersecting), { threshold: 0.3 }).observe(fig);
+    const v = fig.querySelector("video");
+    if (v) {
+      const cues = JSON.parse(v.dataset.cues);
+      v.addEventListener("timeupdate", () => { const t = v.currentTime; let c = ""; for (const [s, x] of cues) if (t >= s) c = x; setCap(c); bar.style.width = (t / (v.duration || 1)) * 100 + "%"; });
+      seen((on) => { if (on) v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused")); else v.pause(); });
+      fig.querySelector(".pv-play").addEventListener("click", () => v.play().then(() => fig.classList.remove("paused")));
+      return;
+    }
+    const box = fig.querySelector(".pv-scenes"), S = JSON.parse(box.dataset.scenes);
+    const PIL = [["丁", "#e8737a"], ["壬", "#4a5fa8"], ["庚", "#cfc8b8"], ["辛", "#cfc8b8"], ["酉", "#d9d3c6"], ["寅", "#7c8b4a"], ["辰", "#c9a46a"], ["亥", "#4a5fa8"]];
+    const els = S.map((s) => {
+      const el = document.createElement("div"); el.className = "scene";
+      if (s.img) el.innerHTML = '<img src="' + s.img + '" alt="" decoding="async">' + (s.tap ? '<i class="tap" style="left:' + s.tap[0] + '%;top:' + s.tap[1] + '%"></i>' : "");
+      else if (s.form) el.innerHTML = '<div class="s-form"><b>✱ 인연록</b><h4>내 사주 컬러 찾기</h4><label>이름<span data-t="하늘"></span></label><label>생년월일 · 양력<span data-t="1997. 03. 14"></span></label><label>태어난 시간<span data-t="오전 09 : 30"></span></label><label>태어난 곳<span data-t="서울"></span></label><em>컬러칩 만들기</em></div>';
+      else el.innerHTML = '<div class="s-load"><div class="pillars">' + PIL.map((x, i) => '<span style="--i:' + i + ';background:' + x[1] + '">' + x[0] + "</span>").join("") + "</div><p>명식을 세우는 중…</p></div>";
+      box.appendChild(el); return el;
+    });
+    let i = -1, timer = 0, typing = [];
+    const type = (el) => {
+      typing.forEach(clearTimeout); typing = [];
+      const spans = [...el.querySelectorAll("[data-t]")]; spans.forEach((sp) => { sp.textContent = ""; sp.className = ""; });
+      let at = 250;
+      spans.forEach((sp) => { const txt = sp.dataset.t; typing.push(setTimeout(() => sp.className = "typing", at)); for (let k = 1; k <= txt.length; k++) typing.push(setTimeout(() => (sp.textContent = txt.slice(0, k)), at + k * 85)); at += txt.length * 85 + 160; typing.push(setTimeout(() => (sp.className = ""), at)); });
+    };
+    const next = () => {
+      i = (i + 1) % S.length;
+      els.forEach((e, k) => e.classList.toggle("on", k === i));
+      const el = els[i]; el.classList.remove("go"); void el.offsetWidth; el.classList.add("go");
+      if (S[i].form) type(el);
+      setCap(S[i].cap); bar.style.width = ((i + 1) / S.length) * 100 + "%";
+      timer = setTimeout(next, S[i].ms);
+    };
+    seen((on) => { clearTimeout(timer); if (on) { i = i < 0 ? -1 : i - 1; next(); } });
+  });
+  // 휴대폰: 아래 고정 '알림 받기' — 맨 위 버튼이 지나가면 보이고, 신청 칸이 보이면 숨김
+  const bar = document.querySelector(".sticky-cta"); if (!bar) return;
+  let pastHero = false, atForm = false;
+  const paint = () => bar.classList.toggle("show", pastHero && !atForm);
+  const heroBtn = document.querySelector(".presale-hero .btn.buy"), form = document.getElementById("notify");
+  if (heroBtn) new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting && e.boundingClientRect.top < 0; paint(); }).observe(heroBtn);
+  if (form) new IntersectionObserver(([e]) => { atForm = e.isIntersecting; paint(); }, { rootMargin: "0px 0px -30% 0px" }).observe(form);
+})();
+</script>`;
+
 for (const p of PRODUCTS) {
   const one = p.items.length === 1 ? p.items[0] : null;
   const shotsHtml = p.phone
     ? `<ul class="screens reveal">${p.shots.map((s) => `<li>${phone(s.file, `${p.name} ${s.title} 화면`)}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`
     : `<ul class="shots reveal">${p.shots.map((s, i) => `<li${i === 0 ? ' class="wide"' : ""}><a class="zoom" href="${s.file}" target="_blank" rel="noopener" title="크게 보기"><img src="${s.file}" alt="${p.name} ${s.title}" width="1920" height="1080" loading="lazy" decoding="async"></a><h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`;
-  pages[`/store/${p.slug}/`] = layout({
-    path: `/store/${p.slug}/`,
-    title: `${p.name} — 스토어`,
-    description: `${p.name} · ${p.tagline} ${p.from}.`,
-    current: "store",
-    body: `
-<section class="dark app-hero product-hero${p.phone ? "" : " wide-img"}">
+  const itemsHtml = `<section class="section" id="items">
+  <div class="wrap split">
+    <div class="label reveal"><h2>상품 구성</h2><p>${p.presale ? "출시 예정 가격입니다. 부가세 포함." : "부가세 포함 가격입니다."}</p></div>
+    <ul class="items reveal">
+      ${p.items.map((it) => `<li><div><h3>${it.title}</h3><p>${it.text}</p></div><div class="buy-col"><p class="price">${it.price}${it.sub ? "<small>/월</small>" : ""}</p><p class="unit">${it.unit}</p>${p.presale ? `<span class="free">출시 예정</span>` : it.amount ? buyBtn(it.id, it.sub ? "구독하기" : "구매하기") : `<span class="free">회원가입 없이 바로</span>`}</div></li>`).join("\n      ")}
+    </ul>
+  </div>
+</section>`;
+  const classicHero = `<section class="dark app-hero product-hero${p.phone ? "" : " wide-img"}">
   <div class="wrap">
     <div class="copy">
       <div>
@@ -889,16 +968,16 @@ for (const p of PRODUCTS) {
     </div>
     <div class="visual">${p.phone ? phone(p.cover, `${p.name} 화면`, true) : `<img class="cover" src="${p.cover}" alt="${p.name} 대표 이미지" width="1260" height="1000">`}</div>
   </div>
-</section>
+</section>`;
+  pages[`/store/${p.slug}/`] = layout({
+    path: `/store/${p.slug}/`,
+    title: `${p.name} — 스토어`,
+    description: `${p.name} · ${p.tagline} ${p.from}.`,
+    current: "store",
+    body: `
+${p.demo ? presaleHero(p) : classicHero}
 
-<section class="section" id="items">
-  <div class="wrap split">
-    <div class="label reveal"><h2>상품 구성</h2><p>${p.presale ? "출시 예정 가격입니다. 부가세 포함." : "부가세 포함 가격입니다."}</p></div>
-    <ul class="items reveal">
-      ${p.items.map((it) => `<li><div><h3>${it.title}</h3><p>${it.text}</p></div><div class="buy-col"><p class="price">${it.price}${it.sub ? "<small>/월</small>" : ""}</p><p class="unit">${it.unit}</p>${p.presale ? `<span class="free">출시 예정</span>` : it.amount ? buyBtn(it.id, it.sub ? "구독하기" : "구매하기") : `<span class="free">회원가입 없이 바로</span>`}</div></li>`).join("\n      ")}
-    </ul>
-  </div>
-</section>
+${p.demo ? "" : itemsHtml}
 
 <section class="section">
   <div class="wrap">
@@ -917,6 +996,7 @@ for (const p of PRODUCTS) {
 </section>
 
 ${p.presale ? notifySection(p) : ""}
+${p.demo ? itemsHtml : ""}
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><h2>상품 정보</h2><p>「전자상거래법」에 따른 정보 제공 고시입니다.</p></div>
@@ -947,7 +1027,7 @@ ${p.presale ? notifySection(p) : ""}
     <ul class="rows">${PRODUCTS.filter((q) => q !== p).map((q) => `<li><a href="/store/${q.slug}/"><span class="t">${q.name}<span class="k"> · ${q.kind}</span><span class="d">${q.tagline} ${q.from}</span></span>${ARROW}</a></li>`).join("")}</ul>
   </div>
 </section>
-${p.presale ? signalScript(p.slug) : ""}`,
+${p.presale ? signalScript(p.slug) : ""}${p.demo ? stickyCta(p) + DEMO_SCRIPT : ""}`,
   });
 }
 
