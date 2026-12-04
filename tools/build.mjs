@@ -430,8 +430,7 @@ const homeHero = `
 </section>`;
 
 const featBori = panel({
-  tone: "beige",
-  media: `<a class="pn-img" href="/store/bori/" aria-label="보리와 하루 자세히 보기"><span class="slides">${BORI_SLIDES.map((n, i) => `<img src="${B}${n}.webp" alt="" width="1200" height="900"${i ? ' loading="lazy"' : ""} decoding="async">`).join("")}</span></a>`,
+  media: `<a class="pn-img pn-stage" href="/store/bori/" aria-label="보리와 하루 자세히 보기"><span class="dev-pc"><span class="slides">${BORI_SLIDES.map((n, i) => `<img src="${B}${n}.webp" alt="" width="1200" height="900"${i ? ' loading="lazy"' : ""} decoding="async">`).join("")}</span></span></a>`,
   kicker: "곧 출시 · 무료",
   title: "보리와 하루",
   sub: "PC 바탕화면에 사는 작은 강아지",
@@ -442,7 +441,7 @@ const featBori = panel({
 
 const featSaju = (p) => panel({
   rev: true,
-  media: `<a class="pn-img phones" href="/projects/saju/" aria-label="인연록 자세히 보기"><img src="/assets/projects/saju/c-home.webp" alt="인연록 첫 화면" width="780" height="1688" loading="lazy" decoding="async"><img src="/assets/projects/saju/c-color.webp" alt="인연록 컬러칩 화면" width="375" height="812" loading="lazy" decoding="async"></a>`,
+  media: `<a class="pn-img pn-stage" href="/projects/saju/" aria-label="인연록 자세히 보기"><span class="dev-ph"><img src="/assets/projects/saju/c-home.webp" alt="인연록 첫 화면" width="780" height="1688" loading="lazy" decoding="async"></span><span class="dev-ph"><img src="/assets/projects/saju/c-color.webp" alt="인연록 컬러칩 화면" width="375" height="812" loading="lazy" decoding="async"></span></a>`,
   kicker: `진행 단계 · ${STAGES[p.stage - 1]}`,
   title: `인연록 <span class="han">人緣錄</span>`,
   body: p.tagline,
@@ -451,8 +450,7 @@ const featSaju = (p) => panel({
 });
 
 const featTrade = (p) => panel({
-  tone: "beige",
-  media: `<a class="pn-img shot" href="/projects/trade/" aria-label="무역 서비스 자세히 보기"><img src="/assets/projects/trade/lane.jpg" alt="무역 업무 시연판 수출 건 화면" width="1920" height="1200" loading="lazy" decoding="async"></a>`,
+  media: `<a class="pn-img pn-stage" href="/projects/trade/" aria-label="무역 서비스 자세히 보기"><span class="dev-pc"><img src="/assets/projects/trade/lane.jpg" alt="무역 업무 시연판 수출 건 화면" width="1920" height="1200" loading="lazy" decoding="async"></span></a>`,
   kicker: `진행 단계 · ${STAGES[p.stage - 1]}`,
   title: "중소기업 해외 무역 서비스",
   body: p.tagline,

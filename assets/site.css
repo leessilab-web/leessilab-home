@@ -1275,3 +1275,27 @@ h3 { font-family: var(--sans); font-weight: 600; -webkit-text-stroke: 0; }
 .presale-hero h1, .app-hero h1 { font-size: clamp(26px, 2.6vw, 34px) !important; }
 .hl h3 { font-size: clamp(16px, 1.4vw, 19px) !important; line-height: 1.5; }
 @media (max-width: 700px) { .site-header .brand span { display: inline; font-size: 15px; } .site-header .brand svg { width: 32px; } }
+
+/* --- 프로젝트 사진: 같은 바탕, 같은 틀, 잘리지 않게 (2026-12-05) --- */
+.pn { background: var(--cream); }
+.pn + .pn { border-top: 1px solid var(--line); }
+.pn-media { background: #e9e2d4; }
+.pn-stage { display: flex; align-items: center; justify-content: center; gap: 5%; padding: 9% 10%; }
+.pn-stage .dev-pc { position: relative; display: block; width: 100%; max-width: 560px; aspect-ratio: 16 / 10; background: #1e1b18; padding: 10px; box-shadow: 0 30px 50px -34px rgba(40,25,10,.45); }
+.pn-stage .dev-pc::after { content: ""; position: absolute; left: 50%; bottom: -14px; width: 22%; height: 14px; transform: translateX(-50%); background: #cfc5b3; }
+.pn-stage .dev-pc > img, .pn-stage .dev-pc .slides { position: relative; inset: auto; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; background: #fff; transform: none !important; }
+.pn-stage .dev-pc .slides img { object-position: center; }
+.pn-stage .dev-ph { display: block; height: 78%; max-height: 520px; aspect-ratio: 9 / 19.5; background: #1e1b18; padding: 6px; border-radius: 22px; box-shadow: 0 30px 50px -34px rgba(40,25,10,.45); }
+.pn-stage .dev-ph img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 16px; transform: none !important; }
+.pn-stage .dev-ph:last-child { margin-top: 8%; }
+.pn:hover .pn-stage .dev-pc, .pn:hover .pn-stage .dev-ph { transform: translateY(-4px); }
+.pn-stage .dev-pc, .pn-stage .dev-ph { transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+@media (max-width: 800px) {
+  .pn-stage { padding: 8% 9%; }
+  .pn-stage .dev-pc { padding: 6px; }
+  .pn-stage .dev-pc::after { height: 10px; bottom: -10px; }
+  .pn-stage .dev-ph { padding: 4px; border-radius: 16px; }
+  .pn-stage .dev-ph img { border-radius: 12px; }
+}
+.pn-stage .dev-pc:has(.slides) { aspect-ratio: 4 / 3; max-width: 500px; }
+@media (max-width: 800px) { .pn-media:has(.dev-ph) { aspect-ratio: 1 / 1; } .pn-stage .dev-ph { height: 84%; } }
