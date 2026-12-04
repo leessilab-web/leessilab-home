@@ -14,6 +14,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
+import { PRODUCTS, PAY_READY } from "./store.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
@@ -28,7 +29,7 @@ const INFO = {
   ceo: "이준연",
   privacyOfficer: "이준연", // 개인정보 보호책임자
   mailOrderNo: "", // 통신판매업 신고번호. 신고증을 받으면 입력하세요 (예: 제2026-수원권선-0000호)
-  lawEffective: "2026년 12월 3일", // 약관·방침 시행일
+  lawEffective: "2026년 12월 4일", // 약관·방침 시행일
   email: "leessilab@gmail.com", // 비워 두면 표시하지 않습니다.
   bizNo: "776-49-01255",
 };
@@ -41,8 +42,8 @@ const PROJECTS = [
     slug: "saju",
     title: "인연록 人緣錄",
     kind: "사주 앱",
-    tagline: "태어난 순간에 새겨진 기운, 그리고 두 사람의 인연.",
-    stage: 2,
+    tagline: "사주로 찾는 나의 색. 태어난 순간의 기운을 컬러칩 한 장으로.",
+    stage: 3,
     why: "사주는 오래도록 사람들이 자신과 인연을 이해해 온 방식입니다. 그러나 많은 풀이는 어렵거나, 지나치게 단정적입니다. 인연록은 계산은 명리의 원칙대로, 말은 쉽고 조심스럽게 전하는 사주를 지향합니다.",
     tests: [
       "하루 한 번, 다시 펼치고 싶은 글이 되는가",
@@ -51,7 +52,8 @@ const PROJECTS = [
     ],
     next: "소수의 테스터와 함께 첫 버전을 다듬습니다.",
     app: {
-      intro: "생년월일과 태어난 시간으로 사주를 세우고, 타고난 기질과 오행의 균형을 차분한 언어로 보여 줍니다. 친구, 연인과의 궁합도 함께 읽을 수 있습니다.",
+      intro: "생년월일과 태어난 시각으로 사주를 세우고, 그 기운을 나만의 컬러칩 한 장으로 보여 줍니다. 나의 색, 가까이하면 좋은 색, 멀리하면 좋은 색까지. 오행의 균형과 타고난 성향, 올해의 흐름을 카드로 넘겨 읽습니다.",
+      demo: { href: "/store/saju/", label: "스토어에서 보기", note: "상품 구성과 가격을 확인하고 바로 구매할 수 있습니다." },
       heroScreen: 0,
       taste: "saju",
       flowTitle: "세 번의 손길로",
@@ -60,28 +62,28 @@ const PROJECTS = [
         { title: "읽는다", text: "명식을 세우고, 오행의 균형과 타고난 기질을 풀어 냅니다." },
         { title: "잇는다", text: "친구, 연인과의 궁합을 보고, 낯선 한자는 명리사전에서 바로 찾습니다." },
       ],
-      screensNote: "실제 개발 중인 앱 화면입니다. 결과 화면은 가상의 정보로 만든 예시입니다.",
+      screensNote: "실제 서비스 화면입니다. 결과 화면은 가상의 정보로 만든 예시입니다.",
       screens: [
-        { file: "home.jpg", title: "처음", caption: "태어난 순간에 새겨진 나의 기운." },
-        { file: "analysis.jpg", title: "명식 세우기", caption: "생년월일을 태양시로 바꾸고, 절기를 기준으로 네 기둥을 세웁니다." },
-        { file: "daymaster.jpg", title: "일간", caption: "나를 이루는 한 글자. 癸水, 이슬과 빗물." },
-        { file: "elements.jpg", title: "오행의 균형", caption: "다섯 기운의 세력을 한눈에." },
-        { file: "tengods.jpg", title: "타고난 성향", caption: "열 가지 역할을 다섯 갈래로 묶어 읽습니다." },
-        { file: "year.jpg", title: "올해의 흐름", caption: "한 해를 달마다. 세 달은 무료로, 나머지는 심층 풀이에서." },
-        { file: "next.jpg", title: "그다음", caption: "전체 리포트, 질문하기, 궁합으로 이어집니다." },
-        { file: "dictionary.jpg", title: "명리사전", caption: "명식의 글자를 한 장의 카드로." },
+        { file: "c-home.webp", title: "처음", caption: "사주로 찾는 나의 색." },
+        { file: "c-color.webp", title: "나의 컬러칩", caption: "일간의 기운이 나의 색이 됩니다. 색 이름과 번호, 사주의 온도까지." },
+        { file: "c-elements.webp", title: "오행의 균형", caption: "강한 기운과 부족한 기운, 곁에 두면 좋은 색." },
+        { file: "c-tengods.webp", title: "타고난 성향", caption: "열 가지 역할을 다섯 갈래로 묶어 읽습니다." },
+        { file: "c-price.webp", title: "상품", caption: "기본 풀이는 무료. 깊이 보고 싶은 주제만 한 장씩." },
+        { file: "c-dict.webp", title: "명리사전", caption: "명식의 글자를 눌러 뜻을 확인합니다." },
       ],
       features: [
         { title: "시간까지 담은 명식", text: "양력과 음력, 태어난 시각과 지역의 태양시까지 반영해 명식을 세웁니다." },
-        { title: "일곱 장의 이야기", text: "일간, 오행, 성향, 올해의 흐름을 한 장씩 넘겨 보는 카드로 전합니다." },
+        { title: "컬러칩 한 장", text: "타고난 기운을 색 이름과 번호, 사주의 온도로. 저장하고 나누기 좋은 한 장으로 전합니다." },
         { title: "정직한 표기", text: "일반 설명인지, 전문가 검수를 거쳤는지 해석마다 밝힙니다." },
         { title: "조심스러운 정보", text: "입력한 정보는 암호화해 저장하고, 분석 외의 목적으로 쓰지 않습니다." },
       ],
       // price에 "4,900원"처럼 적으면 표시됩니다. null이면 "출시 시 공개".
       plans: [
-        { title: "무료 요약", price: "0원", text: "일간, 오행의 균형, 타고난 성향 등 요약 카드 7장과 올해 흐름 3개월." },
-        { title: "전체 풀이 리포트", price: null, text: "오행 하나하나의 의미, 성향, 대운까지 정리한 리포트." },
-        { title: "궁합 풀이", price: null, text: "친구, 연인과 두 사람의 명식을 함께 읽는 풀이." },
+        { title: "기본 사주 풀이", price: "0원", text: "컬러칩, 명식, 일간 성향, 오행 균형, 십성, 대운, 신년운세 12개월까지 카드로 전부." },
+        { title: "주제별 사주 1회권", price: "990원", text: "연애 · 커리어 · 재물 타이밍 등 열네 가지 주제 중 하나를 엽니다." },
+        { title: "3회권 · 5회권", price: "2,670원 · 4,200원", text: "10%, 15% 할인. 남은 장은 다른 주제, 다른 사주에도." },
+        { title: "질문권 5회", price: "990원", text: "내 사주를 근거로 답하는 질문 다섯 번." },
+        { title: "월 구독", price: "9,900원<small>/월</small>", text: "고른 두 요일 아침, 그날의 일진과 내 명식을 맞대어 읽은 풀이. 언제든 해지." },
       ],
       roadmap: [
         { title: "기획", text: "명리 계산 원칙과 해석의 어조 정의" },
@@ -89,7 +91,7 @@ const PROJECTS = [
         { title: "베타 테스트", text: "전문가 검수, 기기 간 기록 복구" },
         { title: "정식 출시", text: "웹과 앱 마켓 공개" },
       ],
-      roadmapNow: 1,
+      roadmapNow: 2,
       ctaTitle: "당신의 기운을 먼저 읽어 보세요.",
       ctaText: "베타 테스터로 함께하거나, 인연록의 다음 단계를 함께 그리고 싶다면 연락 주세요.",
     },
@@ -319,6 +321,7 @@ function layout({ path, title, description, current, body }) {
   const nav = [
     ["/lab/", "연구실", "lab"],
     ["/projects/", "프로젝트", "projects"],
+    ["/store/", "스토어", "store"],
     ["/contact/", "문의", "contact"],
   ]
     .map(([href, label, key]) => `<a href="${href}"${current === key ? ' aria-current="page"' : ""}>${label}</a>`)
@@ -370,7 +373,7 @@ ${body}
       <p class="legal"><a href="/terms/">이용약관</a><a href="/privacy/"><b>개인정보처리방침</b></a><a href="/refund/">환불정책</a></p>
       <p style="margin-top:14px">©${new Date().getFullYear()} ${INFO.name} ${INFO.en}</p>
     </div>
-    <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/contact/">문의</a></nav>
+    <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/store/">스토어</a><a href="/contact/">문의</a></nav>
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
@@ -746,6 +749,228 @@ ${pageHead(p.title, p.tagline)}
 </section>`,
   });
 }
+
+// ---------------------------------------------------------------- 스토어 (상품 데이터: tools/store.mjs)
+const won = (n) => n.toLocaleString("ko-KR") + "원";
+const buyBtn = (id, label = "구매하기") => `<a class="btn buy" href="/store/order/?item=${id}">${label} ${ARROW.replace('class="arrow"', "")}</a>`;
+const storeCard = (p) => `
+<li class="shop-card reveal">
+  <a class="shop-img${p.phone ? " is-phone" : ""}" href="/store/${p.slug}/">${p.phone ? phone(p.cover, `${p.name} 화면`) : `<img src="${p.cover}" alt="${p.name} 대표 이미지" width="1260" height="1000" loading="lazy" decoding="async">`}</a>
+  <div class="shop-body">
+    <p class="k">${p.kind}</p>
+    <h2><a href="/store/${p.slug}/">${p.name}</a></h2>
+    <p class="d">${p.tagline}</p>
+    <p class="price">${p.from}</p>
+    <p class="acts"><a class="btn" href="/store/${p.slug}/">자세히 보기 ${ARROW.replace('class="arrow"', "")}</a></p>
+  </div>
+</li>`;
+
+pages["/store/"] = layout({
+  path: "/store/",
+  title: "스토어",
+  description: `${INFO.name} 스토어 — ${PRODUCTS.map((p) => p.name).join(", ")}.`,
+  current: "store",
+  body: `
+${pageHead("스토어", "연구실에서 만든 것을, 쓰는 분께.")}
+
+<section class="section">
+  <div class="wrap">
+    <ul class="shop-grid">${PRODUCTS.map(storeCard).join("")}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><h2>구매 안내</h2></div>
+    <dl class="kv reveal">
+      <dt>가격</dt><dd>모든 가격은 부가세 포함입니다.</dd>
+      <dt>결제</dt><dd>신용 · 체크카드, 간편결제</dd>
+      <dt>제공</dt><dd>디지털 상품으로, 결제 완료 즉시 화면과 이메일로 제공합니다. 배송은 없습니다.</dd>
+      <dt>환불</dt><dd>사용 전이면 7일 이내 전액 환불합니다. 자세한 기준은 <a class="u" href="/refund/">환불정책</a>을 따릅니다.</dd>
+      <dt>문의</dt><dd><a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a> · <a href="mailto:${INFO.email}">${INFO.email}</a></dd>
+    </dl>
+  </div>
+</section>`,
+});
+
+for (const p of PRODUCTS) {
+  const one = p.items.length === 1 ? p.items[0] : null;
+  const shotsHtml = p.phone
+    ? `<ul class="screens reveal">${p.shots.map((s) => `<li>${phone(s.file, `${p.name} ${s.title} 화면`)}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`
+    : `<ul class="shots reveal">${p.shots.map((s, i) => `<li${i === 0 ? ' class="wide"' : ""}><a class="zoom" href="${s.file}" target="_blank" rel="noopener" title="크게 보기"><img src="${s.file}" alt="${p.name} ${s.title}" width="1920" height="1080" loading="lazy" decoding="async"></a><h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`;
+  pages[`/store/${p.slug}/`] = layout({
+    path: `/store/${p.slug}/`,
+    title: `${p.name} — 스토어`,
+    description: `${p.name} · ${p.tagline} ${p.from}.`,
+    current: "store",
+    body: `
+<section class="dark app-hero product-hero${p.phone ? "" : " wide-img"}">
+  <div class="wrap">
+    <div class="copy">
+      <div>
+        <p class="eyebrow">LEESSI LAB STORE · ${p.kind}</p>
+        <h1>${p.name}</h1>
+        <p class="tag">${p.tagline}</p>
+      </div>
+      <div>
+        <p class="intro">${p.intro}</p>
+        <p class="hero-price">${one ? `${one.price}<small>${one.unit}</small>` : `${p.from}<small>기본 풀이 무료</small>`}</p>
+        <p class="demo">${one ? buyBtn(one.id) : `<a class="btn buy" href="#items">상품 고르기 ${ARROW.replace('class="arrow"', "")}</a>`}</p>
+      </div>
+    </div>
+    <div class="visual">${p.phone ? phone(p.cover, `${p.name} 화면`, true) : `<img class="cover" src="${p.cover}" alt="${p.name} 대표 이미지" width="1260" height="1000">`}</div>
+  </div>
+</section>
+
+<section class="section" id="items">
+  <div class="wrap split">
+    <div class="label reveal"><h2>상품 구성</h2><p>부가세 포함 가격입니다.</p></div>
+    <ul class="items reveal">
+      ${p.items.map((it) => `<li><div><h3>${it.title}</h3><p>${it.text}</p></div><div class="buy-col"><p class="price">${it.price}${it.sub ? "<small>/월</small>" : ""}</p><p class="unit">${it.unit}</p>${it.amount ? buyBtn(it.id, it.sub ? "구독하기" : "구매하기") : `<span class="free">회원가입 없이 바로</span>`}</div></li>`).join("\n      ")}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="label reveal" style="margin-bottom:clamp(48px,6vw,80px)"><h2 style="font-family:var(--serif-display);font-weight:400;font-size:clamp(21px,2vw,26px);margin:0">화면</h2><p>${p.shotsNote ?? "실제 앱 화면입니다. 기록은 예시 데이터입니다."}</p></div>
+    ${shotsHtml}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><h2>무엇이 좋은가</h2></div>
+    <ol class="steps two reveal">
+      ${p.features.map((f) => `<li><h3 style="margin-top:0">${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><h2>상품 정보</h2><p>「전자상거래법」에 따른 정보 제공 고시입니다.</p></div>
+    <div class="reveal">
+      <dl class="kv info">
+        <dt>판매자</dt><dd>${INFO.name} (대표 ${INFO.ceo}) · 사업자등록번호 ${INFO.bizNo}${INFO.mailOrderNo ? ` · 통신판매업신고 ${INFO.mailOrderNo}` : ""}</dd>
+        ${p.info.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("\n        ")}
+        <dt>고객 문의</dt><dd><a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a> · <a href="mailto:${INFO.email}">${INFO.email}</a> · ${INFO.address}</dd>
+      </dl>
+      <p class="plans-note">구매 전에 <a href="/terms/">이용약관</a>과 <a href="/refund/">환불정책</a>을 확인해 주세요. 개인정보는 <a href="/privacy/">개인정보처리방침</a>에 따라 처리합니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark app-cta">
+  <div class="wrap reveal">
+    <div>
+      <h2>${p.slug === "bori" ? "오늘부터, 보리와 하루." : "나의 색을 먼저 찾아보세요."}</h2>
+      <p>${one ? `${one.price}, ${one.unit}.` : "기본 풀이는 무료입니다. 더 깊이 보고 싶은 주제만 990원부터."}</p>
+    </div>
+    <div class="actions">${one ? buyBtn(one.id) : buyBtn("saju-1", "1회권 구매하기") + buyBtn("saju-sub", "월 구독하기")}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label"><h2>스토어</h2></div>
+    <ul class="rows">${PRODUCTS.filter((q) => q !== p).map((q) => `<li><a href="/store/${q.slug}/"><span class="t">${q.name}<span class="k"> · ${q.kind}</span><span class="d">${q.tagline} ${q.from}</span></span>${ARROW}</a></li>`).join("")}</ul>
+  </div>
+</section>`,
+  });
+}
+
+// 주문 페이지 — 상품 확인, 구매자 정보, 필수 동의, 결제
+const ORDER_ITEMS = PRODUCTS.flatMap((p) => p.items.filter((it) => it.amount).map((it) => ({ id: it.id, product: p.name, title: it.title, amount: it.amount, sub: !!it.sub, unit: it.unit, slug: p.slug })));
+pages["/store/order/"] = layout({
+  path: "/store/order/",
+  title: "주문하기",
+  description: `${INFO.name} 스토어 주문`,
+  current: "store",
+  body: `
+${pageHead("주문하기", "결제 전에 상품과 조건을 한 번 더 확인해 주세요.")}
+
+<section class="section">
+  <div class="wrap order">
+    <form class="order-form" id="orderForm" novalidate>
+      <fieldset>
+        <legend>상품</legend>
+        <label class="field"><span>상품 선택</span>
+          <select name="item" id="oItem" required>
+            ${PRODUCTS.map((p) => `<optgroup label="${p.name}">${p.items.filter((it) => it.amount).map((it) => `<option value="${it.id}">${it.title} — ${it.price}${it.sub ? " / 월" : ""}</option>`).join("")}</optgroup>`).join("")}
+          </select>
+        </label>
+      </fieldset>
+      <fieldset>
+        <legend>구매자</legend>
+        <label class="field"><span>이름</span><input name="name" id="oName" autocomplete="name" required maxlength="30"></label>
+        <label class="field"><span>이메일</span><input name="email" id="oEmail" type="email" autocomplete="email" required maxlength="80"><em>다운로드 링크와 영수증을 이 주소로 보내 드립니다.</em></label>
+      </fieldset>
+      <fieldset class="agree">
+        <legend>동의</legend>
+        <label class="check all"><input type="checkbox" id="oAll"><span>아래 내용을 모두 확인하고 동의합니다</span></label>
+        <label class="check"><input type="checkbox" class="req" required><span><b>[필수]</b> <a href="/terms/" target="_blank">이용약관</a>에 동의합니다</span></label>
+        <label class="check"><input type="checkbox" class="req" required><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>수집 항목: 이름, 이메일, 결제 기록 · 목적: 주문 처리와 상품 제공, 고객 문의 응대 · 보유 기간: 「전자상거래법」에 따라 5년 (<a href="/privacy/" target="_blank">개인정보처리방침</a>)</small></span></label>
+        <label class="check"><input type="checkbox" class="req" required><span><b>[필수]</b> 디지털 콘텐츠의 청약철회 제한을 확인했습니다<small>디지털 상품은 다운로드하거나 열람을 시작하면 「전자상거래법」 제17조 제2항 제5호에 따라 청약철회가 제한됩니다. 사용 전에는 결제일로부터 7일 이내 전액 환불됩니다 (<a href="/refund/" target="_blank">환불정책</a>).</small></span></label>
+        <label class="check sub-only" hidden><input type="checkbox" class="req-sub"><span><b>[필수]</b> 매월 자동결제에 동의합니다<small>해지할 때까지 매월 같은 날 같은 금액이 결제됩니다. 언제든 해지할 수 있고, 해지하면 다음 결제일부터 청구되지 않습니다.</small></span></label>
+      </fieldset>
+    </form>
+
+    <aside class="order-sum" aria-label="주문 요약">
+      <p class="k">주문 요약</p>
+      <h2 id="sTitle"></h2>
+      <p class="d" id="sProduct"></p>
+      <dl>
+        <dt>상품 금액</dt><dd id="sPrice"></dd>
+        <dt>결제 방식</dt><dd id="sType"></dd>
+        <dt>결제 수단</dt><dd>신용 · 체크카드, 간편결제</dd>
+        <dt>제공</dt><dd>결제 완료 즉시 (디지털 상품, 배송 없음)</dd>
+      </dl>
+      <p class="total"><span>총 결제 금액</span><b id="sTotal"></b></p>
+      <button class="btn pay" type="submit" form="orderForm" id="oPay">결제하기</button>
+      <p class="msg" id="oMsg" role="status" aria-live="polite"></p>
+      <p class="seller">판매자 ${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo}${INFO.mailOrderNo ? ` · 통신판매업신고 ${INFO.mailOrderNo}` : ""}</p>
+    </aside>
+  </div>
+</section>
+<script>
+(() => {
+  const ITEMS = ${JSON.stringify(ORDER_ITEMS)}, PAY_READY = ${PAY_READY}, MAIL = ${JSON.stringify(INFO.email)};
+  const $ = (id) => document.getElementById(id), f = $("orderForm");
+  const won = (n) => n.toLocaleString("ko-KR") + "원";
+  const q = new URLSearchParams(location.search).get("item");
+  if (q && ITEMS.some((i) => i.id === q)) $("oItem").value = q;
+  const cur = () => ITEMS.find((i) => i.id === $("oItem").value);
+  function show() {
+    const it = cur();
+    $("sTitle").textContent = it.title; $("sProduct").textContent = it.product;
+    $("sPrice").textContent = won(it.amount) + (it.sub ? " / 월" : "");
+    $("sType").textContent = it.sub ? "매월 자동결제 (언제든 해지)" : "1회 결제";
+    $("sTotal").textContent = won(it.amount);
+    const s = f.querySelector(".sub-only"); s.hidden = !it.sub; s.querySelector("input").required = it.sub;
+  }
+  $("oItem").onchange = show; show();
+  const boxes = () => [...f.querySelectorAll(".req, .req-sub")].filter((b) => !b.closest("[hidden]"));
+  $("oAll").onchange = (e) => boxes().forEach((b) => (b.checked = e.target.checked));
+  f.addEventListener("change", (e) => { if (e.target.id !== "oAll") $("oAll").checked = boxes().every((b) => b.checked); });
+  f.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const msg = $("oMsg"); msg.className = "msg";
+    if (!$("oName").value.trim()) { msg.textContent = "이름을 적어 주세요."; $("oName").focus(); return; }
+    if (!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test($("oEmail").value.trim())) { msg.textContent = "이메일 주소를 확인해 주세요."; $("oEmail").focus(); return; }
+    if (!boxes().every((b) => b.checked)) { msg.textContent = "필수 항목에 모두 동의해 주세요."; return; }
+    const it = cur();
+    if (!PAY_READY) {
+      const body = "상품: " + it.product + " · " + it.title + " (" + won(it.amount) + (it.sub ? "/월" : "") + ")\\n이름: " + $("oName").value.trim() + "\\n이메일: " + $("oEmail").value.trim();
+      msg.className = "msg on";
+      msg.innerHTML = "카드 결제 연결을 준비하고 있습니다. 그동안은 메일로 주문해 주시면 결제 방법을 바로 안내해 드립니다.<br><a class=\\"u\\" href=\\"mailto:" + MAIL + "?subject=" + encodeURIComponent("[주문] " + it.title) + "&body=" + encodeURIComponent(body) + "\\">메일로 주문하기</a>";
+      return;
+    }
+  });
+})();
+</script>`,
+});
 
 pages["/contact/"] = layout({
   path: "/contact/",
