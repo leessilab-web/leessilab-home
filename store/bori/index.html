@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=d48a79c1">
+<link rel="stylesheet" href="/assets/site.css?v=e57d7304">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
@@ -84,10 +84,15 @@
   <div class="wrap split">
     <div class="label reveal"><h2>출시 알림 받기</h2><p>보리가 곧 이사 갈 준비를 마쳐요. 출시하는 날, 이메일로 가장 먼저 알려 드릴게요.</p></div>
     <form class="notify reveal" id="notifyForm" novalidate>
-      <label class="field"><span>이메일</span><input type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required></label>
+      <div class="field-row">
+        <label class="field"><span>이메일</span><input type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
+        <label class="field"><span>휴대폰 번호 (문자)</span><input type="tel" name="phone" autocomplete="tel" inputmode="numeric" placeholder="010-0000-0000" maxlength="13"></label>
+      </div>
+      <p class="field-hint">둘 중 하나만 적어도 괜찮아요. 둘 다 적으면 두 곳 모두로 알려 드려요.</p>
       <fieldset class="chips"><legend>어디서 쓰고 싶으세요?</legend><label><input type="radio" name="platform" value="Windows PC"><span>Windows PC</span></label><label><input type="radio" name="platform" value="안드로이드 휴대폰"><span>안드로이드 휴대폰</span></label><label><input type="radio" name="platform" value="둘 다"><span>둘 다</span></label><label><input type="radio" name="platform" value="아이폰 (아직 준비 중)"><span>아이폰 (아직 준비 중)</span></label></fieldset>
       <fieldset class="chips"><legend>얼마면 쓰시겠어요? <em>선택</em></legend><label><input type="radio" name="price" value="무료라면 써 볼래요"><span>무료라면 써 볼래요</span></label><label><input type="radio" name="price" value="1,900원"><span>1,900원</span></label><label><input type="radio" name="price" value="2,900원도 괜찮아요"><span>2,900원도 괜찮아요</span></label><label><input type="radio" name="price" value="4,900원 이상이어도 좋아요"><span>4,900원 이상이어도 좋아요</span></label></fieldset>
-      <label class="check"><input type="checkbox" name="consent"><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>항목: 이메일, 고른 답 · 목적: 출시 알림 발송 · 보유: 알림을 보낸 뒤 바로 파기 (신청일로부터 최대 1년) · <a href="/privacy/">개인정보처리방침</a></small></span></label>
+      <label class="check"><input type="checkbox" name="consent"><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>항목: 이메일 또는 휴대폰 번호, 고른 답 · 목적: 출시 알림 발송(이메일 · 문자) · 보유: 출시 알림을 보낸 뒤 바로 파기 (신청일로부터 최대 1년) · 동의하지 않을 수 있지만, 그러면 알림을 보내 드릴 수 없어요 · <a href="/privacy/">개인정보처리방침</a></small></span></label>
+      <label class="check"><input type="checkbox" name="marketing"><span><b>[선택]</b> 할인 · 이벤트 등 광고성 정보를 받겠습니다<small>받는 방법: 남겨 주신 이메일 · 문자 · 보내는 곳: 이씨연구실 · 보유: 수신 동의를 철회할 때까지 · 동의하지 않아도 출시 알림은 그대로 받으실 수 있어요. 받은 메일과 문자의 수신 거부 안내로 언제든 그만 받을 수 있어요.</small></span></label>
       <div class="notify-acts"><button class="btn buy" type="submit">알림 신청하기 <svg  viewBox="0 0 34 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 8h32M25 1l7 7-7 7"/></svg></button><button class="btn heart" type="button" data-heart>♥ 기다릴게요<span class="n"></span></button></div>
       <p class="msg" role="status" aria-live="polite"></p>
     </form>
@@ -151,20 +156,24 @@
   const paintHeart = () => { if (localStorage.getItem(HK)) { hb.classList.add("on"); hb.firstChild.textContent = "♥ 기다리는 중"; } };
   paintHeart();
   fetch(API + "/count?product=" + P).then((r) => r.json()).then((c) => { const n = (c.heart || 0) + (c.signup || 0); if (n >= 20) hn.textContent = " · " + n.toLocaleString("ko-KR") + "명"; }).catch(() => {});
-  hb.addEventListener("click", () => { if (localStorage.getItem(HK)) return; localStorage.setItem(HK, "1"); send("heart"); paintHeart(); msg.textContent = "고마워요. 출시하는 날 바로 알고 싶다면 이메일도 남겨 주세요."; });
+  hb.addEventListener("click", () => { if (localStorage.getItem(HK)) return; localStorage.setItem(HK, "1"); send("heart"); paintHeart(); msg.textContent = "고마워요. 출시하는 날 바로 알고 싶다면 이메일이나 번호도 남겨 주세요."; });
   f.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const email = f.email.value.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = "이메일 주소를 확인해 주세요."; f.email.focus(); return; }
+    const email = f.email.value.trim(), phone = f.phone.value.replace(/\D/g, "");
+    if (!email && !phone) { msg.textContent = "이메일이나 휴대폰 번호 중 하나는 적어 주세요."; f.email.focus(); return; }
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = "이메일 주소를 확인해 주세요."; f.email.focus(); return; }
+    if (phone && !/^01[016789]\d{7,8}$/.test(phone)) { msg.textContent = "휴대폰 번호를 확인해 주세요. (예: 010-1234-5678)"; f.phone.focus(); return; }
     if (!f.consent.checked) { msg.textContent = "개인정보 수집 · 이용에 동의해 주세요."; return; }
     const pick = (n) => (f.querySelector("input[name=" + n + "]:checked") || {}).value || "";
     const btn = f.querySelector("[type=submit]"); btn.disabled = true; msg.textContent = "보내는 중…";
     try {
-      const r = await fetch(API + "/signup", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email, product: P, platform: pick("platform"), price: pick("price"), consent: true, src }) });
+      const r = await fetch(API + "/signup", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email, phone, product: P, platform: pick("platform"), price: pick("price"), consent: true, marketing: f.marketing.checked, src }) });
       const d = await r.json();
       if (!d.ok) throw 0;
       f.classList.add("done");
-      msg.textContent = d.isNew ? "신청됐어요. 출시하는 날 " + email + " 으로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
+      const to = [email, phone && phone.replace(/(\d{3})(\d{3,4})(\d{4})/, "$1-$2-$3")].filter(Boolean).join(", ");
+      msg.textContent = d.isNew ? "신청됐어요. 출시하는 날 " + to + "(으)로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
+      if (d.mkt) { const sm = document.createElement("small"); sm.textContent = "광고성 정보 수신 동의 완료 · " + d.mktDate.replace(/-/g, ". ") + ". · 이씨연구실 · 언제든 수신을 거부할 수 있어요."; msg.appendChild(sm); }
     } catch (e2) { btn.disabled = false; msg.textContent = "잠시 연결이 안 됐어요. 조금 뒤에 다시 눌러 주세요."; }
   });
 })();

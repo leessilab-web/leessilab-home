@@ -815,3 +815,10 @@ a.u { text-underline-offset: 3px; }
 .notify .msg { min-height: 1.6em; margin: 18px 0 0; font-size: 14px; color: var(--walnut); line-height: 1.8; }
 .notify.done .field, .notify.done .chips, .notify.done .check, .notify.done [type=submit] { opacity: .45; pointer-events: none; }
 @media (max-width: 600px) { .notify-acts .btn { flex: 1 1 100%; justify-content: center; } .chips span { padding: 8px 12px; font-size: 13.5px; } }
+.notify .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+.notify .field span em { font-style: normal; font-size: 12px; letter-spacing: .04em; color: var(--walnut); margin-left: 6px; }
+.notify .field-hint { margin: -14px 0 30px; font-size: 13px; color: var(--walnut); }
+.notify .check + .check { margin-top: -12px; }
+.notify .msg small { display: block; margin-top: 6px; font-size: 12.5px; opacity: .85; }
+.notify.done .field-row { opacity: .45; pointer-events: none; }
+@media (max-width: 600px) { .notify .field-row { grid-template-columns: 1fr; } }
