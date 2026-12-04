@@ -304,16 +304,19 @@ function layout({ path, title, description, current, body }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/site.css?v=${CSS_V}">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="site-header">
-  <div class="wrap">
+  <div class="hd-top">
+    <a class="hd-side" href="/store/">스토어</a>
     <a class="brand" href="/" aria-label="${INFO.name} 홈">${logo()}<span>${INFO.name}</span></a>
-    <nav class="nav" aria-label="주 메뉴">${nav}${path.startsWith("/store/bori") ? "" : '<a class="nav-cta" href="/store/bori/#notify">보리 사전예약</a>'}</nav>
+    ${path.startsWith("/store/bori") ? '<span class="hd-side r"></span>' : '<a class="hd-side r" href="/store/bori/#notify">보리 사전예약</a>'}
   </div>
+  <nav class="nav" aria-label="주 메뉴">${nav}</nav>
 </header>
 <main id="main">
 ${body}
@@ -339,10 +342,9 @@ ${body.includes('data-taste="saju"') ? `<script src="/assets/taste.js?v=${TASTE_
 }
 
 const pageHead = (h1, sub, kicker = "LEESSI LAB") => `
-<section class="dark page-head ph2">
+<section class="page-head ph3">
   <div class="wrap">
-    <div><p class="eyebrow">${kicker}</p><h1>${h1}</h1><p>${sub}</p></div>
-    ${lineArt}
+    <p class="kicker">${kicker}</p><h1>${h1}</h1><p>${sub}</p>
   </div>
 </section>`;
 
@@ -381,23 +383,16 @@ const steps = `
 </ol>`;
 
 const spaceBand = (heading = "h2") => `
-<section class="dark space">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">The Lab · B1</p>
-      <${heading}>수원의 지하 작업실</${heading}>
-      <p>이씨연구실은 수원 호매실동의 한 건물 지하 1층, 25평 공간에 있습니다. 소파와 나무 가구를 두고 회의실 겸 작업실로 씁니다.</p>
-      <ul class="facts">
-        <li><strong>B1</strong>지하 1층</li>
-        <li><strong>25평</strong>약 83㎡</li>
-        <li><strong>${PROJECTS.length}</strong>진행 중 프로젝트</li>
-      </ul>
-    </div>
-    <figure class="plan reveal" style="margin:0">
-      ${floorPlan}
-      <figcaption style="font-size:13px;color:#7d7264;margin-top:10px">공간 배치 개념도</figcaption>
-    </figure>
+<section class="pns">
+<article class="pn dark-pn">
+  <div class="pn-media plan-media">${floorPlan}</div>
+  <div class="pn-copy reveal">
+    <p class="kicker">The Lab · B1</p>
+    <${heading}>수원의 지하 작업실</${heading}>
+    <p>이씨연구실은 수원 호매실동의 한 건물 지하 1층, 25평 공간에 있습니다. 소파와 나무 가구를 두고 회의실 겸 작업실로 씁니다.</p>
+    <ul class="pn-facts"><li><b>B1</b>지하 1층</li><li><b>25평</b>약 83㎡</li><li><b>${PROJECTS.length}</b>진행 중 프로젝트</li></ul>
   </div>
+</article>
 </section>`;
 
 // ---------------------------------------------------------------- pages
@@ -407,69 +402,63 @@ const pages = {};
 // ---------------------------------------------------------------- 첫 화면 (2026-12 개편: 실제 화면을 크게, 출시 예정인 보리를 맨 앞에)
 const B = "/assets/store/bori/pc/";
 const BORI_SLIDES = ["pc-gift", "pc-made", "pc-coffee", "pc-party", "pc-closet"];
-const homeHero = `
-<section class="dark hero hero2">
-  <div class="wrap">
-    <div class="h-copy">
-      <p class="eyebrow">LEESSI LAB · B1 Studio</p>
-      <h1>쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1>
-      <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금 세 가지를 만들고 있고, 그중 PC 강아지 앱 ‘보리와 하루’가 먼저 출시됩니다.</p>
-      <div class="h-acts">
-        <a class="btn lamp" href="/store/bori/#notify">보리와 하루 무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a>
-        <a class="h-link" href="#now">만들고 있는 것 보기</a>
-      </div>
-    </div>
-    ${heroScene}
+const lineBtn = (href, label, ext = false) => `<a class="btn-line" href="${href}"${ext ? ' target="_blank" rel="noopener"' : ""}>${label} ${ARROW.replace('class="arrow"', "")}</a>`;
+const tLink = (href, label, ext = false) => `<a class="t-link" href="${href}"${ext ? ' target="_blank" rel="noopener"' : ""}>${label}</a>`;
+// 반반 패널: 한쪽은 사진이 가장자리까지, 한쪽은 짧은 글
+const panel = ({ media, kicker, title, sub = "", body, extra = "", acts, tone = "", rev = false, h = "h2" }) => `
+<article class="pn${rev ? " rev" : ""}${tone ? " " + tone : ""}">
+  <div class="pn-media">${media}</div>
+  <div class="pn-copy reveal">
+    <p class="kicker">${kicker}</p>
+    <${h}>${title}</${h}>
+    ${sub ? `<p class="pn-sub">${sub}</p>` : ""}
+    <p>${body}</p>
+    ${extra}
+    <div class="pn-acts">${acts}</div>
   </div>
-  <a class="h-now" href="/store/bori/">
-    <img src="${B}pc-gift.webp" alt="" width="1200" height="900" decoding="async">
-    <span><small>곧 출시 · 설치 무료</small><b>보리와 하루</b><em>PC 바탕화면에 사는 작은 강아지</em></span>
-    ${ARROW}
-  </a>
+</article>`;
+
+const homeHero = `
+<section class="dark hero hero3">
+  <div class="h3-art">${heroScene}</div>
+  <div class="wrap h3-copy">
+    <p class="eyebrow">LEESSI LAB · B1 Studio</p>
+    <h1>쓰고 싶은 것을 <em>직접 만듭니다.</em></h1>
+    <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금 세 가지를 만들고 있고, 그중 PC 강아지 앱 ‘보리와 하루’가 먼저 출시됩니다.</p>
+    <div class="h-acts">${lineBtn("/store/bori/#notify", "보리와 하루 무료 사전예약")}${tLink("#now", "만들고 있는 것 보기")}</div>
+  </div>
 </section>`;
 
-const featBori = `
-<article class="feat feat-bori reveal">
-  <a class="feat-media" href="/store/bori/" aria-label="보리와 하루 자세히 보기">
-    <span class="monitor"><span class="slides">${BORI_SLIDES.map((n, i) => `<img src="${B}${n}.webp" alt="" width="1200" height="900"${i ? ' loading="lazy"' : ""} decoding="async">`).join("")}</span></span>
-  </a>
-  <div class="feat-copy">
-    <p class="feat-tag"><i></i>곧 출시 · 무료</p>
-    <h3>보리와 하루</h3>
-    <p class="feat-sub">PC 바탕화면에 사는 작은 강아지</p>
-    <p>바탕화면 위를 돌아다니는 강아지예요. 엑셀을 켜면 커피를 가져오고, 갖고 싶은 걸 물어보면 그 자리에서 만들어 줍니다.</p>
-    <ul class="feat-points"><li><b>대화</b>말로 부탁하면 아이템을 그려 줘요</li><li><b>반응</b>켜 둔 프로그램에 따라 행동이 달라져요</li><li><b>기록</b>도감 · 미션 · 다이어리</li></ul>
-    <div class="feat-acts"><a class="btn lamp" href="/store/bori/#notify">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a><a class="h-link" href="/store/bori/">영상으로 보기</a></div>
-  </div>
-</article>`;
+const featBori = panel({
+  tone: "beige",
+  media: `<a class="pn-img" href="/store/bori/" aria-label="보리와 하루 자세히 보기"><span class="slides">${BORI_SLIDES.map((n, i) => `<img src="${B}${n}.webp" alt="" width="1200" height="900"${i ? ' loading="lazy"' : ""} decoding="async">`).join("")}</span></a>`,
+  kicker: "곧 출시 · 무료",
+  title: "보리와 하루",
+  sub: "PC 바탕화면에 사는 작은 강아지",
+  body: "바탕화면 위를 돌아다니는 강아지예요. 엑셀을 켜면 커피를 가져오고, 갖고 싶은 걸 물어보면 그 자리에서 만들어 줍니다.",
+  extra: `<ul class="pn-points"><li><b>대화</b>말로 부탁하면 아이템을 그려 줘요</li><li><b>반응</b>켜 둔 프로그램에 따라 행동이 달라져요</li><li><b>기록</b>도감 · 미션 · 다이어리</li></ul>`,
+  acts: lineBtn("/store/bori/#notify", "무료 사전예약") + tLink("/store/bori/", "영상으로 보기"),
+});
 
-const featSaju = (p) => `
-<article class="feat feat-card reveal">
-  <a class="feat-media phones" href="/projects/saju/" aria-label="인연록 자세히 보기">
-    <img src="/assets/projects/saju/c-home.webp" alt="인연록 첫 화면" width="780" height="1688" loading="lazy" decoding="async">
-    <img src="/assets/projects/saju/c-color.webp" alt="인연록 컬러칩 화면" width="375" height="812" loading="lazy" decoding="async">
-  </a>
-  <div class="feat-copy">
-    ${stageBar(p.stage)}
-    <h3>인연록 <span class="han">人緣錄</span></h3>
-    <p>${p.tagline}</p>
-    <div class="feat-acts"><a class="h-link" href="/projects/saju/">프로젝트 보기</a><a class="h-link" href="/store/saju/">스토어</a></div>
-  </div>
-</article>`;
+const featSaju = (p) => panel({
+  rev: true,
+  media: `<a class="pn-img phones" href="/projects/saju/" aria-label="인연록 자세히 보기"><img src="/assets/projects/saju/c-home.webp" alt="인연록 첫 화면" width="780" height="1688" loading="lazy" decoding="async"><img src="/assets/projects/saju/c-color.webp" alt="인연록 컬러칩 화면" width="375" height="812" loading="lazy" decoding="async"></a>`,
+  kicker: `진행 단계 · ${STAGES[p.stage - 1]}`,
+  title: `인연록 <span class="han">人緣錄</span>`,
+  body: p.tagline,
+  extra: stageBar(p.stage),
+  acts: lineBtn("/projects/saju/", "프로젝트 보기") + tLink("/store/saju/", "스토어"),
+});
 
-const featTrade = (p) => `
-<article class="feat feat-card reveal">
-  <a class="feat-media browserish" href="/projects/trade/" aria-label="무역 서비스 자세히 보기">
-    <span class="bar"><i></i><i></i><i></i></span>
-    <img src="/assets/projects/trade/lane.jpg" alt="무역 업무 시연판 수출 건 화면" width="1920" height="1200" loading="lazy" decoding="async">
-  </a>
-  <div class="feat-copy">
-    ${stageBar(p.stage)}
-    <h3>중소기업 해외 무역 서비스</h3>
-    <p>${p.tagline}</p>
-    <div class="feat-acts"><a class="h-link" href="/projects/trade/">프로젝트 보기</a><a class="h-link" href="${p.app.demo.href}" target="_blank" rel="noopener">시연판 써 보기</a></div>
-  </div>
-</article>`;
+const featTrade = (p) => panel({
+  tone: "beige",
+  media: `<a class="pn-img shot" href="/projects/trade/" aria-label="무역 서비스 자세히 보기"><img src="/assets/projects/trade/lane.jpg" alt="무역 업무 시연판 수출 건 화면" width="1920" height="1200" loading="lazy" decoding="async"></a>`,
+  kicker: `진행 단계 · ${STAGES[p.stage - 1]}`,
+  title: "중소기업 해외 무역 서비스",
+  body: p.tagline,
+  extra: stageBar(p.stage),
+  acts: lineBtn("/projects/trade/", "프로젝트 보기") + tLink(p.app.demo.href, "시연판 써 보기", true),
+});
 
 const homeSteps = `
 <ol class="h-steps">
@@ -480,11 +469,9 @@ const homeSteps = `
 </ol>`;
 
 const homeCta = `
-<section class="h-cta">
-  <div class="wrap">
-    <a class="h-cta-card dark-card reveal" href="/store/bori/#notify"><p class="kicker">Coming soon</p><h2>보리와 하루<br>사전예약</h2><p>설치와 기본 기능은 무료입니다. 사전예약하시면 출시일에 알림을 보내 드립니다.</p><span class="btn lamp">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</span></a>
-    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>협업 제안, 제휴, 테스터 참여 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
-  </div>
+<section class="h-cta2">
+  <a class="cta-tile dark-tile" href="/store/bori/#notify"><span class="reveal"><span class="kicker">Coming soon</span><span class="ct-h">보리와 하루 사전예약</span><span class="ct-p">설치와 기본 기능은 무료입니다. 사전예약하시면 출시일에 알림을 보내 드립니다.</span><span class="btn-line">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</span></span></a>
+  <a class="cta-tile" href="/contact/"><span class="reveal"><span class="kicker">Work with us</span><span class="ct-h">협업 · 제휴 문의</span><span class="ct-p">협업 제안, 제휴, 테스터 참여 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</span><span class="btn-line">문의하기 ${ARROW.replace('class="arrow"', "")}</span></span></a>
 </section>`;
 
 const P_ = (slug) => PROJECTS.find((p) => p.slug === slug);
@@ -496,13 +483,10 @@ pages["/"] = layout({
   body: `
 ${homeHero}
 
-<section class="section h-now-sec" id="now">
-  <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Projects</p><h2>지금 만들고 있는 것</h2><p>사진은 모두 실제 화면입니다.</p></header>
-    ${featBori}
-    <div class="feat-pair">${featSaju(P_("saju"))}${featTrade(P_("trade"))}</div>
-  </div>
+<section class="section intro-c" id="now">
+  <div class="wrap reveal"><p class="kicker">Projects</p><h2>지금 만들고 있는 것</h2><p>사진은 모두 실제 화면입니다.</p></div>
 </section>
+<section class="pns">${featBori}${featSaju(P_("saju"))}${featTrade(P_("trade"))}</section>
 
 <section class="section taste">
   <div class="wrap taste-solo">
@@ -577,13 +561,10 @@ pages["/projects/"] = layout({
   body: `
 ${pageHead("프로젝트", `지금 만들고 있는 ${["한", "두", "세", "네", "다섯"][PROJECTS.length - 1] ?? PROJECTS.length} 가지입니다.`, "Projects")}
 
-<section class="section h-now-sec">
-  <div class="wrap">
-    <div class="stage-key reveal"><span>진행 단계</span>${STAGES.map((t, i) => `<b><em>${String(i + 1).padStart(2, "0")}</em>${t}</b>`).join("<i></i>")}</div>
-    ${featBori}
-    <div class="feat-pair">${featSaju(P_("saju"))}${featTrade(P_("trade"))}</div>
-  </div>
+<section class="section intro-c">
+  <div class="wrap reveal"><div class="stage-key"><span>진행 단계</span>${STAGES.map((t, i) => `<b><em>${String(i + 1).padStart(2, "0")}</em>${t}</b>`).join("<i></i>")}</div></div>
 </section>
+<section class="pns">${featBori}${featSaju(P_("saju"))}${featTrade(P_("trade"))}</section>
 
 ${homeCta}`,
 });
