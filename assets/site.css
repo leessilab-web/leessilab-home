@@ -923,8 +923,7 @@ a.u { text-underline-offset: 3px; }
 .pv-pc { display: none; }
 .pv.show-pc .pv-video { display: none; }
 .pv.show-pc .pv-pc { display: block; object-fit: cover; object-position: 50% 0; }
-.pv.show-pc .pv-screen { aspect-ratio: 1600 / 845; width: min(620px, 46vw); border-radius: 14px; }
-.pv.show-pc .pv-sound { display: none; }
+.pv.show-pc .pv-screen { aspect-ratio: 16 / 9; width: min(620px, 46vw); border-radius: 14px; }
 .pv.is-video.show-pc .pv-cap { display: block; top: 7%; }
 @media (max-width: 900px) { .pv.show-pc .pv-screen { width: min(620px, 92vw); border-width: 4px; } .pv.show-pc .pv-cap span { font-size: 13px; padding: 7px 12px; } }
 

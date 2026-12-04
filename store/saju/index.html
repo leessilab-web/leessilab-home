@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=61a7cd0b">
+<link rel="stylesheet" href="/assets/site.css?v=0f620c05">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
@@ -141,7 +141,7 @@
 
 <script>
 (() => {
-  const API = "https://leessilab-signal.bori-ai-server.workers.dev", P = "saju";
+  const API = "https://leessilab-signal.bori-ai-server.workers.dev", P = "saju", WORD = "";
   const q = new URLSearchParams(location.search), ua = navigator.userAgent, ref = document.referrer;
   let src = (q.get("utm_source") || q.get("src") || sessionStorage.getItem("lsrc") || "").toLowerCase();
   if (!src) src = /Instagram/i.test(ua) ? "instagram" : /KAKAOTALK/i.test(ua) ? "kakao" : /NAVER\(/i.test(ua) ? "naver"
@@ -149,7 +149,7 @@
   if (src === "ig") src = "instagram";
   sessionStorage.setItem("lsrc", src);
   const send = (kind) => { try { fetch(API + "/e", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ product: P, kind, src }), keepalive: true }).catch(() => {}); } catch (e) {} };
-  send("view");
+  send("view"); window.lsSend = send;
   let scrolled = false, shot = false;
   addEventListener("scroll", () => { if (!scrolled && scrollY + innerHeight > document.documentElement.scrollHeight * 0.7) { scrolled = true; send("scroll"); } }, { passive: true });
   document.querySelectorAll("[data-go=notify]").forEach((a) => a.addEventListener("click", () => send("buy")));
@@ -157,7 +157,8 @@
 
   const f = document.getElementById("notifyForm"); if (!f) return;
   const msg = f.querySelector(".msg"), hb = f.querySelector("[data-heart]"), hn = hb.querySelector(".n");
-  const HK = "lheart_" + P;
+  const HK = "lheart_" + P; let typed = false;
+  f.addEventListener("input", () => { if (!typed) { typed = true; send("form"); } });
   const paintHeart = () => { if (localStorage.getItem(HK)) { hb.classList.add("on"); hb.firstChild.textContent = "♥ 기다리는 중"; } };
   paintHeart();
   fetch(API + "/count?product=" + P).then((r) => r.json()).then((c) => { const n = (c.heart || 0) + (c.signup || 0); if (n >= 20) hn.textContent = " · " + n.toLocaleString("ko-KR") + "명"; }).catch(() => {});
@@ -177,7 +178,7 @@
       if (!d.ok) throw 0;
       f.classList.add("done");
       const to = [email, phone && phone.replace(/(\d{3})(\d{3,4})(\d{4})/, "$1-$2-$3")].filter(Boolean).join(", ");
-      msg.textContent = d.isNew ? "신청됐어요. 출시하는 날 " + to + "(으)로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
+      msg.textContent = d.isNew ? (WORD && d.no ? d.no.toLocaleString("ko-KR") + "번째 " + WORD + " 완료! " : "신청됐어요. ") + "출시하는 날 " + to + "(으)로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
       if (d.mkt) { const sm = document.createElement("small"); sm.textContent = "광고성 정보 수신 동의 완료 · " + d.mktDate.replace(/-/g, ". ") + ". · 이씨연구실 · 언제든 수신을 거부할 수 있어요."; msg.appendChild(sm); }
     } catch (e2) { btn.disabled = false; msg.textContent = "잠시 연결이 안 됐어요. 조금 뒤에 다시 눌러 주세요."; }
   });
@@ -194,22 +195,22 @@
     if (vids.length) {
       let v = vids[0], visible = false;
       const play = () => v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused"));
-      vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("timeupdate", () => { if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
+      const ping = (k) => { try { window.lsSend && window.lsSend(k); } catch (e) {} }, sent = {};
+      vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("playing", () => { if (!sent.play) { sent.play = 1; ping("play"); } }); x.addEventListener("timeupdate", () => { if (!sent.w && x.duration && x.currentTime / x.duration > .9) { sent.w = 1; ping("watched"); } if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
       seen((on) => { visible = on; if (on) play(); else v.pause(); });
       fig.querySelector(".pv-play").addEventListener("click", play);
       fig.querySelectorAll(".pv-tabs button").forEach((b) => b.addEventListener("click", () => {
         const pc = b.dataset.tab === "pc", nv = vids[pc ? 1 : 0]; if (nv === v) return;
         fig.querySelectorAll(".pv-tabs button").forEach((x) => x.setAttribute("aria-selected", x === b));
-        v.pause(); v = nv; fig.classList.toggle("show-pc", pc); setCap(""); bar.style.width = "0%";
+        v.pause(); v = nv; fig.classList.toggle("show-pc", pc); if (pc && !sent.pc) { sent.pc = 1; ping("pc"); } setCap(""); bar.style.width = "0%";
         const fc = fig.querySelector("figcaption"); fc.textContent = pc ? fc.dataset.pc : fc.dataset.m;
         if (pc) v.preload = "auto"; v.currentTime = 0; if (visible) play();
       }));
       const snd = fig.querySelector(".pv-sound");
       if (snd) { // 배경 음악: 자동 재생은 소리 없이, 누르면 소리 켜기
-        const v = vids[0];
-        const set = (on) => { v.muted = !on; snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
+        const set = (on) => { vids.forEach((x) => (x.muted = !on)); snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
         snd.addEventListener("click", (e) => { e.stopPropagation(); set(v.muted); });
-        v.addEventListener("click", () => { if (v.muted) set(true); });
+        vids.forEach((x) => x.addEventListener("click", () => { if (x.muted) set(true); }));
       }
       return;
     }

@@ -811,7 +811,7 @@ const notifySection = (p) => `
       ${chipSet("price", "얼마면 쓰시겠어요?", p.notify.prices, "선택")}
       <label class="check"><input type="checkbox" name="consent"><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>항목: 이메일 또는 휴대폰 번호, 고른 답 · 목적: 출시 알림 발송(이메일 · 문자) · 보유: 출시 알림을 보낸 뒤 바로 파기 (신청일로부터 최대 1년) · 동의하지 않을 수 있지만, 그러면 알림을 보내 드릴 수 없어요 · <a href="/privacy/">개인정보처리방침</a></small></span></label>
       <label class="check"><input type="checkbox" name="marketing"><span><b>[선택]</b> 할인 · 이벤트 등 광고성 정보를 받겠습니다<small>받는 방법: 남겨 주신 이메일 · 문자 · 보내는 곳: 이씨연구실 · 보유: 수신 동의를 철회할 때까지 · 동의하지 않아도 출시 알림은 그대로 받으실 수 있어요. 받은 메일과 문자의 수신 거부 안내로 언제든 그만 받을 수 있어요.</small></span></label>
-      <div class="notify-acts"><button class="btn buy" type="submit">알림 신청하기 ${ARROW.replace('class="arrow"', "")}</button><button class="btn heart" type="button" data-heart>♥ 기다릴게요<span class="n"></span></button></div>
+      <div class="notify-acts"><button class="btn buy" type="submit">${p.notify.submit || "알림 신청하기"} ${ARROW.replace('class="arrow"', "")}</button><button class="btn heart" type="button" data-heart>♥ 기다릴게요<span class="n"></span></button></div>
       <p class="msg" role="status" aria-live="polite"></p>
     </form>
   </div>
@@ -819,7 +819,7 @@ const notifySection = (p) => `
 const signalScript = (slug) => `
 <script>
 (() => {
-  const API = ${JSON.stringify(SIGNAL)}, P = ${JSON.stringify(slug)};
+  const API = ${JSON.stringify(SIGNAL)}, P = ${JSON.stringify(slug)}, WORD = ${JSON.stringify((PRODUCTS.find((x) => x.slug === slug) || {}).notify?.word || "")};
   const q = new URLSearchParams(location.search), ua = navigator.userAgent, ref = document.referrer;
   let src = (q.get("utm_source") || q.get("src") || sessionStorage.getItem("lsrc") || "").toLowerCase();
   if (!src) src = /Instagram/i.test(ua) ? "instagram" : /KAKAOTALK/i.test(ua) ? "kakao" : /NAVER\\(/i.test(ua) ? "naver"
@@ -827,7 +827,7 @@ const signalScript = (slug) => `
   if (src === "ig") src = "instagram";
   sessionStorage.setItem("lsrc", src);
   const send = (kind) => { try { fetch(API + "/e", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ product: P, kind, src }), keepalive: true }).catch(() => {}); } catch (e) {} };
-  send("view");
+  send("view"); window.lsSend = send;
   let scrolled = false, shot = false;
   addEventListener("scroll", () => { if (!scrolled && scrollY + innerHeight > document.documentElement.scrollHeight * 0.7) { scrolled = true; send("scroll"); } }, { passive: true });
   document.querySelectorAll("[data-go=notify]").forEach((a) => a.addEventListener("click", () => send("buy")));
@@ -835,7 +835,8 @@ const signalScript = (slug) => `
 
   const f = document.getElementById("notifyForm"); if (!f) return;
   const msg = f.querySelector(".msg"), hb = f.querySelector("[data-heart]"), hn = hb.querySelector(".n");
-  const HK = "lheart_" + P;
+  const HK = "lheart_" + P; let typed = false;
+  f.addEventListener("input", () => { if (!typed) { typed = true; send("form"); } });
   const paintHeart = () => { if (localStorage.getItem(HK)) { hb.classList.add("on"); hb.firstChild.textContent = "♥ 기다리는 중"; } };
   paintHeart();
   fetch(API + "/count?product=" + P).then((r) => r.json()).then((c) => { const n = (c.heart || 0) + (c.signup || 0); if (n >= 20) hn.textContent = " · " + n.toLocaleString("ko-KR") + "명"; }).catch(() => {});
@@ -855,7 +856,7 @@ const signalScript = (slug) => `
       if (!d.ok) throw 0;
       f.classList.add("done");
       const to = [email, phone && phone.replace(/(\\d{3})(\\d{3,4})(\\d{4})/, "$1-$2-$3")].filter(Boolean).join(", ");
-      msg.textContent = d.isNew ? "신청됐어요. 출시하는 날 " + to + "(으)로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
+      msg.textContent = d.isNew ? (WORD && d.no ? d.no.toLocaleString("ko-KR") + "번째 " + WORD + " 완료! " : "신청됐어요. ") + "출시하는 날 " + to + "(으)로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
       if (d.mkt) { const sm = document.createElement("small"); sm.textContent = "광고성 정보 수신 동의 완료 · " + d.mktDate.replace(/-/g, ". ") + ". · 이씨연구실 · 언제든 수신을 거부할 수 있어요."; msg.appendChild(sm); }
     } catch (e2) { btn.disabled = false; msg.textContent = "잠시 연결이 안 됐어요. 조금 뒤에 다시 눌러 주세요."; }
   });
@@ -870,7 +871,7 @@ const demoHtml = (p) => {
     ? `<video class="pv-video" src="${d.video}" poster="${d.poster}" muted loop playsinline preload="metadata" data-cues='${attr(d.cues)}'></video>`
     : `<div class="pv-scenes" data-scenes='${attr(d.scenes)}'></div>`;
   const pc = d.pc ? `<video class="pv-video pv-pc" src="${d.pc.video}" poster="${d.pc.poster}" muted loop playsinline preload="none" data-cues='${attr(d.pc.cues)}'></video>` : "";
-  const tabs = d.pc ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">🐶 소개 영상</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 화면</button></div>' : "";
+  const tabs = d.pc ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">📱 휴대폰 앱</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 버전</button></div>' : "";
   return `<figure class="pv${d.video ? " cap-top is-video" : ""}" data-pv>${tabs}<div class="pv-screen">${inner}${pc}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${d.video && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption data-m="${d.note}"${d.pc ? ` data-pc="${d.pc.note}"` : ""}>${d.note}</figcaption></figure>`;
 };
 const presaleHero = (p) => `<section class="dark app-hero product-hero presale-hero">
@@ -897,7 +898,7 @@ const highlightsHtml = (p) => `<section class="section hl-sec">
   </div>
 </section>`;
 const stickyCta = (p) => `
-<div class="sticky-cta" aria-hidden="true"><div><b>${p.name}</b><span>출시 알림 · 무료로 신청</span></div><a class="btn buy" href="#notify" data-go="notify" tabindex="-1">알림 받기</a></div>`;
+<div class="sticky-cta" aria-hidden="true"><div><b>${p.name}</b><span>${(p.notify.sticky || [])[0] || "출시 알림 · 무료로 신청"}</span></div><a class="btn buy" href="#notify" data-go="notify" tabindex="-1">${(p.notify.sticky || [])[1] || "알림 받기"}</a></div>`;
 const DEMO_SCRIPT = `
 <script>
 (() => {
@@ -909,22 +910,22 @@ const DEMO_SCRIPT = `
     if (vids.length) {
       let v = vids[0], visible = false;
       const play = () => v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused"));
-      vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("timeupdate", () => { if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
+      const ping = (k) => { try { window.lsSend && window.lsSend(k); } catch (e) {} }, sent = {};
+      vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("playing", () => { if (!sent.play) { sent.play = 1; ping("play"); } }); x.addEventListener("timeupdate", () => { if (!sent.w && x.duration && x.currentTime / x.duration > .9) { sent.w = 1; ping("watched"); } if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
       seen((on) => { visible = on; if (on) play(); else v.pause(); });
       fig.querySelector(".pv-play").addEventListener("click", play);
       fig.querySelectorAll(".pv-tabs button").forEach((b) => b.addEventListener("click", () => {
         const pc = b.dataset.tab === "pc", nv = vids[pc ? 1 : 0]; if (nv === v) return;
         fig.querySelectorAll(".pv-tabs button").forEach((x) => x.setAttribute("aria-selected", x === b));
-        v.pause(); v = nv; fig.classList.toggle("show-pc", pc); setCap(""); bar.style.width = "0%";
+        v.pause(); v = nv; fig.classList.toggle("show-pc", pc); if (pc && !sent.pc) { sent.pc = 1; ping("pc"); } setCap(""); bar.style.width = "0%";
         const fc = fig.querySelector("figcaption"); fc.textContent = pc ? fc.dataset.pc : fc.dataset.m;
         if (pc) v.preload = "auto"; v.currentTime = 0; if (visible) play();
       }));
       const snd = fig.querySelector(".pv-sound");
       if (snd) { // 배경 음악: 자동 재생은 소리 없이, 누르면 소리 켜기
-        const v = vids[0];
-        const set = (on) => { v.muted = !on; snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
+        const set = (on) => { vids.forEach((x) => (x.muted = !on)); snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
         snd.addEventListener("click", (e) => { e.stopPropagation(); set(v.muted); });
-        v.addEventListener("click", () => { if (v.muted) set(true); });
+        vids.forEach((x) => x.addEventListener("click", () => { if (x.muted) set(true); }));
       }
       return;
     }
@@ -1061,7 +1062,7 @@ ${p.presale ? signalScript(p.slug) : ""}${p.demo ? stickyCta(p) + DEMO_SCRIPT : 
 for (const p of PRODUCTS) {
   pages[`/${p.slug}/`] = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${p.name} — ${INFO.name}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="${SITE}/store/${p.slug}/">
-<script>(() => { const q = new URLSearchParams(location.search); if (!q.get("src") && !q.get("utm_source")) q.set("src", /Instagram/i.test(navigator.userAgent) ? "instagram" : "link"); location.replace("/store/${p.slug}/?" + q + location.hash); })();</script>
+<script>(() => { const q = new URLSearchParams(location.search); if (!q.get("src") && !q.get("utm_source")) q.set("src", /Instagram/i.test(navigator.userAgent) ? "instagram" : "link"); location.replace("/store/${p.slug}/?" + q + (location.hash || ${JSON.stringify(p.notify?.word ? "#notify" : "")})); })();</script>
 </head><body><a href="/store/${p.slug}/">${p.name}</a></body></html>`;
 }
 
