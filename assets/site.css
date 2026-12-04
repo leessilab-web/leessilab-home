@@ -1006,3 +1006,7 @@ a.c-card:hover { transform: translateY(-4px); box-shadow: 0 40px 70px -46px rgba
 }
 @media (max-width: 900px) { .hero2 .scene { width: 92%; margin: -48px auto -10px; } }
 @media (max-width: 600px) { .eyebrow { letter-spacing: .16em; font-size: 10.5px; line-height: 1.8; } }
+/* 기능 카드가 홀수로 남으면 마지막 한 장은 가로로 길게 (사진 왼쪽 · 글 오른쪽) */
+@media (min-width: 701px) {
+  .hl-grid > .hl-wide:not(.hl-main):last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: 1.1fr 1fr; align-items: center; }
+}

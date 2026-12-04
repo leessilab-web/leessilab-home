@@ -42,85 +42,85 @@ const PROJECTS = [
     slug: "bori",
     href: "/store/bori/",
     title: "보리와 하루",
-    kind: "데스크톱 펫 앱",
-    tagline: "PC 바탕화면과 휴대폰 홈 화면에 사는 작은 강아지.",
+    kind: "PC 펫 앱",
+    tagline: "PC 바탕화면에 사는 작은 강아지.",
     stage: 3,
   },
   {
     slug: "saju",
     title: "인연록 人緣錄",
     kind: "사주 앱",
-    tagline: "사주로 찾는 나의 색. 태어난 순간의 기운을 컬러칩 한 장으로.",
+    tagline: "생년월일로 사주를 풀고, 나에게 맞는 색을 알려 줍니다.",
     stage: 3,
-    why: "사주는 오래도록 사람들이 자신과 인연을 이해해 온 방식입니다. 그러나 많은 풀이는 어렵거나, 지나치게 단정적입니다. 인연록은 계산은 명리의 원칙대로, 말은 쉽고 조심스럽게 전하는 사주를 지향합니다.",
+    why: "사주 풀이는 대부분 어렵거나 결과를 너무 단정적으로 말합니다. 인연록은 계산은 명리 원칙대로 정확하게 하고, 설명은 쉽고 단정하지 않게 쓰는 것을 목표로 합니다.",
     tests: [
-      "하루 한 번, 다시 펼치고 싶은 글이 되는가",
-      "나의 사주와 두 사람의 궁합 중, 어디에 더 오래 머무는가",
-      "기꺼이 값을 치를 만한 깊이는 어디서 시작되는가",
+      "사용자가 다시 찾아와 읽는가",
+      "개인 사주와 궁합 중 어느 쪽을 더 많이 보는가",
+      "어떤 주제에 돈을 내는가",
     ],
     next: "소수의 테스터와 함께 첫 버전을 다듬습니다.",
     app: {
-      intro: "생년월일과 태어난 시각으로 사주를 세우고, 그 기운을 나만의 컬러칩 한 장으로 보여 줍니다. 나의 색, 가까이하면 좋은 색, 멀리하면 좋은 색까지. 오행의 균형과 타고난 성향, 올해의 흐름을 카드로 넘겨 읽습니다.",
+      intro: "생년월일과 태어난 시각으로 사주를 풀고, 결과를 컬러칩 한 장으로 보여 줍니다. 나에게 맞는 색과 피하면 좋은 색, 오행의 균형, 타고난 성향, 올해의 흐름을 카드로 넘겨 봅니다.",
       demo: { href: "/store/saju/", label: "스토어에서 보기", note: "상품 구성과 가격을 확인하고 바로 구매할 수 있습니다." },
       heroScreen: 0,
       taste: "saju",
-      flowTitle: "세 번의 손길로",
+      flowTitle: "이용 방법",
       flow: [
-        { title: "적는다", text: "이름 또는 별명, 생년월일, 태어난 시각. 시각을 모르면 모른다고 두어도 괜찮습니다." },
-        { title: "읽는다", text: "명식을 세우고, 오행의 균형과 타고난 기질을 풀어 냅니다." },
-        { title: "잇는다", text: "친구, 연인과의 궁합을 보고, 낯선 한자는 명리사전에서 바로 찾습니다." },
+        { title: "입력", text: "이름(또는 별명), 생년월일, 태어난 시각을 넣습니다. 시각을 모르면 비워 둬도 됩니다." },
+        { title: "풀이", text: "명식을 세우고 오행의 균형과 타고난 성향을 풀어 줍니다." },
+        { title: "궁합 · 사전", text: "친구나 연인과의 궁합을 보고, 모르는 한자는 명리사전에서 찾습니다." },
       ],
       screensNote: "실제 서비스 화면입니다. 결과 화면은 가상의 정보로 만든 예시입니다.",
       screens: [
         { file: "c-home.webp", title: "처음", caption: "사주로 찾는 나의 색." },
-        { file: "c-color.webp", title: "나의 컬러칩", caption: "일간의 기운이 나의 색이 됩니다. 색 이름과 번호, 사주의 온도까지." },
-        { file: "c-elements.webp", title: "오행의 균형", caption: "강한 기운과 부족한 기운, 곁에 두면 좋은 색." },
-        { file: "c-tengods.webp", title: "타고난 성향", caption: "열 가지 역할을 다섯 갈래로 묶어 읽습니다." },
-        { file: "c-price.webp", title: "상품", caption: "기본 풀이는 무료. 깊이 보고 싶은 주제만 한 장씩." },
+        { file: "c-color.webp", title: "나의 컬러칩", caption: "태어난 날의 천간으로 나의 색을 정합니다. 색 이름과 번호, 사주의 온도를 함께 보여 줍니다." },
+        { file: "c-elements.webp", title: "오행의 균형", caption: "어떤 기운이 강하고 부족한지, 곁에 두면 좋은 색은 무엇인지 보여 줍니다." },
+        { file: "c-tengods.webp", title: "타고난 성향", caption: "십성을 다섯 가지로 묶어 성향을 설명합니다." },
+        { file: "c-price.webp", title: "상품", caption: "기본 풀이는 무료이고, 원하는 주제만 따로 구매합니다." },
         { file: "c-dict.webp", title: "명리사전", caption: "명식의 글자를 눌러 뜻을 확인합니다." },
       ],
       features: [
-        { title: "시간까지 담은 명식", text: "양력과 음력, 태어난 시각과 지역의 태양시까지 반영해 명식을 세웁니다." },
-        { title: "컬러칩 한 장", text: "타고난 기운을 색 이름과 번호, 사주의 온도로. 저장하고 나누기 좋은 한 장으로 전합니다." },
-        { title: "정직한 표기", text: "일반 설명인지, 전문가 검수를 거쳤는지 해석마다 밝힙니다." },
-        { title: "조심스러운 정보", text: "입력한 정보는 암호화해 저장하고, 분석 외의 목적으로 쓰지 않습니다." },
+        { title: "정확한 명식", text: "양력과 음력, 태어난 시각, 지역의 태양시까지 반영해 명식을 세웁니다." },
+        { title: "컬러칩 한 장", text: "타고난 기운을 색 이름, 번호, 사주의 온도로 정리합니다. 저장하거나 공유하기 쉽습니다." },
+        { title: "해석 출처 표시", text: "일반 설명인지, 전문가 검수를 거친 해석인지 항목마다 표시합니다." },
+        { title: "개인정보 보호", text: "입력한 정보는 암호화해 저장하고, 풀이 외의 목적으로 쓰지 않습니다." },
       ],
       // price에 "4,900원"처럼 적으면 표시됩니다. null이면 "출시 시 공개".
       plans: [
-        { title: "기본 사주 풀이", price: "0원", text: "컬러칩, 명식, 일간 성향, 오행 균형, 십성, 대운, 신년운세 12개월까지 카드로 전부." },
+        { title: "기본 사주 풀이", price: "0원", text: "컬러칩, 명식, 일간 성향, 오행 균형, 십성, 대운, 신년운세 12개월까지 모두 카드로 볼 수 있습니다." },
         { title: "주제별 사주 1회권", price: "990원", text: "연애 · 커리어 · 재물 타이밍 등 열네 가지 주제 중 하나를 엽니다." },
-        { title: "3회권 · 5회권", price: "2,670원 · 4,200원", text: "10%, 15% 할인. 남은 장은 다른 주제, 다른 사주에도." },
-        { title: "질문권 5회", price: "990원", text: "내 사주를 근거로 답하는 질문 다섯 번." },
-        { title: "월 구독", price: "9,900원<small>/월</small>", text: "고른 두 요일 아침, 그날의 일진과 내 명식을 맞대어 읽은 풀이. 언제든 해지." },
+        { title: "3회권 · 5회권", price: "2,670원 · 4,200원", text: "각각 10%, 15% 할인됩니다. 남은 장은 다른 주제나 다른 사람 사주에도 쓸 수 있습니다." },
+        { title: "질문권 5회", price: "990원", text: "내 사주를 바탕으로 질문 다섯 개에 답해 드립니다." },
+        { title: "월 구독", price: "9,900원<small>/월</small>", text: "고른 두 요일 아침에 그날의 일진과 내 명식을 비교한 풀이를 보내 드립니다. 언제든 해지할 수 있습니다." },
       ],
       roadmap: [
-        { title: "기획", text: "명리 계산 원칙과 해석의 어조 정의" },
+        { title: "기획", text: "명리 계산 방식과 해석 문체 정하기" },
         { title: "시제품", text: "사주 · 궁합 · 명리사전 웹 버전 동작" },
         { title: "베타 테스트", text: "전문가 검수, 기기 간 기록 복구" },
         { title: "정식 출시", text: "웹과 앱 마켓 공개" },
       ],
       roadmapNow: 2,
-      ctaTitle: "당신의 기운을 먼저 읽어 보세요.",
-      ctaText: "베타 테스터로 함께하거나, 인연록의 다음 단계를 함께 그리고 싶다면 연락 주세요.",
+      ctaTitle: "베타 테스터를 모집합니다.",
+      ctaText: "인연록을 먼저 써 보고 의견을 주실 분, 제휴를 원하시는 분은 연락 주세요.",
     },
   },
   {
     slug: "trade",
     title: "중소기업 해외 무역 서비스",
     kind: "무역 업무 서비스",
-    tagline: "작은 제조사의 수출과 수입을, 한 화면에서.",
+    tagline: "작은 제조사의 수출입 업무를 한 화면에서 관리합니다.",
     stage: 2,
-    why: "작은 제조사에게 수출은 서류와 관세, 물류가 얽힌 높은 벽입니다. 담당자 한두 사람이 메일과 엑셀, 전화로 관세사와 포워더, 바이어 사이를 잇습니다. 문의부터 서류, 통관, 선적, 대금까지를 한 흐름으로 묶고, 해외 바이어는 같은 거래를 자기 나라의 도착 원가로 확인하게 합니다.",
+    why: "작은 제조사는 담당자 한두 명이 메일, 엑셀, 전화로 관세사와 포워더, 바이어 사이의 일을 처리합니다. 서류와 관세, 물류가 얽혀 있어 실수도 잦습니다. 문의부터 서류, 통관, 선적, 대금까지를 한 화면에서 관리하고, 해외 바이어는 같은 거래를 자기 나라 기준 도착 원가로 볼 수 있게 만들고 있습니다.",
     tests: [
       "자동으로 만든 서류와 계산을 실무자가 믿고 쓸 수 있는가",
-      "같은 화면을 보는 것만으로 오가는 메일과 전화가 줄어드는가",
-      "바뀌는 관세와 규제를 얼마나 빨리 담아낼 수 있는가",
+      "같은 화면을 보면서 메일과 전화가 줄어드는가",
+      "관세와 규제가 바뀔 때 얼마나 빨리 반영할 수 있는가",
     ],
     next: "시연용 프로토타입으로 제조사·바이어 인터뷰를 진행합니다.",
     app: {
       frame: "browser",
       url: "LEESSI LAB · 무역 업무 시연판",
-      intro: "견적 문의부터 서류, 수출신고, 선적, 대금까지. 기한이 가까운 일부터 알려 주고, 서류는 한 번 적은 거래 정보로 만듭니다. 해외 바이어는 같은 거래를 자기 나라 기준의 도착 원가와 준비 상태로 봅니다.",
+      intro: "견적 문의부터 서류, 수출신고, 선적, 대금까지 관리합니다. 기한이 가까운 일부터 알려 주고, 서류는 한 번 입력한 거래 정보로 자동으로 만듭니다. 해외 바이어는 같은 거래를 자기 나라 기준 도착 원가와 진행 상태로 확인합니다.",
       demo: {
         href: "https://raw.githack.com/leessilab-web/leessilab-showcase/main/index.html",
         label: "프로토타입 직접 써 보기",
@@ -129,36 +129,36 @@ const PROJECTS = [
       heroScreen: "lane",
       flowTitle: "문의에서 대금까지",
       flow: [
-        { title: "받는다", text: "여러 나라 말로 온 바이어 문의를, 버튼 하나로 수출 건으로 옮깁니다." },
-        { title: "챙긴다", text: "단계마다 누가, 무엇을, 언제까지. 관세사와 포워더의 일까지 기한으로 보입니다." },
-        { title: "마친다", text: "서류는 자동으로, 선적과 대금 확인까지 한 흐름 안에서 끝냅니다." },
+        { title: "문의 접수", text: "여러 나라 말로 온 바이어 문의를 버튼 하나로 수출 건으로 등록합니다." },
+        { title: "진행 관리", text: "단계별로 누가 무엇을 언제까지 해야 하는지 보여 줍니다. 관세사와 포워더 일정도 함께 관리합니다." },
+        { title: "서류 · 정산", text: "서류는 자동으로 만들고, 선적과 대금 확인까지 같은 화면에서 마무리합니다." },
       ],
       screensNote: "시연용 프로토타입 화면입니다. 회사명, 금액, 세율은 모두 예시 데이터입니다.",
       screenGroups: [
         {
           title: "수출 — 한국 제조사",
           screens: [
-            { file: "today.jpg", title: "오늘 할 일", caption: "수출과 수입의 할 일을 기한이 가까운 순서로. 누르면 그 단계로 바로 갑니다." },
+            { file: "today.jpg", title: "오늘 할 일", caption: "수출입 할 일을 기한이 가까운 순서로 보여 줍니다. 누르면 해당 단계로 이동합니다." },
             { file: "inquiry.jpg", title: "바이어 문의", caption: "영어, 중국어, 독일어로 온 문의를 그대로 수출 건으로 옮깁니다." },
-            { file: "lane.jpg", title: "수출 건", caption: "우리 쪽과 바이어 쪽, 바다를 사이에 둔 한 줄의 진행 상황." },
-            { file: "docs.jpg", title: "서류", caption: "상업송장과 포장명세서를 자동으로 작성하고, 빠진 칸은 짚어 줍니다." },
+            { file: "lane.jpg", title: "수출 건", caption: "우리 쪽과 바이어 쪽의 진행 상황을 한 줄로 봅니다." },
+            { file: "docs.jpg", title: "서류", caption: "상업송장과 포장명세서를 자동으로 작성하고, 빠진 항목을 알려 줍니다." },
           ],
         },
         {
           title: "수입 — 해외 바이어와 국내 제조사",
           screens: [
             { file: "catalog.jpg", title: "제품 찾기", caption: "한국 공급사의 제품을 자기 나라에 도착하는 가격으로 봅니다." },
-            { file: "verdict.jpg", title: "수입 판정", caption: "지금 사는 단가와 비교해, 수입할 만한지를 한 줄로 답합니다." },
-            { file: "cost.jpg", title: "도착 원가", caption: "운임, 보험, 관세, 수수료까지 항목마다 근거를 붙여 나눕니다." },
+            { file: "verdict.jpg", title: "수입 판정", caption: "현재 구매 단가와 비교해 수입할 만한지 알려 줍니다." },
+            { file: "cost.jpg", title: "도착 원가", caption: "운임, 보험, 관세, 수수료를 항목별로 근거와 함께 보여 줍니다." },
             { file: "sourcing.jpg", title: "소싱", caption: "해외 부품을 한국 도착 원가와 수입 규제까지 함께 비교합니다." },
           ],
         },
       ],
       features: [
-        { title: "기한을 먼저", text: "선적 기한, 관세 납부일처럼 놓치기 쉬운 날짜를 할 일로 바꿉니다." },
-        { title: "서류는 한 번만", text: "한 번 적은 거래 정보로 여러 서류를 만들고, 서류 사이의 불일치를 찾아냅니다." },
-        { title: "양쪽이 같은 사실을", text: "제조사와 바이어가 같은 거래를 각자의 언어와 기준으로 봅니다." },
-        { title: "근거를 밝히는 계산", text: "세율과 비용마다 기준일과 출처를 남기고, 확인이 필요한 값은 그렇게 표시합니다." },
+        { title: "기한 알림", text: "선적 기한, 관세 납부일처럼 놓치기 쉬운 날짜를 할 일로 알려 줍니다." },
+        { title: "서류 자동 작성", text: "한 번 입력한 거래 정보로 여러 서류를 만들고, 서류끼리 맞지 않는 부분을 찾아냅니다." },
+        { title: "같은 화면 공유", text: "제조사와 바이어가 같은 거래를 각자의 언어와 기준으로 봅니다." },
+        { title: "출처를 남기는 계산", text: "세율과 비용마다 기준일과 출처를 남기고, 확인이 필요한 값은 따로 표시합니다." },
       ],
       roadmap: [
         { title: "기획", text: "수출입 업무 흐름과 나라별 규정 정리" },
@@ -167,8 +167,8 @@ const PROJECTS = [
         { title: "연동", text: "관세사 · 포워더 · 은행 시스템과 연결" },
       ],
       roadmapNow: 1,
-      ctaTitle: "함께 시험해 볼 제조사와 바이어를 찾습니다.",
-      ctaText: "수출입 업무를 맡고 계신 실무자라면 시범 사용으로, 이 서비스의 다음 단계를 함께 그리고 싶다면 투자 · 제휴로 연락 주세요.",
+      ctaTitle: "시범 사용할 제조사와 바이어를 찾습니다.",
+      ctaText: "수출입 실무를 맡고 계시다면 시범 사용을, 투자나 제휴에 관심 있으시면 문의를 남겨 주세요.",
       ctaButtons: ["시범 사용 신청", "투자 · 제휴 문의"],
     },
   },
@@ -360,13 +360,13 @@ const tasteSaju = (more) => `
 <div class="taste-card taste-saju" data-taste="saju">
   <p class="taste-kicker">인연록 · 맛보기</p>
   <h3>나의 일주 읽어 보기</h3>
-  <p class="taste-lead">태어난 날의 기둥, 일주(日柱)는 사주에서 ‘나’를 뜻합니다. 양력 생년월일을 골라 보세요.</p>
+  <p class="taste-lead">일주(日柱)는 태어난 날의 간지로, 사주에서 나 자신을 나타냅니다. 양력 생년월일을 골라 보세요.</p>
   <form class="saju-form">
     <select name="y" aria-label="태어난 해"></select><select name="m" aria-label="태어난 달"></select><select name="d" aria-label="태어난 날"></select>
     <button class="btn" type="submit">읽어 보기</button>
   </form>
   <div class="saju-out" aria-live="polite" hidden></div>
-  <p class="taste-note">입력한 날짜는 이 화면 안에서만 계산되며, 어디에도 저장하거나 보내지 않습니다. 일주 계산은 실제 명리 방식이고, 풀이는 맛보기용 예시 문장입니다. 인연록 앱은 태어난 시각과 절기까지 반영해 네 기둥 전체를 읽습니다.</p>
+  <p class="taste-note">날짜는 이 화면 안에서만 계산하고 저장하거나 전송하지 않습니다. 일주 계산은 실제 방식 그대로이고, 풀이 문장은 맛보기용입니다. 인연록 본 서비스는 태어난 시각과 절기까지 반영해 네 기둥을 모두 풉니다.</p>
   ${more ? `<p class="taste-more"><a href="/projects/saju/">인연록 자세히 보기 ${ARROW}</a></p>` : ""}
 </div>`;
 
@@ -374,10 +374,10 @@ const TASTES = { saju: tasteSaju };
 
 const steps = `
 <ol class="steps">
-  <li><span class="n">01</span><h3>떠올린다</h3><p>소파에 앉아 나눈 이야기 중, 직접 써 보고 싶은 것을 고릅니다.</p></li>
-  <li><span class="n">02</span><h3>만든다</h3><p>계획서보다 먼저, 손에 잡히는 시제품을 짧은 기간에 만듭니다.</p></li>
-  <li><span class="n">03</span><h3>써 본다</h3><p>실제 사람에게 써 보게 하고, 숫자와 반응을 그대로 기록합니다.</p></li>
-  <li><span class="n">04</span><h3>키운다</h3><p>반응이 확인된 것만 사업으로 키우고, 나머지는 배움으로 남깁니다.</p></li>
+  <li><span class="n">01</span><h3>아이디어</h3><p>일하다 불편했던 것, 있으면 좋겠다 싶은 것에서 시작합니다.</p></li>
+  <li><span class="n">02</span><h3>시제품</h3><p>기획서를 길게 쓰기보다 써 볼 수 있는 버전을 먼저 만듭니다.</p></li>
+  <li><span class="n">03</span><h3>테스트</h3><p>실제 사용자에게 써 보게 하고 반응을 숫자로 확인합니다.</p></li>
+  <li><span class="n">04</span><h3>출시</h3><p>반응이 좋은 것은 정식 서비스로 내고, 아닌 것은 정리합니다.</p></li>
 </ol>`;
 
 const spaceBand = (heading = "h2") => `
@@ -385,9 +385,8 @@ const spaceBand = (heading = "h2") => `
   <div class="wrap">
     <div class="reveal">
       <p class="eyebrow">The Lab · B1</p>
-      <${heading}>창문 대신 조명 하나,<br>그 아래 검은 소파.</${heading}>
-      <p>이씨연구실은 지하 1층, 25평 공간에 있습니다. 미드센츄리 블랙 소파와 나무 가구, 따뜻한 조명 몇 개가 전부입니다.</p>
-      <p>바깥의 소음이 닿지 않는 이곳에서 아이디어를 이야기하고, 만들고, 밤늦게 다시 고칩니다.</p>
+      <${heading}>수원의 지하 작업실</${heading}>
+      <p>이씨연구실은 수원 호매실동의 한 건물 지하 1층, 25평 공간에 있습니다. 소파와 나무 가구를 두고 회의실 겸 작업실로 씁니다.</p>
       <ul class="facts">
         <li><strong>B1</strong>지하 1층</li>
         <li><strong>25평</strong>약 83㎡</li>
@@ -413,8 +412,8 @@ const homeHero = `
   <div class="wrap">
     <div class="h-copy">
       <p class="eyebrow">LEESSI LAB · B1 Studio</p>
-      <h1>작게 만들고,<br>직접 써 보고,<br><em>될 것만 키웁니다.</em></h1>
-      <p class="lead">이씨연구실은 지하 1층 작은 공간에서 앱과 서비스를 직접 만들고 시험하는 연구실입니다. 지금 세 가지를 만들고 있고, 그중 하나가 곧 세상에 나갑니다.</p>
+      <h1>쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1>
+      <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금 세 가지를 만들고 있고, 그중 PC 강아지 앱 ‘보리와 하루’가 먼저 출시됩니다.</p>
       <div class="h-acts">
         <a class="btn lamp" href="/store/bori/#notify">보리와 하루 무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a>
         <a class="h-link" href="#now">만들고 있는 것 보기</a>
@@ -435,11 +434,11 @@ const featBori = `
     <span class="monitor"><span class="slides">${BORI_SLIDES.map((n, i) => `<img src="${B}${n}.webp" alt="" width="1200" height="900"${i ? ' loading="lazy"' : ""} decoding="async">`).join("")}</span></span>
   </a>
   <div class="feat-copy">
-    <p class="feat-tag"><i></i>곧 출시 · 설치 · 기본 이용 무료</p>
+    <p class="feat-tag"><i></i>곧 출시 · 무료</p>
     <h3>보리와 하루</h3>
     <p class="feat-sub">PC 바탕화면에 사는 작은 강아지</p>
-    <p>일하는 동안 곁에서 반응하고, 부탁하면 세상에 하나뿐인 아이템을 만들어 주는 강아지. 휴대폰에서도 같이 지내요.</p>
-    <ul class="feat-points"><li><b>AI 대화</b>갖고 싶은 걸 직접 만들어 줘요</li><li><b>눈치</b>하는 일에 따라 반응해요</li><li><b>기록</b>도감 · 미션 · 다이어리</li></ul>
+    <p>바탕화면 위를 돌아다니는 강아지예요. 엑셀을 켜면 커피를 가져오고, 갖고 싶은 걸 물어보면 그 자리에서 만들어 줍니다.</p>
+    <ul class="feat-points"><li><b>대화</b>말로 부탁하면 아이템을 그려 줘요</li><li><b>반응</b>켜 둔 프로그램에 따라 행동이 달라져요</li><li><b>기록</b>도감 · 미션 · 다이어리</li></ul>
     <div class="feat-acts"><a class="btn lamp" href="/store/bori/#notify">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a><a class="h-link" href="/store/bori/">영상으로 보기</a></div>
   </div>
 </article>`;
@@ -474,17 +473,17 @@ const featTrade = (p) => `
 
 const homeSteps = `
 <ol class="h-steps">
-  <li><span class="n">01</span><h3>떠올린다</h3><p>소파에 앉아 나눈 이야기 중, 직접 써 보고 싶은 것을 고릅니다.</p></li>
-  <li><span class="n">02</span><h3>만든다</h3><p>계획서보다 먼저, 손에 잡히는 시제품을 짧게 만듭니다.</p></li>
-  <li><span class="n">03</span><h3>써 본다</h3><p>실제 사람에게 써 보게 하고, 숫자와 반응을 그대로 기록합니다.</p></li>
-  <li><span class="n">04</span><h3>키운다</h3><p>반응이 확인된 것만 사업으로 키우고, 나머지는 배움으로 남깁니다.</p></li>
+  <li><span class="n">01</span><h3>아이디어</h3><p>일하다 불편했던 것, 있으면 좋겠다 싶은 것에서 시작합니다.</p></li>
+  <li><span class="n">02</span><h3>시제품</h3><p>기획서를 길게 쓰기보다 써 볼 수 있는 버전을 먼저 만듭니다.</p></li>
+  <li><span class="n">03</span><h3>테스트</h3><p>실제 사용자에게 써 보게 하고 반응을 숫자로 확인합니다.</p></li>
+  <li><span class="n">04</span><h3>출시</h3><p>반응이 좋은 것은 정식 서비스로 내고, 아닌 것은 정리합니다.</p></li>
 </ol>`;
 
 const homeCta = `
 <section class="h-cta">
   <div class="wrap">
-    <a class="h-cta-card dark-card reveal" href="/store/bori/#notify"><p class="kicker">Coming soon</p><h2>보리와 하루,<br>가장 먼저 만나기</h2><p>설치와 기본 이용은 무료예요. 사전예약하시면 출시하는 날 가장 먼저 알려 드립니다.</p><span class="btn lamp">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</span></a>
-    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>함께 시험해 볼<br>것이 있다면</h2><p>협업 제안, 테스터 참여, 제휴 문의 모두 반갑습니다. 연구실 소파에 앉아 이야기해도 좋습니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
+    <a class="h-cta-card dark-card reveal" href="/store/bori/#notify"><p class="kicker">Coming soon</p><h2>보리와 하루<br>사전예약</h2><p>설치와 기본 기능은 무료입니다. 사전예약하시면 출시일에 알림을 보내 드립니다.</p><span class="btn lamp">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</span></a>
+    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>협업 제안, 제휴, 테스터 참여 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
   </div>
 </section>`;
 
@@ -492,14 +491,14 @@ const P_ = (slug) => PROJECTS.find((p) => p.slug === slug);
 pages["/"] = layout({
   path: "/",
   title: "",
-  description: "이씨연구실은 지하 1층 작은 공간에서 앱과 서비스를 직접 만들고 시험해, 될 것만 사업으로 키우는 연구실입니다. 곧 출시: PC 바탕화면 강아지 보리와 하루.",
+  description: "이씨연구실은 앱과 웹 서비스를 직접 기획하고 만드는 작은 스튜디오입니다. PC 바탕화면 강아지 앱 '보리와 하루' 출시 예정.",
   current: "",
   body: `
 ${homeHero}
 
 <section class="section h-now-sec" id="now">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Now in the Lab</p><h2>지금 연구실에서<br>만들고 있는 것</h2><p>모두 실제로 동작하는 화면입니다.</p></header>
+    <header class="h-head reveal"><p class="kicker">Projects</p><h2>지금 만들고 있는 것</h2><p>사진은 모두 실제 화면입니다.</p></header>
     ${featBori}
     <div class="feat-pair">${featSaju(P_("saju"))}${featTrade(P_("trade"))}</div>
   </div>
@@ -507,14 +506,14 @@ ${homeHero}
 
 <section class="section taste">
   <div class="wrap taste-solo">
-    <header class="h-head reveal"><p class="kicker">Try it here</p><h2>직접 만져 보기</h2><p>인연록의 한 장면을 이 자리에서 바로 써 볼 수 있습니다. 생년월일만 고르면 됩니다.</p></header>
+    <header class="h-head reveal"><p class="kicker">Try it</p><h2>인연록 맛보기</h2><p>생년월일을 고르면 일주 풀이를 바로 보여 드립니다.</p></header>
     <div class="reveal">${tasteSaju(true)}</div>
   </div>
 </section>
 
 <section class="section h-way">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">How we work</p><h2>크게 계획하기보다,<br>작게 만들어 확인합니다.</h2></header>
+    <header class="h-head reveal"><p class="kicker">How we work</p><h2>만드는 순서</h2></header>
     <div class="reveal">${homeSteps}</div>
   </div>
 </section>
@@ -525,43 +524,43 @@ ${homeCta}`,
 pages["/lab/"] = layout({
   path: "/lab/",
   title: "연구실",
-  description: "이씨연구실 소개 — 지하 1층 25평, 미드센츄리 블랙 소파가 있는 작은 연구실과 일하는 원칙.",
+  description: "이씨연구실 소개 — 수원의 작은 앱 · 웹 서비스 스튜디오와 일하는 방식.",
   current: "lab",
   body: `
-${pageHead("연구실", "지하 1층, 검은 소파 옆에서.", "About the Lab")}
+${pageHead("연구실", "수원에 있는 작은 앱 · 웹 서비스 스튜디오입니다.", "About")}
 
 <section class="section lab-intro">
   <div class="wrap">
     <p class="kicker reveal">이씨연구실은</p>
-    <p class="statement reveal">하나의 사업자 안에서 여러 아이디어를<br><em>직접 만들어 보고 시험하는</em> 작은 연구실입니다.</p>
+    <p class="statement reveal">앱과 웹 서비스를<br><em>직접 기획하고 만드는</em> 작은 스튜디오입니다.</p>
     <div class="lab-cols reveal">
-      <p>거창한 계획서보다 작동하는 시제품을 먼저 만듭니다. 실제 사람에게 써 보게 하고, 반응을 숫자로 확인한 뒤, 가능성이 보이는 것만 사업으로 키웁니다.</p>
-      <p>그렇지 않은 것은 정직하게 접고, 배운 것을 다음 실험에 씁니다. 지금은 ${PROJECTS.length}개의 프로젝트가 연구실 책상 위에 있습니다.</p>
+      <p>아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다.</p>
+      <p>지금은 PC 강아지 앱 ‘보리와 하루’, 사주 서비스 ‘인연록’, 중소기업 무역 서비스까지 세 가지를 만들고 있습니다.</p>
     </div>
   </div>
 </section>
 
 <section class="section h-way">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Principles</p><h2>세 가지 원칙</h2></header>
+    <header class="h-head reveal"><p class="kicker">Principles</p><h2>일하는 원칙</h2></header>
     <ol class="h-steps three cards reveal">
-      <li><span class="n">01</span><h3>작게 만든다</h3><p>가장 작은 형태로 빨리 만들어, 생각이 아니라 실물로 이야기합니다.</p></li>
-      <li><span class="n">02</span><h3>그대로 공개한다</h3><p>프로젝트가 지금 어느 단계인지, 무엇을 시험하는지 숨기지 않습니다.</p></li>
-      <li><span class="n">03</span><h3>알 때까지 한다</h3><p>될 때까지가 아니라 알 때까지. 접은 실험도 하나의 결과입니다.</p></li>
+      <li><span class="n">01</span><h3>빨리 만든다</h3><p>처음부터 완벽하게 만들기보다 써 볼 수 있는 버전을 먼저 내놓습니다.</p></li>
+      <li><span class="n">02</span><h3>진행 상황을 공개한다</h3><p>각 프로젝트가 지금 어느 단계인지 이 사이트에 그대로 적습니다.</p></li>
+      <li><span class="n">03</span><h3>숫자로 판단한다</h3><p>감이 아니라 사용자 반응과 수치를 보고 다음 단계를 정합니다.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">How we work</p><h2>크게 계획하기보다,<br>작게 만들어 확인합니다.</h2></header>
+    <header class="h-head reveal"><p class="kicker">How we work</p><h2>만드는 순서</h2></header>
     <div class="reveal">${homeSteps}</div>
   </div>
 </section>
 
 <section class="section h-now-sec">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">On the desk</p><h2>지금 책상 위에 있는 것</h2></header>
+    <header class="h-head reveal"><p class="kicker">Projects</p><h2>진행 중인 프로젝트</h2></header>
     <div class="reveal">${projectRows(PROJECTS)}</div>
   </div>
 </section>
@@ -576,7 +575,7 @@ pages["/projects/"] = layout({
   description: "이씨연구실에서 지금 만들고 있는 프로젝트 — 보리와 하루, 인연록, 중소기업 해외 무역 서비스.",
   current: "projects",
   body: `
-${pageHead("프로젝트", `지금 연구실에서 만들고 있는 ${["한", "두", "세", "네", "다섯"][PROJECTS.length - 1] ?? PROJECTS.length} 가지.`, "Projects")}
+${pageHead("프로젝트", `지금 만들고 있는 ${["한", "두", "세", "네", "다섯"][PROJECTS.length - 1] ?? PROJECTS.length} 가지입니다.`, "Projects")}
 
 <section class="section h-now-sec">
   <div class="wrap">
@@ -639,7 +638,7 @@ function appPage(p, nextP) {
 ${a.taste ? `
 <section class="section taste taste-one">
   <div class="wrap split">
-    <div class="label reveal"><h2>맛보기</h2><p>앱의 한 장면을 이 자리에서 직접 써 보세요.</p></div>
+    <div class="label reveal"><h2>맛보기</h2><p>이 자리에서 바로 써 볼 수 있습니다.</p></div>
     <div class="reveal">${TASTES[a.taste](false)}</div>
   </div>
 </section>
@@ -666,7 +665,7 @@ ${a.taste ? `
 
 <section class="section">
   <div class="wrap split">
-    <div class="label reveal"><h2>핵심 경험</h2></div>
+    <div class="label reveal"><h2>주요 기능</h2></div>
     <ol class="steps reveal${a.features.length === 4 ? ` two"` : `" style="--cols:${a.features.length}"`}>
       ${a.features.map((f) => `<li><h3 style="margin-top:0">${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
     </ol>
@@ -688,10 +687,10 @@ ${a.plans ? `
 
 <section class="section">
   <div class="wrap split">
-    <div class="label reveal"><h2>왜 만드는가</h2></div>
+    <div class="label reveal"><h2>만드는 이유</h2></div>
     <div class="prose reveal">
       <p>${p.why}</p>
-      <h2>무엇을 확인하려 하는가</h2>
+      <h2>확인하려는 것</h2>
       <ul>${p.tests.map((t) => `<li>${t}</li>`).join("")}</ul>
     </div>
   </div>
@@ -699,7 +698,7 @@ ${a.plans ? `
 
 <section class="section">
   <div class="wrap split">
-    <div class="label reveal"><h2>로드맵</h2><p>지금 위치를 표시했습니다.</p></div>
+    <div class="label reveal"><h2>로드맵</h2><p>현재 단계를 표시했습니다.</p></div>
     <ol class="roadmap reveal">
       ${a.roadmap.map((r, i) => `<li class="${i < a.roadmapNow ? "done" : i === a.roadmapNow ? "now" : ""}"><span class="k">${i < a.roadmapNow ? "완료" : i === a.roadmapNow ? "진행 중" : "예정"}</span><h3>${r.title}</h3><p>${r.text}</p></li>`).join("\n      ")}
     </ol>
@@ -796,7 +795,7 @@ pages["/store/"] = layout({
   description: `${INFO.name} 스토어 — ${PRODUCTS.map((p) => p.name).join(", ")}.`,
   current: "store",
   body: `
-${pageHead("스토어", "연구실에서 만든 것을, 쓰는 분께.", "Store")}
+${pageHead("스토어", "이씨연구실이 만든 앱과 서비스입니다.", "Store")}
 
 <section class="section h-now-sec">
   <div class="wrap">
@@ -809,7 +808,7 @@ ${pageHead("스토어", "연구실에서 만든 것을, 쓰는 분께.", "Store"
   <div class="wrap">
     <header class="h-head reveal"><p class="kicker">Guide</p><h2>구매 안내</h2></header>
     <ul class="info-cards reveal">
-      <li><h3>가격</h3><p>모든 가격은 부가세 포함입니다. 보리와 하루는 설치와 기본 이용이 무료이고, 앱 안 아이템만 골라서 삽니다.</p></li>
+      <li><h3>가격</h3><p>모든 가격은 부가세 포함입니다. 보리와 하루는 설치와 기본 기능이 무료이고, 앱 안 아이템만 원할 때 구매합니다.</p></li>
       <li><h3>결제</h3><p>신용 · 체크카드, 간편결제</p></li>
       <li><h3>제공</h3><p>디지털 상품으로, 결제 완료 즉시 화면과 이메일로 제공합니다. 배송은 없습니다.</p></li>
       <li><h3>환불</h3><p>사용 전이면 7일 이내 전액 환불합니다. 자세한 기준은 <a class="u" href="/refund/">환불정책</a>을 따릅니다.</p></li>
@@ -865,7 +864,7 @@ const signalScript = (slug) => `
   const paintHeart = () => { if (localStorage.getItem(HK)) { hb.classList.add("on"); hb.firstChild.textContent = "♥ 기다리는 중"; } };
   paintHeart();
   fetch(API + "/count?product=" + P).then((r) => r.json()).then((c) => { const n = (c.heart || 0) + (c.signup || 0); if (n >= 20) hn.textContent = " · " + n.toLocaleString("ko-KR") + "명"; }).catch(() => {});
-  hb.addEventListener("click", () => { if (localStorage.getItem(HK)) return; localStorage.setItem(HK, "1"); send("heart"); paintHeart(); msg.textContent = "고마워요. 출시하는 날 바로 알고 싶다면 이메일이나 번호도 남겨 주세요."; });
+  hb.addEventListener("click", () => { if (localStorage.getItem(HK)) return; localStorage.setItem(HK, "1"); send("heart"); paintHeart(); msg.textContent = "고마워요. 출시일에 알림을 받으려면 이메일이나 번호도 남겨 주세요."; });
   f.addEventListener("submit", async (e) => {
     e.preventDefault();
     const email = f.email.value.trim(), phone = f.phone.value.replace(/\\D/g, "");
@@ -881,7 +880,7 @@ const signalScript = (slug) => `
       if (!d.ok) throw 0;
       f.classList.add("done");
       const to = [email, phone && phone.replace(/(\\d{3})(\\d{3,4})(\\d{4})/, "$1-$2-$3")].filter(Boolean).join(", ");
-      msg.textContent = d.isNew ? (WORD && d.no ? d.no.toLocaleString("ko-KR") + "번째 " + WORD + " 완료! " : "신청됐어요. ") + "출시하는 날 " + to + "(으)로 가장 먼저 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
+      msg.textContent = d.isNew ? (WORD && d.no ? d.no.toLocaleString("ko-KR") + "번째 " + WORD + " 완료! " : "신청됐어요. ") + "출시일에 " + to + "(으)로 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
       if (d.mkt) { const sm = document.createElement("small"); sm.textContent = "광고성 정보 수신 동의 완료 · " + d.mktDate.replace(/-/g, ". ") + ". · 이씨연구실 · 언제든 수신을 거부할 수 있어요."; msg.appendChild(sm); }
     } catch (e2) { btn.disabled = false; msg.textContent = "잠시 연결이 안 됐어요. 조금 뒤에 다시 눌러 주세요."; }
   });
@@ -892,14 +891,15 @@ const signalScript = (slug) => `
 const attr = (o) => JSON.stringify(o).replace(/&/g, "&amp;").replace(/'/g, "&#39;");
 const demoHtml = (p) => {
   const d = p.demo;
-  const inner = d.video
+  const only = d.only === "pc";
+  const inner = only ? "" : d.video
     ? `<video class="pv-video" src="${d.video}" poster="${d.poster}" muted loop playsinline preload="metadata" data-cues='${attr(d.cues)}'></video>`
     : `<div class="pv-scenes" data-scenes='${attr(d.scenes)}'></div>`;
-  const pf = d.pc && d.first === "pc";
+  const pf = d.pc && (d.first === "pc" || only);
   const pc = d.pc ? `<video class="pv-video pv-pc" src="${d.pc.video}" poster="${d.pc.poster}" muted loop playsinline preload="${pf ? "metadata" : "none"}" data-cues='${attr(d.pc.cues)}'></video>` : "";
-  const tabs = d.pc ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">📱 휴대폰 앱</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 버전</button></div>' : "";
+  const tabs = d.pc && !only ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">📱 휴대폰 앱</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 버전</button></div>' : "";
   const tabsHtml = pf ? tabs.replace('aria-selected="true" data-tab="m">📱 휴대폰 앱</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 버전</button>', 'aria-selected="true" data-tab="pc">💻 PC 버전</button><button type="button" role="tab" aria-selected="false" data-tab="m">📱 휴대폰 앱</button>') : tabs;
-  return `<figure class="pv${d.video ? " cap-top is-video" : ""}${pf ? " show-pc" : ""}" data-pv>${tabsHtml}<div class="pv-screen">${inner}${pc}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${d.video && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption data-m="${d.note}"${d.pc ? ` data-pc="${d.pc.note}"` : ""}>${pf ? d.pc.note : d.note}</figcaption></figure>`;
+  return `<figure class="pv${d.video || only ? " cap-top is-video" : ""}${pf ? " show-pc" : ""}" data-pv>${tabsHtml}<div class="pv-screen">${inner}${pc}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${(d.video || only) && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption${only ? "" : ` data-m="${d.note}"`}${d.pc ? ` data-pc="${d.pc.note}"` : ""}>${pf ? d.pc.note : d.note}</figcaption></figure>`;
 };
 const presaleHero = (p) => `<section class="dark app-hero product-hero presale-hero">
   <div class="wrap">
@@ -912,13 +912,13 @@ const presaleHero = (p) => `<section class="dark app-hero product-hero presale-h
     <div class="ph-body">
       <p class="intro">${p.intro}</p>
       <p class="demo">${notifyBtn(p.notify.title)}</p>
-      <p class="ph-note">출시하는 날 이메일이나 문자로 가장 먼저 알려 드려요. 신청은 무료예요.</p>
+      <p class="ph-note">출시일에 이메일이나 문자로 알려 드려요. 신청은 무료예요.</p>
     </div>
   </div>
 </section>`;
 const highlightsHtml = (p) => `<section class="section hl-sec">
   <div class="wrap">
-    <div class="label reveal"><h2>보리랑 할 수 있는 것</h2><p>아래 장면은 모두 실제 앱에서 녹화한 화면이에요.</p></div>
+    <div class="label reveal"><h2>주요 기능</h2><p>사진은 모두 실제 앱 화면을 녹화한 것입니다.</p></div>
     <ul class="hl-grid reveal">
       ${p.highlights.map((h, i) => `<li class="hl${(h.main ?? i === 0) ? " hl-main" : ""}${h.wide ? " hl-wide" : ""}"><div class="hl-imgs">${h.imgs.map((src) => `<img src="${src}" alt="${p.name} ${h.tag} 장면" width="${h.wide ? 1200 : 720}" height="${h.wide ? 900 : 1280}" loading="lazy" decoding="async">`).join("")}</div><div class="hl-copy"><span class="hl-tag">${h.tag}</span><h3>${h.title}</h3><p>${h.text}</p></div></li>`).join("\n      ")}
     </ul>
@@ -1042,7 +1042,7 @@ ${p.highlights ? highlightsHtml(p) : ""}
 
 <section class="section">
   <div class="wrap split">
-    <div class="label reveal"><h2>무엇이 좋은가</h2></div>
+    <div class="label reveal"><h2>특징</h2></div>
     <ol class="steps two reveal">
       ${p.features.map((f) => `<li><h3 style="margin-top:0">${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
     </ol>
@@ -1068,8 +1068,8 @@ ${p.demo ? itemsHtml : ""}
 <section class="dark app-cta">
   <div class="wrap reveal">
     <div>
-      <h2>${p.slug === "bori" ? "오늘부터, 보리와 하루." : "나의 색을 먼저 찾아보세요."}</h2>
-      <p>${p.presale ? "곧 출시합니다. 알림을 신청하면 가장 먼저 알려 드릴게요." : one ? `${one.price}, ${one.unit}.` : "기본 풀이는 무료입니다. 더 깊이 보고 싶은 주제만 990원부터."}</p>
+      <h2>${p.slug === "bori" ? "보리와 하루, 곧 출시합니다." : "나에게 맞는 색을 찾아보세요."}</h2>
+      <p>${p.presale ? "알림을 신청하시면 출시일에 바로 알려 드립니다." : one ? `${one.price}, ${one.unit}.` : "기본 풀이는 무료입니다. 더 깊이 보고 싶은 주제만 990원부터."}</p>
     </div>
     <div class="actions">${p.presale ? notifyBtn(p.notify.title) : one ? buyBtn(one.id) : buyBtn("saju-1", "1회권 구매하기") + buyBtn("saju-sub", "월 구독하기")}</div>
   </div>
@@ -1190,7 +1190,7 @@ pages["/contact/"] = layout({
   description: `이씨연구실 문의 — 대표번호 ${INFO.tel}, ${INFO.address}.`,
   current: "contact",
   body: `
-${pageHead("문의", "협업, 테스터 참여, 제휴 모두 반갑습니다.", "Contact")}
+${pageHead("문의", "협업, 제휴, 테스터 참여 문의를 받습니다.", "Contact")}
 
 <section class="section h-now-sec">
   <div class="wrap">
@@ -1206,11 +1206,11 @@ ${pageHead("문의", "협업, 테스터 참여, 제휴 모두 반갑습니다.",
 
 <section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Talk to us</p><h2>이런 이야기를<br>기다립니다</h2></header>
+    <header class="h-head reveal"><p class="kicker">Inquiry</p><h2>문의 유형</h2></header>
     <ol class="h-steps three reveal">
-      <li><span class="n">01</span><h3>협업 · 제휴</h3><p>함께 만들거나, 연구실의 프로젝트를 사업으로 연결하고 싶은 분.</p></li>
-      <li><span class="n">02</span><h3>테스터 참여</h3><p>개발 중인 앱과 서비스를 가장 먼저 써 보고 의견을 주실 분.</p></li>
-      <li><span class="n">03</span><h3>공간 방문</h3><p>연구실에 들르고 싶다면 미리 연락 주세요. 소파 자리를 비워 두겠습니다.</p></li>
+      <li><span class="n">01</span><h3>협업 · 제휴</h3><p>공동 개발이나 프로젝트 제휴를 제안해 주세요.</p></li>
+      <li><span class="n">02</span><h3>테스터 참여</h3><p>출시 전 앱을 먼저 써 보고 의견을 주실 분을 찾습니다.</p></li>
+      <li><span class="n">03</span><h3>방문 상담</h3><p>미리 연락 주시면 일정을 맞춰 연구실에서 뵙겠습니다.</p></li>
     </ol>
   </div>
 </section>`,
@@ -1286,7 +1286,7 @@ pages["/404.html"] = layout({
   description: "요청하신 페이지가 없습니다.",
   current: "",
   body: `
-${pageHead("불이 꺼진 방", "찾으시는 페이지가 없습니다.", "404")}
+${pageHead("페이지를 찾을 수 없습니다", "주소가 바뀌었거나 삭제된 페이지입니다.", "404")}
 <section class="section"><div class="wrap"><a class="btn" href="/">처음으로 ${ARROW.replace('class="arrow"', "")}</a></div></section>`,
 });
 
