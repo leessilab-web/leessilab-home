@@ -17,7 +17,7 @@
 
   --wrap: 1120px;
   --gutter: clamp(24px, 6vw, 72px);
-  --section: clamp(96px, 13vw, 176px);
+  --section: clamp(72px, 9vw, 128px);
 }
 
 * { box-sizing: border-box; }
@@ -40,6 +40,7 @@ body {
 /* 명조 계열의 가는 획이 흐려 보이지 않도록 아주 얇게 획을 보강 */
 h1, h2, h3, .t, .big-line, .facts strong, .price { -webkit-text-stroke: .35px currentColor; }
 img, svg { display: block; max-width: 100%; }
+img { height: auto; }
 a { color: inherit; }
 ::selection { background: var(--amber); color: var(--black); }
 
@@ -913,3 +914,95 @@ a.c-card:hover { transform: translateY(-4px); box-shadow: 0 40px 70px -46px rgba
 .info-cards { grid-template-columns: 1.5fr 1fr 1.25fr 1.25fr 1.25fr; }
 @media (max-width: 900px) { .info-cards { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .info-cards { grid-template-columns: 1fr; } }
+
+/* =====================================================================
+   가독성 다듬기 (2026-12-05): 글자는 한 단계 작게, 여백은 덜어 내고, 요소는 줄인다
+   ===================================================================== */
+/* 머리말 · 히어로 */
+.hero2 { min-height: min(92vh, 820px); padding: 130px 0 120px; }
+.hero2 h1 { font-size: clamp(28px, 3.3vw, 44px); line-height: 1.42; letter-spacing: -.01em; }
+.hero2 .eyebrow { font-size: 11px; }
+.hero2 p.lead { margin-top: 26px; font-size: 14.5px; line-height: 1.95; max-width: 30em; }
+.h-acts { margin-top: 34px; gap: 14px 24px; }
+.h-acts .btn { padding: 14px 22px; font-size: 13.5px; }
+.ph2 { padding: 170px 0 88px; }
+.ph2 h1 { font-size: clamp(28px, 3vw, 40px); letter-spacing: .02em; }
+.ph2 .eyebrow { margin-bottom: 16px; }
+.ph2 p:not(.eyebrow) { font-size: 14.5px; }
+
+/* 섹션 제목 */
+.kicker { font-size: 10.5px; letter-spacing: .28em; margin-bottom: 14px; }
+.h-head { margin-bottom: clamp(32px, 4vw, 52px); }
+.h-head h2 { font-size: clamp(21px, 2.2vw, 28px); line-height: 1.5; }
+.h-head > p:last-child:not(.kicker) { margin-top: 12px; font-size: 13.5px; }
+
+/* 보리 카드 */
+.feat-bori { padding: clamp(18px, 3vw, 40px); gap: clamp(24px, 3.4vw, 52px); border-radius: 24px; }
+.feat-bori h3 { font-size: clamp(24px, 2.4vw, 32px); }
+.feat-tag { font-size: 11.5px; margin-bottom: 16px; }
+.feat-sub { font-size: 14px; margin: 6px 0 16px; }
+.feat-bori .feat-copy > p:not(.feat-tag):not(.feat-sub) { font-size: 14px; line-height: 1.85; }
+.feat-points { margin-top: 20px; }
+.feat-points li { padding: 10px 0; font-size: 13px; grid-template-columns: 64px 1fr; }
+.feat-acts { margin-top: 24px; }
+.feat-acts .btn { padding: 13px 20px; font-size: 13px; }
+.h-link { font-size: 13px; }
+
+/* 인연록 · 무역 카드 */
+.feat-card { padding: clamp(18px, 2.4vw, 28px); border-radius: 22px; }
+.feat-card h3 { font-size: clamp(18px, 1.6vw, 21px); margin-top: 12px; }
+.feat-card .feat-copy > p { font-size: 13.5px; }
+.phones { aspect-ratio: 16 / 10; }
+.phones img { width: auto; height: 84%; aspect-ratio: 780 / 1688; object-fit: cover; border-radius: 14px; box-shadow: 0 0 0 4px #1b1713, 0 24px 34px -18px rgba(40,25,10,.55); }
+.phones img:first-child { left: auto; right: 51%; top: 9%; }
+.phones img:last-child { right: auto; left: 51%; top: 13%; }
+
+/* 큰 숫자 · 마무리 카드 */
+.h-steps { gap: clamp(18px, 2.4vw, 32px); }
+.h-steps .n { font-size: clamp(30px, 2.8vw, 40px); margin-bottom: 14px; }
+.h-steps h3 { font-size: 17px; margin-bottom: 8px; }
+.h-steps p { font-size: 13px; line-height: 1.85; }
+.h-steps.cards li { padding: clamp(22px, 2.4vw, 30px); border-radius: 20px; }
+.h-cta-card { padding: clamp(26px, 3.2vw, 44px); border-radius: 24px; }
+.h-cta-card h2 { font-size: clamp(20px, 1.9vw, 25px); margin-bottom: 12px; }
+.h-cta-card p:not(.kicker) { font-size: 13.5px; margin-bottom: 26px; }
+.h-cta-card .btn { padding: 13px 20px; font-size: 13px; }
+
+/* 맛보기 */
+.taste-card h3 { font-size: 20px; }
+.taste-lead { font-size: 13.5px; margin-bottom: 22px; }
+.taste-solo .h-head { top: 100px; }
+
+/* 하위 페이지 */
+.lab-intro .statement { font-size: clamp(19px, 2vw, 26px); line-height: 1.7; }
+.lab-cols { margin-top: 32px; padding-top: 24px; }
+.lab-cols p { font-size: 14px; line-height: 1.95; }
+.c-card { min-height: 190px; padding: clamp(22px, 2.4vw, 32px); border-radius: 22px; }
+.c-big { font-size: clamp(18px, 1.7vw, 22px); }
+.c-mail { font-size: clamp(15px, 1.35vw, 18px); }
+.c-addr { font-size: clamp(15px, 1.35vw, 17px); }
+.shop2 .shop-body h2 { font-size: clamp(19px, 1.8vw, 23px); }
+.info-cards li { padding: 20px 20px 22px; border-radius: 18px; }
+.info-cards h3 { font-size: 15.5px; margin-bottom: 8px; }
+.info-cards p { font-size: 12.5px; }
+.steps .n { font-size: clamp(28px, 2.6vw, 36px); }
+.steps h3 { font-size: 17px; }
+
+@media (max-width: 900px) {
+  .hero2 { padding: 116px 0 32px; min-height: 0; }
+  .h-now { display: none; }
+  .ph2 { padding: 136px 0 64px; }
+}
+@media (max-width: 600px) {
+  .hero2 h1 { font-size: 26px; }
+  .hero2 p.lead { font-size: 14px; margin-top: 20px; }
+  .h-acts { margin-top: 28px; }
+  .ph2 h1 { font-size: 27px; }
+  .h-head h2 { font-size: 21px; }
+  .feat-bori h3 { font-size: 24px; }
+  .feat-bori .feat-copy { padding: 0 4px; }
+  .h-steps.three, .h-steps { row-gap: 28px; }
+  .info-cards { gap: 10px; }
+}
+@media (max-width: 900px) { .hero2 .scene { width: 92%; margin: -48px auto -10px; } }
+@media (max-width: 600px) { .eyebrow { letter-spacing: .16em; font-size: 10.5px; line-height: 1.8; } }

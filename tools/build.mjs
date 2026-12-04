@@ -438,7 +438,7 @@ const featBori = `
     <p class="feat-tag"><i></i>곧 출시 · 설치 · 기본 이용 무료</p>
     <h3>보리와 하루</h3>
     <p class="feat-sub">PC 바탕화면에 사는 작은 강아지</p>
-    <p>엑셀을 켜면 커피를 타 오고, 회의가 끝나면 수고했다고 말해 주는 강아지. 대화로 부탁하면 세상에 하나뿐인 아이템을 만들어 선물할 수 있어요. 안드로이드 휴대폰에서도 같이 지냅니다.</p>
+    <p>일하는 동안 곁에서 반응하고, 부탁하면 세상에 하나뿐인 아이템을 만들어 주는 강아지. 휴대폰에서도 같이 지내요.</p>
     <ul class="feat-points"><li><b>AI 대화</b>갖고 싶은 걸 직접 만들어 줘요</li><li><b>눈치</b>하는 일에 따라 반응해요</li><li><b>기록</b>도감 · 미션 · 다이어리</li></ul>
     <div class="feat-acts"><a class="btn lamp" href="/store/bori/#notify">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a><a class="h-link" href="/store/bori/">영상으로 보기</a></div>
   </div>
@@ -518,8 +518,6 @@ ${homeHero}
     <div class="reveal">${homeSteps}</div>
   </div>
 </section>
-
-${spaceBand()}
 
 ${homeCta}`,
 });
