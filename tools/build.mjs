@@ -808,7 +808,7 @@ const notifySection = (p) => `
       </div>
       <p class="field-hint">둘 중 하나만 적어도 괜찮아요. 둘 다 적으면 두 곳 모두로 알려 드려요.</p>
       ${chipSet("platform", "어디서 쓰고 싶으세요?", p.notify.platforms, "")}
-      ${chipSet("price", "얼마면 쓰시겠어요?", p.notify.prices, "선택")}
+      ${chipSet("price", p.notify.priceQ || "얼마면 쓰시겠어요?", p.notify.prices, "선택")}
       <label class="check"><input type="checkbox" name="consent"><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>항목: 이메일 또는 휴대폰 번호, 고른 답 · 목적: 출시 알림 발송(이메일 · 문자) · 보유: 출시 알림을 보낸 뒤 바로 파기 (신청일로부터 최대 1년) · 동의하지 않을 수 있지만, 그러면 알림을 보내 드릴 수 없어요 · <a href="/privacy/">개인정보처리방침</a></small></span></label>
       <label class="check"><input type="checkbox" name="marketing"><span><b>[선택]</b> 할인 · 이벤트 등 광고성 정보를 받겠습니다<small>받는 방법: 남겨 주신 이메일 · 문자 · 보내는 곳: 이씨연구실 · 보유: 수신 동의를 철회할 때까지 · 동의하지 않아도 출시 알림은 그대로 받으실 수 있어요. 받은 메일과 문자의 수신 거부 안내로 언제든 그만 받을 수 있어요.</small></span></label>
       <div class="notify-acts"><button class="btn buy" type="submit">${p.notify.submit || "알림 신청하기"} ${ARROW.replace('class="arrow"', "")}</button><button class="btn heart" type="button" data-heart>♥ 기다릴게요<span class="n"></span></button></div>

@@ -48,7 +48,7 @@
         <legend>상품</legend>
         <label class="field"><span>상품 선택</span>
           <select name="item" id="oItem" required>
-            <optgroup label="보리와 하루"><option value="bori">보리와 하루 — 2,900원</option></optgroup><optgroup label="인연록 人緣錄"><option value="saju-1">주제별 사주 1회권 — 990원</option><option value="saju-3">주제별 사주 3회권 — 2,670원</option><option value="saju-5">주제별 사주 5회권 — 4,200원</option><option value="saju-q5">질문권 5회 — 990원</option><option value="saju-sub">월 구독 · 오늘의 나의 사주풀이 — 9,900원 / 월</option></optgroup>
+            <optgroup label="보리와 하루"></optgroup><optgroup label="인연록 人緣錄"><option value="saju-1">주제별 사주 1회권 — 990원</option><option value="saju-3">주제별 사주 3회권 — 2,670원</option><option value="saju-5">주제별 사주 5회권 — 4,200원</option><option value="saju-q5">질문권 5회 — 990원</option><option value="saju-sub">월 구독 · 오늘의 나의 사주풀이 — 9,900원 / 월</option></optgroup>
           </select>
         </label>
       </fieldset>
@@ -86,7 +86,7 @@
 </section>
 <script>
 (() => {
-  const ITEMS = [{"id":"bori","product":"보리와 하루","title":"보리와 하루","amount":2900,"sub":false,"unit":"한 번 구매, 계속 소장","slug":"bori"},{"id":"saju-1","product":"인연록 人緣錄","title":"주제별 사주 1회권","amount":990,"sub":false,"unit":"1장","slug":"saju"},{"id":"saju-3","product":"인연록 人緣錄","title":"주제별 사주 3회권","amount":2670,"sub":false,"unit":"10% 할인 · 장당 890원","slug":"saju"},{"id":"saju-5","product":"인연록 人緣錄","title":"주제별 사주 5회권","amount":4200,"sub":false,"unit":"15% 할인 · 장당 840원","slug":"saju"},{"id":"saju-q5","product":"인연록 人緣錄","title":"질문권 5회","amount":990,"sub":false,"unit":"질문 5번","slug":"saju"},{"id":"saju-sub","product":"인연록 人緣錄","title":"월 구독 · 오늘의 나의 사주풀이","amount":9900,"sub":true,"unit":"매월 자동결제","slug":"saju"}], PAY_READY = false, MAIL = "leessilab@gmail.com";
+  const ITEMS = [{"id":"saju-1","product":"인연록 人緣錄","title":"주제별 사주 1회권","amount":990,"sub":false,"unit":"1장","slug":"saju"},{"id":"saju-3","product":"인연록 人緣錄","title":"주제별 사주 3회권","amount":2670,"sub":false,"unit":"10% 할인 · 장당 890원","slug":"saju"},{"id":"saju-5","product":"인연록 人緣錄","title":"주제별 사주 5회권","amount":4200,"sub":false,"unit":"15% 할인 · 장당 840원","slug":"saju"},{"id":"saju-q5","product":"인연록 人緣錄","title":"질문권 5회","amount":990,"sub":false,"unit":"질문 5번","slug":"saju"},{"id":"saju-sub","product":"인연록 人緣錄","title":"월 구독 · 오늘의 나의 사주풀이","amount":9900,"sub":true,"unit":"매월 자동결제","slug":"saju"}], PAY_READY = false, MAIL = "leessilab@gmail.com";
   const $ = (id) => document.getElementById(id), f = $("orderForm");
   const won = (n) => n.toLocaleString("ko-KR") + "원";
   const q = new URLSearchParams(location.search).get("item");
