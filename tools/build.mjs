@@ -4,7 +4,6 @@ import { readFileSync as __read } from "node:fs";
 const ver = (f) => __hash("md5").update(__read(new URL(`../assets/${f}`, import.meta.url))).digest("hex").slice(0, 8);
 const CSS_V = ver("site.css");
 const TASTE_V = ver("taste.js");
-const PET_V = ver("pet.js");
 // 이씨연구실 홈페이지 생성기
 // 사용법: node tools/build.mjs   → 저장소 루트에 HTML 파일을 만듭니다.
 // 새 프로젝트를 추가하려면 아래 PROJECTS 배열에 항목 하나를 추가하고 다시 실행하세요.
@@ -38,6 +37,15 @@ const INFO = {
 const STAGES = ["기획", "만드는 중", "시험 중", "사업화"];
 
 const PROJECTS = [
+  {
+    // 상세 페이지는 스토어(/store/bori/)가 맡는다. /projects/bori/ 는 그쪽으로 넘긴다.
+    slug: "bori",
+    href: "/store/bori/",
+    title: "보리와 하루",
+    kind: "데스크톱 펫 앱",
+    tagline: "PC 바탕화면과 휴대폰 홈 화면에 사는 작은 강아지.",
+    stage: 3,
+  },
   {
     slug: "saju",
     title: "인연록 人緣錄",
@@ -94,58 +102,6 @@ const PROJECTS = [
       roadmapNow: 2,
       ctaTitle: "당신의 기운을 먼저 읽어 보세요.",
       ctaText: "베타 테스터로 함께하거나, 인연록의 다음 단계를 함께 그리고 싶다면 연락 주세요.",
-    },
-  },
-  {
-    slug: "pet",
-    title: "펫 키우기 앱",
-    tagline: "사진 한 장에서 태어나는, 손안의 작은 친구.",
-    stage: 2,
-    why: "곁에 있는 아이와의 시간은 늘 모자라고, 보호소의 많은 아이들은 아직 이름을 기다립니다. 사진 한 장으로 시작하는 작은 돌봄이 곁의 아이를 더 자주 떠올리게 하고, 기다리는 아이에게 한 번 더 눈길이 머물게 하기를 바랍니다.",
-    tests: [
-      "사진 한 장으로 '우리 아이 같다'는 마음이 생기는가",
-      "하루 몇 분의 돌봄이 다음 날 다시 찾게 만드는가",
-      "앨범에 쌓인 기억이 오래 머무는 이유가 되는가",
-      "어떤 꾸미기 아이템에 기꺼이 값을 치르는가",
-    ],
-    next: "핵심 돌봄 흐름을 완성하고 내부 시험을 시작합니다.",
-    app: {
-      intro: "강아지 사진을 찍으면, 그 아이를 꼭 닮은 픽셀 캐릭터가 태어납니다. 간식을 건네고, 함께 걷고, 이름을 부르며 하루 몇 분의 다정함을 쌓아 갑니다.",
-      heroScreen: 0,
-      taste: "pet",
-      flowTitle: "사진 한 장에서",
-      flow: [
-        { title: "찍는다", text: "함께 사는 아이, 보호소에서 만난 아이. 사진 한 장이면 충분합니다." },
-        { title: "태어난다", text: "털 색과 무늬, 귀 모양까지 닮은 픽셀 캐릭터로 다시 그려집니다." },
-        { title: "함께한다", text: "돌봄, 산책, 앨범. 함께한 날이 하루하루 쌓여 갑니다." },
-      ],
-      screens: [
-        { file: "care.webp", title: "돌봄", caption: "간식을 건네면, 꼬리로 답합니다." },
-        { file: "call.webp", title: "부르기", caption: "이름을 부르면 고개를 돌려 바라봅니다." },
-        { file: "walk.webp", title: "산책", caption: "사진관 앞 골목처럼, 익숙한 동네를 함께 걷습니다." },
-        { file: "album.webp", title: "앨범", caption: "함께한 순간은 한 장의 사진으로 남습니다." },
-      ],
-      features: [
-        { title: "꼭 닮은 얼굴", text: "어디에도 없는, 내 아이를 닮은 단 하나의 캐릭터." },
-        { title: "짧고 다정한 하루", text: "몇 번의 손길이면 충분합니다. 부담 없이 매일 돌아오는 리듬." },
-        { title: "쌓이는 기억", text: "함께한 날수와 순간들이 앨범에 조용히 남습니다." },
-        { title: "입히는 즐거움", text: "모자, 안경, 목도리. 돌봄으로 모은 발자국과 친밀도로 얻고, 특별한 옷은 직접 골라 소장합니다." },
-      ],
-      // 앱 안의 꾸미기 아이템으로 수익을 냅니다. price에 "1,200원"처럼 적으면 표시됩니다.
-      plans: [
-        { title: "기본 돌봄", price: "0원", text: "캐릭터 만들기, 돌봄, 산책, 앨범. 발자국과 친밀도로 얻는 기본 아이템." },
-        { title: "프리미엄 아이템", price: null, text: "왕관, 화관처럼 특별한 꾸미기 아이템을 하나씩 구매해 소장합니다. 구매 전 미리 입혀 볼 수 있습니다." },
-        { title: "시즌 한정 의상", price: null, text: "계절마다 바뀌는 한정 의상 묶음. 겨울 목도리부터 시작합니다." },
-      ],
-      roadmap: [
-        { title: "기획", text: "사진에서 캐릭터로, 핵심 경험 정의" },
-        { title: "시제품", text: "돌봄 · 산책 · 앨범 화면과 흐름 구현" },
-        { title: "베타 테스트", text: "소수의 보호자와 함께 다듬기" },
-        { title: "정식 출시", text: "앱 마켓 공개" },
-      ],
-      roadmapNow: 1,
-      ctaTitle: "가장 먼저 만나 보세요.",
-      ctaText: "베타 테스터로 함께하거나, 이 프로젝트의 다음 단계를 함께 그리고 싶다면 연락 주세요.",
     },
   },
   {
@@ -377,15 +333,15 @@ ${body}
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
-${body.includes('data-taste="saju"') ? `<script src="/assets/taste.js?v=${TASTE_V}" defer></script>\n` : ""}${body.includes('data-taste="pet"') ? `<script src="/assets/pet.js?v=${PET_V}" defer></script>\n` : ""}</body>
+${body.includes('data-taste="saju"') ? `<script src="/assets/taste.js?v=${TASTE_V}" defer></script>\n` : ""}</body>
 </html>
 `;
 }
 
-const pageHead = (h1, sub) => `
-<section class="dark page-head">
+const pageHead = (h1, sub, kicker = "LEESSI LAB") => `
+<section class="dark page-head ph2">
   <div class="wrap">
-    <div><h1>${h1}</h1><p>${sub}</p></div>
+    <div><p class="eyebrow">${kicker}</p><h1>${h1}</h1><p>${sub}</p></div>
     ${lineArt}
   </div>
 </section>`;
@@ -394,7 +350,7 @@ const projectRows = (list) => `
 <ul class="rows">
   ${list
     .map(
-      (p) => `<li><a href="/projects/${p.slug}/"><span class="t">${p.title}${p.kind ? `<span class="k"> · ${p.kind}</span>` : ""}<span class="d">${p.tagline}</span></span>${stageBar(p.stage)}${ARROW}</a></li>`
+      (p) => `<li><a href="${p.href ?? `/projects/${p.slug}/`}"><span class="t">${p.title}${p.kind ? `<span class="k"> · ${p.kind}</span>` : ""}<span class="d">${p.tagline}</span></span>${stageBar(p.stage)}${ARROW}</a></li>`
     )
     .join("\n  ")}
 </ul>`;
@@ -414,25 +370,7 @@ const tasteSaju = (more) => `
   ${more ? `<p class="taste-more"><a href="/projects/saju/">인연록 자세히 보기 ${ARROW}</a></p>` : ""}
 </div>`;
 
-const tastePet = (more) => `
-<div class="pet-feature" data-taste="pet">
-  <div class="pet-copy">
-    <p class="taste-kicker">펫 키우기 · 맛보기</p>
-    <h3>보리와 하루 보내기</h3>
-    <p class="taste-lead">개발 중인 앱을 그대로 옮겨 온 체험판입니다. 휴대폰 화면 속 보리를 직접 돌봐 보세요.</p>
-    <ul class="pet-list">
-      <li><b>홈</b><span>밥그릇, 공, 침대를 눌러 밥을 주고, 놀아 주고, 재웁니다. 매일 바뀌는 오늘의 미션도 있습니다.</span></li>
-      <li><b>산책</b><span>사진관 앞 골목을 걸으며 발자국과 꽃을 줍고, 동네 친구를 만나 인사합니다.</span></li>
-      <li><b>옷장</b><span>모은 발자국으로 옷을 사고, 프리미엄 의상은 미리 입어 봅니다.</span></li>
-      <li><b>앨범</b><span>찍은 사진과 함께, 함께한 하루하루가 일기로 남습니다.</span></li>
-    </ul>
-    <div class="pet-rename"><label>이름 지어 주기 <input type="text" maxlength="6" value="보리" autocomplete="off"></label><button type="button" class="pet-reset">처음부터</button></div>
-    <p class="taste-note">진행 상황은 이 브라우저에만 저장되어 다음에 와도 이어집니다. 앱에서는 사진 한 장으로 우리 아이를 꼭 닮은 캐릭터가 태어나고, 꾸미기 아이템은 앱 안에서 구매합니다.</p>
-    ${more ? `<p class="taste-more"><a href="/projects/pet/">펫 키우기 자세히 보기 ${ARROW}</a></p>` : ""}
-  </div>
-  <div class="pet-phone"><div class="pp-screen pet-app"><noscript><img src="/assets/projects/pet/care.webp" alt="펫 키우기 돌봄 화면"></noscript></div></div>
-</div>`;
-const TASTES = { saju: tasteSaju, pet: tastePet };
+const TASTES = { saju: tasteSaju };
 
 const steps = `
 <ol class="steps">
@@ -476,7 +414,7 @@ const homeHero = `
     <div class="h-copy">
       <p class="eyebrow">LEESSI LAB · B1 Studio</p>
       <h1>작게 만들고,<br>직접 써 보고,<br><em>될 것만 키웁니다.</em></h1>
-      <p class="lead">이씨연구실은 지하 1층 작은 공간에서 앱과 서비스를 직접 만들고 시험하는 연구실입니다. 지금 네 가지를 만들고 있고, 그중 하나가 곧 세상에 나갑니다.</p>
+      <p class="lead">이씨연구실은 지하 1층 작은 공간에서 앱과 서비스를 직접 만들고 시험하는 연구실입니다. 지금 세 가지를 만들고 있고, 그중 하나가 곧 세상에 나갑니다.</p>
       <div class="h-acts">
         <a class="btn lamp" href="/store/bori/#notify">보리와 하루 무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a>
         <a class="h-link" href="#now">만들고 있는 것 보기</a>
@@ -534,14 +472,6 @@ const featTrade = (p) => `
   </div>
 </article>`;
 
-const featPet = (p) => `
-<a class="feat-row reveal" href="/projects/pet/">
-  <img src="/assets/projects/pet/care.webp" alt="" width="853" height="1844" loading="lazy" decoding="async">
-  <span class="t">${p.title}<span class="d">${p.tagline}</span></span>
-  ${stageBar(p.stage)}
-  ${ARROW}
-</a>`;
-
 const homeSteps = `
 <ol class="h-steps">
   <li><span class="n">01</span><h3>떠올린다</h3><p>소파에 앉아 나눈 이야기 중, 직접 써 보고 싶은 것을 고릅니다.</p></li>
@@ -549,6 +479,14 @@ const homeSteps = `
   <li><span class="n">03</span><h3>써 본다</h3><p>실제 사람에게 써 보게 하고, 숫자와 반응을 그대로 기록합니다.</p></li>
   <li><span class="n">04</span><h3>키운다</h3><p>반응이 확인된 것만 사업으로 키우고, 나머지는 배움으로 남깁니다.</p></li>
 </ol>`;
+
+const homeCta = `
+<section class="h-cta">
+  <div class="wrap">
+    <a class="h-cta-card dark-card reveal" href="/store/bori/#notify"><p class="kicker">Coming soon</p><h2>보리와 하루,<br>가장 먼저 만나기</h2><p>설치와 기본 이용은 무료예요. 사전예약하시면 출시하는 날 가장 먼저 알려 드립니다.</p><span class="btn lamp">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</span></a>
+    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>함께 시험해 볼<br>것이 있다면</h2><p>협업 제안, 테스터 참여, 제휴 문의 모두 반갑습니다. 연구실 소파에 앉아 이야기해도 좋습니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
+  </div>
+</section>`;
 
 const P_ = (slug) => PROJECTS.find((p) => p.slug === slug);
 pages["/"] = layout({
@@ -564,15 +502,13 @@ ${homeHero}
     <header class="h-head reveal"><p class="kicker">Now in the Lab</p><h2>지금 연구실에서<br>만들고 있는 것</h2><p>모두 실제로 동작하는 화면입니다.</p></header>
     ${featBori}
     <div class="feat-pair">${featSaju(P_("saju"))}${featTrade(P_("trade"))}</div>
-    ${featPet(P_("pet"))}
   </div>
 </section>
 
 <section class="section taste">
-  <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Try it here</p><h2>직접 만져 보기</h2><p>개발 중인 앱을 이 자리에서 바로 써 볼 수 있습니다.</p></header>
-    <div class="reveal">${tastePet(true)}</div>
-    <div class="taste-row reveal">${tasteSaju(true)}</div>
+  <div class="wrap taste-solo">
+    <header class="h-head reveal"><p class="kicker">Try it here</p><h2>직접 만져 보기</h2><p>인연록의 한 장면을 이 자리에서 바로 써 볼 수 있습니다. 생년월일만 고르면 됩니다.</p></header>
+    <div class="reveal">${tasteSaju(true)}</div>
   </div>
 </section>
 
@@ -585,12 +521,7 @@ ${homeHero}
 
 ${spaceBand()}
 
-<section class="h-cta">
-  <div class="wrap">
-    <a class="h-cta-card dark-card reveal" href="/store/bori/#notify"><p class="kicker">Coming soon</p><h2>보리와 하루,<br>가장 먼저 만나기</h2><p>설치와 기본 이용은 무료예요. 사전예약하시면 출시하는 날 가장 먼저 알려 드립니다.</p><span class="btn lamp">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</span></a>
-    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>함께 시험해 볼<br>것이 있다면</h2><p>협업 제안, 테스터 참여, 제휴 문의 모두 반갑습니다. 연구실 소파에 앉아 이야기해도 좋습니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
-  </div>
-</section>`,
+${homeCta}`,
 });
 
 pages["/lab/"] = layout({
@@ -599,22 +530,23 @@ pages["/lab/"] = layout({
   description: "이씨연구실 소개 — 지하 1층 25평, 미드센츄리 블랙 소파가 있는 작은 연구실과 일하는 원칙.",
   current: "lab",
   body: `
-${pageHead("연구실", "지하 1층, 검은 소파 옆에서.")}
+${pageHead("연구실", "지하 1층, 검은 소파 옆에서.", "About the Lab")}
 
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>이씨연구실은</h2></div>
-    <div class="prose reveal">
-      <p>이씨연구실은 하나의 사업자 안에서 여러 아이디어를 직접 만들어 보고 시험하는 작은 연구실입니다.</p>
-      <p>거창한 계획서보다 작동하는 시제품을 먼저 만듭니다. 실제 사람에게 써 보게 하고, 반응을 숫자로 확인한 뒤, 가능성이 보이는 것만 사업으로 키웁니다. 그렇지 않은 것은 정직하게 접고, 배운 것을 다음 실험에 씁니다.</p>
+<section class="section lab-intro">
+  <div class="wrap">
+    <p class="kicker reveal">이씨연구실은</p>
+    <p class="statement reveal">하나의 사업자 안에서 여러 아이디어를<br><em>직접 만들어 보고 시험하는</em> 작은 연구실입니다.</p>
+    <div class="lab-cols reveal">
+      <p>거창한 계획서보다 작동하는 시제품을 먼저 만듭니다. 실제 사람에게 써 보게 하고, 반응을 숫자로 확인한 뒤, 가능성이 보이는 것만 사업으로 키웁니다.</p>
+      <p>그렇지 않은 것은 정직하게 접고, 배운 것을 다음 실험에 씁니다. 지금은 ${PROJECTS.length}개의 프로젝트가 연구실 책상 위에 있습니다.</p>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>세 가지 원칙</h2></div>
-    <ol class="steps reveal" style="--cols:3">
+<section class="section h-way">
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">Principles</p><h2>세 가지 원칙</h2></header>
+    <ol class="h-steps three cards reveal">
       <li><span class="n">01</span><h3>작게 만든다</h3><p>가장 작은 형태로 빨리 만들어, 생각이 아니라 실물로 이야기합니다.</p></li>
       <li><span class="n">02</span><h3>그대로 공개한다</h3><p>프로젝트가 지금 어느 단계인지, 무엇을 시험하는지 숨기지 않습니다.</p></li>
       <li><span class="n">03</span><h3>알 때까지 한다</h3><p>될 때까지가 아니라 알 때까지. 접은 실험도 하나의 결과입니다.</p></li>
@@ -623,33 +555,48 @@ ${pageHead("연구실", "지하 1층, 검은 소파 옆에서.")}
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>일하는 방식</h2></div>
-    <div class="reveal">${steps}</div>
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">How we work</p><h2>크게 계획하기보다,<br>작게 만들어 확인합니다.</h2></header>
+    <div class="reveal">${homeSteps}</div>
   </div>
 </section>
 
-${spaceBand()}`,
+<section class="section h-now-sec">
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">On the desk</p><h2>지금 책상 위에 있는 것</h2></header>
+    <div class="reveal">${projectRows(PROJECTS)}</div>
+  </div>
+</section>
+
+${spaceBand()}
+${homeCta}`,
 });
 
 pages["/projects/"] = layout({
   path: "/projects/",
   title: "프로젝트",
-  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — 보리와 하루, 사주 앱, 펫 키우기 앱, 중소기업 해외 무역 서비스.",
+  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — 보리와 하루, 인연록, 중소기업 해외 무역 서비스.",
   current: "projects",
   body: `
-${pageHead("프로젝트", `지금 연구실에서 만들고 있는 ${["한", "두", "세", "네", "다섯"][PROJECTS.length] ?? PROJECTS.length + 1} 가지.`)}
+${pageHead("프로젝트", `지금 연구실에서 만들고 있는 ${["한", "두", "세", "네", "다섯"][PROJECTS.length - 1] ?? PROJECTS.length} 가지.`, "Projects")}
 
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>개발 중</h2><p>단계: ${STAGES.join(" → ")}</p></div>
-    <div class="reveal">
-      <a class="proj-launch" href="/store/bori/"><img src="/assets/store/bori/pc/pc-gift.webp" alt="보리와 하루 PC 화면" width="1200" height="900" loading="lazy"><span><small>곧 출시 · 설치 무료</small><b>보리와 하루</b><em>PC 바탕화면과 휴대폰 홈 화면에 사는 작은 강아지</em></span>${ARROW}</a>
-      ${projectRows(PROJECTS)}
-    </div>
+<section class="section h-now-sec">
+  <div class="wrap">
+    <div class="stage-key reveal"><span>진행 단계</span>${STAGES.map((t, i) => `<b><em>${String(i + 1).padStart(2, "0")}</em>${t}</b>`).join("<i></i>")}</div>
+    ${featBori}
+    <div class="feat-pair">${featSaju(P_("saju"))}${featTrade(P_("trade"))}</div>
   </div>
-</section>`,
+</section>
+
+${homeCta}`,
 });
+
+// 옮겨 간 주소: 예전 링크가 끊기지 않게 넘겨 준다
+const movedPage = (to, title) => `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${title} — ${INFO.name}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0; url=${to}">
+<script>location.replace(${JSON.stringify(to)} + location.search + location.hash);</script>
+</head><body><a href="${to}">${title}</a></body></html>`;
+pages["/projects/pet/"] = movedPage("/projects/", "프로젝트");
 
 const phone = (src, alt, eager = false) =>
   `<figure class="phone"><img src="${src}" alt="${alt}" width="853" height="1844"${eager ? "" : ' loading="lazy"'} decoding="async"></figure>`;
@@ -783,6 +730,7 @@ ${a.plans ? `
 }
 
 for (const p of PROJECTS) {
+  if (p.href) { pages[`/projects/${p.slug}/`] = movedPage(p.href, p.title); continue; }
   const idx = PROJECTS.indexOf(p);
   const nextP = PROJECTS[(idx + 1) % PROJECTS.length];
   pages[`/projects/${p.slug}/`] = layout({
@@ -834,7 +782,7 @@ const won = (n) => n.toLocaleString("ko-KR") + "원";
 const buyBtn = (id, label = "구매하기") => `<a class="btn buy" href="/store/order/?item=${id}">${label} ${ARROW.replace('class="arrow"', "")}</a>`;
 const storeCard = (p) => `
 <li class="shop-card reveal">
-  <a class="shop-img${p.phone ? " is-phone" : ""}" href="/store/${p.slug}/">${p.phone ? phone(p.cover, `${p.name} 화면`) : `<img src="${p.cover}" alt="${p.name} 대표 이미지" width="1260" height="1000" loading="lazy" decoding="async">`}</a>
+  <a class="shop-img${p.phone ? " is-phone" : ""}" href="/store/${p.slug}/">${p.phone ? phone(p.cover, `${p.name} 화면`) : `<img src="${p.card ?? p.cover}" alt="${p.name} 대표 이미지" width="1260" height="1000" loading="lazy" decoding="async">`}</a>
   <div class="shop-body">
     <p class="k">${p.kind}</p>
     <h2><a href="/store/${p.slug}/">${p.name}</a></h2>
@@ -850,25 +798,25 @@ pages["/store/"] = layout({
   description: `${INFO.name} 스토어 — ${PRODUCTS.map((p) => p.name).join(", ")}.`,
   current: "store",
   body: `
-${pageHead("스토어", "연구실에서 만든 것을, 쓰는 분께.")}
+${pageHead("스토어", "연구실에서 만든 것을, 쓰는 분께.", "Store")}
 
-<section class="section">
+<section class="section h-now-sec">
   <div class="wrap">
-    <ul class="shop-grid">${PRODUCTS.map(storeCard).join("")}
+    <ul class="shop-grid shop2">${PRODUCTS.map(storeCard).join("")}
     </ul>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>구매 안내</h2></div>
-    <dl class="kv reveal">
-      <dt>가격</dt><dd>모든 가격은 부가세 포함입니다.</dd>
-      <dt>결제</dt><dd>신용 · 체크카드, 간편결제</dd>
-      <dt>제공</dt><dd>디지털 상품으로, 결제 완료 즉시 화면과 이메일로 제공합니다. 배송은 없습니다.</dd>
-      <dt>환불</dt><dd>사용 전이면 7일 이내 전액 환불합니다. 자세한 기준은 <a class="u" href="/refund/">환불정책</a>을 따릅니다.</dd>
-      <dt>문의</dt><dd><a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a> · <a href="mailto:${INFO.email}">${INFO.email}</a></dd>
-    </dl>
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">Guide</p><h2>구매 안내</h2></header>
+    <ul class="info-cards reveal">
+      <li><h3>가격</h3><p>모든 가격은 부가세 포함입니다. 보리와 하루는 설치와 기본 이용이 무료이고, 앱 안 아이템만 골라서 삽니다.</p></li>
+      <li><h3>결제</h3><p>신용 · 체크카드, 간편결제</p></li>
+      <li><h3>제공</h3><p>디지털 상품으로, 결제 완료 즉시 화면과 이메일로 제공합니다. 배송은 없습니다.</p></li>
+      <li><h3>환불</h3><p>사용 전이면 7일 이내 전액 환불합니다. 자세한 기준은 <a class="u" href="/refund/">환불정책</a>을 따릅니다.</p></li>
+      <li><h3>문의</h3><p><a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a><br><a href="mailto:${INFO.email}">${INFO.email}</a></p></li>
+    </ul>
   </div>
 </section>`,
 });
@@ -1155,7 +1103,7 @@ pages["/store/order/"] = layout({
   description: `${INFO.name} 스토어 주문`,
   current: "store",
   body: `
-${pageHead("주문하기", "결제 전에 상품과 조건을 한 번 더 확인해 주세요.")}
+${pageHead("주문하기", "결제 전에 상품과 조건을 한 번 더 확인해 주세요.", "Order")}
 
 <section class="section">
   <div class="wrap order">
@@ -1244,33 +1192,28 @@ pages["/contact/"] = layout({
   description: `이씨연구실 문의 — 대표번호 ${INFO.tel}, ${INFO.address}.`,
   current: "contact",
   body: `
-${pageHead("문의", "협업, 테스터 참여, 제휴 모두 반갑습니다.")}
+${pageHead("문의", "협업, 테스터 참여, 제휴 모두 반갑습니다.", "Contact")}
 
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>연락처</h2></div>
-    <div class="reveal">
-      <p class="meta-label">대표번호</p>
-      <a class="big-line" href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a>
-      ${INFO.email ? `<p class="meta-label" style="margin-top:44px">이메일</p><a class="big-line" href="mailto:${INFO.email}">${INFO.email}</a>` : ""}
-      <p class="meta-label" style="margin-top:44px">찾아오는 길</p>
-      <p class="big-line" style="margin:0">${INFO.address}</p>
-      <p style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
-        <a class="btn" href="https://map.naver.com/p/search/${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">네이버 지도</a>
-        <a class="btn" href="https://map.kakao.com/?q=${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">카카오맵</a>
-      </p>
+<section class="section h-now-sec">
+  <div class="wrap">
+    <div class="c-cards">
+      <a class="c-card dark-card reveal" href="tel:${INFO.tel.replace(/-/g, "")}"><p class="kicker">Call</p><span class="c-big">${INFO.tel}</span><p>대표번호</p></a>
+      ${INFO.email ? `<a class="c-card reveal" href="mailto:${INFO.email}"><p class="kicker">Mail</p><span class="c-big c-mail">${INFO.email}</span><p>제안서나 자료는 메일로 보내 주세요.</p></a>` : ""}
+      <div class="c-card reveal"><p class="kicker">Visit</p><span class="c-big c-addr">${INFO.address}</span>
+        <p class="c-maps"><a class="btn" href="https://map.naver.com/p/search/${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/?q=${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">카카오맵</a></p>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>이런 이야기를<br>기다립니다</h2></div>
-    <div class="contact-grid reveal">
-      <div><h3>협업 · 제휴</h3><p>함께 만들거나, 연구실의 프로젝트를 사업으로 연결하고 싶은 분.</p></div>
-      <div><h3>테스터 참여</h3><p>개발 중인 앱과 서비스를 가장 먼저 써 보고 의견을 주실 분.</p></div>
-      <div><h3>공간 방문</h3><p>연구실에 들르고 싶다면 미리 연락 주세요. 소파 자리를 비워 두겠습니다.</p></div>
-    </div>
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">Talk to us</p><h2>이런 이야기를<br>기다립니다</h2></header>
+    <ol class="h-steps three reveal">
+      <li><span class="n">01</span><h3>협업 · 제휴</h3><p>함께 만들거나, 연구실의 프로젝트를 사업으로 연결하고 싶은 분.</p></li>
+      <li><span class="n">02</span><h3>테스터 참여</h3><p>개발 중인 앱과 서비스를 가장 먼저 써 보고 의견을 주실 분.</p></li>
+      <li><span class="n">03</span><h3>공간 방문</h3><p>연구실에 들르고 싶다면 미리 연락 주세요. 소파 자리를 비워 두겠습니다.</p></li>
+    </ol>
   </div>
 </section>`,
 });
@@ -1286,7 +1229,7 @@ for (const [slug, title, sub, fn] of [
     description: `${INFO.name} ${title}`,
     current: "",
     body: `
-${pageHead(title, sub)}
+${pageHead(title, sub, "Policy")}
 <section class="section">
   <div class="wrap split">
     <div class="label"><h2>${title}</h2><p>${INFO.name} · ${INFO.en}</p></div>
@@ -1345,7 +1288,7 @@ pages["/404.html"] = layout({
   description: "요청하신 페이지가 없습니다.",
   current: "",
   body: `
-${pageHead("불이 꺼진 방", "찾으시는 페이지가 없습니다.")}
+${pageHead("불이 꺼진 방", "찾으시는 페이지가 없습니다.", "404")}
 <section class="section"><div class="wrap"><a class="btn" href="/">처음으로 ${ARROW.replace('class="arrow"', "")}</a></div></section>`,
 });
 
@@ -1359,7 +1302,7 @@ for (const [route, html] of Object.entries(pages)) {
 }
 
 const today = new Date().toISOString().slice(0, 10);
-const urls = Object.keys(pages).filter((r) => !r.endsWith(".html") && !PRODUCTS.some((p) => r === `/${p.slug}/`));
+const urls = Object.keys(pages).filter((r) => !r.endsWith(".html") && !pages[r].includes('content="noindex"'));
 writeFileSync(
   join(ROOT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

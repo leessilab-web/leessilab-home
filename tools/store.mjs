@@ -18,6 +18,7 @@ export const PRODUCTS = [
     tagline: "내 화면 위에 사는 작은 강아지.",
     intro: "PC 바탕화면 위를, 휴대폰에선 홈 화면 위를 걸어 다니는 작은 강아지 보리. 보리와 수다를 떨다 \"갖고 싶은 거 있어?\" 물어보면, 보리가 말한 그 아이템을 직접 만들어 선물할 수 있어요. 깜짝 이벤트와 미니게임 6가지, 옷 58가지까지 — 하루가 끝나면 함께한 일이 일기처럼 남습니다.",
     cover: "/assets/store/bori/cover.webp",
+    card: "/assets/store/bori/pc/pc-gift.webp", // 스토어 목록 카드: PC 화면을 대표로
     from: "무료",
     presale: true,
     // 상품 페이지 맨 위 플레이 영상: 릴스를 보고 들어온 사람용 상세 영상 (장면마다 설명 자막이 영상에 들어 있어 cues 는 비움)
