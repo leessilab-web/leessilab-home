@@ -1109,3 +1109,30 @@ html.has-cursor.cur-on, html.has-cursor.cur-on body, html.has-cursor.cur-on a, h
 .shot-stage .browserish { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: 10px 10px 0 0; box-shadow: 0 0 0 5px #1b1713, 0 24px 34px -18px rgba(40,25,10,.55); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
 .shot-stage:hover .browserish { transform: translateY(-4px); }
 .feat-pair .phones img { box-shadow: 0 0 0 4px #1b1713, 0 24px 34px -18px rgba(40,25,10,.55); }
+
+/* ================================================================ 톤 통일 (2026-12-05)
+   기준: 검정·크림·호두나무·램프 호박색, 명조 글씨, 기기 틀은 모두 짙은 갈흑색(#1b1713) */
+/* 기기 틀 통일: 모니터도 휴대폰·브라우저와 같은 짙은 틀 */
+.monitor { background: #1b1713; padding: 9px; border-radius: 14px; box-shadow: 0 0 0 1px #3a332b, 0 40px 60px -30px rgba(0,0,0,.7); }
+.slides { background: var(--cream); border-radius: 6px; }
+
+/* 스토어 목록: 두 상품 모두 어두운 램프 바탕 위에 기기 틀 */
+.shop-img.is-pc { background: var(--black); position: relative; }
+.shop-img.is-pc::before { content: ""; position: absolute; width: 80%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(224,169,91,.16), transparent); }
+.shop-img.is-pc .pc { position: relative; display: block; width: 70%; padding: 7px; background: #1b1713; border-radius: 10px; box-shadow: 0 0 0 1px #3a332b, 0 30px 40px -24px rgba(0,0,0,.8); }
+.shop-img.is-pc .pc img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
+.shop-img.is-pc:hover img { transform: none; }
+.shop-img.is-phone::before { background: radial-gradient(closest-side, rgba(224,169,91,.16), transparent); }
+
+/* 보리 주요 기능 카드: 분홍·보라 대신 크림 카드, 호두나무색 태그, 명조 제목 */
+.hl, .hl-main { background: #fbf6ee; border: 1px solid var(--line); border-radius: 20px; }
+.hl-main { background: linear-gradient(135deg, #f8f1e5, #efe4d2); }
+.hl-tag, .hl-main .hl-tag { background: transparent; color: var(--walnut); border: 1px solid rgba(94,63,42,.45); padding: 2px 11px; font: 400 12px/1.6 var(--serif-body); letter-spacing: .04em; }
+.hl h3 { font-weight: 400; -webkit-text-stroke: .35px currentColor; }
+.hl-imgs img { border-radius: 10px; box-shadow: 0 0 0 1px var(--line), 0 14px 26px -18px rgba(60,30,20,.45); }
+
+/* 화면 모음: PC 화면 사진도 같은 짙은 틀 */
+.shots img { border-radius: 8px; box-shadow: 0 0 0 6px #1b1713, 0 28px 50px -30px rgba(40,25,10,.5); }
+
+/* 영상 위 버튼 글씨도 사이트 글꼴로 */
+.pv-tabs button, .pv-sound { font-family: var(--serif-body); font-weight: 700; }

@@ -778,7 +778,7 @@ const won = (n) => n.toLocaleString("ko-KR") + "원";
 const buyBtn = (id, label = "구매하기") => `<a class="btn buy" href="/store/order/?item=${id}">${label} ${ARROW.replace('class="arrow"', "")}</a>`;
 const storeCard = (p) => `
 <li class="shop-card reveal">
-  <a class="shop-img${p.phone ? " is-phone" : ""}" href="/store/${p.slug}/">${p.phone ? phone(p.cover, `${p.name} 화면`) : `<img src="${p.card ?? p.cover}" alt="${p.name} 대표 이미지" width="1260" height="1000" loading="lazy" decoding="async">`}</a>
+  <a class="shop-img${p.phone ? " is-phone" : " is-pc"}" href="/store/${p.slug}/">${p.phone ? phone(p.cover, `${p.name} 화면`) : `<span class="pc"><img src="${p.card ?? p.cover}" alt="${p.name} 대표 이미지" width="1200" height="900" loading="lazy" decoding="async"></span>`}</a>
   <div class="shop-body">
     <p class="k">${p.kind}</p>
     <h2><a href="/store/${p.slug}/">${p.name}</a></h2>
