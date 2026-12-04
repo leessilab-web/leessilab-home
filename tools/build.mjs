@@ -870,7 +870,7 @@ const demoHtml = (p) => {
     ? `<video class="pv-video" src="${d.video}" poster="${d.poster}" muted loop playsinline preload="metadata" data-cues='${attr(d.cues)}'></video>`
     : `<div class="pv-scenes" data-scenes='${attr(d.scenes)}'></div>`;
   const pc = d.pc ? `<video class="pv-video pv-pc" src="${d.pc.video}" poster="${d.pc.poster}" muted loop playsinline preload="none" data-cues='${attr(d.pc.cues)}'></video>` : "";
-  const tabs = d.pc ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">📱 휴대폰</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC</button></div>' : "";
+  const tabs = d.pc ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">🐶 소개 영상</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 화면</button></div>' : "";
   return `<figure class="pv${d.video ? " cap-top is-video" : ""}" data-pv>${tabs}<div class="pv-screen">${inner}${pc}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${d.video && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption data-m="${d.note}"${d.pc ? ` data-pc="${d.pc.note}"` : ""}>${d.note}</figcaption></figure>`;
 };
 const presaleHero = (p) => `<section class="dark app-hero product-hero presale-hero">

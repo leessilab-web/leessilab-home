@@ -20,8 +20,9 @@ export const PRODUCTS = [
     cover: "/assets/store/bori/cover.webp",
     from: "2,900원",
     presale: true,
-    // 상품 페이지 맨 위 플레이 영상 (안드로이드 에뮬레이터 실제 녹화, android/test/demo-record.mjs)
-    demo: { video: "/assets/store/bori/demo.mp4", poster: "/assets/store/bori/demo-poster.webp", note: "실제 앱 화면 녹화 · 배경 화면은 연출 · 대화 장면은 실제 AI 답변을 다시 재생 · 음악은 자체 제작", sound: true, cues: [],
+    // 상품 페이지 맨 위 플레이 영상 = 인스타 릴스와 같은 '직장인의 하루' 영상 (자막이 영상에 들어 있어 cues 는 비움)
+    // 예전 휴대폰 기능 영상: /assets/store/bori/demo.mp4 (+ demo-poster.webp)
+    demo: { video: "/assets/store/bori/reel-office.mp4", poster: "/assets/store/bori/reel-office-poster.webp", note: "실제 PC 버전 화면 녹화 · 바탕화면과 업무 창은 연출 · 음악은 자체 제작", sound: true, cues: [],
       pc: { video: "/assets/store/bori/demo-pc.mp4", poster: "/assets/store/bori/demo-pc-poster.webp", note: "실제 PC 버전 화면 녹화 · 바탕화면 꾸밈은 연출", cues: [[0, "꾸민 바탕화면 위에 사는 보리"], [5.6, "영상을 틀면 팝콘 냠냠"], [12.7, "쇼핑하면 택배 상자가 쿵"], [20.4, "SNS를 보면 하트 뿅뿅"], [26.9, "음악을 틀면 같이 들썩"], [34, "집중할 땐 옆에서 응원"]] } },
     // 기능 소개 카드 (사진은 홍보 영상에서 뽑은 장면)
     highlights: [
