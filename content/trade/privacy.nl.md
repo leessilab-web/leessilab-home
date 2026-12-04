@@ -1,0 +1,97 @@
+# LEESSI LAB Privacybeleid
+
+Dit is een Nederlandse vertaling van het Koreaanse Privacybeleid, die voor het gemak wordt verstrekt. Bij verschillen tussen de versies prevaleert de Koreaanse versie.
+
+LEESSI LAB (이씨연구실, de "Onderneming") hanteert dit Privacybeleid om de persoonsgegevens van gebruikers te beschermen op grond van de Koreaanse Wet bescherming persoonsgegevens (Personal Information Protection Act, PIPA) en om daarmee verband houdende klachten snel te behandelen.
+
+## Artikel 1 (Verwerkte gegevens, doeleinden, rechtsgrond en bewaartermijn)
+
+Wij verwerken uitsluitend het minimum dat nodig is voor de onderstaande doeleinden. "Rechtsgrond" verwijst naar artikel 15, lid 1, PIPA.
+
+| Categorie | Gegevens | Doel | Rechtsgrond | Bewaartermijn |
+|---|---|---|---|---|
+| Registratie (iedereen) | E-mailadres, wachtwoord (versleuteld opgeslagen), weergavenaam, land, type lid (verkoper/koper) | Identificatie van leden, inloggen, dienstmeldingen | Uitvoering van de overeenkomst (punt 4) | Tot verwijdering van het account |
+| Toelating van verkopers | Ondernemingsregistratienummer, bedrijfsnaam (Koreaans/Engels), naam van de vertegenwoordiger, oprichtingsdatum, Engels adres, naam, telefoonnummer en e-mailadres van de contactpersoon, handelsregistratienummer voor buitenlandse handel (optioneel), nummer van toegelaten exporteur (optioneel) | Verificatie van de onderneming, toelatingsbeoordeling, exporteursgegevens op exportdocumenten | Uitvoering van de overeenkomst (punt 4); optionele gegevens alleen indien ingevuld | Tot verwijdering van het account, of langer indien de wet dit vereist |
+| Documenten van verkopers | Door verkopers geüploade bestanden (bewijs van ondernemingsregistratie, volmacht, kopie van bankrekening, certificaten enz.) en de daaruit door AI uitgelezen waarden (bedrijfsnaam, nummers enz.) | Toelatingsbeoordeling, controle van de consistentie van documenten | Uitvoering van de overeenkomst (punt 4) | Verwijderd binnen 30 dagen na verwijdering van het account (gegevens van de toelatingsbeoordeling worden 3 jaar bewaard en daarna verwijderd) |
+| Resultaten van raadplegingen bij overheidsinstanties | Resultaten van raadplegingen bij de bedrijfsstatusdienst van de Koreaanse Nationale Belastingdienst (National Tax Service), de Public Procurement Service, het fabrieksregister, de Korea Customs Service en productveiligheidsraadplegingen | Toelatingsbeoordeling, controle van certificeringen en exporthistorie | Uitvoering van de overeenkomst (punt 4) | Gelijk aan de gegevens van de toelatingsbeoordeling |
+| Onderneming van de koper | Bedrijfsnaam, land, stad, adres, telefoonnummer, website | Offerteaanvragen, gesprekken met verkopers | Uitvoering van de overeenkomst (punt 4) | Tot verwijdering van het account |
+| Handelsactiviteiten | Offerteaanvragen en berichten, en aan gesprekken toegevoegde bestanden (tekeningen, foto's, offertes); gegevens van export- en importdossiers (bedrijfsnaam, adres, contactpersoon en e-mailadres van de koper, producten, voorwaarden, documentnummers, verzend- en betalingsgegevens) | Bezorgen van offertes en berichten, beheer van exportwerkzaamheden | Uitvoering van de overeenkomst (punt 4) | Tot verwijdering van het account; transactiegegevens gedurende de wettelijk vereiste termijn |
+| AI-assistent | Inhoud van AI-chats | Opstellen van productaanbiedingen en offerteaanvragen | Uitvoering van de overeenkomst (punt 4) | Na het genereren van het antwoord niet op onze servers opgeslagen. Zie artikel 3 voor de bewaartermijn bij de AI-aanbieder |
+| Automatisch verzameld | Toegangslogboeken (tijdstip, IP-adres); browseropslag (ingelogd blijven, weergave-instellingen) | Beveiliging, fraudepreventie, ingelogd blijven | Wettelijke verplichting (punt 2), gerechtvaardigd belang (punt 6) | Toegangslogboeken 3 maanden (Koreaanse Wet bescherming communicatiegeheim (Protection of Communications Secrets Act)) |
+
+- **Door anderen ingevoerde gegevens:** een verkoper kan in een exportdossier de naam en het e-mailadres van een contactpersoon van de koper invoeren. Deze worden uitsluitend gebruikt voor de exportwerkzaamheden van die verkoper. Op verzoek van de betrokkene delen wij de herkomst en het doel ervan mee en staken wij de verwerking (artikel 20 PIPA).
+- **Kinderen jonger dan 14 jaar:** de Dienst is bestemd voor handel tussen ondernemingen. Kinderen jonger dan 14 jaar kunnen zich niet registreren en wij verzamelen hun gegevens niet.
+- **Gevoelige gegevens en unieke identificatiemiddelen:** deze verwerken wij niet. Een ondernemingsregistratienummer is geen uniek identificatiemiddel in de zin van de PIPA. Wij vragen gebruikers om inwonersregistratienummers af te schermen voordat zij documenten uploaden.
+- **Gepseudonimiseerde gegevens:** deze verwerken wij niet.
+- **Marketing:** wij versturen geen marketingberichten zonder toestemming. E-mail wordt uitsluitend gebruikt voor dienstmeldingen (nieuwe berichten, beoordelingsresultaten).
+
+## Artikel 2 (Verstrekking aan derden)
+
+Wij verstrekken persoonsgegevens niet aan derden zonder toestemming of wettelijke grondslag. Vanwege de werking van de Dienst kan de handelstegenpartij het volgende inzien:
+
+| Ontvanger | Gegevens | Doel |
+|---|---|---|
+| Koper (die een offerte heeft aangevraagd) | Openbare bedrijfsgegevens van de verkoper (bedrijfsnaam, stad, website, introductie, verificatiestatus). **De naam van de vertegenwoordiger, het telefoonnummer, het e-mailadres en bedrijfsdocumenten worden niet getoond** | Controle van de leverancier, aanvragen van offertes |
+| Verkoper (die een offerteaanvraag heeft ontvangen) | Weergavenaam, bedrijfsnaam en land van de koper, inhoud van berichten | Offertes en antwoorden |
+| Koper (wanneer een verkoper een exportdossier aan het gesprek koppelt) | Voortgang van dat exportdossier | Delen van de voortgang van de transactie |
+
+Wij kunnen gegevens verstrekken aan opsporingsinstanties voor zover wettelijke procedures dit vereisen.
+
+## Artikel 3 (Verwerkers en doorgifte naar het buitenland)
+
+Wij besteden de onderstaande verwerking uit aan deze aanbieders. Sommige gegevens worden naar het buitenland doorgegeven. Deze doorgiften betreffen verwerking en opslag die nodig zijn voor de uitvoering van de dienstverleningsovereenkomst en worden in dit beleid bekendgemaakt (artikel 28-8, lid 1, punt 3, PIPA).
+
+| Ontvanger (land, contact) | Gegevens | Doel | Wanneer en hoe | Bewaartermijn |
+|---|---|---|---|---|
+| Supabase Pte. Ltd. (gegevens opgeslagen in de regio Seoul, Korea; privacy@supabase.com) | Alle gegevens in artikel 1 | Authenticatie, database en bestandsopslag | Bij elk gebruik van de Dienst; versleutelde netwerkoverdracht | Tot het einde van de verwerkingsovereenkomst |
+| Anthropic PBC (VS; privacy@anthropic.com) | Inhoud van AI-chats; wanneer een beheerder het uitlezen van documenten uitvoert, door de verkoper geüploade bestanden (bijv. bewijs van ondernemingsregistratie) | Genereren van AI-antwoorden, uitlezen van waarden uit documenten | Bij gebruik van de AI-assistent of beoordeling van documenten door een beheerder; versleutelde API-overdracht | Verwijderd binnen 30 dagen na ontvangst of generering; tot 2 jaar indien gemarkeerd door geautomatiseerde controles op het gebruiksbeleid (Anthropic Privacy Center, stand per 1 juli 2026). Niet gebruikt voor AI-training |
+| Plus Five Five, Inc. (Resend; VS; support@resend.com) | E-mailadres van de ontvanger, inhoud van de melding (nieuw bericht, beoordelingsresultaat) | Verzenden van e-mailmeldingen | Wanneer een melding wordt geactiveerd; versleutelde API-overdracht | 30 dagen (bewaartermijn van Resend volgens de prijspagina, gecontroleerd op 4 dec. 2026) |
+
+- Gebruikers kunnen deze doorgiften naar het buitenland weigeren. In dat geval kunnen zij geen gebruikmaken van registratie (Supabase), de AI-assistent of het uitlezen van documenten (Anthropic), of e-mailmeldingen (Resend). Om alleen e-mailmeldingen uit te schakelen, kunt u contact met ons opnemen via het adres in artikel 8.
+- Raadplegingen bij overheidsinstanties: bij de toelating van verkopers sturen wij het ondernemingsregistratienummer en bijbehorende gegevens naar de bedrijfsstatusdienst van de Koreaanse Nationale Belastingdienst (National Tax Service) (via het Koreaanse portaal voor overheidsgegevens) en naar openbare registers (Public Procurement Service, fabrieksregister, Korea Customs Service, Product Safety Information Center).
+- Indien een aanbieder verandert, zullen wij dit beleid bijwerken.
+
+## Artikel 4 (Verwijdering)
+
+1. Wanneer de bewaartermijn afloopt of het doel is bereikt, verwijderen wij de gegevens onverwijld (binnen 5 dagen).
+2. Elektronische bestanden worden zodanig verwijderd dat zij niet kunnen worden hersteld; papier wordt versnipperd.
+3. Gegevens die wij wettelijk moeten bewaren, worden afzonderlijk opgeslagen en uitsluitend voor dat doel gebruikt.
+4. Accounts waarop langer dan één jaar niet is ingelogd, kunnen na voorafgaande kennisgeving worden opgeschoond.
+
+## Artikel 5 (Uw rechten)
+
+1. U kunt op elk moment uw persoonsgegevens inzien, laten corrigeren of verwijderen of de verwerking ervan laten opschorten, en u kunt uw account opheffen.
+2. Wijzig de gegevens zelf op het scherm met bedrijfsgegevens of het accountscherm, of e-mail de functionaris genoemd in artikel 8; wij handelen binnen 10 dagen. U kunt een verzoek ook via een gemachtigde indienen.
+3. Gegevens die wij wettelijk moeten bewaren, kunnen ondanks een verzoek tot verwijdering gedurende die termijn worden bewaard; wij delen u de reden mee.
+4. **Geautomatiseerde besluiten:** wij beslissen nooit uitsluitend door AI over goedkeuring of afwijzing van de toelating. Het uitlezen van documenten door AI dient als referentie voor de beheerder; een mens neemt de definitieve beslissing.
+
+## Artikel 6 (Beveiligingsmaatregelen)
+
+- Toegangscontrole op rijniveau in de database (RLS): gebruikers zien alleen de gegevens van hun eigen onderneming en hun eigen gesprekken.
+- Niet-openbare documenten kunnen alleen door de verkoper en beheerders worden geopend.
+- Alle overdrachten zijn versleuteld (HTTPS). Wachtwoorden worden versleuteld opgeslagen.
+- Servergeheimen blijven op de server en worden niet in de app-code opgenomen. Wij vermijden het vastleggen van persoonsgegevens, zoals e-mailadressen, in serverlogboeken.
+- Beheerdersrechten worden aan zo weinig mogelijk personen toegekend en toekenningen worden vastgelegd.
+
+## Artikel 7 (Browseropslag)
+
+1. Wij gebruiken browseropslag (localStorage, sessionStorage) om u ingelogd te houden en weergave-instellingen (taal, land) te onthouden. Wij gebruiken geen advertentie- of trackingcookies.
+2. U kunt sitegegevens wissen of blokkeren in uw browserinstellingen. Bij blokkering blijft u niet ingelogd.
+3. In de demomodus wordt alles wat u invoert uitsluitend in die browser opgeslagen.
+
+## Artikel 8 (Functionaris voor privacy)
+
+| Functie | Gegevens |
+|---|---|
+| Functionaris voor privacy | 이준연 (Vertegenwoordiger) |
+| Contact | leessilab@gmail.com |
+
+Voor het melden van of advies over een privacyschending (Korea):
+- Personal Information Infringement Report Center: privacy.kisa.or.kr, 118
+- Personal Information Dispute Mediation Committee: www.kopico.go.kr, 1833-6972
+- Hoogste Openbaar Ministerie (Supreme Prosecutors' Office): www.spo.go.kr, 1301
+- Koreaanse Nationale Politie (Korean National Police Agency): ecrm.police.go.kr, 182
+
+## Artikel 9 (Wijzigingen)
+
+Dit beleid treedt in werking op 4 december 2026. Bij wijzigingen maken wij dit 7 dagen vóór de inwerkingtreding bekend in de app en op de website (30 dagen indien de wijziging nadelig is voor gebruikers), en blijft de vorige versie beschikbaar.

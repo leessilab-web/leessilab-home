@@ -1,0 +1,97 @@
+# LEESSI LAB privaatsuspoliitika
+
+See on korea keeles koostatud privaatsuspoliitika eestikeelne tõlge, mis on esitatud teie mugavuse huvides. Kui versioonid erinevad, on ülimuslik koreakeelne versioon.
+
+LEESSI LAB (이씨연구실, edaspidi „Ettevõte“) on kehtestanud käesoleva privaatsuspoliitika, et kaitsta kasutajate isikuandmeid Korea isikuandmete kaitse seaduse (Personal Information Protection Act, PIPA) alusel ja lahendada sellega seotud kaebusi viivitamata.
+
+## Artikkel 1 (Töödeldavad andmed, eesmärgid, õiguslik alus ja säilitamine)
+
+Töötleme üksnes allpool nimetatud eesmärkideks vajalikku miinimumi. „Alus“ viitab PIPA artikli 15 lõikele 1.
+
+| Kategooria | Andmed | Eesmärk | Alus | Säilitamine |
+|---|---|---|---|---|
+| Registreerumine (kõik) | E-post, parool (säilitatakse krüpteeritult), kuvatav nimi, riik, liikme tüüp (müüja/ostja) | Liikmete tuvastamine, sisselogimine, teenuseteated | Lepingu täitmine (punkt 4) | Kuni konto kustutamiseni |
+| Müüja liitumine | Ettevõtja registreerimisnumber, ettevõtte nimi (korea/inglise keeles), esindaja nimi, tegevuse alustamise kuupäev, ingliskeelne aadress, kontaktisiku nimi, telefon ja e-post, kaubandustegevuse number (valikuline), heakskiidetud eksportija number (valikuline) | Ettevõtja kontrollimine, liitumiskontroll, eksportija andmed ekspordidokumentides | Lepingu täitmine (punkt 4); valikulised andmed ainult nende sisestamisel | Kuni konto kustutamiseni või kauem, kui seadus seda nõuab |
+| Müüja dokumendid | Müüjate üleslaaditud failid (ettevõtja registreerimistunnistus, volikiri, pangakonto koopia, sertifikaadid jms) ja tehisintellekti poolt neist loetud väärtused (ettevõtte nimi, numbrid jms) | Liitumiskontroll, dokumentide kooskõla kontrollimine | Lepingu täitmine (punkt 4) | Kustutatakse 30 päeva jooksul pärast konto kustutamist (liitumiskontrolli andmeid säilitatakse 3 aastat, seejärel kustutatakse) |
+| Avalike asutuste päringute tulemused | Korea Riikliku Maksuameti ettevõtja staatuse, Riigihangete Ameti, tehaste registri, Korea Tolliameti ja tooteohutuse päringute tulemused | Liitumiskontroll, sertifikaatide ja ekspordiandmete kontrollimine | Lepingu täitmine (punkt 4) | Sama mis liitumiskontrolli andmetel |
+| Ostja ettevõte | Ettevõtte nimi, riik, linn, aadress, telefon, veebisait | Hinnapäringud, vestlused müüjatega | Lepingu täitmine (punkt 4) | Kuni konto kustutamiseni |
+| Kaubandustegevus | Hinnapäringud ja sõnumid ning vestlustele lisatud failid (joonised, fotod, hinnapakkumised); ekspordi- ja impordijuhtumite andmed (ostja ettevõtte nimi, aadress, kontaktisik, e-post, tooted, tingimused, dokumentide numbrid, saadetiste ja maksete andmed) | Hinnapakkumiste ja sõnumite edastamine, ekspordiga seotud töö haldamine | Lepingu täitmine (punkt 4) | Kuni konto kustutamiseni; tehinguandmed seadusega nõutud perioodi jooksul |
+| Tehisintellekti assistent | Tehisintellektiga vestluse sisu | Tootekirjelduste ja hinnapäringute mustandite koostamine | Lepingu täitmine (punkt 4) | Pärast vastuse loomist meie serverites ei säilitata. Tehisintellekti teenusepakkuja säilitamise kohta vt artikkel 3 |
+| Automaatselt kogutav | Juurdepääsulogid (aeg, IP-aadress); brauseri salvestusruum (sisselogituks jäämine, kuvaseaded) | Turvalisus, pettuste ennetamine, sisselogituks jäämine | Õiguslik kohustus (punkt 2), õigustatud huvi (punkt 6) | Juurdepääsulogid 3 kuud (Korea sidesaladuse kaitse seadus) |
+
+- **Teiste sisestatud andmed:** müüja võib sisestada ekspordijuhtumisse ostja kontaktisiku nime ja e-posti aadressi. Neid kasutatakse üksnes selle müüja ekspordiga seotud töös. Andmesubjekti taotlusel teatame talle andmete allika ja eesmärgi ning lõpetame nende töötlemise (PIPA artikkel 20).
+- **Alla 14-aastased lapsed:** Teenus on mõeldud ettevõtetevaheliseks kaubanduseks. Alla 14-aastased lapsed ei saa registreeruda ja me ei kogu nende andmeid.
+- **Delikaatsed andmed ja unikaalsed identifikaatorid:** me neid ei töötle. Ettevõtja registreerimisnumber ei ole PIPA tähenduses unikaalne identifikaator. Palume kasutajatel enne dokumentide üleslaadimist isikukoodid (resident registration number) varjata.
+- **Pseudonüümitud andmed:** me neid ei töötle.
+- **Turundus:** me ei saada turundussõnumeid ilma nõusolekuta. E-posti kasutatakse üksnes teenuseteadete jaoks (uued sõnumid, kontrolli tulemused).
+
+## Artikkel 2 (Andmete edastamine kolmandatele isikutele)
+
+Me ei edasta isikuandmeid kolmandatele isikutele ilma nõusoleku või õigusliku aluseta. Teenuse toimimise tõttu näeb tehingu vastaspool järgmist:
+
+| Saaja | Andmed | Eesmärk |
+|---|---|---|
+| Ostja (kes küsis hinnapakkumist) | Müüja avalik ettevõtteteave (ettevõtte nimi, linn, veebisait, tutvustus, kontrollimise staatus). **Esindaja nime, telefoni, e-posti ja ettevõtte dokumente ei kuvata** | Tarnija kontrollimine, hinnapakkumiste küsimine |
+| Müüja (kes sai hinnapäringu) | Ostja kuvatav nimi, ettevõtte nimi ja riik, sõnumi sisu | Hinnapakkumised ja vastused |
+| Ostja (kui müüja seob ekspordijuhtumi vestlusega) | Selle ekspordijuhtumi edenemine | Tehingu edenemise jagamine |
+
+Võime esitada andmeid uurimisasutustele õigusliku menetlusega nõutud ulatuses.
+
+## Artikkel 3 (Volitatud töötlejad ja edastamine välismaale)
+
+Usaldame allpool nimetatud töötlemise järgmistele teenusepakkujatele. Osa andmetest edastatakse välismaale. Need edastamised on teenuslepingu täitmiseks vajalik töötlemine ja säilitamine ning need on avalikustatud käesolevas poliitikas (PIPA artikli 28-8 lõike 1 punkt 3).
+
+| Saaja (riik, kontakt) | Andmed | Eesmärk | Millal ja kuidas | Säilitamine |
+|---|---|---|---|---|
+| Supabase Pte. Ltd. (andmed säilitatakse Korea Souli regioonis; privacy@supabase.com) | Kõik artiklis 1 nimetatud andmed | Autentimine, andmebaas ja failide salvestamine | Teenuse igakordsel kasutamisel; krüpteeritud võrguedastus | Kuni töötlemislepingu lõppemiseni |
+| Anthropic PBC (USA; privacy@anthropic.com) | Tehisintellektiga vestluse sisu; kui haldur käivitab dokumentide lugemise, siis müüja üleslaaditud failid (nt ettevõtja registreerimistunnistus) | Tehisintellekti vastuste loomine, väärtuste lugemine dokumentidest | Tehisintellekti assistendi kasutamisel või kui haldur dokumente kontrollib; krüpteeritud API-edastus | Kustutatakse 30 päeva jooksul pärast saamist või loomist; kuni 2 aastat, kui automaatne kasutuspoliitika kontroll on need märgistanud (Anthropic Privacy Center, seisuga 2026-07-01). Tehisintellekti treenimiseks ei kasutata |
+| Plus Five Five, Inc. (Resend; USA; support@resend.com) | Saaja e-posti aadress, teate sisu (uus sõnum, kontrolli tulemus) | E-posti teavituste saatmine | Teate käivitumisel; krüpteeritud API-edastus | 30 päeva (Resendi hinnakirja lehel märgitud andmete säilitamise periood, kontrollitud 2026-12-04) |
+
+- Kasutajad võivad nendest välismaale edastamistest keelduda. Sel juhul ei saa nad kasutada registreerumist (Supabase), tehisintellekti assistenti ega dokumentide lugemist (Anthropic) ega e-posti teavitusi (Resend). Üksnes e-posti teavituste väljalülitamiseks võtke meiega ühendust artiklis 8 toodud aadressil.
+- Avalike asutuste päringud: müüja liitumise käigus saadame ettevõtja registreerimisnumbri ja sellega seotud andmed Korea Riikliku Maksuameti ettevõtja staatuse teenusele (Korea avaandmete portaali kaudu) ning avalikele registritele (Riigihangete Amet, tehaste register, Korea Tolliamet, Tooteohutuse Teabekeskus).
+- Teenusepakkuja muutumisel ajakohastame käesolevat poliitikat.
+
+## Artikkel 4 (Kustutamine)
+
+1. Kui säilitamisperiood lõpeb või eesmärk on saavutatud, kustutame andmed viivitamata (5 päeva jooksul).
+2. Elektroonilised failid kustutatakse nii, et neid ei ole võimalik taastada; paberdokumendid purustatakse.
+3. Andmeid, mida seadus kohustab meid säilitama, hoitakse eraldi ja kasutatakse üksnes sel eesmärgil.
+4. Kontod, millesse ei ole rohkem kui ühe aasta jooksul sisse logitud, võidakse pärast eelnevat teatamist korrastada.
+
+## Artikkel 5 (Teie õigused)
+
+1. Võite igal ajal oma isikuandmetega tutvuda, neid parandada, kustutada või nõuda nende töötlemise peatamist ning võite oma konto sulgeda.
+2. Saate andmeid ise muuta ettevõtteteabe või konto kuval või saata e-kirja artiklis 8 nimetatud vastutavale isikule; me tegutseme 10 päeva jooksul. Taotluse võite esitada ka esindaja kaudu.
+3. Andmeid, mida seadus kohustab meid säilitama, võidakse kustutamistaotlusest hoolimata säilitada selle perioodi jooksul; teatame teile põhjuse.
+4. **Automatiseeritud otsused:** me ei otsusta kunagi liitumise heakskiitmist või tagasilükkamist üksnes tehisintellekti abil. Tehisintellekti dokumendilugemine on haldurile abiks; lõpliku otsuse teeb inimene.
+
+## Artikkel 6 (Turvameetmed)
+
+- Andmebaasi reataseme juurdepääsukontroll (RLS): kasutajad näevad üksnes oma ettevõtte ja oma vestluste andmeid.
+- Privaatseid dokumente saavad avada üksnes müüja ja haldurid.
+- Kõik edastused on krüpteeritud (HTTPS). Paroolid säilitatakse krüpteeritult.
+- Serveri saladused jäävad serverisse ja neid ei lisata rakenduse koodi. Väldime isikuandmete, näiteks e-posti aadresside, kirjutamist serverilogidesse.
+- Halduri õigused antakse võimalikult vähestele isikutele ja nende andmine registreeritakse.
+
+## Artikkel 7 (Brauseri salvestusruum)
+
+1. Kasutame brauseri salvestusruumi (localStorage, sessionStorage), et hoida teid sisselogituna ja jätta meelde kuvaseaded (keel, riik). Me ei kasuta reklaami- ega jälgimisküpsiseid.
+2. Saidi andmeid saate kustutada või blokeerida oma brauseri seadetes. Blokeerimise korral ei jää te sisselogituks.
+3. Demorežiimis salvestatakse kõik sisestatud andmed üksnes selles brauseris.
+
+## Artikkel 8 (Isikuandmete kaitse eest vastutav isik)
+
+| Roll | Andmed |
+|---|---|
+| Isikuandmete kaitse eest vastutav isik | 이준연 (esindaja) |
+| Kontakt | leessilab@gmail.com |
+
+Privaatsusrikkumisest teatamiseks või nõu saamiseks (Korea):
+- Isikuandmete rikkumiste teatamiskeskus (Personal Information Infringement Report Center): privacy.kisa.or.kr, 118
+- Isikuandmete vaidluste lepituskomisjon (Personal Information Dispute Mediation Committee): www.kopico.go.kr, 1833-6972
+- Riigi Peaprokuratuur (Supreme Prosecutors' Office): www.spo.go.kr, 1301
+- Korea Riiklik Politseiamet (Korean National Police Agency): ecrm.police.go.kr, 182
+
+## Artikkel 9 (Muudatused)
+
+Käesolev poliitika jõustub 2026-12-04. Selle muutmisel teatame sellest rakenduses ja veebisaidil 7 päeva enne jõustumist (30 päeva ette, kui muudatus on kasutajatele ebasoodne) ning hoiame eelmise versiooni kättesaadavana.

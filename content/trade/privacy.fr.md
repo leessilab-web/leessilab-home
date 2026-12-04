@@ -1,0 +1,97 @@
+# Politique de confidentialité de LEESSI LAB
+
+Le présent document est une traduction française de la Politique de confidentialité rédigée en coréen, fournie à titre de commodité. En cas de divergence entre les deux versions, la version coréenne prévaut.
+
+LEESSI LAB (이씨연구실, la « Société ») a adopté la présente Politique de confidentialité afin de protéger les informations personnelles des utilisateurs conformément à la loi coréenne sur la protection des informations personnelles (Personal Information Protection Act, PIPA) et de traiter avec diligence les réclamations y afférentes.
+
+## Article 1 (Informations traitées, finalités, base juridique et conservation)
+
+Nous ne traitons que le minimum nécessaire aux finalités ci-dessous. « Base » renvoie à l'article 15(1) de la PIPA.
+
+| Catégorie | Données | Finalité | Base | Conservation |
+|---|---|---|---|---|
+| Inscription (tous) | Adresse électronique, mot de passe (stocké chiffré), nom affiché, pays, type de membre (vendeur/acheteur) | Identification des membres, connexion, avis relatifs au service | Exécution du contrat (point 4) | Jusqu'à la suppression du compte |
+| Admission des vendeurs | Numéro d'immatriculation d'entreprise, raison sociale (coréen/anglais), nom du représentant, date de création, adresse en anglais, nom, téléphone et adresse électronique de la personne de contact, numéro d'opérateur du commerce extérieur (facultatif), numéro d'exportateur agréé (facultatif) | Vérification de l'entreprise, examen d'admission, coordonnées de l'exportateur sur les documents d'exportation | Exécution du contrat (point 4) ; données facultatives uniquement si elles sont saisies | Jusqu'à la suppression du compte, ou plus longtemps lorsque la loi l'exige |
+| Documents des vendeurs | Fichiers téléversés par les vendeurs (certificat d'immatriculation d'entreprise, procuration, copie de relevé bancaire, certificats, etc.) et valeurs qui en sont extraites par l'IA (raison sociale, numéros, etc.) | Examen d'admission, contrôle de la cohérence des documents | Exécution du contrat (point 4) | Supprimés dans les 30 jours suivant la suppression du compte (dossiers d'examen d'admission conservés 3 ans, puis supprimés) |
+| Résultats des consultations auprès d'organismes publics | Résultats des consultations relatives au statut des entreprises de l'Administration fiscale nationale de Corée, du Service des marchés publics, du registre des usines, du Service des douanes de Corée et de la sécurité des produits | Examen d'admission, vérification des certifications et des antécédents d'exportation | Exécution du contrat (point 4) | Identique aux dossiers d'examen d'admission |
+| Entreprise acheteuse | Raison sociale, pays, ville, adresse, téléphone, site web | Demandes de devis, échanges avec les vendeurs | Exécution du contrat (point 4) | Jusqu'à la suppression du compte |
+| Opérations commerciales | Demandes de devis et messages, et fichiers joints aux échanges (plans, photos, devis) ; données des dossiers d'exportation/importation (raison sociale de l'acheteur, adresse, personne de contact, adresse électronique, produits, conditions, numéros de documents, enregistrements d'expédition et de paiement) | Transmission des devis et messages, gestion des opérations d'exportation | Exécution du contrat (point 4) | Jusqu'à la suppression du compte ; enregistrements des transactions pendant la durée imposée par la loi |
+| Assistant IA | Contenu des conversations avec l'IA | Rédaction de fiches produits et de demandes de devis | Exécution du contrat (point 4) | Non stocké sur nos serveurs après la génération de la réponse. Voir l'article 3 pour la conservation par le fournisseur d'IA |
+| Collecte automatique | Journaux d'accès (heure, adresse IP) ; stockage du navigateur (maintien de la connexion, paramètres d'affichage) | Sécurité, prévention de la fraude, maintien de la connexion | Obligation légale (point 2), intérêt légitime (point 6) | Journaux d'accès 3 mois (loi coréenne sur la protection du secret des communications) |
+
+- **Informations saisies par des tiers :** un vendeur peut saisir le nom et l'adresse électronique d'une personne de contact de l'acheteur dans un dossier d'exportation. Ces informations ne sont utilisées que pour les opérations d'exportation de ce vendeur. À la demande de la personne concernée, nous lui indiquons leur source et leur finalité et cessons de les traiter (article 20 de la PIPA).
+- **Enfants de moins de 14 ans :** le Service est destiné au commerce entre entreprises. Les enfants de moins de 14 ans ne peuvent pas s'inscrire et nous ne collectons pas leurs informations.
+- **Informations sensibles et identifiants uniques :** nous ne les traitons pas. Le numéro d'immatriculation d'entreprise n'est pas un identifiant unique au sens de la PIPA. Nous demandons aux utilisateurs de masquer les numéros d'enregistrement de résident avant de téléverser des documents.
+- **Informations pseudonymisées :** nous ne les traitons pas.
+- **Marketing :** nous n'envoyons pas de messages marketing sans consentement. Le courrier électronique est utilisé uniquement pour les avis relatifs au service (nouveaux messages, résultats d'examen).
+
+## Article 2 (Communication à des tiers)
+
+Nous ne communiquons pas d'informations personnelles à des tiers sans consentement ou sans base juridique. En raison du fonctionnement du Service, la contrepartie commerciale peut voir les éléments suivants :
+
+| Destinataire | Données | Finalité |
+|---|---|---|
+| Acheteur (ayant demandé un devis) | Informations publiques de l'entreprise du vendeur (raison sociale, ville, site web, présentation, statut de vérification). **Le nom du représentant, le téléphone, l'adresse électronique et les documents de l'entreprise ne sont pas affichés** | Vérification du fournisseur, demande de devis |
+| Vendeur (ayant reçu une demande de devis) | Nom affiché, raison sociale et pays de l'acheteur, contenu des messages | Devis et réponses |
+| Acheteur (lorsqu'un vendeur associe un dossier d'exportation à l'échange) | État d'avancement de ce dossier d'exportation | Partage de l'avancement de la transaction |
+
+Nous pouvons communiquer des informations aux autorités d'enquête dans la mesure requise par les procédures légales.
+
+## Article 3 (Sous-traitants et transferts à l'étranger)
+
+Nous confions les traitements ci-dessous aux prestataires suivants. Certaines données sont transférées à l'étranger. Ces transferts constituent des traitements et un stockage nécessaires à l'exécution du contrat de service et sont déclarés dans la présente politique (article 28-8(1)(3) de la PIPA).
+
+| Destinataire (pays, contact) | Données | Finalité | Moment et modalités | Conservation |
+|---|---|---|---|---|
+| Supabase Pte. Ltd. (données stockées dans la région de Séoul, Corée ; privacy@supabase.com) | Toutes les données de l'article 1 | Authentification, base de données et stockage de fichiers | À chaque utilisation du Service ; transfert réseau chiffré | Jusqu'à la fin du contrat de sous-traitance |
+| Anthropic PBC (États-Unis ; privacy@anthropic.com) | Contenu des conversations avec l'IA ; lorsqu'un opérateur lance la lecture de documents, fichiers téléversés par le vendeur (p. ex. certificat d'immatriculation d'entreprise) | Génération des réponses de l'IA, extraction de valeurs des documents | Lors de l'utilisation de l'assistant IA ou de l'examen de documents par un opérateur ; transfert chiffré par API | Supprimées dans les 30 jours suivant leur réception ou leur génération ; jusqu'à 2 ans si elles sont signalées par les contrôles automatisés de la politique d'utilisation (Anthropic Privacy Center, au 1er juillet 2026). Non utilisées pour l'entraînement de l'IA |
+| Plus Five Five, Inc. (Resend ; États-Unis ; support@resend.com) | Adresse électronique du destinataire, contenu de l'avis (nouveau message, résultat d'examen) | Envoi de notifications par courrier électronique | Lors du déclenchement d'un avis ; transfert chiffré par API | 30 jours (durée de conservation des données de Resend indiquée sur sa page de tarifs, consultée le 4 décembre 2026) |
+
+- Les utilisateurs peuvent refuser ces transferts à l'étranger. Dans ce cas, ils ne peuvent pas utiliser l'inscription (Supabase), l'assistant IA ni la lecture de documents (Anthropic), ni les notifications par courrier électronique (Resend). Pour désactiver uniquement les notifications par courrier électronique, contactez-nous à l'adresse indiquée à l'article 8.
+- Consultations auprès d'organismes publics : lors de l'admission des vendeurs, nous transmettons le numéro d'immatriculation d'entreprise et les informations connexes au service de consultation du statut des entreprises de l'Administration fiscale nationale de Corée (via le portail coréen des données publiques) et aux registres publics (Service des marchés publics, registre des usines, Service des douanes de Corée, Centre d'information sur la sécurité des produits).
+- En cas de changement de prestataire, nous mettrons à jour la présente politique.
+
+## Article 4 (Suppression)
+
+1. À l'expiration de la durée de conservation ou lorsque la finalité est atteinte, nous supprimons les informations sans délai (dans un délai de 5 jours).
+2. Les fichiers électroniques sont supprimés de manière irrécupérable ; les documents papier sont détruits par broyage.
+3. Les informations que la loi nous impose de conserver sont stockées séparément et utilisées uniquement à cette fin.
+4. Les comptes sans connexion depuis plus d'un an peuvent être supprimés après notification préalable.
+
+## Article 5 (Vos droits)
+
+1. Vous pouvez à tout moment accéder à vos informations personnelles, les rectifier, les supprimer ou en suspendre le traitement, et vous pouvez clôturer votre compte.
+2. Vous pouvez les modifier vous-même sur l'écran des informations de l'entreprise ou du compte, ou écrire au responsable désigné à l'article 8 ; nous donnons suite dans un délai de 10 jours. Vous pouvez également présenter une demande par l'intermédiaire d'un mandataire.
+3. Les informations que la loi nous impose de conserver peuvent être conservées pendant la durée requise malgré une demande de suppression ; nous vous en indiquerons le motif.
+4. **Décisions automatisées :** nous ne décidons jamais de l'approbation ou du rejet de l'admission par l'IA seule. La lecture de documents par l'IA sert de référence à l'opérateur ; la décision finale est prise par une personne.
+
+## Article 6 (Mesures de sécurité)
+
+- Contrôle d'accès au niveau des lignes dans la base de données (RLS) : les utilisateurs ne voient que les données de leur propre entreprise et de leurs propres échanges.
+- Les documents privés ne peuvent être ouverts que par le vendeur et les opérateurs.
+- Tous les transferts sont chiffrés (HTTPS). Les mots de passe sont stockés chiffrés.
+- Les secrets du serveur restent sur le serveur et ne sont pas intégrés au code de l'application. Nous évitons d'inscrire des informations personnelles, telles que les adresses électroniques, dans les journaux du serveur.
+- Les droits d'opérateur sont attribués au plus petit nombre de personnes possible, et les attributions sont consignées.
+
+## Article 7 (Stockage du navigateur)
+
+1. Nous utilisons le stockage du navigateur (localStorage, sessionStorage) pour maintenir votre connexion et mémoriser vos paramètres d'affichage (langue, pays). Nous n'utilisons pas de cookies publicitaires ni de traçage.
+2. Vous pouvez effacer ou bloquer les données du site dans les paramètres de votre navigateur. En cas de blocage, votre connexion ne sera pas maintenue.
+3. En mode démonstration, tout ce que vous saisissez est stocké uniquement dans ce navigateur.
+
+## Article 8 (Responsable de la protection des données)
+
+| Fonction | Coordonnées |
+|---|---|
+| Responsable de la protection des données | 이준연 (Représentant) |
+| Contact | leessilab@gmail.com |
+
+Pour signaler une atteinte à la vie privée ou obtenir des conseils (Corée) :
+- Centre de signalement des atteintes aux informations personnelles : privacy.kisa.or.kr, 118
+- Comité de médiation des litiges relatifs aux informations personnelles : www.kopico.go.kr, 1833-6972
+- Parquet suprême : www.spo.go.kr, 1301
+- Agence nationale de police de Corée : ecrm.police.go.kr, 182
+
+## Article 9 (Modifications)
+
+La présente politique entre en vigueur le 4 décembre 2026. En cas de modification, nous l'annonçons dans l'application et sur le site web 7 jours avant son entrée en vigueur (30 jours si la modification est défavorable aux utilisateurs) et maintenons la version précédente à disposition.

@@ -1,0 +1,97 @@
+# Politika zasebnosti LEESSI LAB
+
+To je slovenski prevod korejske Politike zasebnosti, zagotovljen za lažjo uporabo. Če se različici razlikujeta, prevlada korejska različica.
+
+LEESSI LAB (이씨연구실, »družba«) ima to Politiko zasebnosti za varstvo osebnih podatkov uporabnikov v skladu s korejskim zakonom o varstvu osebnih podatkov (Personal Information Protection Act, PIPA) ter za hitro obravnavo s tem povezanih pritožb.
+
+## Člen 1 (Podatki, ki jih obdelujemo, nameni, pravna podlaga in hramba)
+
+Obdelujemo le najmanjši obseg podatkov, potreben za spodaj navedene namene. »Podlaga« se nanaša na člen 15(1) PIPA.
+
+| Kategorija | Podatki | Namen | Podlaga | Hramba |
+|---|---|---|---|---|
+| Registracija (vsi) | E-pošta, geslo (shranjeno šifrirano), prikazno ime, država, vrsta člana (prodajalec/kupec) | Identifikacija članov, prijava, obvestila o storitvi | Izvajanje pogodbe (točka 4) | Do izbrisa računa |
+| Vključitev prodajalca | Registrska številka podjetja, ime podjetja (korejsko/angleško), ime zastopnika, datum ustanovitve, naslov v angleščini, ime, telefon in e-pošta kontaktne osebe, številka trgovinske dejavnosti (neobvezno), številka pooblaščenega izvoznika (neobvezno) | Preverjanje podjetja, pregled ob vključitvi, podatki o izvozniku na izvoznih dokumentih | Izvajanje pogodbe (točka 4); neobvezni podatki le, če so vneseni | Do izbrisa računa ali dlje, kadar to zahteva zakon |
+| Dokumenti prodajalca | Datoteke, ki jih naložijo prodajalci (potrdilo o registraciji podjetja, pooblastilo, kopija bančnega računa, certifikati itd.), in vrednosti, ki jih iz njih prebere UI (ime podjetja, številke itd.) | Pregled ob vključitvi, preverjanje skladnosti dokumentov | Izvajanje pogodbe (točka 4) | Izbris v 30 dneh po izbrisu računa (evidence pregledov ob vključitvi se hranijo 3 leta, nato se izbrišejo) |
+| Rezultati poizvedb pri javnih organih | Rezultati poizvedb o statusu podjetja pri korejski Državni davčni upravi (National Tax Service), pri Službi za javna naročila (Public Procurement Service), v registru tovarn, pri korejski carinski službi (Korea Customs Service) in o varnosti izdelkov | Pregled ob vključitvi, preverjanje certifikatov in izvoznih evidenc | Izvajanje pogodbe (točka 4) | Enako kot evidence pregledov ob vključitvi |
+| Podjetje kupca | Ime podjetja, država, mesto, naslov, telefon, spletno mesto | Zahteve za ponudbe, pogovori s prodajalci | Izvajanje pogodbe (točka 4) | Do izbrisa računa |
+| Trgovinsko poslovanje | Zahteve za ponudbe in sporočila ter datoteke, priložene pogovorom (risbe, fotografije, ponudbe); podrobnosti izvoznih/uvoznih primerov (ime podjetja kupca, naslov, kontaktna oseba, e-pošta, izdelki, pogoji, številke dokumentov, evidence odpreme in plačil) | Posredovanje ponudb in sporočil, vodenje izvoznega poslovanja | Izvajanje pogodbe (točka 4) | Do izbrisa računa; evidence poslov za obdobje, ki ga zahteva zakon |
+| Pomočnik UI | Vsebina klepeta z UI | Priprava osnutkov objav izdelkov in zahtev za ponudbe | Izvajanje pogodbe (točka 4) | Po ustvarjenem odgovoru se ne hrani na naših strežnikih. Za hrambo pri ponudniku UI glejte člen 3 |
+| Samodejno zbrano | Dnevniki dostopa (čas, naslov IP); shramba brskalnika (ohranjanje prijave, nastavitve prikaza) | Varnost, preprečevanje goljufij, ohranjanje prijave | Zakonska obveznost (točka 2), zakoniti interes (točka 6) | Dnevniki dostopa 3 mesece (korejski zakon o varstvu tajnosti komunikacij (Protection of Communications Secrets Act)) |
+
+- **Podatki, ki jih vnesejo drugi:** prodajalec lahko v izvozni primer vnese ime in e-pošto kontaktne osebe kupca. Ti podatki se uporabljajo le za izvozno poslovanje tega prodajalca. Če posameznik, na katerega se podatki nanašajo, to zahteva, mu sporočimo njihov vir in namen ter prenehamo z obdelavo (člen 20 PIPA).
+- **Otroci, mlajši od 14 let:** storitev je namenjena trgovanju med podjetji. Otroci, mlajši od 14 let, se ne morejo registrirati in njihovih podatkov ne zbiramo.
+- **Občutljivi podatki in enolični identifikatorji:** jih ne obdelujemo. Registrska številka podjetja po PIPA ni enolični identifikator. Uporabnike prosimo, da pred nalaganjem dokumentov prikrijejo številke prebivalstvenega registra (resident registration numbers).
+- **Psevdonimizirani podatki:** jih ne obdelujemo.
+- **Trženje:** brez privolitve ne pošiljamo trženjskih sporočil. E-pošta se uporablja le za obvestila o storitvi (nova sporočila, rezultati pregledov).
+
+## Člen 2 (Posredovanje tretjim osebam)
+
+Osebnih podatkov ne posredujemo tretjim osebam brez privolitve ali pravne podlage. Zaradi narave delovanja storitve lahko trgovinski nasprotni partner vidi naslednje:
+
+| Prejemnik | Podatki | Namen |
+|---|---|---|
+| Kupec (ki je zahteval ponudbo) | Javni podatki o podjetju prodajalca (ime podjetja, mesto, spletno mesto, predstavitev, status preverjanja). **Ime zastopnika, telefon, e-pošta in poslovni dokumenti niso prikazani** | Preverjanje dobavitelja, zahteve za ponudbe |
+| Prodajalec (ki je prejel zahtevo za ponudbo) | Prikazno ime kupca, ime podjetja in država, vsebina sporočil | Ponudbe in odgovori |
+| Kupec (kadar prodajalec izvozni primer poveže s pogovorom) | Napredek tega izvoznega primera | Deljenje napredka posla |
+
+Podatke lahko posredujemo preiskovalnim organom v obsegu, ki ga zahtevajo zakoniti postopki.
+
+## Člen 3 (Obdelovalci in prenosi v tujino)
+
+Spodaj navedeno obdelavo zaupamo naslednjim ponudnikom. Nekateri podatki se prenesejo v tujino. Ti prenosi so obdelava in shranjevanje, potrebna za izvajanje pogodbe o storitvi, in so razkriti v tej politiki (člen 28-8(1)(3) PIPA).
+
+| Prejemnik (država, kontakt) | Podatki | Namen | Kdaj in kako | Hramba |
+|---|---|---|---|---|
+| Supabase Pte. Ltd. (podatki shranjeni v regiji Seul, Koreja; privacy@supabase.com) | Vsi podatki iz člena 1 | Avtentikacija, podatkovna baza in shranjevanje datotek | Ob vsaki uporabi storitve; šifriran omrežni prenos | Do prenehanja pogodbe o obdelavi |
+| Anthropic PBC (ZDA; privacy@anthropic.com) | Vsebina klepeta z UI; kadar upravljavec zažene branje dokumentov, datoteke, ki jih je naložil prodajalec (npr. potrdilo o registraciji podjetja) | Ustvarjanje odgovorov UI, branje vrednosti iz dokumentov | Ob uporabi pomočnika UI ali ko upravljavec pregleduje dokumente; šifriran prenos prek API | Izbris v 30 dneh od prejema ali ustvarjanja; do 2 leti, če jih označijo samodejna preverjanja pravilnika o uporabi (Anthropic Privacy Center, stanje na dan 1. julija 2026). Ne uporabljajo se za učenje UI |
+| Plus Five Five, Inc. (Resend; ZDA; support@resend.com) | E-poštni naslov prejemnika, vsebina obvestila (novo sporočilo, rezultat pregleda) | Pošiljanje obvestil po e-pošti | Ko se sproži obvestilo; šifriran prenos prek API | 30 dni (obdobje hrambe podatkov pri Resend na njegovi strani s ceniki, preverjeno 4. decembra 2026) |
+
+- Uporabniki lahko te prenose v tujino zavrnejo. V tem primeru ne morejo uporabljati registracije (Supabase), pomočnika UI ali branja dokumentov (Anthropic) ali obvestil po e-pošti (Resend). Če želite izklopiti le obvestila po e-pošti, nas kontaktirajte na naslovu iz člena 8.
+- Poizvedbe pri javnih organih: med vključitvijo prodajalca registrsko številko podjetja in s tem povezane podatke pošljemo storitvi za preverjanje statusa podjetij korejske Državne davčne uprave (National Tax Service) (prek korejskega portala javnih podatkov) in javnim registrom (Služba za javna naročila (Public Procurement Service), register tovarn, korejska carinska služba (Korea Customs Service), Informacijski center za varnost izdelkov (Product Safety Information Center)).
+- Če se ponudnik zamenja, bomo to politiko posodobili.
+
+## Člen 4 (Izbris)
+
+1. Ko se obdobje hrambe izteče ali je namen dosežen, podatke nemudoma izbrišemo (v 5 dneh).
+2. Elektronske datoteke se izbrišejo tako, da jih ni mogoče obnoviti; papirni dokumenti se uničijo z rezalnikom.
+3. Podatki, ki jih moramo hraniti po zakonu, se hranijo ločeno in se uporabljajo le za ta namen.
+4. Računi brez prijave več kot eno leto se lahko po predhodnem obvestilu počistijo.
+
+## Člen 5 (Vaše pravice)
+
+1. Kadar koli lahko dostopate do svojih osebnih podatkov, jih popravite, izbrišete ali zahtevate prekinitev njihove obdelave ter lahko zaprete svoj račun.
+2. Podatke lahko uredite sami na zaslonu s podatki o podjetju ali na zaslonu računa ali pošljete e-pošto pooblaščencu iz člena 8; ukrepamo v 10 dneh. Zahtevo lahko podate tudi prek zastopnika.
+3. Podatki, ki jih moramo hraniti po zakonu, se lahko kljub zahtevi za izbris hranijo za to obdobje; razlog vam bomo sporočili.
+4. **Avtomatizirane odločitve:** o odobritvi ali zavrnitvi vključitve nikoli ne odločamo zgolj z UI. Branje dokumentov z UI je upravljavcu v pomoč kot referenca; končno odločitev sprejme človek.
+
+## Člen 6 (Varnostni ukrepi)
+
+- Nadzor dostopa na ravni vrstic v podatkovni bazi (RLS): uporabniki vidijo le podatke svojega podjetja in svojih pogovorov.
+- Zasebne dokumente lahko odprejo le prodajalec in upravljavci.
+- Vsi prenosi so šifrirani (HTTPS). Gesla so shranjena šifrirano.
+- Strežniške skrivnosti ostanejo na strežniku in niso vključene v kodo aplikacije. Izogibamo se zapisovanju osebnih podatkov, kot so e-poštni naslovi, v strežniške dnevnike.
+- Pravice upravljavca so dodeljene čim manjšemu številu oseb, dodelitve pa se beležijo.
+
+## Člen 7 (Shramba brskalnika)
+
+1. Shrambo brskalnika (localStorage, sessionStorage) uporabljamo za ohranjanje vaše prijave in zapomnitev nastavitev prikaza (jezik, država). Oglaševalskih piškotkov ali piškotkov za sledenje ne uporabljamo.
+2. Podatke spletnega mesta lahko izbrišete ali blokirate v nastavitvah brskalnika. Če jih blokirate, prijava ne bo ohranjena.
+3. V predstavitvenem načinu se vse, kar vnesete, shrani le v tem brskalniku.
+
+## Člen 8 (Pooblaščenec za varstvo osebnih podatkov)
+
+| Vloga | Podatki |
+|---|---|
+| Pooblaščenec za varstvo osebnih podatkov | 이준연 (zastopnik) |
+| Kontakt | leessilab@gmail.com |
+
+Za prijavo kršitve zasebnosti ali nasvet v zvezi z njo (Koreja):
+- Center za prijavo kršitev osebnih podatkov (Personal Information Infringement Report Center): privacy.kisa.or.kr, 118
+- Odbor za mediacijo v sporih glede osebnih podatkov (Personal Information Dispute Mediation Committee): www.kopico.go.kr, 1833-6972
+- Vrhovno državno tožilstvo (Supreme Prosecutors' Office): www.spo.go.kr, 1301
+- Korejska nacionalna policijska agencija (Korean National Police Agency): ecrm.police.go.kr, 182
+
+## Člen 9 (Spremembe)
+
+Ta politika začne veljati 4. decembra 2026. Ob njeni spremembi to objavimo v aplikaciji in na spletnem mestu 7 dni pred začetkom veljavnosti (30 dni, če je sprememba za uporabnike neugodna), prejšnjo različico pa ohranimo dostopno.

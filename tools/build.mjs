@@ -9,7 +9,7 @@ const PET_V = ver("pet.js");
 // 사용법: node tools/build.mjs   → 저장소 루트에 HTML 파일을 만듭니다.
 // 새 프로젝트를 추가하려면 아래 PROJECTS 배열에 항목 하나를 추가하고 다시 실행하세요.
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readdirSync, existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { terms, privacy, refund } from "./legal.mjs";
@@ -1196,28 +1196,45 @@ ${pageHead(title, sub)}
 
 
 // LEESSI LAB 무역 서비스(셀러·바이어 앱) 약관·방침 — 원본 leessilab/docs/legal, 시행일은 문서 안에 있음
+// 한국어(원본) · 영어 + 바이어 언어 번역본(content/trade/{terms,privacy}.{code}.md, 이름표 meta.{code}.json). 번역본은 "한국어가 우선" 문구를 맨 위에 둠
+// 주소: /trade/terms/ (한국어), /trade/en/terms/, /trade/{code 소문자}/terms/ (예: /trade/zh-cn/terms/)
 const TRADE_EFFECTIVE = "2026-12-04";
-for (const [path, lang, title, sub, file, other] of [
-  ["/trade/terms/", "ko", "LEESSI LAB 이용약관", "수출입 플랫폼 LEESSI LAB의 이용 조건입니다.", "terms.ko.md", ["/trade/en/terms/", "English"]],
-  ["/trade/privacy/", "ko", "LEESSI LAB 개인정보처리방침", "LEESSI LAB에 입력하신 정보를 어떻게 다루는지 알려 드립니다.", "privacy.ko.md", ["/trade/en/privacy/", "English"]],
-  ["/trade/en/terms/", "en", "LEESSI LAB Terms of Service", "Terms for using the LEESSI LAB trade platform.", "terms.en.md", ["/trade/terms/", "한국어"]],
-  ["/trade/en/privacy/", "en", "LEESSI LAB Privacy Policy", "How LEESSI LAB handles the information you provide.", "privacy.en.md", ["/trade/privacy/", "한국어"]],
-]) {
-  const meta = lang === "ko"
-    ? `시행일 ${TRADE_EFFECTIVE} · <a href="${other[0]}">${other[1]}</a>`
-    : `Effective ${TRADE_EFFECTIVE} · <a href="${other[0]}">${other[1]}</a>`;
-  const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${lang === "ko" ? "대표" : "Representative"} ${INFO.ceo} · ${lang === "ko" ? "사업자등록번호" : "Business reg. no."} ${INFO.bizNo} · ${INFO.address} · ${INFO.email}</p>`;
-  pages[path] = layout({
-    path, title, description: sub, current: "",
-    body: `
+const TRADE_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "content", "trade");
+const TRADE_META = {
+  ko: { termsTitle: "LEESSI LAB 이용약관", termsSub: "수출입 플랫폼 LEESSI LAB의 이용 조건입니다.", privacyTitle: "LEESSI LAB 개인정보처리방침",
+    privacySub: "LEESSI LAB에 입력하신 정보를 어떻게 다루는지 알려 드립니다.", effective: "시행일", rep: "대표", bizNo: "사업자등록번호", section: "무역 서비스", langName: "한국어" },
+  en: { termsTitle: "LEESSI LAB Terms of Service", termsSub: "Terms for using the LEESSI LAB trade platform.", privacyTitle: "LEESSI LAB Privacy Policy",
+    privacySub: "How LEESSI LAB handles the information you provide.", effective: "Effective", rep: "Representative", bizNo: "Business reg. no.", section: "Trade service", langName: "English" },
+};
+for (const f of readdirSync(TRADE_DIR).filter((f) => /^meta\.[A-Za-z-]+\.json$/.test(f)).sort()) {
+  const code = f.slice(5, -5);
+  if (existsSync(join(TRADE_DIR, `terms.${code}.md`)) && existsSync(join(TRADE_DIR, `privacy.${code}.md`)))
+    TRADE_META[code] = JSON.parse(readFileSync(join(TRADE_DIR, f), "utf8"));
+}
+const TRADE_RTL = new Set(["ar"]);
+const tradePath = (code, doc) => (code === "ko" ? `/trade/${doc}/` : `/trade/${code.toLowerCase()}/${doc}/`);
+for (const code of Object.keys(TRADE_META)) {
+  const m = TRADE_META[code];
+  for (const doc of ["terms", "privacy"]) {
+    const path = tradePath(code, doc), title = m[`${doc}Title`], sub = m[`${doc}Sub`];
+    // 다른 언어 링크: 한국어(원본)·영어를 앞에, 나머지는 이름순
+    const others = Object.keys(TRADE_META).filter((c) => c !== code)
+      .sort((a, b) => (a === "ko" ? -1 : b === "ko" ? 1 : a === "en" ? -1 : b === "en" ? 1 : TRADE_META[a].langName.localeCompare(TRADE_META[b].langName)))
+      .map((c) => `<a href="${tradePath(c, doc)}" lang="${c}" hreflang="${c}">${TRADE_META[c].langName}</a>`).join(" · ");
+    const meta = `${m.effective} ${TRADE_EFFECTIVE}<br>${others}`;
+    const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${m.rep} ${INFO.ceo} · ${m.bizNo} ${INFO.bizNo} · ${INFO.address} · ${INFO.email}</p>`;
+    pages[path] = layout({
+      path, title, description: sub, current: "",
+      body: `
 ${pageHead(title, sub)}
 <section class="section">
   <div class="wrap split">
-    <div class="label"><h2>${lang === "ko" ? "무역 서비스" : "Trade service"}</h2><p>${INFO.name} · ${INFO.en}</p></div>
-    <article class="doc"${lang === "en" ? ' lang="en"' : ""}><p class="meta">${meta}</p>${tradeDoc(file)}${foot}</article>
+    <div class="label"><h2>${m.section}</h2><p>${INFO.name} · ${INFO.en}</p></div>
+    <article class="doc"${code === "ko" ? "" : ` lang="${code}"`}${TRADE_RTL.has(code) ? ' dir="rtl"' : ""}><p class="meta">${meta}</p>${tradeDoc(`${doc}.${code}.md`)}${foot}</article>
   </div>
 </section>`,
-  });
+    });
+  }
 }
 
 pages["/404.html"] = layout({

@@ -1,0 +1,97 @@
+# Zásady ochrany osobních údajů LEESSI LAB
+
+Toto je český překlad korejského znění Zásad ochrany osobních údajů poskytnutý pro usnadnění. V případě rozporu mezi oběma zněními má přednost korejské znění.
+
+Společnost LEESSI LAB (이씨연구실, dále jen „Společnost“) přijala tyto Zásady ochrany osobních údajů za účelem ochrany osobních údajů uživatelů podle korejského zákona o ochraně osobních údajů (Personal Information Protection Act, PIPA) a neprodleného vyřizování souvisejících stížností.
+
+## Článek 1 (Zpracovávané údaje, účely, právní základ a doba uchování)
+
+Zpracováváme pouze nezbytné minimum pro níže uvedené účely. „Základ“ odkazuje na článek 15 odst. 1 PIPA.
+
+| Kategorie | Položky | Účel | Základ | Doba uchování |
+|---|---|---|---|---|
+| Registrace (všichni) | E-mail, heslo (uloženo šifrovaně), zobrazované jméno, země, typ člena (prodávající/kupující) | Identifikace členů, přihlášení, oznámení o službě | Plnění smlouvy (bod 4) | Do smazání účtu |
+| Vstupní ověření prodávajícího | Registrační číslo podniku, název společnosti (korejsky/anglicky), jméno zástupce, datum zahájení činnosti, adresa v angličtině, jméno, telefon a e-mail kontaktní osoby, číslo obchodní činnosti v zahraničním obchodě (nepovinné), číslo schváleného vývozce (nepovinné) | Ověření podniku, vstupní ověření, údaje o vývozci ve vývozních dokumentech | Plnění smlouvy (bod 4); nepovinné položky pouze při jejich zadání | Do smazání účtu, nebo déle, vyžadují-li to právní předpisy |
+| Dokumenty prodávajícího | Soubory nahrané prodávajícími (osvědčení o registraci podniku, plná moc, kopie bankovního účtu, certifikáty atd.) a hodnoty z nich přečtené pomocí AI (název společnosti, čísla atd.) | Vstupní ověření, kontrola souladu dokumentů | Plnění smlouvy (bod 4) | Smazány do 30 dní po smazání účtu (záznamy o vstupním ověření uchovávány 3 roky, poté smazány) |
+| Výsledky dotazů u veřejných orgánů | Výsledky dotazů u korejské Národní daňové správy (stav podniku), Úřadu pro veřejné zakázky, rejstříku továren, korejské Celní správy a v oblasti bezpečnosti výrobků | Vstupní ověření, kontrola certifikací a záznamů o vývozu | Plnění smlouvy (bod 4) | Stejně jako záznamy o vstupním ověření |
+| Společnost kupujícího | Název společnosti, země, město, adresa, telefon, webové stránky | Žádosti o cenové nabídky, komunikace s prodávajícími | Plnění smlouvy (bod 4) | Do smazání účtu |
+| Obchodní činnost | Žádosti o cenové nabídky a zprávy a soubory připojené ke komunikaci (výkresy, fotografie, cenové nabídky); údaje o vývozních a dovozních případech (název společnosti kupujícího, adresa, kontaktní osoba, e-mail, výrobky, podmínky, čísla dokumentů, záznamy o zásilkách a platbách) | Doručování cenových nabídek a zpráv, správa vývozní činnosti | Plnění smlouvy (bod 4) | Do smazání účtu; záznamy o transakcích po dobu vyžadovanou právními předpisy |
+| AI asistent | Obsah konverzace s AI | Příprava návrhů nabídek výrobků a žádostí o cenové nabídky | Plnění smlouvy (bod 4) | Po vygenerování odpovědi se na našich serverech neukládá. Dobu uchování u poskytovatele AI viz článek 3 |
+| Automaticky shromažďované | Záznamy o přístupu (čas, IP adresa); úložiště prohlížeče (trvalé přihlášení, nastavení zobrazení) | Bezpečnost, prevence podvodů, trvalé přihlášení | Právní povinnost (bod 2), oprávněný zájem (bod 6) | Záznamy o přístupu 3 měsíce (korejský zákon o ochraně tajemství komunikace) |
+
+- **Údaje zadané jinými osobami:** prodávající může ve vývozním případu zadat jméno a e-mail kontaktní osoby kupujícího. Tyto údaje se používají výhradně pro vývozní činnost daného prodávajícího. Požádá-li o to subjekt údajů, sdělíme mu jejich zdroj a účel a jejich zpracování ukončíme (článek 20 PIPA).
+- **Děti mladší 14 let:** Služba je určena pro obchod mezi podniky. Děti mladší 14 let se nemohou zaregistrovat a jejich údaje neshromažďujeme.
+- **Citlivé údaje a jedinečné identifikátory:** nezpracováváme je. Registrační číslo podniku není jedinečným identifikátorem podle PIPA. Žádáme uživatele, aby před nahráním dokumentů zakryli rodná čísla (resident registration numbers).
+- **Pseudonymizované údaje:** nezpracováváme je.
+- **Marketing:** bez souhlasu nezasíláme marketingová sdělení. E-mail se používá pouze pro oznámení o službě (nové zprávy, výsledky ověření).
+
+## Článek 2 (Poskytování údajů třetím stranám)
+
+Osobní údaje neposkytujeme třetím stranám bez souhlasu nebo právního základu. Vzhledem k fungování Služby může obchodní protistrana vidět následující údaje:
+
+| Příjemce | Položky | Účel |
+|---|---|---|
+| Kupující (který požádal o cenovou nabídku) | Veřejné údaje o společnosti prodávajícího (název společnosti, město, webové stránky, představení, stav ověření). **Jméno zástupce, telefon, e-mail a podnikové dokumenty se nezobrazují** | Prověření dodavatele, žádosti o cenové nabídky |
+| Prodávající (který obdržel žádost o cenovou nabídku) | Zobrazované jméno kupujícího, název společnosti a země, obsah zprávy | Cenové nabídky a odpovědi |
+| Kupující (když prodávající propojí vývozní případ s konverzací) | Průběh daného vývozního případu | Sdílení průběhu transakce |
+
+Údaje můžeme poskytnout orgánům činným v trestním řízení v rozsahu vyžadovaném zákonnými postupy.
+
+## Článek 3 (Zpracovatelé a předávání do zahraničí)
+
+Níže uvedené zpracování svěřujeme těmto poskytovatelům. Některé údaje jsou předávány do zahraničí. Toto předávání představuje zpracování a ukládání nezbytné pro plnění smlouvy o poskytování služby a je zveřejněno v těchto zásadách (článek 28-8 odst. 1 bod 3 PIPA).
+
+| Příjemce (země, kontakt) | Položky | Účel | Kdy a jak | Doba uchování |
+|---|---|---|---|---|
+| Supabase Pte. Ltd. (údaje uloženy v regionu Soul, Korea; privacy@supabase.com) | Všechny položky uvedené v článku 1 | Ověřování, databáze a ukládání souborů | Při každém použití Služby; šifrovaný síťový přenos | Do skončení smlouvy o zpracování |
+| Anthropic PBC (USA; privacy@anthropic.com) | Obsah konverzace s AI; při spuštění čtení dokumentů operátorem soubory nahrané prodávajícím (např. osvědčení o registraci podniku) | Generování odpovědí AI, čtení hodnot z dokumentů | Při použití AI asistenta nebo při ověřování dokumentů operátorem; šifrovaný přenos přes API | Smazáno do 30 dní od přijetí nebo vygenerování; až 2 roky, je-li označeno automatizovanými kontrolami zásad užívání (Anthropic Privacy Center, stav k 1. červenci 2026). Nepoužívá se k trénování AI |
+| Plus Five Five, Inc. (Resend; USA; support@resend.com) | E-mailová adresa příjemce, obsah oznámení (nová zpráva, výsledek ověření) | Zasílání e-mailových oznámení | Při vyvolání oznámení; šifrovaný přenos přes API | 30 dní (doba uchování údajů Resend uvedená na jeho stránce s ceníkem, ověřeno 4. prosince 2026) |
+
+- Uživatelé mohou toto předávání do zahraničí odmítnout. V takovém případě nemohou využívat registraci (Supabase), AI asistenta ani čtení dokumentů (Anthropic) ani e-mailová oznámení (Resend). Chcete-li vypnout pouze e-mailová oznámení, kontaktujte nás na adrese uvedené v článku 8.
+- Dotazy u veřejných orgánů: při vstupním ověření prodávajícího zasíláme registrační číslo podniku a související údaje službě korejské Národní daňové správy pro ověření stavu podniku (prostřednictvím korejského portálu veřejných dat) a veřejným rejstříkům (Úřad pro veřejné zakázky, rejstřík továren, korejská Celní správa, Informační centrum pro bezpečnost výrobků).
+- Dojde-li ke změně poskytovatele, tyto zásady aktualizujeme.
+
+## Článek 4 (Výmaz)
+
+1. Po uplynutí doby uchování nebo po dosažení účelu údaje bez zbytečného odkladu (do 5 dní) vymažeme.
+2. Elektronické soubory se mažou tak, aby je nebylo možné obnovit; papírové dokumenty se skartují.
+3. Údaje, jejichž uchování vyžadují právní předpisy, se ukládají odděleně a používají se pouze k danému účelu.
+4. Účty bez přihlášení po dobu delší než jeden rok mohou být po předchozím oznámení odstraněny.
+
+## Článek 5 (Vaše práva)
+
+1. Můžete kdykoli požádat o přístup ke svým osobním údajům, jejich opravu, výmaz nebo pozastavení jejich zpracování a můžete zrušit svůj účet.
+2. Údaje můžete sami upravit na obrazovce s údaji o společnosti nebo o účtu, nebo napsat e-mail pověřenci uvedenému v článku 8; vyřídíme to do 10 dní. Žádost můžete podat i prostřednictvím zástupce.
+3. Údaje, jejichž uchování vyžadují právní předpisy, mohou být i přes žádost o výmaz uchovávány po stanovenou dobu; sdělíme vám důvod.
+4. **Automatizovaná rozhodnutí:** o schválení nebo zamítnutí vstupního ověření nikdy nerozhodujeme výhradně pomocí AI. Čtení dokumentů pomocí AI slouží operátorovi jako podklad; konečné rozhodnutí činí člověk.
+
+## Článek 6 (Bezpečnostní opatření)
+
+- Řízení přístupu na úrovni řádků v databázi (RLS): uživatelé vidí pouze údaje své vlastní společnosti a svých vlastních konverzací.
+- Neveřejné dokumenty může otevřít pouze prodávající a operátoři.
+- Veškeré přenosy jsou šifrovány (HTTPS). Hesla jsou ukládána šifrovaně.
+- Tajné klíče serveru zůstávají na serveru a nejsou vkládány do kódu aplikace. Vyhýbáme se zapisování osobních údajů, jako jsou e-mailové adresy, do serverových protokolů.
+- Práva operátora jsou udělována co nejmenšímu počtu osob a jejich udělení se zaznamenává.
+
+## Článek 7 (Úložiště prohlížeče)
+
+1. Úložiště prohlížeče (localStorage, sessionStorage) používáme k udržení vašeho přihlášení a zapamatování nastavení zobrazení (jazyk, země). Nepoužíváme reklamní ani sledovací cookies.
+2. Data webu můžete vymazat nebo zablokovat v nastavení prohlížeče. Při zablokování nezůstanete přihlášeni.
+3. V ukázkovém režimu se vše, co zadáte, ukládá pouze v daném prohlížeči.
+
+## Článek 8 (Pověřenec pro ochranu osobních údajů)
+
+| Funkce | Údaje |
+|---|---|
+| Pověřenec pro ochranu osobních údajů | 이준연 (zástupce) |
+| Kontakt | leessilab@gmail.com |
+
+Oznámení porušení ochrany osobních údajů nebo poradenství (Korea):
+- Personal Information Infringement Report Center (Centrum pro oznamování porušení ochrany osobních údajů): privacy.kisa.or.kr, 118
+- Personal Information Dispute Mediation Committee (Výbor pro zprostředkování sporů o osobní údaje): www.kopico.go.kr, 1833-6972
+- Supreme Prosecutors' Office (Nejvyšší státní zastupitelství): www.spo.go.kr, 1301
+- Korean National Police Agency (Korejské národní policejní ředitelství): ecrm.police.go.kr, 182
+
+## Článek 9 (Změny)
+
+Tyto zásady nabývají účinnosti dnem 4. prosince 2026. Při jejich změně to oznámíme v aplikaci a na webových stránkách 7 dní před nabytím účinnosti (30 dní, je-li změna pro uživatele nepříznivá) a předchozí znění ponecháme k dispozici.
