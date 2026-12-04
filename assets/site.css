@@ -686,3 +686,7 @@ span.pet-dog { cursor: default; }
   .saju-hanja { font-size: 32px; padding: 8px 12px; }
   .saju-head { gap: 16px; }
 }
+/* 넓은 표는 좁은 화면에서 가로로 밀어서 봄 (무역 서비스 약관·방침) */
+.doc .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.doc .table-scroll table { min-width: 560px; }
+.doc .table-scroll th { white-space: normal; }

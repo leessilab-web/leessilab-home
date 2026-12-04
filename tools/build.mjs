@@ -13,6 +13,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { terms, privacy, refund } from "./legal.mjs";
+import { tradeDoc } from "./trade-legal.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
@@ -799,6 +800,32 @@ ${pageHead(title, sub)}
   <div class="wrap split">
     <div class="label"><h2>${title}</h2><p>${INFO.name} · ${INFO.en}</p></div>
     <article class="doc">${fn(INFO)}</article>
+  </div>
+</section>`,
+  });
+}
+
+
+// LEESSI LAB 무역 서비스(셀러·바이어 앱) 약관·방침 — 원본 leessilab/docs/legal, 시행일은 문서 안에 있음
+const TRADE_EFFECTIVE = "2026-12-04";
+for (const [path, lang, title, sub, file, other] of [
+  ["/trade/terms/", "ko", "LEESSI LAB 이용약관", "수출입 플랫폼 LEESSI LAB의 이용 조건입니다.", "terms.ko.md", ["/trade/en/terms/", "English"]],
+  ["/trade/privacy/", "ko", "LEESSI LAB 개인정보처리방침", "LEESSI LAB에 입력하신 정보를 어떻게 다루는지 알려 드립니다.", "privacy.ko.md", ["/trade/en/privacy/", "English"]],
+  ["/trade/en/terms/", "en", "LEESSI LAB Terms of Service", "Terms for using the LEESSI LAB trade platform.", "terms.en.md", ["/trade/terms/", "한국어"]],
+  ["/trade/en/privacy/", "en", "LEESSI LAB Privacy Policy", "How LEESSI LAB handles the information you provide.", "privacy.en.md", ["/trade/privacy/", "한국어"]],
+]) {
+  const meta = lang === "ko"
+    ? `시행일 ${TRADE_EFFECTIVE} · <a href="${other[0]}">${other[1]}</a>`
+    : `Effective ${TRADE_EFFECTIVE} · <a href="${other[0]}">${other[1]}</a>`;
+  const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${lang === "ko" ? "대표" : "Representative"} ${INFO.ceo} · ${lang === "ko" ? "사업자등록번호" : "Business reg. no."} ${INFO.bizNo} · ${INFO.address} · ${INFO.email}</p>`;
+  pages[path] = layout({
+    path, title, description: sub, current: "",
+    body: `
+${pageHead(title, sub)}
+<section class="section">
+  <div class="wrap split">
+    <div class="label"><h2>${lang === "ko" ? "무역 서비스" : "Trade service"}</h2><p>${INFO.name} · ${INFO.en}</p></div>
+    <article class="doc"${lang === "en" ? ' lang="en"' : ""}><p class="meta">${meta}</p>${tradeDoc(file)}${foot}</article>
   </div>
 </section>`,
   });
