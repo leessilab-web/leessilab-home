@@ -2,12 +2,13 @@
 // 1) 스크롤하면 내용이 천천히 나타남 (목록은 한 칸씩 차례로)
 // 2) 마우스 커서: 램프 빛 점 + 따라오는 고리, 고리에서 잔잔하게 퍼지는 물결, 누르면 크게 울림
 // 3) 어두운 구역: 마우스를 따라 움직이는 조명, 떠다니는 먼지 빛
+// 4) 카드: 마우스 쪽으로 살짝 기울고 빛이 비침 · 버튼: 커서 쪽으로 살짝 끌려옴
 (function () {
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var fine = window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches;
 
   // ---------------------------------------------------------------- 1) 나타나기
-  var STAGGER = ".h-steps, .info-cards, .c-cards, .hl-grid, .shots, .screens, .rows, .pn-points, .shop-grid, .steps, .kv.info, .items, .roadmap, .plans";
+  var STAGGER = ".h-steps, .info-cards, .c-cards, .hl-grid, .shots, .screens, .rows, .feat-points, .shop-grid, .steps, .kv.info, .items, .roadmap, .plans";
   document.querySelectorAll(STAGGER).forEach(function (list) {
     var host = list.closest(".reveal") || list;
     host.classList.add("reveal");
@@ -30,7 +31,7 @@
   document.querySelectorAll(".dark").forEach(function (sec) {
     var spot = document.createElement("span"); spot.className = "spot"; spot.setAttribute("aria-hidden", "true");
     sec.insertBefore(spot, sec.firstChild);
-    if (sec.matches(".hero3, .presale-hero, .app-hero")) {
+    if (sec.matches(".hero2, .ph2, .presale-hero, .app-hero, .space, .app-cta")) {
       var dust = document.createElement("span"); dust.className = "dust"; dust.setAttribute("aria-hidden", "true");
       for (var i = 0; i < 8; i++) {
         var d = document.createElement("i");
@@ -71,7 +72,7 @@
     ring.classList.toggle("hot", !!hot);
     var txt = t.closest && t.closest("input, textarea, [contenteditable]");
     document.documentElement.classList.toggle("cur-text", !!txt);
-    var dk = t.closest && t.closest(".dark, .dark-card, .dark-pn, .dark-tile, .site-footer");
+    var dk = t.closest && t.closest(".dark, .dark-card, .feat-bori, .site-footer");
     ring.classList.toggle("on-dark", !!dk); dot.classList.toggle("on-dark", !!dk);
   }, { passive: true });
   document.addEventListener("mouseleave", function () { document.documentElement.classList.remove("cur-on"); shown = false; });
@@ -94,4 +95,27 @@
   });
   addEventListener("pointerup", function () { ring.classList.remove("press"); });
 
+  // ---------------------------------------------------------------- 4) 카드 기울기 · 버튼 끌림
+  document.querySelectorAll(".feat-card, .feat-bori, .shop-card, .h-cta-card, .c-card, .hl, .info-cards li, .h-steps.cards li, .taste-card").forEach(function (c) {
+    c.classList.add("tilt");
+    var sh = document.createElement("span"); sh.className = "sheen"; sh.setAttribute("aria-hidden", "true"); c.appendChild(sh);
+    c.addEventListener("pointermove", function (e) {
+      var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      var k = c.classList.contains("feat-bori") ? 2 : 4;
+      c.style.setProperty("--rx", ((0.5 - y) * k).toFixed(2) + "deg");
+      c.style.setProperty("--ry", ((x - 0.5) * k).toFixed(2) + "deg");
+      c.style.setProperty("--px", (x * 100).toFixed(1) + "%");
+      c.style.setProperty("--py", (y * 100).toFixed(1) + "%");
+      c.classList.add("tilting");
+    });
+    c.addEventListener("pointerleave", function () { c.classList.remove("tilting"); c.style.setProperty("--rx", "0deg"); c.style.setProperty("--ry", "0deg"); });
+  });
+  document.querySelectorAll(".btn, .nav-cta").forEach(function (b) {
+    b.addEventListener("pointermove", function (e) {
+      var r = b.getBoundingClientRect();
+      b.style.setProperty("--bx", ((e.clientX - r.left - r.width / 2) * 0.18).toFixed(1) + "px");
+      b.style.setProperty("--by", ((e.clientY - r.top - r.height / 2) * 0.3).toFixed(1) + "px");
+    });
+    b.addEventListener("pointerleave", function () { b.style.setProperty("--bx", "0px"); b.style.setProperty("--by", "0px"); });
+  });
 })();
