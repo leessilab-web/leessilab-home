@@ -415,17 +415,12 @@ const homeHero = `
       <h1>쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1>
       <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금 세 가지를 만들고 있고, 그중 PC 강아지 앱 ‘보리와 하루’가 먼저 출시됩니다.</p>
       <div class="h-acts">
-        <a class="btn lamp" href="/store/bori/#notify">보리와 하루 무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a>
-        <a class="h-link" href="#now">만들고 있는 것 보기</a>
+        <a class="btn lamp" href="#now">만들고 있는 것 보기 ${ARROW.replace('class="arrow"', "")}</a>
+        <a class="h-link" href="/lab/">연구실 소개</a>
       </div>
     </div>
     ${heroScene}
   </div>
-  <a class="h-now" href="/store/bori/">
-    <img src="${B}pc-gift.webp" alt="" width="1200" height="900" decoding="async">
-    <span><small>곧 출시 · 설치 무료</small><b>보리와 하루</b><em>PC 바탕화면에 사는 작은 강아지</em></span>
-    ${ARROW}
-  </a>
 </section>`;
 
 const featBori = `
@@ -486,6 +481,13 @@ const homeCta = `
   </div>
 </section>`;
 
+const homeContact = `
+<section class="h-cta one">
+  <div class="wrap">
+    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>협업 제안, 제휴, 테스터 참여 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
+  </div>
+</section>`;
+
 const P_ = (slug) => PROJECTS.find((p) => p.slug === slug);
 pages["/"] = layout({
   path: "/",
@@ -503,13 +505,6 @@ ${homeHero}
   </div>
 </section>
 
-<section class="section taste">
-  <div class="wrap taste-solo">
-    <header class="h-head reveal"><p class="kicker">Try it</p><h2>인연록 맛보기</h2><p>생년월일을 고르면 일주 풀이를 바로 보여 드립니다.</p></header>
-    <div class="reveal">${tasteSaju(true)}</div>
-  </div>
-</section>
-
 <section class="section h-way">
   <div class="wrap">
     <header class="h-head reveal"><p class="kicker">How we work</p><h2>만드는 순서</h2></header>
@@ -517,7 +512,7 @@ ${homeHero}
   </div>
 </section>
 
-${homeCta}`,
+${homeContact}`,
 });
 
 pages["/lab/"] = layout({

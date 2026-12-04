@@ -1136,3 +1136,9 @@ html.has-cursor.cur-on, html.has-cursor.cur-on body, html.has-cursor.cur-on a, h
 
 /* 영상 위 버튼 글씨도 사이트 글꼴로 */
 .pv-tabs button, .pv-sound { font-family: var(--serif-body); font-weight: 700; }
+.h-cta.one .wrap { grid-template-columns: 1fr; }
+.h-cta.one .h-cta-card { flex-direction: row; flex-wrap: wrap; align-items: center; column-gap: 40px; }
+.h-cta.one .h-cta-card .kicker { flex-basis: 100%; }
+.h-cta.one .h-cta-card h2 { margin: 0; }
+.h-cta.one .h-cta-card p:not(.kicker) { flex: 1 1 320px; margin: 0; }
+.h-cta.one .h-cta-card .btn { margin: 0; }
