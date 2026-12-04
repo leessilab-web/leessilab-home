@@ -11,13 +11,15 @@ We process only the minimum needed for the purposes below. "Basis" refers to PIP
 | Category | Items | Purpose | Basis | Retention |
 |---|---|---|---|---|
 | Sign-up (all) | Email, password (stored encrypted), display name, country, member type (seller/buyer) | Identifying members, login, service notices | Performance of contract (item 4) | Until account deletion |
+| Sign-up check (seller) | Business registration number, company name, representative's name, opening date | Checking the business with the Korean National Tax Service on the sign-up screen, preventing duplicate sign-ups with the same number, pre-filling company registration | Performance of contract (item 4) | Until account deletion |
+| Sign-up check (buyer) | Company name, country, company website (optional), EU VAT number (optional), LEI legal entity identifier (optional), the domain of the email address, check results (check level, company name in the registry, time of check) | Verifying the buyer's company, showing sellers a "verified buyer" mark | Performance of contract (item 4); optional items only if entered | Until account deletion |
 | Seller onboarding | Business registration number, company name (Korean/English), representative's name, opening date, English address, contact person's name, phone and email, trade business number (optional), approved exporter number (optional) | Business verification, onboarding review, exporter details on export documents | Performance of contract (item 4); optional items only if entered | Until account deletion, or longer where the law requires |
 | Seller documents | Files uploaded by sellers (business registration certificate, power of attorney, bank account copy, certificates, etc.) and values read from them by AI (company name, numbers, etc.) | Onboarding review, checking document consistency | Performance of contract (item 4) | Deleted within 30 days after account deletion (onboarding review records kept 3 years, then deleted) |
 | Public-agency lookup results | Results from the Korean National Tax Service business status, Public Procurement Service, factory registry, Korea Customs Service and product safety lookups | Onboarding review, checking certifications and export records | Performance of contract (item 4) | Same as onboarding review records |
 | Buyer company | Company name, country, city, address, phone, website | Quote requests, conversations with sellers | Performance of contract (item 4) | Until account deletion |
 | Trade work | Quote requests and messages, and files attached to conversations (drawings, photos, quotes); export/import case details (buyer company name, address, contact person, email, products, terms, document numbers, shipment and payment records) | Delivering quotes and messages, managing export work | Performance of contract (item 4) | Until account deletion; transaction records for the period required by law |
-| AI assistant | AI chat content | Drafting product listings and quote requests | Performance of contract (item 4) | Not stored on our servers after the answer is generated. See Article 3 for the AI provider's retention |
-| Collected automatically | Access logs (time, IP address); browser storage (staying logged in, display settings) | Security, fraud prevention, staying logged in | Legal obligation (item 2), legitimate interest (item 6) | Access logs 3 months (Korean Protection of Communications Secrets Act) |
+| AI features | AI chat content; product photos and notes a seller uploads to "Register with photos"; part lists a buyer enters in bulk search; product and company descriptions and conversation messages to be translated | Drafting product listings and quote requests, filling product fields from photos, interpreting search terms, translating into the other party's language | Performance of contract (item 4) | Chats, photos and search lists are not kept on our servers (only the photos the seller chooses are saved as product photos). Translations are kept with the original and deleted when the original is deleted. See Article 3 for the AI provider's retention |
+| Collected automatically | Access logs (time, IP address, browser information); browser storage (staying logged in, display settings) | Security, fraud prevention, staying logged in, serving the app | Legal obligation (item 2), legitimate interest (item 6) | Access logs 3 months (Korean Protection of Communications Secrets Act). For the app hosting provider's logs, see Article 3 |
 
 - **Information entered by others:** a seller may enter a buyer contact's name and email in an export case. It is used only for that seller's export work. If the data subject asks, we tell them its source and purpose and stop processing it (PIPA Article 20).
 - **Children under 14:** the Service is for business-to-business trade. Children under 14 cannot sign up, and we do not collect their information.
@@ -32,7 +34,7 @@ We do not provide personal information to third parties without consent or a leg
 | Recipient | Items | Purpose |
 |---|---|---|
 | Buyer (who requested a quote) | Seller's public company information (company name, city, website, introduction, verification status). **The representative's name, phone, email and business documents are not shown** | Checking the supplier, requesting quotes |
-| Seller (who received a quote request) | Buyer's display name, company name and country, message content | Quotes and replies |
+| Seller (who received a quote request) | Buyer's display name, company name and country, message content, the buyer's company check result (check level, company name in the registry). **The buyer's email, VAT number and LEI are not shown** | Quotes and replies, checking the counterparty |
 | Buyer (when a seller links an export case to the conversation) | Progress of that export case | Sharing transaction progress |
 
 We may provide information to investigative authorities to the extent required by legal procedures.
@@ -44,11 +46,13 @@ We entrust the processing below to these providers. Some data is transferred abr
 | Recipient (country, contact) | Items | Purpose | When and how | Retention |
 |---|---|---|---|---|
 | Supabase Pte. Ltd. (data stored in the Seoul, Korea region; privacy@supabase.com) | All items in Article 1 | Authentication, database and file storage | Whenever the Service is used; encrypted network transfer | Until the processing contract ends |
-| Anthropic PBC (USA; privacy@anthropic.com) | AI chat content; when an operator runs document reading, files uploaded by the seller (e.g. business registration certificate) | Generating AI answers, reading values from documents | When the AI assistant is used or an operator reviews documents; encrypted API transfer | Deleted within 30 days of receipt or generation; up to 2 years if flagged by automated usage-policy checks (Anthropic Privacy Center, as of 1 July 2026). Not used for AI training |
-| Plus Five Five, Inc. (Resend; USA; support@resend.com) | Recipient email address, notice content (new message, review result) | Sending email notifications | When a notice is triggered; encrypted API transfer | 30 days (Resend data-retention period on its pricing page, checked 4 Dec 2026) |
+| Anthropic PBC (USA; privacy@anthropic.com) | AI chat content; product photos (copies reduced to 1280px on the long side) and notes uploaded to "Register with photos"; bulk-search lists; product and company descriptions and conversation messages to be translated; when an operator runs document reading, files uploaded by the seller (e.g. business registration certificate) | AI answers, filling product fields, interpreting search terms, translation, reading values from documents | When each feature is used or an operator reviews documents; encrypted API transfer | Deleted within 30 days of receipt or generation; up to 2 years if flagged by automated usage-policy checks (Anthropic Privacy Center, as of 1 July 2026). Not used for AI training |
+| Plus Five Five, Inc. (Resend; USA; support@resend.com) | Recipient email address, email content (sign-up confirmation code and link, password reset, new message and review result notices) | Sign-up confirmation and email notifications | When an email is sent; encrypted transfer | 30 days (Resend data-retention period on its pricing page, checked 4 Dec 2026) |
+| GitHub, Inc. (USA; GitHub Pages; privacy@github.com) | IP address and browser information when you visit the app address (app.leessilab.com) | Serving the app files (web hosting), security | On every visit; encrypted transfer (HTTPS) | As set out in GitHub's privacy statement |
 
-- Users may refuse these transfers abroad. If they do, they cannot use sign-up (Supabase), the AI assistant or document reading (Anthropic), or email notifications (Resend). To turn off email notifications only, contact us at the address in Article 8.
-- Public-agency lookups: during seller onboarding we send the business registration number and related details to the Korean National Tax Service business status service (via the Korean public data portal) and to public registries (Public Procurement Service, factory registry, Korea Customs Service, Product Safety Information Center).
+- Users may refuse these transfers abroad. If they do, they cannot use sign-up (Supabase), AI features or document reading (Anthropic), sign-up confirmation and email notifications (Resend), or access the app (GitHub). To turn off email notifications only, contact us at the address in Article 8.
+- Public-agency lookups: on the seller sign-up screen and during seller onboarding we send the business registration number and related details to the Korean National Tax Service business status service (via the Korean public data portal) and to public registries (Public Procurement Service, factory registry, Korea Customs Service, Product Safety Information Center).
+- Buyer company checks: if a buyer enters them, we send the EU VAT number to the European Commission's VIES (VAT number validation service) and the LEI to the public lookup of GLEIF (Global Legal Entity Identifier Foundation, Switzerland) to check that they are valid and which company they are registered to. We do not send the email address; we only look up the email domain (e.g. company.com) in Cloudflare's public DNS (USA) to see whether it has a mail server. These bodies only answer the lookup; they do not process data on our behalf.
 - If a provider changes, we will update this policy.
 
 ## Article 4 (Deletion)
@@ -78,6 +82,7 @@ We entrust the processing below to these providers. Some data is transferred abr
 1. We use browser storage (localStorage, sessionStorage) to keep you logged in and remember display settings (language, country). We do not use advertising or tracking cookies.
 2. You can clear or block site data in your browser settings. If blocked, you will not stay logged in.
 3. In demo mode, anything you enter is stored only in that browser.
+4. Removing the background from a seller's product photos is done only inside that seller's browser; the photos are not sent anywhere. The first time it is used, the processing program and model files are downloaded from jsDelivr (a content delivery network) and Hugging Face, which receive your IP address at that time.
 
 ## Article 8 (Privacy officer)
 
@@ -94,4 +99,6 @@ To report or get advice on a privacy violation (Korea):
 
 ## Article 9 (Changes)
 
-This policy takes effect on 4 December 2026. When it changes, we announce it in the app and on the website 7 days before it takes effect (30 days if the change is unfavourable to users), and keep the previous version available.
+This policy takes effect on 5 December 2026. When it changes, we announce it in the app and on the website 7 days before it takes effect (30 days if the change is unfavourable to users), and keep the previous version available.
+
+- Previous version (effective 4 December 2026): https://github.com/leessilab-web/leessilab-home/blob/e9057eb/content/trade/privacy.en.md
