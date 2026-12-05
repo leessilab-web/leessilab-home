@@ -204,7 +204,7 @@ const PROJECTS = [
     kind: "수출입 플랫폼",
     tagline: "한국 제조사와 해외 바이어를 잇고, 도착 원가부터 서류와 통관까지 한 화면에서.",
     stage: 3,
-    shot: "/assets/projects/trade-card.jpg", // s-case 화면에서 잘라 낸 선명한 카드용 이미지 (1440x900)
+    shot: "/assets/projects/trade-app.jpg", // 앱 첫 화면(assets/trade/app-ko.png)을 두 단계 고품질 축소 (1200x750)
     why: "작은 제조사는 담당자 한두 명이 메일, 엑셀, 전화로 바이어와 관세사, 포워더 사이의 일을 처리합니다. 서류와 관세, 물류가 얽혀 있어 해외 거래를 시작하기가 어렵습니다. 해외 바이어는 한국 공급사를 믿을 수 있는지, 자기 나라에 도착하면 얼마인지 알기 어렵습니다. 이 두 문제를 한 서비스에서 풀려고 만들고 있습니다.",
   },
   {
@@ -354,7 +354,7 @@ const planArt = `<svg viewBox="0 0 480 300" aria-hidden="true" font-family="Pret
 const projCards = () => `
 <div class="pcards">
   ${PROJECTS.map((p, i) => `<a class="pcard reveal" href="/projects/${p.slug}/">
-    <span class="pc-media${p.shot ? "" : " ph"}">${p.shot ? `<img src="${p.shot}" alt="${p.title} 화면" width="1440" height="900" loading="lazy" decoding="async">` : planArt}</span>
+    <span class="pc-media${p.shot ? "" : " ph"}">${p.shot ? `<img src="${p.shot}" alt="${p.title} 화면" width="1200" height="750" loading="lazy" decoding="async">` : planArt}</span>
     <span class="pc-body"><span class="tag"><i></i>Project ${String(i + 1).padStart(2, "0")}</span><b class="pc-t">${p.title}</b><span class="pc-k">${p.kind}</span><span class="pc-d">${p.tagline}</span><span class="pc-f">${stageBar(p.stage)}${ARROW}</span></span>
   </a>`).join("\n  ")}
 </div>`;
