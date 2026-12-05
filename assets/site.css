@@ -264,6 +264,10 @@ main > .section:last-child { padding-bottom: var(--section); }
 .label > p:not(.tag) { color: var(--mute); font-size: 14px; margin: 12px 0 0; }
 .prose { max-width: 680px; }
 .prose p { margin: 0; color: var(--ink-2); font-size: 16.5px; line-height: 1.9; }
+.letter p + p { margin-top: 1.3em; }
+.letter p { color: var(--ink); font-size: 17px; line-height: 2; }
+.letter .sign { margin-top: 2em; font-weight: 600; }
+.letter .acts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
 
 .faq details { border-bottom: 1px solid var(--line); }
 .faq details:first-child { border-top: 1px solid var(--ink); }

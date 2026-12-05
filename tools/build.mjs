@@ -208,7 +208,7 @@ ${body}
   <div class="wrap">
     <div class="f-top">
       <a class="brand" href="/">${brandMark}</a>
-      <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/projects/trade/">무역 서비스</a><a href="/guide/">사용 가이드</a><a href="/about/">회사 소개서</a><a href="/contact/">문의</a></nav>
+      <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/projects/trade/">무역 서비스</a><a href="/story/">만든 계기</a><a href="/guide/">사용 가이드</a><a href="/about/">회사 소개서</a><a href="/contact/">문의</a></nav>
     </div>
     <p class="f-family">LEESSI LAB 무역 서비스(app.leessilab.com)는 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
     <div class="f-info">
@@ -500,7 +500,7 @@ ${pageHead("연구실", "수원에 있는 작은 앱 · 웹 서비스 스튜디�
     <p class="statement reveal">앱과 웹 서비스를 <em>직접 기획하고 만드는</em> 작은 스튜디오입니다.</p>
     <div class="lab-cols reveal">
       <p>아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다.</p>
-      <p>지금은 한국 제조사와 해외 바이어를 잇는 ‘LEESSI LAB 무역 서비스’를 만들고 있습니다.</p>
+      <p>지금은 한국 제조사와 해외 바이어를 잇는 ‘LEESSI LAB 무역 서비스’를 만들고 있습니다. <a class="u" href="/story/">만든 계기</a></p>
     </div>
   </div>
 </section>
@@ -643,7 +643,7 @@ pages["/projects/trade/"] = layout({
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><p class="tag"><i></i>Why</p><h2>만드는 이유</h2></div>
-    <div class="prose reveal"><p>${T.why}</p></div>
+    <div class="prose reveal"><p>${T.why}</p><p class="acts"><a class="h-link" href="/story/">대표가 쓴 만든 계기 읽기</a></p></div>
   </div>
 </section>
 
@@ -768,6 +768,65 @@ ${pageHead(title, sub)}
     });
   }
 }
+
+// ---------------------------------------------------------------- 만든 계기 (대표 편지)
+// 2026-12-05 대표가 직접 들려준 이야기만으로 씀: 1998년생, 커피머신 제조 회사 재직 시 알리바바로 해외 판매를 준비,
+// 규모가 작거나 사람이 없는 회사에는 어렵다는 걸 겪고 아이디어를 얻음. 없는 일화는 덧붙이지 말 것.
+const STORY = [
+  "안녕하세요. 이씨연구실 대표 이준연입니다. 1998년생입니다. 제조업 하시는 대표님들 눈에는 아직 어린 나이라는 걸 잘 압니다. 그래서 거창한 말보다는 이 서비스를 왜 만들게 됐는지부터 솔직하게 적어 보려고 합니다.",
+  "저는 커피머신을 만드는 제조 회사에서 일했습니다. 그때 회사 제품을 알리바바에 올려 해외에 팔아 보려고 했습니다. 상품을 올리는 것까지는 어떻게든 됩니다. 어려운 건 그다음이었습니다.",
+  "영어로 오는 문의에 제때 답해야 하고, 바이어 나라까지 가는 운임과 관세를 따져 견적을 내야 하고, 거래가 되면 인보이스와 포장명세서, 통관 서류까지 챙겨야 합니다. 큰 회사라면 해외영업팀이 나눠서 할 일입니다. 작은 회사에서는 원래 다른 일을 하던 한두 사람이 틈틈이 붙들고 있어야 합니다.",
+  "해 보면서 알게 됐습니다. 해외 판매가 어려운 건 제품이 모자라서가 아니라, 팔기까지 거쳐야 하는 일이 너무 많아서라는 걸요. 회사 규모가 작거나 그 일을 맡을 사람이 없으면 시작하기도, 이어 가기도 힘듭니다.",
+  "그때 이런 생각을 했습니다. 수출 담당자가 없는 회사도 해외에 팔 수 있게, 그 사이의 일을 서비스가 대신 맡아 주면 어떨까. 그 생각으로 만든 것이 LEESSI LAB 무역 서비스입니다.",
+];
+const STORY_FIX = [
+  ["견적 내기", "바이어가 자기 나라 말로 상품을 보고, 관세와 운임까지 더한 도착 가격을 확인한 뒤 견적을 요청합니다. 견적 한 번 내려고 운임표와 관세율표를 뒤지는 일을 줄였습니다."],
+  ["서류", "제조사 화면은 한국어입니다. 상품을 한 번 등록해 두면 그 정보가 상업송장과 포장명세서에 그대로 들어갑니다."],
+  ["믿음", "국세청 사업자 확인을 거친 공급사만 공개합니다. 바이어도 처음 보는 한국 회사에 안심하고 연락할 수 있게 했습니다."],
+  ["부담", `가입과 상품 등록은 무료이고, 회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다. 작은 회사도 일단 해 볼 수 있어야 한다고 생각했습니다.`],
+];
+const STORY_END = [
+  "아직 시작 단계라 부족한 부분도 있을 겁니다. 그래도 공장 일과 해외 일을 같이 떠안고 있는 담당자가 얼마나 바쁜지는 직접 겪어 봐서 압니다. 그런 회사가 ‘우리는 사람이 없어서 수출은 못 해’ 하고 미리 접지 않게 만드는 것이 제 목표입니다.",
+  `등록하다 막히거나 궁금한 점이 있으면 편하게 연락 주세요. 대표번호 ${INFO.tel}, 메일 ${INFO.email}로 오는 연락은 제가 직접 받습니다.`,
+];
+
+pages["/story/"] = layout({
+  path: "/story/",
+  title: "만든 계기",
+  description: "LEESSI LAB 무역 서비스를 만든 계기 — 커피머신 제조 회사에서 해외 판매를 준비하며 겪은 일에서 시작했습니다. 이씨연구실 대표 이준연.",
+  current: "projects",
+  body: `
+${pageHead("작은 회사도 수출할 수 있게", "커피머신 제조 회사에서 해외 판매를 준비하며 겪은 일에서 시작했습니다.", "Our story · 만든 계기")}
+
+<section class="section first">
+  <div class="wrap split">
+    <div class="label reveal"><p class="tag"><i></i>From the founder</p><h2>대표가 드리는 글</h2><p>${INFO.name} 대표 ${INFO.ceo}</p></div>
+    <article class="prose letter reveal">
+      ${STORY.map((p) => `<p>${p}</p>`).join("\n      ")}
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("What we built", "그래서 이렇게 만들었습니다", "해외 판매에서 손이 많이 가던 일을 하나씩 서비스로 옮겼습니다.")}
+    ${lineCols(STORY_FIX)}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><p class="tag"><i></i>Promise</p><h2>앞으로</h2></div>
+    <article class="prose letter reveal">
+      ${STORY_END.map((p) => `<p>${p}</p>`).join("\n      ")}
+      <p class="sign">${INFO.name} 대표 ${INFO.ceo} 드림</p>
+      <p class="acts"><a class="btn black sm" href="/guide/">제조사 사용 가이드</a><a class="btn sm" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></p>
+    </article>
+  </div>
+</section>
+
+${contactBox}`,
+});
 
 // ---------------------------------------------------------------- 사용 가이드 (제조사용) · 회사 소개서
 // 화면은 실제 앱(app.leessilab.com)과 같은 코드의 시연 빌드에서 찍었습니다. 회사·상품 정보는 예시("예시정밀")입니다.
@@ -1011,7 +1070,7 @@ const yymm = "2026년 12월";
         <div class="card" style="padding:28px"><p class="tag"><i></i>한국 제조사</p><h3 style="font-size:20px;margin:16px 0 12px">해외 거래를 시작하기가 어렵습니다</h3><p style="font-size:13px">작은 제조사는 담당자 한두 명이 메일, 엑셀, 전화로 바이어와 관세사, 포워더 사이의 일을 처리합니다. 서류와 관세, 물류가 얽혀 있어 수출 담당자 없이 해외 거래를 시작하기가 어렵습니다.</p></div>
         <div class="card" style="padding:28px"><p class="tag"><i></i>해외 바이어</p><h3 style="font-size:20px;margin:16px 0 12px">믿을 수 있는지, 도착하면 얼마인지 모릅니다</h3><p style="font-size:13px">해외 바이어는 한국 공급사를 믿을 수 있는지, 자기 나라에 도착하면 관세와 운임을 더해 얼마가 되는지 알기 어렵습니다.</p></div>
       </div>
-      <p style="margin:32px 0 0;font-size:17px;font-weight:600;letter-spacing:-.02em">이 두 문제를 한 서비스에서 풀려고 LEESSI LAB 무역 서비스를 만들고 있습니다.</p>`),
+      <div style="margin:30px 0 0;padding:22px 0 0;border-top:1.5px solid #111;display:grid;grid-template-columns:180px 1fr;gap:28px"><p class="tag"><i></i>대표 ${INFO.ceo}</p><p style="margin:0;font-size:14px;line-height:1.85;color:#111">커피머신 제조 회사에서 일할 때, 회사 제품을 알리바바로 해외에 팔아 보려 했습니다. 해 보니 문의 응대, 견적, 서류까지 거쳐야 할 일이 많아서 규모가 작거나 맡을 사람이 없는 회사는 하기 어려웠습니다. 수출 담당자가 없는 회사도 해외에 팔 수 있게, 그 사이의 일을 서비스가 맡도록 만들고 있습니다.</p></div>`),
     pg(4, `<div class="grid" style="grid-template-columns:.9fr 1.3fr;gap:40px;align-items:center;height:100%;padding-bottom:20px">
         <div>${head("Project 01", "LEESSI LAB 무역 서비스", T.tagline)}
           <div class="grid" style="grid-template-columns:1fr 1fr;gap:22px 18px;margin-top:30px">${TRADE_STATS.map(([b, s]) => `<div class="line"><b>${b}</b><span>${s}</span></div>`).join("")}</div>
