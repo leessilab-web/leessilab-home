@@ -457,3 +457,9 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
   .f-info p { margin-bottom: 4px; }
   .acts .btn { width: 100%; justify-content: center; }
 }
+
+/* 문의 페이지: 무역 서비스 이용자 안내 */
+.c-note { margin-top: 28px; padding: 24px 28px; border-radius: 16px; background: #f3f6ff; }
+.c-note p { margin: 0; font-size: 15px; line-height: 1.75; color: #374151; }
+.c-note b { color: #111; }
+.c-note .acts { margin-top: 14px; }
