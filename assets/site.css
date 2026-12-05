@@ -1142,3 +1142,83 @@ html.has-cursor.cur-on, html.has-cursor.cur-on body, html.has-cursor.cur-on a, h
 .h-cta.one .h-cta-card h2 { margin: 0; }
 .h-cta.one .h-cta-card p:not(.kicker) { flex: 1 1 320px; margin: 0; }
 .h-cta.one .h-cta-card .btn { margin: 0; }
+
+/* =====================================================================
+   무역 서비스 하나로 개편 (2026-12-05): 대상 · 기능 · 품목 · 요금 · 화면 · 질문
+   ===================================================================== */
+/* 누구를 위한 서비스 */
+.who { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 36px); }
+.who-card { padding: clamp(30px, 4vw, 52px); border: 1px solid var(--line); border-radius: 28px; background: #fbf6ee; }
+.who-card h3 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(24px, 2.4vw, 30px); margin: 0 0 10px; }
+.who-lead { margin: 0 0 22px; font-size: 15.5px; }
+.who-card ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.who-card li { position: relative; padding: 13px 0 13px 22px; border-bottom: 1px solid var(--line); font-size: 14.5px; line-height: 1.8; }
+.who-card li::before { content: ""; position: absolute; left: 2px; top: 23px; width: 7px; height: 7px; border-radius: 50%; background: var(--walnut); }
+.who-note { margin: 18px 0 0; font-size: 13px; color: var(--ink-soft); }
+.who-card.dark-card ul, .who-card.dark-card li { border-color: rgba(242,232,216,.14); }
+.who-card.dark-card li::before { background: var(--amber); }
+.who-card.dark-card .who-note { color: var(--muted-on-black); }
+
+/* 기능 6칸 */
+.fgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--ink); }
+.fgrid li { padding: 30px 28px 34px 0; border-bottom: 1px solid var(--line); }
+.fgrid li:not(:nth-child(3n+1)) { padding-left: 28px; border-left: 1px solid var(--line); }
+.fgrid .n { display: block; font-family: var(--serif-display); font-size: 13px; letter-spacing: .14em; color: var(--walnut); margin-bottom: 16px; }
+.fgrid h3 { font-family: var(--serif-display); font-weight: 400; font-size: 20px; margin: 0 0 10px; }
+.fgrid p { margin: 0; font-size: 14.5px; color: var(--ink-soft); line-height: 1.85; }
+
+/* 주력 품목 */
+.item-chips { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.item-chips li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 16px; background: #fbf6ee; }
+.item-chips b { font-family: var(--serif-display); font-weight: 400; font-size: 17px; -webkit-text-stroke: .35px currentColor; }
+.item-chips span { font-size: 12px; letter-spacing: .06em; color: var(--walnut); white-space: nowrap; }
+.fine { margin: 22px 0 0; font-size: 13px; color: var(--ink-soft); }
+
+/* 요금 */
+.price-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.price-cards li { padding: 26px 24px 28px; border: 1px solid var(--line); border-radius: 20px; background: #fbf6ee; }
+.price-cards .k { margin: 0; font-size: 12.5px; letter-spacing: .06em; color: var(--ink-soft); }
+.price-cards .v { margin: 8px 0 12px; font-family: var(--serif-display); font-size: clamp(26px, 2.6vw, 34px); line-height: 1.2; -webkit-text-stroke: .35px currentColor; }
+.price-cards p:last-child { margin: 0; font-size: 13.5px; line-height: 1.8; color: var(--ink-soft); }
+.price-cards .hi { background: radial-gradient(120% 100% at 0% 0%, #2a2119, var(--black) 65%); color: var(--cream-on-black); border-color: transparent; }
+.price-cards .hi .k, .price-cards .hi p:last-child { color: #d9cebd; }
+.price-cards .hi .v { color: var(--amber); }
+
+/* 실제 화면 두 장 */
+.shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 36px); }
+.shot-pair figure { margin: 0; }
+.shot-pair .browserish { display: block; box-shadow: 0 0 0 5px #1b1713, 0 24px 34px -18px rgba(40,25,10,.55); }
+.shot-pair figcaption { margin-top: 16px; font-size: 13.5px; color: var(--ink-soft); }
+
+/* 자주 묻는 질문 */
+.faq details { border-bottom: 1px solid var(--line); }
+.faq details:first-child { border-top: 1px solid var(--ink); }
+.faq summary { cursor: pointer; list-style: none; padding: 20px 36px 20px 0; position: relative; font-family: var(--serif-display); font-size: 17px; -webkit-text-stroke: .3px currentColor; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font-size: 22px; color: var(--walnut); transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { margin: 0 0 22px; font-size: 14.5px; color: var(--ink-soft); line-height: 1.9; }
+
+@media (max-width: 900px) {
+  .who, .shot-pair { grid-template-columns: 1fr; }
+  .fgrid { grid-template-columns: 1fr 1fr; }
+  .fgrid li, .fgrid li:not(:nth-child(3n+1)) { padding: 26px 20px 28px 0; border-left: 0; }
+  .fgrid li:nth-child(2n) { padding-left: 20px; border-left: 1px solid var(--line); }
+  .item-chips { grid-template-columns: 1fr 1fr; }
+  .price-cards { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .fgrid { grid-template-columns: 1fr; }
+  .fgrid li, .fgrid li:nth-child(2n) { padding: 22px 0 24px; border-left: 0; }
+  .item-chips { grid-template-columns: 1fr; }
+  .price-cards { grid-template-columns: 1fr; }
+}
+.who-card.dark-card { background: radial-gradient(120% 100% at 0% 0%, #2a2119, var(--black) 65%); color: var(--cream-on-black); border-color: transparent; }
+.who-card.dark-card .who-lead { color: var(--cream-on-black); }
+
+/* 무역 서비스 카드: 두 장(한국어 · 영어 화면)을 번갈아 보여 줌. 화면 비율 16:10 */
+.slides.two { aspect-ratio: 16 / 10; background: #fff; }
+.slides.two img { object-position: 0 0; animation: slide2 10s infinite; }
+.slides.two img:nth-child(2) { animation-delay: 5s; }
+@keyframes slide2 { 0% { opacity: 0; } 6% { opacity: 1; } 48% { opacity: 1; } 56% { opacity: 0; } 100% { opacity: 0; } }
+.feat-trade .monitor { background: #1b1713; padding: 9px; }

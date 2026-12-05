@@ -3,20 +3,19 @@ import { readFileSync as __read } from "node:fs";
 // 정적 파일이 바뀌면 주소 뒤 ?v= 값도 바뀌어, 방문자 브라우저가 옛 파일을 쓰지 않습니다.
 const ver = (f) => __hash("md5").update(__read(new URL(`../assets/${f}`, import.meta.url))).digest("hex").slice(0, 8);
 const CSS_V = ver("site.css");
-const TASTE_V = ver("taste.js");
 // 이씨연구실 홈페이지 생성기
 // 사용법: node tools/build.mjs   → 저장소 루트에 HTML 파일을 만듭니다.
-// 새 프로젝트를 추가하려면 아래 PROJECTS 배열에 항목 하나를 추가하고 다시 실행하세요.
+// 2026-12-05 개편: 사주 앱(인연록)과 보리와 하루는 서비스하지 않음. 무역 서비스(app.leessilab.com) 하나만 소개한다.
 
 import { mkdirSync, writeFileSync, readdirSync, existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
-import { PRODUCTS, PAY_READY, SIGNAL } from "./store.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
+const APP = "https://app.leessilab.com"; // 무역 서비스 (셀러 · 바이어 앱)
 
 const INFO = {
   name: "이씨연구실",
@@ -28,154 +27,23 @@ const INFO = {
   ceo: "이준연",
   privacyOfficer: "이준연", // 개인정보 보호책임자
   mailOrderNo: "", // 통신판매업 신고번호. 신고증을 받으면 입력하세요 (예: 제2026-수원권선-0000호)
-  lawEffective: "2026년 12월 4일", // 약관·방침 시행일
+  lawEffective: "2026년 12월 4일", // 약관·방침 시행일 (/terms/ /privacy/ /refund/)
   email: "leessilab@gmail.com", // 비워 두면 표시하지 않습니다.
   bizNo: "776-49-01255",
 };
 
-// stage: 1 기획 · 2 만드는 중 · 3 시험 중 · 4 사업화
+// 무역 서비스 숫자 (앱 data/countries.js · i18n/langs.js · docs/STRATEGY.md 기준. 바뀌면 여기만 고치세요)
+const SVC = {
+  countries: 40, // 도착 원가를 계산하는 나라
+  langs: 30, // 바이어 화면 언어 (한국어 제외)
+  freeDeals: 3, // 회사당 수수료 없는 처음 거래 수
+  rate: "0.5%", // 이후 성사 수수료 (상업송장 물품 금액 기준)
+  min: "20달러", max: "500달러", cap: "3,000달러", // 건당 최소 · 최대, 회사당 연간 상한
+};
+
 const STAGES = ["기획", "만드는 중", "시험 중", "사업화"];
 
-const PROJECTS = [
-  {
-    // 상세 페이지는 스토어(/store/bori/)가 맡는다. /projects/bori/ 는 그쪽으로 넘긴다.
-    slug: "bori",
-    href: "/store/bori/",
-    title: "보리와 하루",
-    kind: "PC 펫 앱",
-    tagline: "PC 바탕화면에 사는 작은 강아지.",
-    stage: 3,
-  },
-  {
-    slug: "saju",
-    title: "인연록 人緣錄",
-    kind: "사주 앱",
-    tagline: "생년월일로 사주를 풀고, 나에게 맞는 색을 알려 줍니다.",
-    stage: 3,
-    why: "사주 풀이는 대부분 어렵거나 결과를 너무 단정적으로 말합니다. 인연록은 계산은 명리 원칙대로 정확하게 하고, 설명은 쉽고 단정하지 않게 쓰는 것을 목표로 합니다.",
-    tests: [
-      "사용자가 다시 찾아와 읽는가",
-      "개인 사주와 궁합 중 어느 쪽을 더 많이 보는가",
-      "어떤 주제에 돈을 내는가",
-    ],
-    next: "소수의 테스터와 함께 첫 버전을 다듬습니다.",
-    app: {
-      intro: "생년월일과 태어난 시각으로 사주를 풀고, 결과를 컬러칩 한 장으로 보여 줍니다. 나에게 맞는 색과 피하면 좋은 색, 오행의 균형, 타고난 성향, 올해의 흐름을 카드로 넘겨 봅니다.",
-      demo: { href: "/store/saju/", label: "스토어에서 보기", note: "상품 구성과 가격을 확인하고 바로 구매할 수 있습니다." },
-      heroScreen: 0,
-      taste: "saju",
-      flowTitle: "이용 방법",
-      flow: [
-        { title: "입력", text: "이름(또는 별명), 생년월일, 태어난 시각을 넣습니다. 시각을 모르면 비워 둬도 됩니다." },
-        { title: "풀이", text: "명식을 세우고 오행의 균형과 타고난 성향을 풀어 줍니다." },
-        { title: "궁합 · 사전", text: "친구나 연인과의 궁합을 보고, 모르는 한자는 명리사전에서 찾습니다." },
-      ],
-      screensNote: "실제 서비스 화면입니다. 결과 화면은 가상의 정보로 만든 예시입니다.",
-      screens: [
-        { file: "c-home.webp", title: "처음", caption: "사주로 찾는 나의 색." },
-        { file: "c-color.webp", title: "나의 컬러칩", caption: "태어난 날의 천간으로 나의 색을 정합니다. 색 이름과 번호, 사주의 온도를 함께 보여 줍니다." },
-        { file: "c-elements.webp", title: "오행의 균형", caption: "어떤 기운이 강하고 부족한지, 곁에 두면 좋은 색은 무엇인지 보여 줍니다." },
-        { file: "c-tengods.webp", title: "타고난 성향", caption: "십성을 다섯 가지로 묶어 성향을 설명합니다." },
-        { file: "c-price.webp", title: "상품", caption: "기본 풀이는 무료이고, 원하는 주제만 따로 구매합니다." },
-        { file: "c-dict.webp", title: "명리사전", caption: "명식의 글자를 눌러 뜻을 확인합니다." },
-      ],
-      features: [
-        { title: "정확한 명식", text: "양력과 음력, 태어난 시각, 지역의 태양시까지 반영해 명식을 세웁니다." },
-        { title: "컬러칩 한 장", text: "타고난 기운을 색 이름, 번호, 사주의 온도로 정리합니다. 저장하거나 공유하기 쉽습니다." },
-        { title: "해석 출처 표시", text: "일반 설명인지, 전문가 검수를 거친 해석인지 항목마다 표시합니다." },
-        { title: "개인정보 보호", text: "입력한 정보는 암호화해 저장하고, 풀이 외의 목적으로 쓰지 않습니다." },
-      ],
-      // price에 "4,900원"처럼 적으면 표시됩니다. null이면 "출시 시 공개".
-      plans: [
-        { title: "기본 사주 풀이", price: "0원", text: "컬러칩, 명식, 일간 성향, 오행 균형, 십성, 대운, 신년운세 12개월까지 모두 카드로 볼 수 있습니다." },
-        { title: "주제별 사주 1회권", price: "990원", text: "연애 · 커리어 · 재물 타이밍 등 열네 가지 주제 중 하나를 엽니다." },
-        { title: "3회권 · 5회권", price: "2,670원 · 4,200원", text: "각각 10%, 15% 할인됩니다. 남은 장은 다른 주제나 다른 사람 사주에도 쓸 수 있습니다." },
-        { title: "질문권 5회", price: "990원", text: "내 사주를 바탕으로 질문 다섯 개에 답해 드립니다." },
-        { title: "월 구독", price: "9,900원<small>/월</small>", text: "고른 두 요일 아침에 그날의 일진과 내 명식을 비교한 풀이를 보내 드립니다. 언제든 해지할 수 있습니다." },
-      ],
-      roadmap: [
-        { title: "기획", text: "명리 계산 방식과 해석 문체 정하기" },
-        { title: "시제품", text: "사주 · 궁합 · 명리사전 웹 버전 동작" },
-        { title: "베타 테스트", text: "전문가 검수, 기기 간 기록 복구" },
-        { title: "정식 출시", text: "웹과 앱 마켓 공개" },
-      ],
-      roadmapNow: 2,
-      ctaTitle: "베타 테스터를 모집합니다.",
-      ctaText: "인연록을 먼저 써 보고 의견을 주실 분, 제휴를 원하시는 분은 연락 주세요.",
-    },
-  },
-  {
-    slug: "trade",
-    title: "중소기업 해외 무역 서비스",
-    kind: "무역 업무 서비스",
-    tagline: "작은 제조사의 수출입 업무를 한 화면에서 관리합니다.",
-    stage: 2,
-    why: "작은 제조사는 담당자 한두 명이 메일, 엑셀, 전화로 관세사와 포워더, 바이어 사이의 일을 처리합니다. 서류와 관세, 물류가 얽혀 있어 실수도 잦습니다. 문의부터 서류, 통관, 선적, 대금까지를 한 화면에서 관리하고, 해외 바이어는 같은 거래를 자기 나라 기준 도착 원가로 볼 수 있게 만들고 있습니다.",
-    tests: [
-      "자동으로 만든 서류와 계산을 실무자가 믿고 쓸 수 있는가",
-      "같은 화면을 보면서 메일과 전화가 줄어드는가",
-      "관세와 규제가 바뀔 때 얼마나 빨리 반영할 수 있는가",
-    ],
-    next: "시연용 프로토타입으로 제조사·바이어 인터뷰를 진행합니다.",
-    app: {
-      frame: "browser",
-      url: "LEESSI LAB · 무역 업무 시연판",
-      intro: "견적 문의부터 서류, 수출신고, 선적, 대금까지 관리합니다. 기한이 가까운 일부터 알려 주고, 서류는 한 번 입력한 거래 정보로 자동으로 만듭니다. 해외 바이어는 같은 거래를 자기 나라 기준 도착 원가와 진행 상태로 확인합니다.",
-      demo: {
-        href: "https://raw.githack.com/leessilab-web/leessilab-showcase/main/index.html",
-        label: "프로토타입 직접 써 보기",
-        note: "브라우저에서 바로 동작하는 시연판입니다. 로그인 화면의 시연용 계정으로 들어갈 수 있습니다.",
-      },
-      heroScreen: "lane",
-      flowTitle: "문의에서 대금까지",
-      flow: [
-        { title: "문의 접수", text: "여러 나라 말로 온 바이어 문의를 버튼 하나로 수출 건으로 등록합니다." },
-        { title: "진행 관리", text: "단계별로 누가 무엇을 언제까지 해야 하는지 보여 줍니다. 관세사와 포워더 일정도 함께 관리합니다." },
-        { title: "서류 · 정산", text: "서류는 자동으로 만들고, 선적과 대금 확인까지 같은 화면에서 마무리합니다." },
-      ],
-      screensNote: "시연용 프로토타입 화면입니다. 회사명, 금액, 세율은 모두 예시 데이터입니다.",
-      screenGroups: [
-        {
-          title: "수출 — 한국 제조사",
-          screens: [
-            { file: "today.jpg", title: "오늘 할 일", caption: "수출입 할 일을 기한이 가까운 순서로 보여 줍니다. 누르면 해당 단계로 이동합니다." },
-            { file: "inquiry.jpg", title: "바이어 문의", caption: "영어, 중국어, 독일어로 온 문의를 그대로 수출 건으로 옮깁니다." },
-            { file: "lane.jpg", title: "수출 건", caption: "우리 쪽과 바이어 쪽의 진행 상황을 한 줄로 봅니다." },
-            { file: "docs.jpg", title: "서류", caption: "상업송장과 포장명세서를 자동으로 작성하고, 빠진 항목을 알려 줍니다." },
-          ],
-        },
-        {
-          title: "수입 — 해외 바이어와 국내 제조사",
-          screens: [
-            { file: "catalog.jpg", title: "제품 찾기", caption: "한국 공급사의 제품을 자기 나라에 도착하는 가격으로 봅니다." },
-            { file: "verdict.jpg", title: "수입 판정", caption: "현재 구매 단가와 비교해 수입할 만한지 알려 줍니다." },
-            { file: "cost.jpg", title: "도착 원가", caption: "운임, 보험, 관세, 수수료를 항목별로 근거와 함께 보여 줍니다." },
-            { file: "sourcing.jpg", title: "소싱", caption: "해외 부품을 한국 도착 원가와 수입 규제까지 함께 비교합니다." },
-          ],
-        },
-      ],
-      features: [
-        { title: "기한 알림", text: "선적 기한, 관세 납부일처럼 놓치기 쉬운 날짜를 할 일로 알려 줍니다." },
-        { title: "서류 자동 작성", text: "한 번 입력한 거래 정보로 여러 서류를 만들고, 서류끼리 맞지 않는 부분을 찾아냅니다." },
-        { title: "같은 화면 공유", text: "제조사와 바이어가 같은 거래를 각자의 언어와 기준으로 봅니다." },
-        { title: "출처를 남기는 계산", text: "세율과 비용마다 기준일과 출처를 남기고, 확인이 필요한 값은 따로 표시합니다." },
-      ],
-      roadmap: [
-        { title: "기획", text: "수출입 업무 흐름과 나라별 규정 정리" },
-        { title: "프로토타입", text: "수출 · 수입 양방향 시연판, 예시 데이터로 동작" },
-        { title: "현장 검증", text: "제조사 · 바이어 인터뷰와 시범 운영" },
-        { title: "연동", text: "관세사 · 포워더 · 은행 시스템과 연결" },
-      ],
-      roadmapNow: 1,
-      ctaTitle: "시범 사용할 제조사와 바이어를 찾습니다.",
-      ctaText: "수출입 실무를 맡고 계시다면 시범 사용을, 투자나 제휴에 관심 있으시면 문의를 남겨 주세요.",
-      ctaButtons: ["시범 사용 신청", "투자 · 제휴 문의"],
-    },
-  },
-];
-
 // ---------------------------------------------------------------- pieces
-
 const SOFA_PATHS = `<path d="M266 628 C296 582 368 568 427 581 C472 591 506 596 559 584 C639 568 707 524 774 534 C820 537 858 572 1014 619 C966 607 916 590 866 571 C909 591 979 614 1007 622 L950 606 L1015 630 C978 632 946 647 936 682 Q930 703 920 702 C805 691 483 685 328 702 Q324 702 321 692 C312 663 298 643 269 635 Q263 633 266 628 Z"/><path d="M200 705 C200 669 215 645 246 645 C278 644 299 666 309 696 Q313 707 300 715 C280 729 275 752 281 786 C281 743 295 723 332 716 C450 699 785 701 919 710 C953 713 969 736 972 786 C977 752 971 724 952 710 Q942 706 945 694 C953 665 972 646 1002 646 C1037 644 1052 671 1052 704 L1052 789 Q1052 820 1027 819 C857 817 766 824 622 820 C443 819 332 816 234 818 Q200 819 200 791 Z"/>`;
 
 const logo = (cls = "") =>
@@ -269,7 +137,22 @@ const floorPlan = `
   </g>
 </svg>`;
 
+// stage: 1 기획 · 2 만드는 중 · 3 시험 중 · 4 사업화
+const PROJECTS = [
+  {
+    slug: "trade",
+    title: "LEESSI LAB 무역 서비스",
+    kind: "수출입 플랫폼",
+    tagline: "한국 제조사와 해외 바이어를 잇고, 도착 원가부터 서류와 통관까지 한 화면에서.",
+    stage: 3,
+    why: "작은 제조사는 담당자 한두 명이 메일, 엑셀, 전화로 바이어와 관세사, 포워더 사이의 일을 처리합니다. 서류와 관세, 물류가 얽혀 있어 해외 거래를 시작하기가 어렵습니다. 해외 바이어는 한국 공급사를 믿을 수 있는지, 자기 나라에 도착하면 얼마인지 알기 어렵습니다. 이 두 문제를 한 서비스에서 풀려고 만들고 있습니다.",
+  },
+];
+
 // ---------------------------------------------------------------- layout
+
+const btnArrow = ARROW.replace('class="arrow"', "");
+const startBtn = (label = "서비스 바로 가기", cls = "btn lamp") => `<a class="${cls}" href="${APP}" target="_blank" rel="noopener">${label} ${btnArrow}</a>`;
 
 function layout({ path, title, description, current, body }) {
   const url = SITE + path;
@@ -277,7 +160,6 @@ function layout({ path, title, description, current, body }) {
   const nav = [
     ["/lab/", "연구실", "lab"],
     ["/projects/", "프로젝트", "projects"],
-    ["/store/", "스토어", "store"],
     ["/contact/", "문의", "contact"],
   ]
     .map(([href, label, key]) => `<a href="${href}"${current === key ? ' aria-current="page"' : ""}>${label}</a>`)
@@ -312,7 +194,7 @@ function layout({ path, title, description, current, body }) {
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/" aria-label="${INFO.name} 홈">${logo()}<span>${INFO.name}</span></a>
-    <nav class="nav" aria-label="주 메뉴">${nav}${path.startsWith("/store/bori") ? "" : '<a class="nav-cta" href="/store/bori/#notify">보리 사전예약</a>'}</nav>
+    <nav class="nav" aria-label="주 메뉴">${nav}${path.startsWith("/projects/trade") ? "" : '<a class="nav-cta" href="/projects/trade/">무역 서비스</a>'}</nav>
   </div>
 </header>
 <main id="main">
@@ -326,14 +208,14 @@ ${body}
       ${INFO.mailOrderNo ? `<p>통신판매업신고 ${INFO.mailOrderNo} <a class="u" href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener">사업자정보 확인</a></p>` : ""}
       <p>${INFO.address}</p>
       <p>대표번호 <a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a>${INFO.email ? ` <i class="sep"></i> <a href="mailto:${INFO.email}">${INFO.email}</a>` : ""} <i class="sep"></i> 개인정보 보호책임자 ${INFO.privacyOfficer}</p>
-      <p class="legal"><a href="/terms/">이용약관</a><a href="/privacy/"><b>개인정보처리방침</b></a><a href="/refund/">환불정책</a></p>
+      <p class="legal"><a href="/trade/terms/">이용약관</a><a href="/trade/privacy/"><b>개인정보처리방침</b></a></p>
       <p style="margin-top:14px">©${new Date().getFullYear()} ${INFO.name} ${INFO.en}</p>
     </div>
-    <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/store/">스토어</a><a href="/contact/">문의</a></nav>
+    <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/contact/">문의</a></nav>
   </div>
 </footer>
 <script src="/assets/site.js?v=${ver("site.js")}" defer></script>
-${body.includes('data-taste="saju"') ? `<script src="/assets/taste.js?v=${TASTE_V}" defer></script>\n` : ""}</body>
+</body>
 </html>
 `;
 }
@@ -350,30 +232,13 @@ const projectRows = (list) => `
 <ul class="rows">
   ${list
     .map(
-      (p) => `<li><a href="${p.href ?? `/projects/${p.slug}/`}"><span class="t">${p.title}${p.kind ? `<span class="k"> · ${p.kind}</span>` : ""}<span class="d">${p.tagline}</span></span>${stageBar(p.stage)}${ARROW}</a></li>`
+      (p) => `<li><a href="/projects/${p.slug}/"><span class="t">${p.title}${p.kind ? `<span class="k"> · ${p.kind}</span>` : ""}<span class="d">${p.tagline}</span></span>${stageBar(p.stage)}${ARROW}</a></li>`
     )
     .join("\n  ")}
 </ul>`;
 
-// ---------------------------------------------------------------- 맛보기 (동작은 assets/taste.js)
-const tasteSaju = (more) => `
-<div class="taste-card taste-saju" data-taste="saju">
-  <p class="taste-kicker">인연록 · 맛보기</p>
-  <h3>나의 일주 읽어 보기</h3>
-  <p class="taste-lead">일주(日柱)는 태어난 날의 간지로, 사주에서 나 자신을 나타냅니다. 양력 생년월일을 골라 보세요.</p>
-  <form class="saju-form">
-    <select name="y" aria-label="태어난 해"></select><select name="m" aria-label="태어난 달"></select><select name="d" aria-label="태어난 날"></select>
-    <button class="btn" type="submit">읽어 보기</button>
-  </form>
-  <div class="saju-out" aria-live="polite" hidden></div>
-  <p class="taste-note">날짜는 이 화면 안에서만 계산하고 저장하거나 전송하지 않습니다. 일주 계산은 실제 방식 그대로이고, 풀이 문장은 맛보기용입니다. 인연록 본 서비스는 태어난 시각과 절기까지 반영해 네 기둥을 모두 풉니다.</p>
-  ${more ? `<p class="taste-more"><a href="/projects/saju/">인연록 자세히 보기 ${ARROW}</a></p>` : ""}
-</div>`;
-
-const TASTES = { saju: tasteSaju };
-
-const steps = `
-<ol class="steps">
+const homeSteps = `
+<ol class="h-steps">
   <li><span class="n">01</span><h3>아이디어</h3><p>일하다 불편했던 것, 있으면 좋겠다 싶은 것에서 시작합니다.</p></li>
   <li><span class="n">02</span><h3>시제품</h3><p>기획서를 길게 쓰기보다 써 볼 수 있는 버전을 먼저 만듭니다.</p></li>
   <li><span class="n">03</span><h3>테스트</h3><p>실제 사용자에게 써 보게 하고 반응을 숫자로 확인합니다.</p></li>
@@ -399,109 +264,161 @@ const spaceBand = (heading = "h2") => `
     </figure>
   </div>
 </section>`;
+// ---------------------------------------------------------------- 공통 블록
 
-// ---------------------------------------------------------------- pages
+// 누구를 위한 서비스: 한국 제조사(셀러) · 해외 바이어
+const whoCards = `
+<div class="who">
+  <article class="who-card reveal">
+    <p class="kicker">For Korean makers</p>
+    <h3>한국 제조사</h3>
+    <p class="who-lead">수출 담당자가 없어도 해외 바이어와 거래할 수 있습니다.</p>
+    <ul>
+      <li>사업자등록번호를 넣으면 국세청 기록으로 바로 확인합니다.</li>
+      <li>상품을 한 번 등록하면 HS 코드, 원산지, 서류에 그대로 씁니다.</li>
+      <li>바이어 문의, 견적, 수출 건을 한 화면에서 관리합니다.</li>
+      <li>상업송장과 포장명세서를 자동으로 만듭니다.</li>
+    </ul>
+    <p class="who-note">화면은 한국어로 열립니다.</p>
+  </article>
+  <article class="who-card dark-card reveal">
+    <p class="kicker">For overseas buyers</p>
+    <h3>해외 바이어</h3>
+    <p class="who-lead">자기 나라 말로, 도착 가격을 보고 공급사를 고릅니다.</p>
+    <ul>
+      <li>${SVC.countries}개국 기준으로 관세, 부가세, 운임, 환율을 더한 도착 원가를 봅니다.</li>
+      <li>사업자 확인과 상품 검토를 거친 공급사만 공개됩니다.</li>
+      <li>견적 요청과 메시지는 앱 안에서 주고받습니다.</li>
+      <li>이용료가 없습니다.</li>
+    </ul>
+    <p class="who-note">화면은 브라우저 언어로 열리고, ${SVC.langs}개 언어 중에서 바꿀 수 있습니다.</p>
+  </article>
+</div>`;
 
-const pages = {};
+const FEATURES = [
+  ["검증된 공급사", "국세청 사업자 상태를 자동으로 확인하고, 운영자가 상품을 검토한 뒤 공개합니다."],
+  ["도착 원가 계산", "관세, 부가세, 운임, 환율을 공식 출처에서 받아 계산하고 기준일과 출처를 함께 표시합니다."],
+  ["수출 서류 작성", "한 번 입력한 거래 정보로 상업송장과 포장명세서를 만들고, 빠진 항목을 알려 줍니다."],
+  ["통관 진행 조회", "수출신고번호나 B/L 번호로 관세청 UNI-PASS의 수리, 선적, 입항 진행을 확인합니다."],
+  ["운임 견적 비교", "여러 포워더에게 견적 요청을 한 번에 보내고, 받은 견적을 같은 통화로 비교합니다."],
+  ["거래 기록", "문의부터 견적, 수출 건, 대금까지 거래 진행이 기록으로 남습니다."],
+];
+const featureGrid = (list = FEATURES) => `
+<ol class="fgrid reveal">
+  ${list.map(([t, d], i) => `<li class="st" style="--i:${i}"><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><p>${d}</p></li>`).join("\n  ")}
+</ol>`;
 
-// ---------------------------------------------------------------- 첫 화면 (2026-12 개편: 실제 화면을 크게, 출시 예정인 보리를 맨 앞에)
-const B = "/assets/store/bori/pc/";
-const BORI_SLIDES = ["pc-gift", "pc-made", "pc-coffee", "pc-party", "pc-closet"];
-const homeHero = `
-<section class="dark hero hero2">
+const STEPS = [
+  ["가입", "이메일로 가입하고 사업자등록번호를 넣으면 바로 확인됩니다."],
+  ["상품 등록", "사진과 사양을 올리면 운영자가 검토한 뒤 바이어에게 공개합니다."],
+  ["견적", "바이어가 도착 원가를 보고 견적을 요청하면 앱과 이메일로 알려 드립니다."],
+  ["수출", "수출 건을 만들고 서류, 통관, 선적, 대금까지 같은 화면에서 마무리합니다."],
+];
+const stepList = `
+<ol class="h-steps">
+  ${STEPS.map(([t, d], i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><p>${d}</p></li>`).join("\n  ")}
+</ol>`;
+
+const ITEMS = [
+  ["금형 · 정밀가공 부품", "HS 8480 등"],
+  ["엔드밀 · 밀링 공구", "HS 8207.70"],
+  ["맞대기용접 관이음쇠", "HS 7307.93"],
+  ["플랜지", "HS 7307.91"],
+  ["다이아몬드 연삭 공구", "HS 6804.21"],
+  ["와이어로프", "HS 7312.10"],
+];
+const itemChips = `
+<ul class="item-chips reveal">
+  ${ITEMS.map(([t, h], i) => `<li class="st" style="--i:${i}"><b>${t}</b><span>${h}</span></li>`).join("\n  ")}
+</ul>
+<p class="fine reveal">엔드밀, 맞대기용접 관이음쇠, 다이아몬드 연삭 공구, 와이어로프는 한국이 세계 수출 3위인 품목입니다 (UN Comtrade 2024).</p>`;
+
+const pricing = `
+<ul class="price-cards reveal">
+  <li class="st" style="--i:0"><p class="k">가입 · 상품 등록</p><p class="v">무료</p><p>입점비, 등록비, 광고비가 없습니다.</p></li>
+  <li class="st" style="--i:1"><p class="k">해외 바이어</p><p class="v">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></li>
+  <li class="st" style="--i:2"><p class="k">처음 거래</p><p class="v">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></li>
+  <li class="st hi" style="--i:3"><p class="k">이후 성사된 거래</p><p class="v">${SVC.rate}</p><p>상업송장 물품 금액 기준. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한.</p></li>
+</ul>
+<p class="fine reveal">수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다.</p>`;
+
+// 실제 서비스 화면: 같은 앱이 셀러에게는 한국어로, 바이어에게는 브라우저 언어로 열림
+const shotPair = `
+<div class="shot-pair reveal">
+  <figure><span class="browserish"><span class="bar"><i></i><i></i><i></i></span><img src="/assets/trade/app-ko.png" alt="app.leessilab.com 한국어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span><figcaption>한국 제조사가 보는 화면</figcaption></figure>
+  <figure><span class="browserish"><span class="bar"><i></i><i></i><i></i></span><img src="/assets/trade/app-en.png" alt="app.leessilab.com 영어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span><figcaption>영어권 바이어가 보는 화면</figcaption></figure>
+</div>`;
+
+const ctaBand = `
+<section class="h-cta">
   <div class="wrap">
-    <div class="h-copy">
-      <p class="eyebrow">LEESSI LAB · B1 Studio</p>
-      <h1>쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1>
-      <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금 세 가지를 만들고 있고, 그중 PC 강아지 앱 ‘보리와 하루’가 먼저 출시됩니다.</p>
-      <div class="h-acts">
-        <a class="btn lamp" href="#now">만들고 있는 것 보기 ${ARROW.replace('class="arrow"', "")}</a>
-        <a class="h-link" href="/lab/">연구실 소개</a>
-      </div>
-    </div>
-    ${heroScene}
+    <a class="h-cta-card dark-card reveal" href="${APP}" target="_blank" rel="noopener"><p class="kicker">Get started</p><h2>지금 무료로<br>시작하세요</h2><p>가입하고 사업자 확인을 마치면 바로 상품을 등록할 수 있습니다. 바이어는 가입만 하면 됩니다.</p><span class="btn lamp">app.leessilab.com ${btnArrow}</span></a>
+    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Contact</p><h2>입점 · 제휴 문의</h2><p>입점 상담, 관세사 · 포워더 제휴, 투자 문의를 받습니다. 미리 연락 주시면 방문 상담도 가능합니다.</p><span class="btn">문의하기 ${btnArrow}</span></a>
   </div>
 </section>`;
 
-const featBori = `
-<article class="feat feat-bori reveal">
-  <a class="feat-media" href="/store/bori/" aria-label="보리와 하루 자세히 보기">
-    <span class="monitor"><span class="slides">${BORI_SLIDES.map((n, i) => `<img src="${B}${n}.webp" alt="" width="1200" height="900"${i ? ' loading="lazy"' : ""} decoding="async">`).join("")}</span></span>
+
+// ---------------------------------------------------------------- 무역 서비스 소개 카드 (첫 화면 · 프로젝트 목록)
+const T = PROJECTS[0];
+const featTrade = `
+<article class="feat feat-bori feat-trade reveal">
+  <a class="feat-media" href="/projects/trade/" aria-label="LEESSI LAB 무역 서비스 자세히 보기">
+    <span class="monitor"><span class="slides two"><img src="/assets/trade/app-ko.png" alt="무역 서비스 한국어 첫 화면" width="2880" height="1800" decoding="async"><img src="/assets/trade/app-en.png" alt="무역 서비스 영어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span></span>
   </a>
   <div class="feat-copy">
-    <p class="feat-tag"><i></i>곧 출시 · 무료</p>
-    <h3>보리와 하루</h3>
-    <p class="feat-sub">PC 바탕화면에 사는 작은 강아지</p>
-    <p>바탕화면 위를 돌아다니는 강아지예요. 엑셀을 켜면 커피를 가져오고, 갖고 싶은 걸 물어보면 그 자리에서 만들어 줍니다.</p>
-    <ul class="feat-points"><li><b>대화</b>말로 부탁하면 아이템을 그려 줘요</li><li><b>반응</b>켜 둔 프로그램에 따라 행동이 달라져요</li><li><b>기록</b>도감 · 미션 · 다이어리</li></ul>
-    <div class="feat-acts"><a class="btn lamp" href="/store/bori/#notify">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</a><a class="h-link" href="/store/bori/">영상으로 보기</a></div>
+    <p class="feat-tag"><i></i>Project 01 · 오픈 준비 중</p>
+    <h3>LEESSI LAB<br>무역 서비스</h3>
+    <p class="feat-sub">한국 정밀 부품 수출입 플랫폼</p>
+    <p>한국 제조사와 해외 바이어를 잇는 서비스예요. 검증된 공급사의 부품을 바이어 나라의 관세와 운임까지 더한 가격으로 보여 주고, 견적부터 서류, 통관까지 한 화면에서 처리합니다.</p>
+    <ul class="feat-points"><li><b>검증</b>국세청 사업자 확인, 상품 검토 후 공개</li><li><b>도착 원가</b>${SVC.countries}개국 관세 · 부가세 · 운임 · 환율</li><li><b>언어</b>바이어 화면 ${SVC.langs}개 언어</li></ul>
+    <div class="feat-acts"><a class="btn lamp" href="/projects/trade/">프로젝트 보기 ${btnArrow}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></div>
   </div>
 </article>`;
-
-const featSaju = (p) => `
-<article class="feat feat-card reveal">
-  <a class="feat-media phones" href="/projects/saju/" aria-label="인연록 자세히 보기">
-    <img src="/assets/projects/saju/c-home.webp" alt="인연록 첫 화면" width="780" height="1688" loading="lazy" decoding="async">
-    <img src="/assets/projects/saju/c-color.webp" alt="인연록 컬러칩 화면" width="375" height="812" loading="lazy" decoding="async">
-  </a>
-  <div class="feat-copy">
-    ${stageBar(p.stage)}
-    <h3>인연록 <span class="han">人緣錄</span></h3>
-    <p>${p.tagline}</p>
-    <div class="feat-acts"><a class="h-link" href="/projects/saju/">프로젝트 보기</a><a class="h-link" href="/store/saju/">스토어</a></div>
-  </div>
-</article>`;
-
-const featTrade = (p) => `
-<article class="feat feat-card reveal">
-  <a class="feat-media shot-stage" href="/projects/trade/" aria-label="무역 서비스 자세히 보기">
-    <span class="browserish"><span class="bar"><i></i><i></i><i></i></span><img src="/assets/projects/trade/lane.jpg" alt="무역 업무 시연판 수출 건 화면" width="1920" height="1200" loading="lazy" decoding="async"></span>
-  </a>
-  <div class="feat-copy">
-    ${stageBar(p.stage)}
-    <h3>중소기업 해외 무역 서비스</h3>
-    <p>${p.tagline}</p>
-    <div class="feat-acts"><a class="h-link" href="/projects/trade/">프로젝트 보기</a><a class="h-link" href="${p.app.demo.href}" target="_blank" rel="noopener">시연판 써 보기</a></div>
-  </div>
-</article>`;
-
-const homeSteps = `
-<ol class="h-steps">
-  <li><span class="n">01</span><h3>아이디어</h3><p>일하다 불편했던 것, 있으면 좋겠다 싶은 것에서 시작합니다.</p></li>
-  <li><span class="n">02</span><h3>시제품</h3><p>기획서를 길게 쓰기보다 써 볼 수 있는 버전을 먼저 만듭니다.</p></li>
-  <li><span class="n">03</span><h3>테스트</h3><p>실제 사용자에게 써 보게 하고 반응을 숫자로 확인합니다.</p></li>
-  <li><span class="n">04</span><h3>출시</h3><p>반응이 좋은 것은 정식 서비스로 내고, 아닌 것은 정리합니다.</p></li>
-</ol>`;
 
 const homeCta = `
 <section class="h-cta">
   <div class="wrap">
-    <a class="h-cta-card dark-card reveal" href="/store/bori/#notify"><p class="kicker">Coming soon</p><h2>보리와 하루<br>사전예약</h2><p>설치와 기본 기능은 무료입니다. 사전예약하시면 출시일에 알림을 보내 드립니다.</p><span class="btn lamp">무료 사전예약 ${ARROW.replace('class="arrow"', "")}</span></a>
-    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>협업 제안, 제휴, 테스터 참여 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
+    <a class="h-cta-card dark-card reveal" href="/projects/trade/"><p class="kicker">Project 01</p><h2>LEESSI LAB<br>무역 서비스</h2><p>한국 제조사와 해외 바이어를 잇는 수출입 플랫폼입니다. 가입과 상품 등록은 무료입니다.</p><span class="btn lamp">프로젝트 보기 ${btnArrow}</span></a>
+    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>입점 상담, 협업 제안, 제휴 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${btnArrow}</span></a>
   </div>
 </section>`;
 
 const homeContact = `
 <section class="h-cta one">
   <div class="wrap">
-    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>협업 제안, 제휴, 테스터 참여 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${ARROW.replace('class="arrow"', "")}</span></a>
+    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>입점 상담, 협업 제안, 제휴 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${btnArrow}</span></a>
   </div>
 </section>`;
 
-const P_ = (slug) => PROJECTS.find((p) => p.slug === slug);
+// ---------------------------------------------------------------- pages
+
+const pages = {};
+
 pages["/"] = layout({
   path: "/",
   title: "",
-  description: "이씨연구실은 앱과 웹 서비스를 직접 기획하고 만드는 작은 스튜디오입니다. PC 바탕화면 강아지 앱 '보리와 하루' 출시 예정.",
+  description: "이씨연구실은 앱과 웹 서비스를 직접 기획하고 만드는 작은 스튜디오입니다. 지금은 한국 제조사와 해외 바이어를 잇는 무역 서비스를 만들고 있습니다.",
   current: "",
   body: `
-${homeHero}
+<section class="dark hero hero2">
+  <div class="wrap">
+    <div class="h-copy">
+      <p class="eyebrow">LEESSI LAB · B1 Studio</p>
+      <h1>쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1>
+      <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금은 한국 제조사와 해외 바이어를 잇는 무역 서비스를 만들고 있습니다.</p>
+      <div class="h-acts">
+        <a class="btn lamp" href="#now">만들고 있는 것 보기 ${btnArrow}</a>
+        <a class="h-link" href="/lab/">연구실 소개</a>
+      </div>
+    </div>
+    ${heroScene}
+  </div>
+</section>
 
 <section class="section h-now-sec" id="now">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Projects</p><h2>지금 만들고 있는 것</h2><p>사진은 모두 실제 화면입니다.</p></header>
-    ${featBori}
-    <div class="feat-pair">${featSaju(P_("saju"))}${featTrade(P_("trade"))}</div>
+    <header class="h-head reveal"><p class="kicker">Projects</p><h2>지금 만들고 있는 것</h2><p>사진은 모두 실제 서비스 화면입니다.</p></header>
+    ${featTrade}
   </div>
 </section>
 
@@ -529,7 +446,7 @@ ${pageHead("연구실", "수원에 있는 작은 앱 · 웹 서비스 스튜디�
     <p class="statement reveal">앱과 웹 서비스를<br><em>직접 기획하고 만드는</em> 작은 스튜디오입니다.</p>
     <div class="lab-cols reveal">
       <p>아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다.</p>
-      <p>지금은 PC 강아지 앱 ‘보리와 하루’, 사주 서비스 ‘인연록’, 중소기업 무역 서비스까지 세 가지를 만들고 있습니다.</p>
+      <p>지금은 한국 제조사와 해외 바이어를 잇는 ‘LEESSI LAB 무역 서비스’를 만들고 있습니다.</p>
     </div>
   </div>
 </section>
@@ -566,616 +483,114 @@ ${homeCta}`,
 pages["/projects/"] = layout({
   path: "/projects/",
   title: "프로젝트",
-  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — 보리와 하루, 인연록, 중소기업 해외 무역 서비스.",
+  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — LEESSI LAB 무역 서비스.",
   current: "projects",
   body: `
-${pageHead("프로젝트", `지금 만들고 있는 ${["한", "두", "세", "네", "다섯"][PROJECTS.length - 1] ?? PROJECTS.length} 가지입니다.`, "Projects")}
+${pageHead("프로젝트", "이씨연구실에서 지금 만들고 있는 것입니다.", "Projects")}
 
 <section class="section h-now-sec">
   <div class="wrap">
     <div class="stage-key reveal"><span>진행 단계</span>${STAGES.map((t, i) => `<b><em>${String(i + 1).padStart(2, "0")}</em>${t}</b>`).join("<i></i>")}</div>
-    ${featBori}
-    <div class="feat-pair">${featSaju(P_("saju"))}${featTrade(P_("trade"))}</div>
+    ${featTrade}
   </div>
 </section>
 
-${homeCta}`,
+${homeContact}`,
 });
 
-// 옮겨 간 주소: 예전 링크가 끊기지 않게 넘겨 준다
-const movedPage = (to, title) => `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${title} — ${INFO.name}</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0; url=${to}">
-<script>location.replace(${JSON.stringify(to)} + location.search + location.hash);</script>
-</head><body><a href="${to}">${title}</a></body></html>`;
-pages["/projects/pet/"] = movedPage("/projects/", "프로젝트");
+const FAQ = [
+  ["바이어도 비용을 내나요?", "아니요. 해외 바이어는 가입, 도착 원가 확인, 견적 요청 모두 무료입니다."],
+  ["수수료는 언제, 어떻게 내나요?", `회사마다 처음 ${SVC.freeDeals}건은 무료이고, 이후 성사된 거래마다 상업송장 물품 금액의 ${SVC.rate}입니다. 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하며, 계좌이체로 냅니다.`],
+  ["제조사 연락처가 바이어에게 공개되나요?", "아니요. 바이어와는 앱 안의 견적 요청과 메시지로 연락하고, 새 문의는 이메일로도 알려 드립니다."],
+  ["어떤 회사가 입점할 수 있나요?", "국세청 기록상 계속사업자인 한국 제조사입니다. 휴업이나 폐업 상태인 사업자는 가입할 수 없습니다."],
+  ["도착 원가는 어떤 기준으로 계산하나요?", `${SVC.countries}개국의 관세율, 부가세, 운임 지수, 환율을 공식 출처에서 받아 계산합니다. 계산 결과에는 기준일과 출처가 함께 표시됩니다.`],
+  ["어떤 언어를 지원하나요?", `제조사 화면은 한국어입니다. 바이어 화면은 접속한 브라우저 언어로 열리고, ${SVC.langs}개 언어 중에서 바꿀 수 있습니다.`],
+];
 
-const phone = (src, alt, eager = false) =>
-  `<figure class="phone"><img src="${src}" alt="${alt}" width="853" height="1844"${eager ? "" : ' loading="lazy"'} decoding="async"></figure>`;
-
-// 데스크톱 웹 서비스용 브라우저 프레임 (캡처: 1280×800 @1.5x)
-const browser = (url) => (src, alt, eager = false) =>
-  `<figure class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">${url}</span></span><img src="${src}" alt="${alt}" width="1920" height="1200"${eager ? "" : ' loading="lazy"'} decoding="async"></figure>`;
-
-const mailto = (subject) => `mailto:${INFO.email}?subject=${encodeURIComponent(subject)}`;
-
-function appPage(p, nextP) {
-  const a = p.app;
-  const wide = a.frame === "browser";
-  const frame = wide ? browser(a.url) : phone;
-  const img = (s) => `/assets/projects/${p.slug}/${s.file}`;
-  const groups = a.screenGroups ?? [{ screens: a.screens }];
-  const all = groups.flatMap((g) => g.screens);
-  const hero = typeof a.heroScreen === "string" ? all.find((s) => s.file.startsWith(a.heroScreen)) : all[a.heroScreen ?? 0];
-  const [cta1, cta2] = a.ctaButtons ?? ["베타 테스터 신청", "투자 · 제휴 문의"];
-  const demoBtn = a.demo
-    ? `<p class="demo"><a class="btn" href="${a.demo.href}" target="_blank" rel="noopener">${a.demo.label} ${ARROW.replace('class="arrow"', "")}</a></p>`
-    : "";
-  return `
-<section class="dark app-hero${wide ? " wide" : ""}">
+pages["/projects/trade/"] = layout({
+  path: "/projects/trade/",
+  title: T.title,
+  description: `${T.title} — ${T.tagline} 이씨연구실 프로젝트.`,
+  current: "projects",
+  body: `
+<section class="dark app-hero wide">
   <div class="wrap">
     <div class="copy">
       <div>
-        <p class="eyebrow">LEESSI LAB · ${p.kind ?? "Project"}</p>
-        <h1>${p.title}</h1>
-        <p class="tag">${p.tagline}</p>
+        <p class="eyebrow">LEESSI LAB · Project 01 · ${T.kind}</p>
+        <h1>${T.title}</h1>
+        <p class="tag">${T.tagline}</p>
       </div>
       <div>
-        <p class="intro">${a.intro}</p>
-        ${stageBar(p.stage)}
-        ${demoBtn}
+        <p class="intro">이씨연구실이 직접 기획하고 만드는 수출입 플랫폼입니다. 검증된 한국 공급사의 금형 · 공구 · 배관 부품을 해외 바이어가 자기 나라 도착 원가로 보고, 제조사는 견적부터 서류, 통관까지 같은 화면에서 처리합니다.</p>
+        ${stageBar(T.stage)}
+        <p class="demo">${startBtn()}</p>
       </div>
     </div>
-    <div class="visual">${frame(img(hero), `${p.title} ${hero.title} 화면`, true)}</div>
+    <div class="visual"><figure class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.leessilab.com</span></span><img src="/assets/trade/app-ko.png" alt="LEESSI LAB 무역 서비스 첫 화면" width="2880" height="1800" decoding="async"></figure></div>
   </div>
 </section>
 
-${a.taste ? `
-<section class="section taste taste-one">
-  <div class="wrap split">
-    <div class="label reveal"><h2>맛보기</h2><p>이 자리에서 바로 써 볼 수 있습니다.</p></div>
-    <div class="reveal">${TASTES[a.taste](false)}</div>
-  </div>
-</section>
-` : ""}
-<section class="section app-flow">
-  <div class="wrap split">
-    <div class="label reveal"><h2>${a.flowTitle}</h2></div>
-    <ol class="steps reveal" style="--cols:${a.flow.length}">
-      ${a.flow.map((f, i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
-    </ol>
+<section class="section h-now-sec">
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">Who it's for</p><h2>제조사와 바이어가<br>같은 거래를 봅니다</h2></header>
+    ${whoCards}
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="label reveal" style="margin-bottom:clamp(48px,6vw,80px)"><h2 style="font-family:var(--serif-display);font-weight:400;font-size:clamp(21px,2vw,26px);margin:0">화면</h2><p>${a.screensNote ?? "실제 개발 중인 앱 화면입니다."}</p></div>
-    ${groups.map((g) => `${g.title ? `<h3 class="screens-group reveal">${g.title}</h3>` : ""}
-    <ul class="screens${wide ? " wide" : ""} reveal">
-      ${g.screens.map((s) => `<li>${wide ? `<a class="zoom" href="${img(s)}" target="_blank" rel="noopener" title="크게 보기">` : ""}${frame(img(s), `${p.title} ${s.title} 화면`)}${wide ? "</a>" : ""}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("\n      ")}
-    </ul>`).join("\n")}
-    ${a.demo ? `<p class="screens-demo reveal"><a href="${a.demo.href}" target="_blank" rel="noopener">${a.demo.label} ${ARROW}</a><span>${a.demo.note}</span></p>` : ""}
+    <header class="h-head reveal"><p class="kicker">Screens</p><h2>실제 서비스 화면</h2><p>app.leessilab.com 첫 화면입니다. 같은 서비스가 제조사에게는 한국어로, 바이어에게는 브라우저 언어로 열립니다.</p></header>
+    ${shotPair}
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>주요 기능</h2></div>
-    <ol class="steps reveal${a.features.length === 4 ? ` two"` : `" style="--cols:${a.features.length}"`}>
-      ${a.features.map((f) => `<li><h3 style="margin-top:0">${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
-    </ol>
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">Features</p><h2>주요 기능</h2></header>
+    ${featureGrid()}
   </div>
 </section>
 
-${a.plans ? `
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>요금</h2><p>부가세 포함 가격입니다.</p></div>
-    <div class="reveal">
-      <ul class="plans">
-        ${a.plans.map((pl) => `<li><h3>${pl.title}</h3><p class="price">${pl.price ?? "출시 시 공개"}</p><p>${pl.text}</p></li>`).join("\n        ")}
-      </ul>
-      <p class="plans-note">유료 상품의 내용, 가격, 청약철회 제한 여부는 결제 전에 결제 화면에서 다시 안내합니다. 환불 기준은 <a href="/refund/">환불정책</a>을 따릅니다.</p>
-    </div>
+<section class="section h-way">
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">How it works</p><h2>이용 순서</h2></header>
+    <div class="reveal">${stepList}</div>
   </div>
-</section>` : ""}
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">Focus</p><h2>주력 품목</h2><p>한국이 세계 시장에서 강한 산업용 부품부터 시작합니다.</p></header>
+    ${itemChips}
+  </div>
+</section>
+
+<section class="section h-now-sec" id="pricing">
+  <div class="wrap">
+    <header class="h-head reveal"><p class="kicker">Pricing</p><h2>거래가 성사됐을 때만<br>수수료를 받습니다</h2></header>
+    ${pricing}
+  </div>
+</section>
 
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><h2>만드는 이유</h2></div>
-    <div class="prose reveal">
-      <p>${p.why}</p>
-      <h2>확인하려는 것</h2>
-      <ul>${p.tests.map((t) => `<li>${t}</li>`).join("")}</ul>
-    </div>
+    <div class="prose reveal"><p>${T.why}</p></div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap split">
-    <div class="label reveal"><h2>로드맵</h2><p>현재 단계를 표시했습니다.</p></div>
-    <ol class="roadmap reveal">
-      ${a.roadmap.map((r, i) => `<li class="${i < a.roadmapNow ? "done" : i === a.roadmapNow ? "now" : ""}"><span class="k">${i < a.roadmapNow ? "완료" : i === a.roadmapNow ? "진행 중" : "예정"}</span><h3>${r.title}</h3><p>${r.text}</p></li>`).join("\n      ")}
-    </ol>
-  </div>
-</section>
-
-<section class="dark app-cta">
-  <div class="wrap reveal">
-    <div>
-      <h2>${a.ctaTitle}</h2>
-      <p>${a.ctaText}</p>
-    </div>
-    <div class="actions">
-      <a class="btn" href="${mailto(`[${p.title}] ${cta1.replace(/ · /g, "·")}`)}">${cta1}</a>
-      <a class="btn" href="${mailto(`[${p.title}] ${cta2.replace(/ · /g, "·")}`)}">${cta2}</a>
+    <div class="label reveal"><h2>자주 묻는 질문</h2></div>
+    <div class="faq reveal">
+      ${FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("\n      ")}
+      <p class="fine">이용 조건은 <a class="u" href="/trade/terms/">이용약관</a>과 <a class="u" href="/trade/privacy/">개인정보처리방침</a>을 따릅니다.</p>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
-    <div class="label"><h2>다음 프로젝트</h2></div>
-    ${projectRows([nextP])}
-  </div>
-</section>`;
-}
-
-for (const p of PROJECTS) {
-  if (p.href) { pages[`/projects/${p.slug}/`] = movedPage(p.href, p.title); continue; }
-  const idx = PROJECTS.indexOf(p);
-  const nextP = PROJECTS[(idx + 1) % PROJECTS.length];
-  pages[`/projects/${p.slug}/`] = layout({
-    path: `/projects/${p.slug}/`,
-    title: p.title,
-    description: `${p.title} — ${p.tagline} 이씨연구실 프로젝트.`,
-    current: "projects",
-    body: p.app ? appPage(p, nextP) : `
-${pageHead(p.title, p.tagline)}
-
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal">
-      <h2>개요</h2>
-      <p style="margin-top:18px">${stageBar(p.stage)}</p>
-    </div>
-    <div class="prose reveal">
-      <h2>왜 하는가</h2>
-      <p>${p.why}</p>
-      <h2>무엇을 시험하는가</h2>
-      <ul>${p.tests.map((t) => `<li>${t}</li>`).join("")}</ul>
-      <h2>지금 어디까지</h2>
-      <dl class="kv">
-        <dt>현재 단계</dt><dd>${STAGES[p.stage - 1]}</dd>
-        <dt>다음 할 일</dt><dd>${p.next}</dd>
-      </dl>
-      ${
-        p.link
-          ? `<p style="margin-top:40px"><a class="btn" href="${p.link.href}" target="_blank" rel="noopener">${p.link.label} ${ARROW.replace('class="arrow"', "")}</a></p><p style="font-size:14px;color:var(--ink-soft)">${p.link.note}</p>`
-          : ""
-      }
-      <h2>테스터 · 협업</h2>
-      <p>이 프로젝트를 먼저 써 보거나 함께 만들고 싶다면 <a href="/contact/">문의</a>로 연락 주세요.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0;border-top:0">
-  <div class="wrap split">
-    <div class="label"><h2>다음 프로젝트</h2></div>
-    ${projectRows([nextP])}
-  </div>
-</section>`,
-  });
-}
-
-// ---------------------------------------------------------------- 스토어 (상품 데이터: tools/store.mjs)
-const won = (n) => n.toLocaleString("ko-KR") + "원";
-const buyBtn = (id, label = "구매하기") => `<a class="btn buy" href="/store/order/?item=${id}">${label} ${ARROW.replace('class="arrow"', "")}</a>`;
-const storeCard = (p) => `
-<li class="shop-card reveal">
-  <a class="shop-img${p.phone ? " is-phone" : " is-pc"}" href="/store/${p.slug}/">${p.phone ? phone(p.cover, `${p.name} 화면`) : `<span class="pc"><img src="${p.card ?? p.cover}" alt="${p.name} 대표 이미지" width="1200" height="900" loading="lazy" decoding="async"></span>`}</a>
-  <div class="shop-body">
-    <p class="k">${p.kind}</p>
-    <h2><a href="/store/${p.slug}/">${p.name}</a></h2>
-    <p class="d">${p.tagline}</p>
-    <p class="price">${p.presale ? `<small class="soon">출시 예정</small> ` : ""}${p.from}</p>
-    <p class="acts"><a class="btn" href="/store/${p.slug}/">자세히 보기 ${ARROW.replace('class="arrow"', "")}</a></p>
-  </div>
-</li>`;
-
-pages["/store/"] = layout({
-  path: "/store/",
-  title: "스토어",
-  description: `${INFO.name} 스토어 — ${PRODUCTS.map((p) => p.name).join(", ")}.`,
-  current: "store",
-  body: `
-${pageHead("스토어", "이씨연구실이 만든 앱과 서비스입니다.", "Store")}
-
-<section class="section h-now-sec">
-  <div class="wrap">
-    <ul class="shop-grid shop2">${PRODUCTS.map(storeCard).join("")}
-    </ul>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Guide</p><h2>구매 안내</h2></header>
-    <ul class="info-cards reveal">
-      <li><h3>가격</h3><p>모든 가격은 부가세 포함입니다. 보리와 하루는 설치와 기본 기능이 무료이고, 앱 안 아이템만 원할 때 구매합니다.</p></li>
-      <li><h3>결제</h3><p>신용 · 체크카드, 간편결제</p></li>
-      <li><h3>제공</h3><p>디지털 상품으로, 결제 완료 즉시 화면과 이메일로 제공합니다. 배송은 없습니다.</p></li>
-      <li><h3>환불</h3><p>사용 전이면 7일 이내 전액 환불합니다. 자세한 기준은 <a class="u" href="/refund/">환불정책</a>을 따릅니다.</p></li>
-      <li><h3>문의</h3><p><a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a><br><a href="mailto:${INFO.email}">${INFO.email}</a></p></li>
-    </ul>
-  </div>
-</section>`,
-});
-
-// 출시 전: 알림 신청 버튼 · 기다릴게요 · 반응 기록 (서버: leessilab-signal)
-const notifyBtn = (label = "출시 알림 받기") => `<a class="btn buy" href="#notify" data-go="notify">${label} ${ARROW.replace('class="arrow"', "")}</a>`;
-const chipSet = (name, legend, opts, hint) => opts.length ? `<fieldset class="chips"><legend>${legend}${hint ? ` <em>${hint}</em>` : ""}</legend>${opts.map((o) => `<label><input type="radio" name="${name}" value="${o}"><span>${o}</span></label>`).join("")}</fieldset>` : "";
-const notifySection = (p) => `
-<section class="section notify-sec" id="notify">
-  <div class="wrap split">
-    <div class="label reveal"><h2>${p.notify.title}</h2><p>${p.notify.lead}</p></div>
-    <form class="notify reveal" id="notifyForm" novalidate>
-      <div class="field-row">
-        <label class="field"><span>이메일</span><input type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
-        <label class="field"><span>휴대폰 번호 (문자)</span><input type="tel" name="phone" autocomplete="tel" inputmode="numeric" placeholder="010-0000-0000" maxlength="13"></label>
-      </div>
-      <p class="field-hint">둘 중 하나만 적어도 괜찮아요. 둘 다 적으면 두 곳 모두로 알려 드려요.</p>
-      ${chipSet("platform", "어디서 쓰고 싶으세요?", p.notify.platforms, "")}
-      ${chipSet("price", p.notify.priceQ || "얼마면 쓰시겠어요?", p.notify.prices, "선택")}
-      <label class="check"><input type="checkbox" name="consent"><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>항목: 이메일 또는 휴대폰 번호, 고른 답 · 목적: 출시 알림 발송(이메일 · 문자) · 보유: 출시 알림을 보낸 뒤 바로 파기 (신청일로부터 최대 1년) · 동의하지 않을 수 있지만, 그러면 알림을 보내 드릴 수 없어요 · <a href="/privacy/">개인정보처리방침</a></small></span></label>
-      <label class="check"><input type="checkbox" name="marketing"><span><b>[선택]</b> 할인 · 이벤트 등 광고성 정보를 받겠습니다<small>받는 방법: 남겨 주신 이메일 · 문자 · 보내는 곳: 이씨연구실 · 보유: 수신 동의를 철회할 때까지 · 동의하지 않아도 출시 알림은 그대로 받으실 수 있어요. 받은 메일과 문자의 수신 거부 안내로 언제든 그만 받을 수 있어요.</small></span></label>
-      <div class="notify-acts"><button class="btn buy" type="submit">${p.notify.submit || "알림 신청하기"} ${ARROW.replace('class="arrow"', "")}</button><button class="btn heart" type="button" data-heart>♥ 기다릴게요<span class="n"></span></button></div>
-      <p class="msg" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-</section>`;
-const signalScript = (slug) => `
-<script>
-(() => {
-  const API = ${JSON.stringify(SIGNAL)}, P = ${JSON.stringify(slug)}, WORD = ${JSON.stringify((PRODUCTS.find((x) => x.slug === slug) || {}).notify?.word || "")};
-  const q = new URLSearchParams(location.search), ua = navigator.userAgent, ref = document.referrer;
-  let src = (q.get("utm_source") || q.get("src") || sessionStorage.getItem("lsrc") || "").toLowerCase();
-  if (!src) src = /Instagram/i.test(ua) ? "instagram" : /KAKAOTALK/i.test(ua) ? "kakao" : /NAVER\\(/i.test(ua) ? "naver"
-    : ref && !ref.includes(location.host) ? ((ref.match(/instagram|threads|naver|kakao|google|facebook|youtube/) || [])[0] || new URL(ref).hostname.replace(/^www\\./, "")) : "direct";
-  if (src === "ig") src = "instagram";
-  sessionStorage.setItem("lsrc", src);
-  const send = (kind) => { try { fetch(API + "/e", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ product: P, kind, src }), keepalive: true }).catch(() => {}); } catch (e) {} };
-  send("view"); window.lsSend = send;
-  let scrolled = false, shot = false;
-  addEventListener("scroll", () => { if (!scrolled && scrollY + innerHeight > document.documentElement.scrollHeight * 0.7) { scrolled = true; send("scroll"); } }, { passive: true });
-  document.querySelectorAll("[data-go=notify]").forEach((a) => a.addEventListener("click", () => send("buy")));
-  document.querySelectorAll(".shots a, .screens li").forEach((a) => a.addEventListener("click", () => { if (!shot) { shot = true; send("shot"); } }));
-
-  const f = document.getElementById("notifyForm"); if (!f) return;
-  const msg = f.querySelector(".msg"), hb = f.querySelector("[data-heart]"), hn = hb.querySelector(".n");
-  const HK = "lheart_" + P; let typed = false;
-  f.addEventListener("input", () => { if (!typed) { typed = true; send("form"); } });
-  const paintHeart = () => { if (localStorage.getItem(HK)) { hb.classList.add("on"); hb.firstChild.textContent = "♥ 기다리는 중"; } };
-  paintHeart();
-  fetch(API + "/count?product=" + P).then((r) => r.json()).then((c) => { const n = (c.heart || 0) + (c.signup || 0); if (n >= 20) hn.textContent = " · " + n.toLocaleString("ko-KR") + "명"; }).catch(() => {});
-  hb.addEventListener("click", () => { if (localStorage.getItem(HK)) return; localStorage.setItem(HK, "1"); send("heart"); paintHeart(); msg.textContent = "고마워요. 출시일에 알림을 받으려면 이메일이나 번호도 남겨 주세요."; });
-  f.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const email = f.email.value.trim(), phone = f.phone.value.replace(/\\D/g, "");
-    if (!email && !phone) { msg.textContent = "이메일이나 휴대폰 번호 중 하나는 적어 주세요."; f.email.focus(); return; }
-    if (email && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(email)) { msg.textContent = "이메일 주소를 확인해 주세요."; f.email.focus(); return; }
-    if (phone && !/^01[016789]\\d{7,8}$/.test(phone)) { msg.textContent = "휴대폰 번호를 확인해 주세요. (예: 010-1234-5678)"; f.phone.focus(); return; }
-    if (!f.consent.checked) { msg.textContent = "개인정보 수집 · 이용에 동의해 주세요."; return; }
-    const pick = (n) => (f.querySelector("input[name=" + n + "]:checked") || {}).value || "";
-    const btn = f.querySelector("[type=submit]"); btn.disabled = true; msg.textContent = "보내는 중…";
-    try {
-      const r = await fetch(API + "/signup", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email, phone, product: P, platform: pick("platform"), price: pick("price"), consent: true, marketing: f.marketing.checked, src }) });
-      const d = await r.json();
-      if (!d.ok) throw 0;
-      f.classList.add("done");
-      const to = [email, phone && phone.replace(/(\\d{3})(\\d{3,4})(\\d{4})/, "$1-$2-$3")].filter(Boolean).join(", ");
-      msg.textContent = d.isNew ? (WORD && d.no ? d.no.toLocaleString("ko-KR") + "번째 " + WORD + " 완료! " : "신청됐어요. ") + "출시일에 " + to + "(으)로 알려 드릴게요." : "이미 신청돼 있어요. 고른 답은 새로 바꿔 두었어요.";
-      if (d.mkt) { const sm = document.createElement("small"); sm.textContent = "광고성 정보 수신 동의 완료 · " + d.mktDate.replace(/-/g, ". ") + ". · 이씨연구실 · 언제든 수신을 거부할 수 있어요."; msg.appendChild(sm); }
-    } catch (e2) { btn.disabled = false; msg.textContent = "잠시 연결이 안 됐어요. 조금 뒤에 다시 눌러 주세요."; }
-  });
-})();
-</script>`;
-
-// ── 출시 예정 상품: 맨 위 플레이 영상 · 휴대폰 아래 고정 버튼 ───────────
-const attr = (o) => JSON.stringify(o).replace(/&/g, "&amp;").replace(/'/g, "&#39;");
-const demoHtml = (p) => {
-  const d = p.demo;
-  const only = d.only === "pc";
-  const inner = only ? "" : d.video
-    ? `<video class="pv-video" src="${d.video}" poster="${d.poster}" muted loop playsinline preload="metadata" data-cues='${attr(d.cues)}'></video>`
-    : `<div class="pv-scenes" data-scenes='${attr(d.scenes)}'></div>`;
-  const pf = d.pc && (d.first === "pc" || only);
-  const pc = d.pc ? `<video class="pv-video pv-pc" src="${d.pc.video}" poster="${d.pc.poster}" muted loop playsinline preload="${pf ? "metadata" : "none"}" data-cues='${attr(d.pc.cues)}'></video>` : "";
-  const tabs = d.pc && !only ? '<div class="pv-tabs" role="tablist" aria-label="영상 고르기"><button type="button" role="tab" aria-selected="true" data-tab="m">📱 휴대폰 앱</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 버전</button></div>' : "";
-  const tabsHtml = pf ? tabs.replace('aria-selected="true" data-tab="m">📱 휴대폰 앱</button><button type="button" role="tab" aria-selected="false" data-tab="pc">💻 PC 버전</button>', 'aria-selected="true" data-tab="pc">💻 PC 버전</button><button type="button" role="tab" aria-selected="false" data-tab="m">📱 휴대폰 앱</button>') : tabs;
-  return `<figure class="pv${d.video || only ? " cap-top is-video" : ""}${pf ? " show-pc" : ""}" data-pv>${tabsHtml}<div class="pv-screen">${inner}${pc}<div class="pv-bar"><i></i></div><p class="pv-cap"><span></span></p><button class="pv-play" type="button" aria-label="다시 재생">▶</button>${(d.video || only) && d.sound ? '<button class="pv-sound" type="button" aria-pressed="false">소리 켜기</button>' : ""}</div><figcaption${only ? "" : ` data-m="${d.note}"`}${d.pc ? ` data-pc="${d.pc.note}"` : ""}>${pf ? d.pc.note : d.note}</figcaption></figure>`;
-};
-const presaleHero = (p) => `<section class="dark app-hero product-hero presale-hero">
-  <div class="wrap">
-    <div class="ph-head">
-      <p class="eyebrow">LEESSI LAB · ${p.kind} · 출시 예정</p>
-      <h1>${p.name}</h1>
-      <p class="tag">${p.tagline}</p>
-    </div>
-    <div class="ph-visual">${demoHtml(p)}</div>
-    <div class="ph-body">
-      <p class="intro">${p.intro}</p>
-      <p class="demo">${notifyBtn(p.notify.title)}</p>
-      <p class="ph-note">출시일에 이메일이나 문자로 알려 드려요. 신청은 무료예요.</p>
-    </div>
-  </div>
-</section>`;
-const highlightsHtml = (p) => `<section class="section hl-sec">
-  <div class="wrap">
-    <div class="label reveal"><h2>주요 기능</h2><p>사진은 모두 실제 앱 화면을 녹화한 것입니다.</p></div>
-    <ul class="hl-grid reveal">
-      ${p.highlights.map((h, i) => `<li class="hl${(h.main ?? i === 0) ? " hl-main" : ""}${h.wide ? " hl-wide" : ""}"><div class="hl-imgs">${h.imgs.map((src) => `<img src="${src}" alt="${p.name} ${h.tag} 장면" width="${h.wide ? 1200 : 720}" height="${h.wide ? 900 : 1280}" loading="lazy" decoding="async">`).join("")}</div><div class="hl-copy"><span class="hl-tag">${h.tag}</span><h3>${h.title}</h3><p>${h.text}</p></div></li>`).join("\n      ")}
-    </ul>
-  </div>
-</section>`;
-const stickyCta = (p) => `
-<div class="sticky-cta" aria-hidden="true"><div><b>${p.name}</b><span>${(p.notify.sticky || [])[0] || "출시 알림 · 무료로 신청"}</span></div><a class="btn buy" href="#notify" data-go="notify" tabindex="-1">${(p.notify.sticky || [])[1] || "알림 받기"}</a></div>`;
-const DEMO_SCRIPT = `
-<script>
-(() => {
-  document.querySelectorAll("[data-pv]").forEach((fig) => {
-    const cap = fig.querySelector(".pv-cap span"), bar = fig.querySelector(".pv-bar i");
-    const setCap = (t) => { if (cap.textContent === t) return; cap.parentNode.classList.remove("on"); void cap.offsetWidth; cap.textContent = t; if (t) cap.parentNode.classList.add("on"); };
-    const seen = (fn) => new IntersectionObserver(([e]) => fn(e.isIntersecting), { threshold: 0.3 }).observe(fig);
-    const vids = [...fig.querySelectorAll("video")];
-    if (vids.length) {
-      let v = fig.classList.contains("show-pc") && vids[1] ? vids[1] : vids[0], visible = false;
-      const play = () => v.play().then(() => fig.classList.remove("paused")).catch(() => fig.classList.add("paused"));
-      const ping = (k) => { try { window.lsSend && window.lsSend(k); } catch (e) {} }, sent = {};
-      vids.forEach((x) => { const cues = JSON.parse(x.dataset.cues); x.addEventListener("playing", () => { if (!sent.play) { sent.play = 1; ping("play"); } }); x.addEventListener("timeupdate", () => { if (!sent.w && x.duration && x.currentTime / x.duration > .9) { sent.w = 1; ping("watched"); } if (x !== v) return; const t = x.currentTime; let c = ""; for (const [s, y] of cues) if (t >= s) c = y; setCap(c); bar.style.width = (t / (x.duration || 1)) * 100 + "%"; }); });
-      seen((on) => { visible = on; if (on) play(); else v.pause(); });
-      fig.querySelector(".pv-play").addEventListener("click", play);
-      fig.querySelectorAll(".pv-tabs button").forEach((b) => b.addEventListener("click", () => {
-        const pc = b.dataset.tab === "pc", nv = vids[pc ? 1 : 0]; if (nv === v) return;
-        fig.querySelectorAll(".pv-tabs button").forEach((x) => x.setAttribute("aria-selected", x === b));
-        v.pause(); v = nv; fig.classList.toggle("show-pc", pc); if (pc && !sent.pc) { sent.pc = 1; ping("pc"); } setCap(""); bar.style.width = "0%";
-        const fc = fig.querySelector("figcaption"); fc.textContent = pc ? fc.dataset.pc : fc.dataset.m;
-        if (pc) v.preload = "auto"; v.currentTime = 0; if (visible) play();
-      }));
-      const snd = fig.querySelector(".pv-sound");
-      if (snd) { // 배경 음악: 자동 재생은 소리 없이, 누르면 소리 켜기
-        const set = (on) => { vids.forEach((x) => (x.muted = !on)); snd.setAttribute("aria-pressed", on); snd.textContent = on ? "소리 끄기" : "소리 켜기"; fig.classList.toggle("sound-on", on); if (on) { snd.classList.add("used"); v.play().then(() => fig.classList.remove("paused")).catch(() => {}); } };
-        snd.addEventListener("click", (e) => { e.stopPropagation(); set(v.muted); });
-        vids.forEach((x) => x.addEventListener("click", () => { if (x.muted) set(true); }));
-      }
-      return;
-    }
-    const box = fig.querySelector(".pv-scenes"), S = JSON.parse(box.dataset.scenes);
-    const PIL = [["丁", "#e8737a"], ["壬", "#4a5fa8"], ["庚", "#cfc8b8"], ["辛", "#cfc8b8"], ["酉", "#d9d3c6"], ["寅", "#7c8b4a"], ["辰", "#c9a46a"], ["亥", "#4a5fa8"]];
-    const els = S.map((s) => {
-      const el = document.createElement("div"); el.className = "scene";
-      if (s.img) el.innerHTML = '<img src="' + s.img + '" alt="" decoding="async">' + (s.tap ? '<i class="tap" style="left:' + s.tap[0] + '%;top:' + s.tap[1] + '%"></i>' : "");
-      else if (s.form) el.innerHTML = '<div class="s-form"><b>✱ 인연록</b><h4>내 사주 컬러 찾기</h4><label>이름<span data-t="하늘"></span></label><label>생년월일 · 양력<span data-t="1997. 03. 14"></span></label><label>태어난 시간<span data-t="오전 09 : 30"></span></label><label>태어난 곳<span data-t="서울"></span></label><em>컬러칩 만들기</em></div>';
-      else el.innerHTML = '<div class="s-load"><div class="pillars">' + PIL.map((x, i) => '<span style="--i:' + i + ';background:' + x[1] + '">' + x[0] + "</span>").join("") + "</div><p>명식을 세우는 중…</p></div>";
-      box.appendChild(el); return el;
-    });
-    let i = -1, timer = 0, typing = [];
-    const type = (el) => {
-      typing.forEach(clearTimeout); typing = [];
-      const spans = [...el.querySelectorAll("[data-t]")]; spans.forEach((sp) => { sp.textContent = ""; sp.className = ""; });
-      let at = 250;
-      spans.forEach((sp) => { const txt = sp.dataset.t; typing.push(setTimeout(() => sp.className = "typing", at)); for (let k = 1; k <= txt.length; k++) typing.push(setTimeout(() => (sp.textContent = txt.slice(0, k)), at + k * 85)); at += txt.length * 85 + 160; typing.push(setTimeout(() => (sp.className = ""), at)); });
-    };
-    const next = () => {
-      i = (i + 1) % S.length;
-      els.forEach((e, k) => e.classList.toggle("on", k === i));
-      const el = els[i]; el.classList.remove("go"); void el.offsetWidth; el.classList.add("go");
-      if (S[i].form) type(el);
-      setCap(S[i].cap); bar.style.width = ((i + 1) / S.length) * 100 + "%";
-      timer = setTimeout(next, S[i].ms);
-    };
-    seen((on) => { clearTimeout(timer); if (on) { i = i < 0 ? -1 : i - 1; next(); } });
-  });
-  // 휴대폰: 아래 고정 '알림 받기' — 맨 위 버튼이 지나가면 보이고, 신청 칸이 보이면 숨김
-  const bar = document.querySelector(".sticky-cta"); if (!bar) return;
-  let pastHero = false, atForm = false;
-  const paint = () => bar.classList.toggle("show", pastHero && !atForm);
-  const heroBtn = document.querySelector(".presale-hero .btn.buy"), form = document.getElementById("notify");
-  if (heroBtn) new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting && e.boundingClientRect.top < 0; paint(); }).observe(heroBtn);
-  if (form) new IntersectionObserver(([e]) => { atForm = e.isIntersecting; paint(); }, { rootMargin: "0px 0px -30% 0px" }).observe(form);
-})();
-</script>`;
-
-for (const p of PRODUCTS) {
-  const one = p.items.length === 1 ? p.items[0] : null;
-  const shotsHtml = p.phone
-    ? `<ul class="screens reveal">${p.shots.map((s) => `<li>${phone(s.file, `${p.name} ${s.title} 화면`)}<h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`
-    : `<ul class="shots reveal">${p.shots.map((s, i) => `<li${i === 0 ? ' class="wide"' : ""}><a class="zoom" href="${s.file}" target="_blank" rel="noopener" title="크게 보기">${s.m ? `<picture><source media="(max-width: 700px)" srcset="${s.m}" width="1200" height="900">` : ""}<img src="${s.file}" alt="${p.name} ${s.title}" width="1920" height="1080" loading="lazy" decoding="async">${s.m ? "</picture>" : ""}</a><h3>${s.title}</h3><p>${s.caption}</p></li>`).join("")}</ul>`;
-  const itemsHtml = `<section class="section" id="items">
-  <div class="wrap split">
-    <div class="label reveal"><h2>상품 구성</h2><p>${p.presale ? "출시 예정 가격입니다. 부가세 포함." : "부가세 포함 가격입니다."}</p></div>
-    <ul class="items reveal">
-      ${p.items.map((it) => `<li><div><h3>${it.title}</h3><p>${it.text}</p></div><div class="buy-col"><p class="price">${it.price}${it.sub ? "<small>/월</small>" : ""}</p><p class="unit">${it.unit}</p>${p.presale ? `<span class="free">출시 예정</span>` : it.amount ? buyBtn(it.id, it.sub ? "구독하기" : "구매하기") : `<span class="free">회원가입 없이 바로</span>`}</div></li>`).join("\n      ")}
-    </ul>
-  </div>
-</section>`;
-  const classicHero = `<section class="dark app-hero product-hero${p.phone ? "" : " wide-img"}">
-  <div class="wrap">
-    <div class="copy">
-      <div>
-        <p class="eyebrow">LEESSI LAB STORE · ${p.kind}</p>
-        <h1>${p.name}</h1>
-        <p class="tag">${p.tagline}</p>
-      </div>
-      <div>
-        <p class="intro">${p.intro}</p>
-        <p class="hero-price">${p.presale ? '<span class="soon">출시 예정</span>' : ""}${one ? `${one.price}<small>${one.unit}</small>` : `${p.from}<small>기본 풀이 무료</small>`}</p>
-        <p class="demo">${p.presale ? notifyBtn(p.notify.title) : one ? buyBtn(one.id) : `<a class="btn buy" href="#items">상품 고르기 ${ARROW.replace('class="arrow"', "")}</a>`}</p>
-      </div>
-    </div>
-    <div class="visual">${p.phone ? phone(p.cover, `${p.name} 화면`, true) : `<img class="cover" src="${p.cover}" alt="${p.name} 대표 이미지" width="1260" height="1000">`}</div>
-  </div>
-</section>`;
-  pages[`/store/${p.slug}/`] = layout({
-    path: `/store/${p.slug}/`,
-    title: `${p.name} — 스토어`,
-    description: `${p.name} · ${p.tagline} ${p.from}.`,
-    current: "store",
-    body: `
-${p.demo ? presaleHero(p) : classicHero}
-
-${p.demo ? "" : itemsHtml}
-${p.highlights ? highlightsHtml(p) : ""}
-
-<section class="section">
-  <div class="wrap">
-    <div class="label reveal" style="margin-bottom:clamp(48px,6vw,80px)"><h2 style="font-family:var(--serif-display);font-weight:400;font-size:clamp(21px,2vw,26px);margin:0">화면</h2><p>${p.shotsNote ?? "실제 앱 화면입니다. 기록은 예시 데이터입니다."}</p></div>
-    ${shotsHtml}
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>특징</h2></div>
-    <ol class="steps two reveal">
-      ${p.features.map((f) => `<li><h3 style="margin-top:0">${f.title}</h3><p>${f.text}</p></li>`).join("\n      ")}
-    </ol>
-  </div>
-</section>
-
-${p.presale ? notifySection(p) : ""}
-${p.demo ? itemsHtml : ""}
-<section class="section">
-  <div class="wrap split">
-    <div class="label reveal"><h2>상품 정보</h2><p>「전자상거래법」에 따른 정보 제공 고시입니다.</p></div>
-    <div class="reveal">
-      <dl class="kv info">
-        <dt>판매자</dt><dd>${INFO.name} (대표 ${INFO.ceo}) · 사업자등록번호 ${INFO.bizNo}${INFO.mailOrderNo ? ` · 통신판매업신고 ${INFO.mailOrderNo}` : ""}</dd>
-        ${p.info.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("\n        ")}
-        <dt>고객 문의</dt><dd><a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a> · <a href="mailto:${INFO.email}">${INFO.email}</a> · ${INFO.address}</dd>
-      </dl>
-      <p class="plans-note">구매 전에 <a href="/terms/">이용약관</a>과 <a href="/refund/">환불정책</a>을 확인해 주세요. 개인정보는 <a href="/privacy/">개인정보처리방침</a>에 따라 처리합니다.</p>
-    </div>
-  </div>
-</section>
-
-<section class="dark app-cta">
-  <div class="wrap reveal">
-    <div>
-      <h2>${p.slug === "bori" ? "보리와 하루, 곧 출시합니다." : "나에게 맞는 색을 찾아보세요."}</h2>
-      <p>${p.presale ? "알림을 신청하시면 출시일에 바로 알려 드립니다." : one ? `${one.price}, ${one.unit}.` : "기본 풀이는 무료입니다. 더 깊이 보고 싶은 주제만 990원부터."}</p>
-    </div>
-    <div class="actions">${p.presale ? notifyBtn(p.notify.title) : one ? buyBtn(one.id) : buyBtn("saju-1", "1회권 구매하기") + buyBtn("saju-sub", "월 구독하기")}</div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap split">
-    <div class="label"><h2>스토어</h2></div>
-    <ul class="rows">${PRODUCTS.filter((q) => q !== p).map((q) => `<li><a href="/store/${q.slug}/"><span class="t">${q.name}<span class="k"> · ${q.kind}</span><span class="d">${q.tagline} ${q.from}</span></span>${ARROW}</a></li>`).join("")}</ul>
-  </div>
-</section>
-${p.presale ? signalScript(p.slug) : ""}${p.demo ? stickyCta(p) + DEMO_SCRIPT : ""}`,
-  });
-}
-
-// 인스타그램 프로필 링크용 짧은 주소: www.leessilab.com/bori → 보리 상품 페이지 (경로 표시 ?src=instagram 은 그대로 넘긴다)
-for (const p of PRODUCTS) {
-  pages[`/${p.slug}/`] = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${p.name} — ${INFO.name}</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="${SITE}/store/${p.slug}/">
-<script>(() => { const q = new URLSearchParams(location.search); if (!q.get("src") && !q.get("utm_source")) q.set("src", /Instagram/i.test(navigator.userAgent) ? "instagram" : "link"); location.replace("/store/${p.slug}/?" + q + (location.hash || ${JSON.stringify(p.notify?.word ? "#notify" : "")})); })();</script>
-</head><body><a href="/store/${p.slug}/">${p.name}</a></body></html>`;
-}
-
-// 주문 페이지 — 상품 확인, 구매자 정보, 필수 동의, 결제
-const ORDER_ITEMS = PRODUCTS.flatMap((p) => p.items.filter((it) => it.amount).map((it) => ({ id: it.id, product: p.name, title: it.title, amount: it.amount, sub: !!it.sub, unit: it.unit, slug: p.slug })));
-pages["/store/order/"] = layout({
-  path: "/store/order/",
-  title: "주문하기",
-  description: `${INFO.name} 스토어 주문`,
-  current: "store",
-  body: `
-${pageHead("주문하기", "결제 전에 상품과 조건을 한 번 더 확인해 주세요.", "Order")}
-
-<section class="section">
-  <div class="wrap order">
-    <form class="order-form" id="orderForm" novalidate>
-      <fieldset>
-        <legend>상품</legend>
-        <label class="field"><span>상품 선택</span>
-          <select name="item" id="oItem" required>
-            ${PRODUCTS.map((p) => `<optgroup label="${p.name}">${p.items.filter((it) => it.amount).map((it) => `<option value="${it.id}">${it.title} — ${it.price}${it.sub ? " / 월" : ""}</option>`).join("")}</optgroup>`).join("")}
-          </select>
-        </label>
-      </fieldset>
-      <fieldset>
-        <legend>구매자</legend>
-        <label class="field"><span>이름</span><input name="name" id="oName" autocomplete="name" required maxlength="30"></label>
-        <label class="field"><span>이메일</span><input name="email" id="oEmail" type="email" autocomplete="email" required maxlength="80"><em>다운로드 링크와 영수증을 이 주소로 보내 드립니다.</em></label>
-      </fieldset>
-      <fieldset class="agree">
-        <legend>동의</legend>
-        <label class="check all"><input type="checkbox" id="oAll"><span>아래 내용을 모두 확인하고 동의합니다</span></label>
-        <label class="check"><input type="checkbox" class="req" required><span><b>[필수]</b> <a href="/terms/" target="_blank">이용약관</a>에 동의합니다</span></label>
-        <label class="check"><input type="checkbox" class="req" required><span><b>[필수]</b> 개인정보 수집 · 이용에 동의합니다<small>수집 항목: 이름, 이메일, 결제 기록 · 목적: 주문 처리와 상품 제공, 고객 문의 응대 · 보유 기간: 「전자상거래법」에 따라 5년 (<a href="/privacy/" target="_blank">개인정보처리방침</a>)</small></span></label>
-        <label class="check"><input type="checkbox" class="req" required><span><b>[필수]</b> 디지털 콘텐츠의 청약철회 제한을 확인했습니다<small>디지털 상품은 다운로드하거나 열람을 시작하면 「전자상거래법」 제17조 제2항 제5호에 따라 청약철회가 제한됩니다. 사용 전에는 결제일로부터 7일 이내 전액 환불됩니다 (<a href="/refund/" target="_blank">환불정책</a>).</small></span></label>
-        <label class="check sub-only" hidden><input type="checkbox" class="req-sub"><span><b>[필수]</b> 매월 자동결제에 동의합니다<small>해지할 때까지 매월 같은 날 같은 금액이 결제됩니다. 언제든 해지할 수 있고, 해지하면 다음 결제일부터 청구되지 않습니다.</small></span></label>
-      </fieldset>
-    </form>
-
-    <aside class="order-sum" aria-label="주문 요약">
-      <p class="k">주문 요약</p>
-      <h2 id="sTitle"></h2>
-      <p class="d" id="sProduct"></p>
-      <dl>
-        <dt>상품 금액</dt><dd id="sPrice"></dd>
-        <dt>결제 방식</dt><dd id="sType"></dd>
-        <dt>결제 수단</dt><dd>신용 · 체크카드, 간편결제</dd>
-        <dt>제공</dt><dd>결제 완료 즉시 (디지털 상품, 배송 없음)</dd>
-      </dl>
-      <p class="total"><span>총 결제 금액</span><b id="sTotal"></b></p>
-      <button class="btn pay" type="submit" form="orderForm" id="oPay">결제하기</button>
-      <p class="msg" id="oMsg" role="status" aria-live="polite"></p>
-      <p class="seller">판매자 ${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo}${INFO.mailOrderNo ? ` · 통신판매업신고 ${INFO.mailOrderNo}` : ""}</p>
-    </aside>
-  </div>
-</section>
-<script>
-(() => {
-  const ITEMS = ${JSON.stringify(ORDER_ITEMS)}, PAY_READY = ${PAY_READY}, MAIL = ${JSON.stringify(INFO.email)};
-  const $ = (id) => document.getElementById(id), f = $("orderForm");
-  const won = (n) => n.toLocaleString("ko-KR") + "원";
-  const q = new URLSearchParams(location.search).get("item");
-  if (q && ITEMS.some((i) => i.id === q)) $("oItem").value = q;
-  const cur = () => ITEMS.find((i) => i.id === $("oItem").value);
-  function show() {
-    const it = cur();
-    $("sTitle").textContent = it.title; $("sProduct").textContent = it.product;
-    $("sPrice").textContent = won(it.amount) + (it.sub ? " / 월" : "");
-    $("sType").textContent = it.sub ? "매월 자동결제 (언제든 해지)" : "1회 결제";
-    $("sTotal").textContent = won(it.amount);
-    const s = f.querySelector(".sub-only"); s.hidden = !it.sub; s.querySelector("input").required = it.sub;
-  }
-  $("oItem").onchange = show; show();
-  const boxes = () => [...f.querySelectorAll(".req, .req-sub")].filter((b) => !b.closest("[hidden]"));
-  $("oAll").onchange = (e) => boxes().forEach((b) => (b.checked = e.target.checked));
-  f.addEventListener("change", (e) => { if (e.target.id !== "oAll") $("oAll").checked = boxes().every((b) => b.checked); });
-  f.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const msg = $("oMsg"); msg.className = "msg";
-    if (!$("oName").value.trim()) { msg.textContent = "이름을 적어 주세요."; $("oName").focus(); return; }
-    if (!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test($("oEmail").value.trim())) { msg.textContent = "이메일 주소를 확인해 주세요."; $("oEmail").focus(); return; }
-    if (!boxes().every((b) => b.checked)) { msg.textContent = "필수 항목에 모두 동의해 주세요."; return; }
-    const it = cur();
-    if (!PAY_READY) {
-      const body = "상품: " + it.product + " · " + it.title + " (" + won(it.amount) + (it.sub ? "/월" : "") + ")\\n이름: " + $("oName").value.trim() + "\\n이메일: " + $("oEmail").value.trim();
-      msg.className = "msg on";
-      msg.innerHTML = "카드 결제 연결을 준비하고 있습니다. 그동안은 메일로 주문해 주시면 결제 방법을 바로 안내해 드립니다.<br><a class=\\"u\\" href=\\"mailto:" + MAIL + "?subject=" + encodeURIComponent("[주문] " + it.title) + "&body=" + encodeURIComponent(body) + "\\">메일로 주문하기</a>";
-      return;
-    }
-  });
-})();
-</script>`,
+${ctaBand}`,
 });
 
 pages["/contact/"] = layout({
@@ -1184,7 +599,7 @@ pages["/contact/"] = layout({
   description: `이씨연구실 문의 — 대표번호 ${INFO.tel}, ${INFO.address}.`,
   current: "contact",
   body: `
-${pageHead("문의", "협업, 제휴, 테스터 참여 문의를 받습니다.", "Contact")}
+${pageHead("문의", "협업, 제휴, 입점 문의를 받습니다.", "Contact")}
 
 <section class="section h-now-sec">
   <div class="wrap">
@@ -1202,14 +617,24 @@ ${pageHead("문의", "협업, 제휴, 테스터 참여 문의를 받습니다.",
   <div class="wrap">
     <header class="h-head reveal"><p class="kicker">Inquiry</p><h2>문의 유형</h2></header>
     <ol class="h-steps three reveal">
-      <li><span class="n">01</span><h3>협업 · 제휴</h3><p>공동 개발이나 프로젝트 제휴를 제안해 주세요.</p></li>
-      <li><span class="n">02</span><h3>테스터 참여</h3><p>출시 전 앱을 먼저 써 보고 의견을 주실 분을 찾습니다.</p></li>
+      <li><span class="n">01</span><h3>협업 · 제휴</h3><p>공동 개발이나 관세사 · 포워더 제휴를 제안해 주세요.</p></li>
+      <li><span class="n">02</span><h3>무역 서비스 입점</h3><p>수출을 시작하려는 제조사라면 품목과 목표 국가를 알려 주세요.</p></li>
       <li><span class="n">03</span><h3>방문 상담</h3><p>미리 연락 주시면 일정을 맞춰 연구실에서 뵙겠습니다.</p></li>
     </ol>
   </div>
 </section>`,
 });
 
+// 옮겨 간 주소: 예전 링크(인스타그램 · 검색 결과)가 끊기지 않게 넘겨 준다
+const movedPage = (to, title) => `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${title} — ${INFO.name}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0; url=${to}">
+<script>location.replace(${JSON.stringify(to)});</script>
+</head><body><a href="${to}">${title}</a></body></html>`;
+for (const from of ["/projects/saju/", "/projects/bori/", "/projects/pet/", "/store/", "/store/bori/", "/store/saju/", "/store/order/", "/bori/", "/saju/"])
+  pages[from] = movedPage("/", INFO.name);
+
+// 예전 스토어용 약관 · 방침 · 환불정책 (/terms/ /privacy/ /refund/)은 주소만 유지한다.
+// 사전예약으로 받은 연락처를 아직 보관하고 있어 개인정보처리방침은 지우지 않는다. 메뉴에는 무역 서비스 약관을 건다.
 for (const [slug, title, sub, fn] of [
   ["terms", "이용약관", "서비스 이용에 관한 약속입니다.", terms],
   ["privacy", "개인정보처리방침", "입력하신 정보를 어떻게 다루는지 알려 드립니다.", privacy],
