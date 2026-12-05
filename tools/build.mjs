@@ -249,7 +249,7 @@ ${body}
   <div class="wrap">
     <div class="f-top">
       <a class="brand" href="/">${brandMark}</a>
-      <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/projects/trade/">무역 서비스</a><a href="/story/">만든 계기</a><a href="/guide/">사용 가이드</a><a href="/about/">소개서 · 가이드</a><a href="/contact/">문의</a></nav>
+      <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/projects/trade/">무역 서비스</a><a href="/story/">만든 계기</a><a href="/guide/">사용자 가이드</a><a href="/about/">소개서 · 가이드</a><a href="/contact/">문의</a></nav>
     </div>
     <p class="f-family">LEESSI LAB 무역 서비스(app.leessilab.com)는 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
     <div class="f-info">
@@ -304,7 +304,7 @@ const spaceBand = (heading = "h2") => `
     <div class="reveal">
       <p class="eyebrow"><i></i>The Lab · B1</p>
       <${heading}>수원의 지하 작업실</${heading}>
-      <p>이씨연구실은 수원 호매실동의 한 건물 지하 1층, 25평 공간에 있습니다. 가죽 소파와 회의 테이블, 작업 데스크와 서가를 두고 회의실 겸 작업실로 씁니다. 입점 상담도 이곳에서 합니다.</p>
+      <p>이씨연구실은 수원 호매실동의 한 건물 지하 1층, 25평 공간에 있습니다. 가죽 소파와 회의 테이블, 작업 데스크와 서가를 두고 회의실 겸 작업실로 씁니다. 협업 미팅과 방문 상담도 이곳에서 합니다.</p>
       <ul class="facts">
         <li><strong>B1</strong>지하 1층</li>
         <li><strong>25평</strong>약 83㎡</li>
@@ -454,7 +454,7 @@ const featTrade = `
     <span class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.leessilab.com</span></span><span class="slides"><img src="/assets/trade/app-ko.png" alt="무역 서비스 한국어 첫 화면" width="2880" height="1800" decoding="async"><img src="/assets/trade/app-en.png" alt="무역 서비스 영어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span></span>
   </a>
   <div class="feat-copy">
-    <p class="tag"><i></i>이씨연구실 Project 01 · 오픈 준비 중</p>
+    <p class="tag"><i></i>이씨연구실 Project 01 · ${STAGES[T.stage - 1]}</p>
     <h3>LEESSI LAB 무역 서비스</h3>
     <p class="feat-sub">한국 정밀 부품 수출입 플랫폼</p>
     <p>한국 제조사와 해외 바이어를 잇는 서비스입니다. 검증된 공급사의 부품을 바이어 나라의 관세와 운임까지 더한 가격으로 보여 주고, 견적부터 서류, 통관까지 한 화면에서 처리합니다.</p>
