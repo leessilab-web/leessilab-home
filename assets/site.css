@@ -467,3 +467,30 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 /* 소개서 · 가이드 페이지: 문서 네 개 */
 .c-cards.docs4 { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 760px) { .c-cards.docs4 { grid-template-columns: 1fr; } }
+
+/* 2026-12-05 구조 개편: 프로젝트 카드 · 무역 서비스 하위 메뉴 */
+.pcards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.pcard { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; text-decoration: none; color: inherit; background: #fff; transition: border-color .2s, transform .3s; }
+.pcard:hover { border-color: var(--ink); }
+.pc-media { display: block; aspect-ratio: 16 / 10; background: var(--soft); overflow: hidden; border-bottom: 1px solid var(--line); }
+.pc-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.pc-media.ph { background: #0b0a09; display: grid; place-items: center; }
+.pc-media.ph svg { width: 62%; height: auto; }
+.pc-body { display: flex; flex-direction: column; gap: 8px; padding: 26px 28px 28px; flex: 1; }
+.pc-body .tag { color: var(--blue); }
+.pc-t { font-size: 23px; letter-spacing: -.03em; margin-top: 6px; }
+.pc-k { font-size: 14px; font-weight: 600; color: var(--mute); }
+.pc-d { font-size: 15px; line-height: 1.75; color: var(--ink-2); }
+.pc-f { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 18px; }
+.pc-f .arrow { width: 30px; transition: transform .3s; }
+.pcard:hover .pc-f .arrow { transform: translateX(6px); }
+.subnav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.subnav .wrap { display: flex; gap: 28px; overflow-x: auto; }
+.subnav a { flex: none; padding: 16px 0 14px; font-size: 15px; font-weight: 600; color: var(--mute); text-decoration: none; border-bottom: 2px solid transparent; }
+.subnav a:hover { color: var(--ink); }
+.subnav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+.subnav a:last-child { margin-left: auto; }
+@media (max-width: 760px) { .pcards { grid-template-columns: 1fr; } .subnav .wrap { gap: 20px; } .subnav a:last-child { margin-left: 0; } }
+.cbox.black { background: #111; color: #fff; }
+.cbox.black .tag { color: #9aa4b8; }
+.cbox.black p:not(.tag) { color: #c7cad1; }

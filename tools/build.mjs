@@ -177,6 +177,25 @@ const floorPlan = (() => {
 })();
 const planKey = `<ol class="plan-key">${PLAN_KEY.map(([n, t, d]) => `<li><span>${n}</span><b>${t}</b><em>${d}</em></li>`).join("")}</ol>`;
 
+// Project 02 (회사 소개서 · 홈페이지 공통). 2026-12-05 기획 단계.
+const P2 = {
+  name: "제조사 지원사업 도우미",
+  tag: "Project 02 · 기획 중 (가칭)",
+  lead: "정부와 지자체 지원사업 가운데 우리 회사가 받을 수 있는 것만 골라 알려 주고, 신청 준비까지 돕는 서비스입니다.",
+  why: [
+    ["공고가 흩어져 있습니다", "부처, 지자체, 진흥원마다 따로 올라오는 공고를 매일 찾아볼 사람이 작은 회사에는 없습니다."],
+    ["자격 확인이 어렵습니다", "업종, 지역, 업력, 매출 조건을 공고문마다 읽고 따져야 해서, 되는지 알기 전에 포기하게 됩니다."],
+    ["신청서 쓸 시간이 없습니다", "사업계획서와 제출 서류는 대표나 실무자가 본업을 하면서 써야 합니다. 마감을 놓치기 쉽습니다."],
+  ],
+  feats: [
+    ["맞춤 공고", "업종, 지역, 업력, 규모를 한 번 입력하면 맞는 공고만 골라 매일 알려 줍니다."],
+    ["자격 미리 보기", "공고문 조건을 체크리스트로 풀어 우리 회사가 해당하는지 먼저 보여 줍니다."],
+    ["마감 · 서류 관리", "신청 기간과 제출 서류를 일정으로 정리하고 마감 전에 알려 줍니다."],
+    ["신청서 초안", "회사 정보와 실적으로 사업계획서 초안을 AI가 만들고, 대표가 다듬어 제출합니다."],
+    ["무역 서비스와 연결", "무역 서비스에 등록한 회사 · 상품 정보를 그대로 쓰고, 수출바우처 같은 수출 지원사업은 수출 건과 이어집니다."],
+  ],
+};
+
 // stage: 1 기획 · 2 만드는 중 · 3 시험 중 · 4 사업화
 const PROJECTS = [
   {
@@ -185,7 +204,15 @@ const PROJECTS = [
     kind: "수출입 플랫폼",
     tagline: "한국 제조사와 해외 바이어를 잇고, 도착 원가부터 서류와 통관까지 한 화면에서.",
     stage: 3,
+    shot: "/assets/trade/app-ko.png",
     why: "작은 제조사는 담당자 한두 명이 메일, 엑셀, 전화로 바이어와 관세사, 포워더 사이의 일을 처리합니다. 서류와 관세, 물류가 얽혀 있어 해외 거래를 시작하기가 어렵습니다. 해외 바이어는 한국 공급사를 믿을 수 있는지, 자기 나라에 도착하면 얼마인지 알기 어렵습니다. 이 두 문제를 한 서비스에서 풀려고 만들고 있습니다.",
+  },
+  {
+    slug: "grants",
+    title: "제조사 지원사업 도우미",
+    kind: "지원사업 찾기 · 가칭",
+    tagline: "정부와 지자체 지원사업 가운데 우리 회사가 받을 수 있는 것만 골라 알려 주고, 신청 준비까지 돕습니다.",
+    stage: 1,
   },
 ];
 
@@ -197,8 +224,9 @@ const btnArrow = ARROW.replace('class="arrow"', "");
 const startBtn = (label = "서비스 바로 가기", cls = "btn") => `<a class="${cls}" href="${APP}" target="_blank" rel="noopener">${label} ${btnArrow}</a>`;
 const brandMark = `${logo()}<span class="bn">${INFO.name}</span><span class="be">${INFO.en}</span>`;
 // 무역 서비스가 이씨연구실 소속임을 보여 주는 표시 (카드 · 상세 · 바닥글 공통)
-const byLab = `<span class="bylab">${logo()}<span>이씨연구실이 만들고 운영합니다</span></span>`;
 
+// 무역 서비스에 딸린 페이지 (머리글에 '서비스 바로 가기', 본문 위에 무역 서비스 하위 메뉴)
+const TRADE_PATHS = ["/projects/trade/", "/guide/", "/story/"];
 function layout({ path, title, description, current, body }) {
   const url = SITE + path;
   const fullTitle = title ? `${title} — ${INFO.name}` : `${INFO.name} · ${INFO.en}`;
@@ -239,7 +267,7 @@ function layout({ path, title, description, current, body }) {
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/" aria-label="${INFO.name} 홈">${brandMark}</a>
-    <nav class="nav" aria-label="주 메뉴">${nav}${path.startsWith("/projects/trade") ? "" : '<a class="nav-cta" href="/projects/trade/">무역 서비스</a>'}</nav>
+    <nav class="nav" aria-label="주 메뉴">${nav}${TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : ""}</nav>
   </div>
 </header>
 <main id="main">
@@ -249,7 +277,7 @@ ${body}
   <div class="wrap">
     <div class="f-top">
       <a class="brand" href="/">${brandMark}</a>
-      <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/projects/trade/">무역 서비스</a><a href="/story/">만든 계기</a><a href="/guide/">사용자 가이드</a><a href="/about/">소개서 · 가이드</a><a href="/contact/">문의</a></nav>
+      <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/about/">자료</a><a href="/contact/">문의</a></nav>
     </div>
     <p class="f-family">LEESSI LAB 무역 서비스(app.leessilab.com)는 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
     <div class="f-info">
@@ -308,7 +336,7 @@ const spaceBand = (heading = "h2") => `
       <ul class="facts">
         <li><strong>B1</strong>지하 1층</li>
         <li><strong>25평</strong>약 83㎡</li>
-        <li><strong>${PROJECTS.length}</strong>진행 중 프로젝트</li>
+        <li><strong>${PROJECTS.length}</strong>프로젝트</li>
       </ul>
     </div>
     <figure class="plan reveal">
@@ -319,6 +347,27 @@ const spaceBand = (heading = "h2") => `
 </section>`;
 
 // ---------------------------------------------------------------- 공통 블록
+
+// 프로젝트 카드 두 장 (홈 · 프로젝트 목록). 같은 크기로 나란히.
+const planArt = `<svg viewBox="0 0 320 200" aria-hidden="true"><g fill="none" stroke="#c9a46a" stroke-width="1.4"><rect x="92" y="30" width="136" height="150" rx="6" fill="#16130f"/><path d="M112 62h78M112 86h96M112 110h64M112 134h86"/></g><g fill="#c9a46a"><circle cx="210" cy="62" r="5"/><circle cx="222" cy="110" r="5"/></g><g stroke="#3a332c"><path d="M20 180h280"/></g></svg>`;
+const projCards = () => `
+<div class="pcards">
+  ${PROJECTS.map((p, i) => `<a class="pcard reveal" href="/projects/${p.slug}/">
+    <span class="pc-media${p.shot ? "" : " ph"}">${p.shot ? `<img src="${p.shot}" alt="${p.title} 화면" width="2880" height="1800" loading="lazy" decoding="async">` : planArt}</span>
+    <span class="pc-body"><span class="tag"><i></i>Project ${String(i + 1).padStart(2, "0")}</span><b class="pc-t">${p.title}</b><span class="pc-k">${p.kind}</span><span class="pc-d">${p.tagline}</span><span class="pc-f">${stageBar(p.stage)}${ARROW}</span></span>
+  </a>`).join("\n  ")}
+</div>`;
+const tradeNav = (cur) => `
+<nav class="subnav" aria-label="무역 서비스 메뉴"><div class="wrap">${[["/projects/trade/", "서비스 소개"], ["/guide/", "사용자 가이드"], ["/story/", "만든 계기"]].map(([h, t]) => `<a href="${h}"${cur === h ? ' aria-current="page"' : ""}>${t}</a>`).join("")}<a href="${PDF_TRADE}" download>소개서 PDF</a></div></nav>`;
+const tradeCta = `
+<section class="section tight">
+  <div class="wrap">
+    <a class="cbox black reveal" href="${APP}" target="_blank" rel="noopener">
+      <div><p class="tag"><i></i>Get started</p><h2>지금 무료로 시작하세요</h2><p>제조사는 가입하고 사업자 확인을 마치면 바로 상품을 등록할 수 있습니다. 바이어는 가입만 하면 됩니다.</p></div>
+      <span class="btn white">app.leessilab.com ${btnArrow}</span>
+    </a>
+  </div>
+</section>`;
 
 // 숫자 줄 (레퍼런스 2: 굵은 윗줄 + 큰 숫자)
 const statsRow = (list) => `
@@ -415,53 +464,10 @@ const shotPair = `
 </div>`;
 
 // 운영 회사: 무역 서비스가 이씨연구실 소속임을 사업자 정보로 보여 줌
-const operatorBox = `
-<div class="operator reveal">
-  <div class="op-lock">
-    <span class="op-parent">${logo()}<b>${INFO.name}</b><em>${INFO.en}</em></span>
-    <span class="op-line" aria-hidden="true"></span>
-    <span class="op-child"><small>Project 01</small><b>LEESSI LAB 무역 서비스</b></span>
-  </div>
-  <div class="op-copy">
-    <h3>이씨연구실이 직접 만들고 운영합니다</h3>
-    <p>기획, 개발, 운영, 고객 응대까지 이씨연구실이 맡습니다. 문의는 대표번호와 메일로 받습니다.</p>
-    <dl>
-      <div><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd></div>
-      <div><dt>대표</dt><dd>${INFO.ceo}</dd></div>
-      <div><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd></div>
-      <div><dt>주소</dt><dd>${INFO.address}</dd></div>
-      <div><dt>대표번호</dt><dd><a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a> · <a href="mailto:${INFO.email}">${INFO.email}</a></dd></div>
-    </dl>
-    <p class="acts"><a class="h-link" href="/lab/">이씨연구실 소개</a><a class="h-link" href="/about/">소개서 · 가이드 받기</a></p>
-  </div>
-</div>`;
 
-const ctaBand = `
-<section class="section tight">
-  <div class="wrap">
-    <div class="cta2">
-      <a class="cta-card black reveal" href="${APP}" target="_blank" rel="noopener"><p class="tag"><i></i>Get started</p><h2>지금 무료로 시작하세요</h2><p>가입하고 사업자 확인을 마치면 바로 상품을 등록할 수 있습니다. 바이어는 가입만 하면 됩니다.</p><span class="btn white">app.leessilab.com ${btnArrow}</span></a>
-      <a class="cta-card reveal" href="/contact/"><p class="tag"><i></i>Contact</p><h2>협업 · 제휴 문의</h2><p>관세사 · 포워더 제휴, 협업 제안, 투자 문의를 받습니다. 미리 연락 주시면 연구실에서 방문 상담도 가능합니다.</p><span class="btn">문의하기 ${btnArrow}</span></a>
-    </div>
-  </div>
-</section>`;
 
 // ---------------------------------------------------------------- 무역 서비스 소개 카드 (첫 화면 · 프로젝트 목록)
 const T = PROJECTS[0];
-const featTrade = `
-<article class="feat reveal">
-  <a class="feat-media" href="/projects/trade/" aria-label="LEESSI LAB 무역 서비스 자세히 보기">
-    <span class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.leessilab.com</span></span><span class="slides"><img src="/assets/trade/app-ko.png" alt="무역 서비스 한국어 첫 화면" width="2880" height="1800" decoding="async"><img src="/assets/trade/app-en.png" alt="무역 서비스 영어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span></span>
-  </a>
-  <div class="feat-copy">
-    <p class="tag"><i></i>이씨연구실 Project 01 · ${STAGES[T.stage - 1]}</p>
-    <h3>LEESSI LAB 무역 서비스</h3>
-    <p class="feat-sub">한국 정밀 부품 수출입 플랫폼</p>
-    <p>한국 제조사와 해외 바이어를 잇는 서비스입니다. 검증된 공급사의 부품을 바이어 나라의 관세와 운임까지 더한 가격으로 보여 주고, 견적부터 서류, 통관까지 한 화면에서 처리합니다.</p>
-    ${byLab}
-    <div class="acts"><a class="btn black" href="/projects/trade/">프로젝트 보기 ${btnArrow}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></div>
-  </div>
-</article>`;
 
 const contactBox = `
 <section class="section tight">
@@ -480,7 +486,7 @@ const pages = {};
 pages["/"] = layout({
   path: "/",
   title: "",
-  description: "이씨연구실은 앱과 웹 서비스를 직접 기획하고 만드는 작은 스튜디오입니다. 지금은 한국 제조사와 해외 바이어를 잇는 무역 서비스를 만들고 있습니다.",
+  description: "이씨연구실은 앱과 웹 서비스를 직접 기획하고 만드는 수원의 작은 스튜디오입니다. 작은 제조사를 위한 무역 서비스와 지원사업 도우미를 만들고 있습니다.",
   current: "",
   body: `
 <section class="dark hero">
@@ -488,7 +494,7 @@ pages["/"] = layout({
     <div class="h-copy">
       <p class="eyebrow"><i></i>LEESSI LAB · B1 Studio</p>
       <h1>쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1>
-      <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금은 한국 제조사와 해외 바이어를 잇는 무역 서비스를 만들고 있습니다.</p>
+      <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 일하다 불편했던 것을 직접 서비스로 만들고, 지금은 작은 제조사를 위한 프로젝트 두 개를 진행하고 있습니다.</p>
       <div class="acts">
         <a class="btn white" href="#now">만들고 있는 것 보기 ${btnArrow}</a>
         <a class="h-link" href="/lab/">연구실 소개</a>
@@ -501,26 +507,25 @@ pages["/"] = layout({
 <section class="section first">
   <div class="wrap">
     ${statsRow([
-      ["Project 01", "LEESSI LAB 무역 서비스"],
-      [`${SVC.countries}개국`, "도착 원가 계산"],
-      [`${SVC.langs}개 언어`, "바이어 화면 번역"],
-      ["국세청 확인", "사업자 검증 후 공급사 공개"],
+      [`${PROJECTS.length}개`, "진행 중인 프로젝트"],
+      ["직접", "기획 · 개발 · 운영 · 고객 응대"],
+      ["공개", "프로젝트 진행 단계를 그대로 적습니다"],
+      ["B1 · 25평", "수원 호매실동 작업실"],
     ])}
   </div>
 </section>
 
 <section class="section" id="now">
   <div class="wrap">
-    ${secHead("Projects", "이씨연구실이 만들고 있는 것", "사진은 모두 실제 서비스 화면입니다.")}
-    ${featTrade}
-    ${featureGrid(FEATURES.slice(0, 3))}
+    ${secHead("Projects", "이씨연구실이 만들고 있는 것", "두 프로젝트 모두 담당자가 따로 없는 작은 제조사가 혼자서도 할 수 있게 만드는 것이 목표입니다.")}
+    ${projCards()}
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap">
-    ${secHead("How we work", "만드는 순서")}
-    <div class="reveal">${homeSteps}</div>
+  <div class="wrap split">
+    <div class="label reveal"><p class="tag"><i></i>About</p><h2>연구실</h2></div>
+    <div class="prose reveal"><p>아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다. 기획부터 개발, 운영, 고객 응대까지 직접 맡습니다.</p><p class="acts"><a class="h-link" href="/lab/">연구실 소개</a><a class="h-link" href="/about/">회사 소개서 받기</a></p></div>
   </div>
 </section>
 
@@ -541,7 +546,7 @@ ${pageHead("연구실", "수원에 있는 작은 앱 · 웹 서비스 스튜디�
     <p class="statement reveal">앱과 웹 서비스를 <em>직접 기획하고 만드는</em> 작은 스튜디오입니다.</p>
     <div class="lab-cols reveal">
       <p>아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다.</p>
-      <p>지금은 한국 제조사와 해외 바이어를 잇는 ‘LEESSI LAB 무역 서비스’를 만들고 있습니다. <a class="u" href="/story/">만든 계기</a></p>
+      <p>지금은 작은 제조사를 위한 프로젝트 두 개, ‘LEESSI LAB 무역 서비스’와 ‘제조사 지원사업 도우미’를 진행하고 있습니다.</p>
     </div>
   </div>
 </section>
@@ -566,19 +571,18 @@ ${pageHead("연구실", "수원에 있는 작은 앱 · 웹 서비스 스튜디�
 
 <section class="section">
   <div class="wrap">
-    ${secHead("Projects", "진행 중인 프로젝트")}
+    ${secHead("Projects", "진행하는 프로젝트")}
     <div class="reveal">${projectRows(PROJECTS)}</div>
   </div>
 </section>
 
-${spaceBand()}
-${contactBox}`,
+${spaceBand()}`,
 });
 
 pages["/projects/"] = layout({
   path: "/projects/",
   title: "프로젝트",
-  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — LEESSI LAB 무역 서비스.",
+  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — LEESSI LAB 무역 서비스, 제조사 지원사업 도우미.",
   current: "projects",
   body: `
 ${pageHead("프로젝트", "이씨연구실에서 지금 만들고 있는 것입니다.", "Projects")}
@@ -586,7 +590,53 @@ ${pageHead("프로젝트", "이씨연구실에서 지금 만들고 있는 것입
 <section class="section">
   <div class="wrap">
     <div class="stage-key reveal"><span>진행 단계</span>${STAGES.map((t, i) => `<b><em>${String(i + 1).padStart(2, "0")}</em>${t}</b>`).join("<i></i>")}</div>
-    ${featTrade}
+    ${projCards()}
+  </div>
+</section>`,
+});
+
+// ---- Project 02 (기획 중)
+pages["/projects/grants/"] = layout({
+  path: "/projects/grants/",
+  title: P2.name,
+  description: `${P2.name} (가칭) — ${P2.lead} 이씨연구실 Project 02, 기획 단계.`,
+  current: "projects",
+  body: `
+<section class="dark app-hero">
+  <div class="wrap">
+    <nav class="crumb" aria-label="위치"><a href="/">${INFO.name}</a><span>/</span><a href="/projects/">프로젝트</a><span>/</span><b>Project 02</b></nav>
+    <div class="copy">
+      <div>
+        <p class="eyebrow"><i></i>이씨연구실 Project 02 · 가칭</p>
+        <h1>${P2.name}</h1>
+        <p class="sub">${P2.lead}</p>
+      </div>
+      <div>
+        <p class="intro">지금은 기획 단계입니다. 무역 서비스에 입점한 제조사의 이야기를 먼저 듣고, 실제로 필요한 기능부터 만들 계획입니다.</p>
+        ${stageBar(1)}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section first">
+  <div class="wrap">
+    ${secHead("Problem", "작은 회사가 지원사업을 놓치는 이유")}
+    <div class="reveal">${lineCols(P2.why)}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("Plan", "이렇게 만들 계획입니다")}
+    ${featureGrid(P2.feats)}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("Notes", "데이터와 진행 방식")}
+    <div class="reveal">${lineCols([["데이터", "기업마당 등 공공기관이 공개하는 지원사업 공고를 받아 씁니다. 공고 원문 링크를 함께 보여 줍니다."], ["수익 모델 (검토 중)", "공고 찾기와 알림은 무료, 신청서 초안과 서류 준비 지원은 유료로 검토하고 있습니다."], ["의견 받습니다", "어떤 지원사업을 찾기 어려웠는지 알려 주시면 기획에 반영합니다."]])}</div>
   </div>
 </section>
 
@@ -621,12 +671,13 @@ pages["/projects/trade/"] = layout({
       <div>
         <p class="intro">이씨연구실이 직접 기획하고 만드는 수출입 플랫폼입니다. 검증된 한국 공급사의 금형 · 공구 · 배관 부품을 해외 바이어가 자기 나라 도착 원가로 보고, 제조사는 견적부터 서류, 통관까지 같은 화면에서 처리합니다.</p>
         ${stageBar(T.stage)}
-        <div class="acts">${startBtn("서비스 바로 가기", "btn white")}<a class="h-link" href="${PDF_TRADE}" download>서비스 소개서 PDF</a><a class="h-link" href="/guide/">사용자 가이드</a><a class="h-link" href="#operator">운영 회사</a></div>
+        <div class="acts">${startBtn("서비스 바로 가기", "btn white")}<a class="h-link" href="${PDF_TRADE}" download>소개서 PDF</a></div>
       </div>
     </div>
     <div class="visual">${browser("/assets/trade/app-ko.png", "LEESSI LAB 무역 서비스 첫 화면", false)}</div>
   </div>
 </section>
+${tradeNav("/projects/trade/")}
 
 <section class="section first">
   <div class="wrap">${statsRow(TRADE_STATS)}</div>
@@ -674,17 +725,10 @@ pages["/projects/trade/"] = layout({
   </div>
 </section>
 
-<section class="section" id="operator">
-  <div class="wrap">
-    ${secHead("Operator", "운영 회사")}
-    ${operatorBox}
-  </div>
-</section>
-
 <section class="section">
   <div class="wrap split">
     <div class="label reveal"><p class="tag"><i></i>Why</p><h2>만드는 이유</h2></div>
-    <div class="prose reveal"><p>${T.why}</p><p class="acts"><a class="h-link" href="/story/">대표가 쓴 만든 계기 읽기</a></p></div>
+    <div class="prose reveal"><p>${T.why}</p></div>
   </div>
 </section>
 
@@ -698,7 +742,7 @@ pages["/projects/trade/"] = layout({
   </div>
 </section>
 
-${ctaBand}`,
+${tradeCta}`,
 });
 
 pages["/contact/"] = layout({
@@ -839,7 +883,8 @@ pages["/story/"] = layout({
   description: "LEESSI LAB 무역 서비스를 만든 계기 — 커피머신 제조 회사에서 알리바바 해외 판매를 준비하며 겪은 일에서 시작했습니다. 이씨연구실 대표 이준연.",
   current: "projects",
   body: `
-${pageHead("작은 회사도 수출할 수 있게", "커피머신 제조 회사에서 해외 판매를 준비하며 겪은 일에서 시작했습니다.", "Our story · 만든 계기")}
+${pageHead("작은 회사도 수출할 수 있게", "커피머신 제조 회사에서 해외 판매를 준비하며 겪은 일에서 시작했습니다.", "LEESSI LAB 무역 서비스 · 만든 계기")}
+${tradeNav("/story/")}
 
 <section class="section first">
   <div class="wrap split">
@@ -863,12 +908,11 @@ ${pageHead("작은 회사도 수출할 수 있게", "커피머신 제조 회사�
     <article class="prose letter reveal">
       ${STORY_END.map((p) => `<p>${p}</p>`).join("\n      ")}
       <p class="sign">${INFO.name} 대표 ${INFO.ceo} 드림</p>
-      <p class="acts"><a class="btn black sm" href="/guide/">제조사 사용 가이드</a><a class="btn sm" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></p>
     </article>
   </div>
 </section>
 
-${contactBox}`,
+${tradeCta}`,
 });
 
 // ---------------------------------------------------------------- 사용 가이드 (제조사용) · 회사 소개서
@@ -941,7 +985,8 @@ pages["/guide/"] = layout({
   description: "LEESSI LAB 무역 서비스 제조사 사용 가이드 — 가입부터 사업자 확인, 상품 등록, 바이어 문의, 수수료까지 실제 화면으로 설명합니다.",
   current: "projects",
   body: `
-${pageHead("제조사 사용 가이드", "가입부터 첫 바이어 문의까지, 실제 화면으로 따라 합니다.", "이씨연구실 Project 01 · Guide")}
+${pageHead("제조사 사용 가이드", "가입부터 첫 바이어 문의까지, 실제 화면으로 따라 합니다.", "LEESSI LAB 무역 서비스 · 사용자 가이드")}
+${tradeNav("/guide/")}
 
 <section class="section first">
   <div class="wrap g-top">
@@ -976,7 +1021,7 @@ ${GUIDE.map((s, i) => `
   </div>
 </section>
 
-${ctaBand}`,
+${tradeCta}`,
 });
 
 pages["/about/"] = layout({
@@ -997,10 +1042,7 @@ ${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서,
     <p class="acts" style="margin-top:28px"><a class="h-link" href="/guide/">제조사용 가이드 웹으로 보기</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">무역 서비스 바로 가기</a></p>
   </div>
 </section>
-<section class="section">
-  <div class="wrap">${operatorBox}</div>
-</section>
-${contactBox}`,
+`,
 });
 
 pages["/404.html"] = layout({
@@ -1123,23 +1165,7 @@ const yymm = "2026년 12월";
     ["성과 확인", "방문자 · 등록 수 집계 (2020 국정감사)", "노출 · 문의 통계", "문의 → 견적 → 거래 → 대금, 실제 성사율과 금액"],
     ["제조사 준비", "등록 후 회사가 직접 운영", "교육 수강 · 연회비 · 전담 인력", "한국어 화면, 수출 담당자 없이 시작. 등록은 직접 도와 드림"],
   ];
-  const P2 = {
-    name: "제조사 지원사업 도우미",
-    tag: "Project 02 · 기획 중 (가칭)",
-    lead: "정부와 지자체 지원사업 가운데 우리 회사가 받을 수 있는 것만 골라 알려 주고, 신청 준비까지 돕는 서비스입니다.",
-    why: [
-      ["공고가 흩어져 있습니다", "부처, 지자체, 진흥원마다 따로 올라오는 공고를 매일 찾아볼 사람이 작은 회사에는 없습니다."],
-      ["자격 확인이 어렵습니다", "업종, 지역, 업력, 매출 조건을 공고문마다 읽고 따져야 해서, 되는지 알기 전에 포기하게 됩니다."],
-      ["신청서 쓸 시간이 없습니다", "사업계획서와 제출 서류는 대표나 실무자가 본업을 하면서 써야 합니다. 마감을 놓치기 쉽습니다."],
-    ],
-    feats: [
-      ["맞춤 공고", "업종, 지역, 업력, 규모를 한 번 입력하면 맞는 공고만 골라 매일 알려 줍니다."],
-      ["자격 미리 보기", "공고문 조건을 체크리스트로 풀어 우리 회사가 해당하는지 먼저 보여 줍니다."],
-      ["마감 · 서류 관리", "신청 기간과 제출 서류를 일정으로 정리하고 마감 전에 알려 줍니다."],
-      ["신청서 초안", "회사 정보와 실적으로 사업계획서 초안을 AI가 만들고, 대표가 다듬어 제출합니다."],
-      ["무역 서비스와 연결", "무역 서비스에 등록한 회사 · 상품 정보를 그대로 쓰고, 수출바우처 같은 수출 지원사업은 수출 건과 이어집니다."],
-    ],
-  };
+  // P2 는 맨 위 공통 데이터
   // 2026-12-05 무역 서비스 상세판: 작동 방식 → 기능별 실제 화면 6쪽 → 신뢰 · 보안 → 데이터 출처 → 비교 → 요금 → 시작하기
   const fx = (src) => (src.includes("/") ? `../assets/${src}.jpg` : `../assets/features/${src}.jpg`);
   const DEMO = "화면 예시 · 시연 데이터 (회사와 상품 이름은 예시)";
