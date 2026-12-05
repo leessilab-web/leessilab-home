@@ -204,7 +204,7 @@ const PROJECTS = [
     kind: "수출입 플랫폼",
     tagline: "한국 제조사와 해외 바이어를 잇고, 도착 원가부터 서류와 통관까지 한 화면에서.",
     stage: 3,
-    shot: "/assets/trade/app-ko.png",
+    shot: "/assets/projects/trade-card.jpg", // s-case 화면에서 잘라 낸 선명한 카드용 이미지 (1440x900)
     why: "작은 제조사는 담당자 한두 명이 메일, 엑셀, 전화로 바이어와 관세사, 포워더 사이의 일을 처리합니다. 서류와 관세, 물류가 얽혀 있어 해외 거래를 시작하기가 어렵습니다. 해외 바이어는 한국 공급사를 믿을 수 있는지, 자기 나라에 도착하면 얼마인지 알기 어렵습니다. 이 두 문제를 한 서비스에서 풀려고 만들고 있습니다.",
   },
   {
@@ -349,11 +349,12 @@ const spaceBand = (heading = "h2") => `
 // ---------------------------------------------------------------- 공통 블록
 
 // 프로젝트 카드 두 장 (홈 · 프로젝트 목록). 같은 크기로 나란히.
-const planArt = `<svg viewBox="0 0 320 200" aria-hidden="true"><g fill="none" stroke="#c9a46a" stroke-width="1.4"><rect x="92" y="30" width="136" height="150" rx="6" fill="#16130f"/><path d="M112 62h78M112 86h96M112 110h64M112 134h86"/></g><g fill="#c9a46a"><circle cx="210" cy="62" r="5"/><circle cx="222" cy="110" r="5"/></g><g stroke="#3a332c"><path d="M20 180h280"/></g></svg>`;
+// Project 02 카드 그림: 선 없이 면으로만 (밝은 톤)
+const planArt = `<svg viewBox="0 0 480 300" aria-hidden="true" font-family="Pretendard Variable, Pretendard, sans-serif"><rect x="0" y="0" width="480" height="300" rx="12" fill="#fff"/><text x="32" y="52" font-size="19" font-weight="700" fill="#111">우리 회사에 맞는 공고</text><text x="32" y="78" font-size="13" fill="#8b93a1">업종 · 지역 · 업력 · 규모 기준</text>${[0, 1, 2].map((i) => `<g transform="translate(32 ${108 + i * 60})"><rect width="416" height="46" rx="10" fill="#f4f6f9"/><rect x="16" y="13" width="${[190, 150, 172][i]}" height="9" rx="4.5" fill="#c9ced8"/><rect x="16" y="28" width="${[110, 132, 92][i]}" height="7" rx="3.5" fill="#e1e5ec"/><rect x="${i === 2 ? 334 : 346}" y="12" width="${i === 2 ? 58 : 46}" height="22" rx="11" fill="${i === 2 ? "#e6e9ef" : "#1450ff"}"/><text x="${i === 2 ? 363 : 369}" y="27.5" text-anchor="middle" font-size="11.5" font-weight="600" fill="${i === 2 ? "#6b7280" : "#fff"}">${i === 2 ? "확인 필요" : "해당"}</text></g>`).join("")}</svg>`;
 const projCards = () => `
 <div class="pcards">
   ${PROJECTS.map((p, i) => `<a class="pcard reveal" href="/projects/${p.slug}/">
-    <span class="pc-media${p.shot ? "" : " ph"}">${p.shot ? `<img src="${p.shot}" alt="${p.title} 화면" width="2880" height="1800" loading="lazy" decoding="async">` : planArt}</span>
+    <span class="pc-media${p.shot ? "" : " ph"}">${p.shot ? `<img src="${p.shot}" alt="${p.title} 화면" width="1440" height="900" loading="lazy" decoding="async">` : planArt}</span>
     <span class="pc-body"><span class="tag"><i></i>Project ${String(i + 1).padStart(2, "0")}</span><b class="pc-t">${p.title}</b><span class="pc-k">${p.kind}</span><span class="pc-d">${p.tagline}</span><span class="pc-f">${stageBar(p.stage)}${ARROW}</span></span>
   </a>`).join("\n  ")}
 </div>`;
@@ -602,24 +603,15 @@ pages["/projects/grants/"] = layout({
   description: `${P2.name} (가칭) — ${P2.lead} 이씨연구실 Project 02, 기획 단계.`,
   current: "projects",
   body: `
-<section class="dark app-hero">
+${pageHead(P2.name, P2.lead, "이씨연구실 Project 02 · 가칭")}
+
+<section class="section first">
   <div class="wrap">
-    <nav class="crumb" aria-label="위치"><a href="/">${INFO.name}</a><span>/</span><a href="/projects/">프로젝트</a><span>/</span><b>Project 02</b></nav>
-    <div class="copy">
-      <div>
-        <p class="eyebrow"><i></i>이씨연구실 Project 02 · 가칭</p>
-        <h1>${P2.name}</h1>
-        <p class="sub">${P2.lead}</p>
-      </div>
-      <div>
-        <p class="intro">지금은 기획 단계입니다. 무역 서비스에 입점한 제조사의 이야기를 먼저 듣고, 실제로 필요한 기능부터 만들 계획입니다.</p>
-        ${stageBar(1)}
-      </div>
-    </div>
+    <div class="p2-now reveal">${stageBar(1)}<p>지금은 기획 단계입니다. 무역 서비스에 입점한 제조사의 이야기를 먼저 듣고, 실제로 필요한 기능부터 만들 계획입니다.</p></div>
   </div>
 </section>
 
-<section class="section first">
+<section class="section">
   <div class="wrap">
     ${secHead("Problem", "작은 회사가 지원사업을 놓치는 이유")}
     <div class="reveal">${lineCols(P2.why)}</div>
