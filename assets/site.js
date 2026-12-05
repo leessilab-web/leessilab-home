@@ -8,7 +8,7 @@
   var fine = window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches;
 
   // ---------------------------------------------------------------- 1) 나타나기
-  var STAGGER = ".h-steps, .info-cards, .c-cards, .hl-grid, .shots, .screens, .rows, .feat-points, .shop-grid, .steps, .kv.info, .items, .roadmap, .plans";
+  var STAGGER = ".stats, .cards3, .cols, .c-cards, .rows, .item-chips, .price-cards, .who, .shot-pair, .cta2";
   document.querySelectorAll(STAGGER).forEach(function (list) {
     var host = list.closest(".reveal") || list;
     host.classList.add("reveal");
@@ -31,7 +31,7 @@
   document.querySelectorAll(".dark").forEach(function (sec) {
     var spot = document.createElement("span"); spot.className = "spot"; spot.setAttribute("aria-hidden", "true");
     sec.insertBefore(spot, sec.firstChild);
-    if (sec.matches(".hero2, .ph2, .presale-hero, .app-hero, .space, .app-cta")) {
+    if (sec.matches(".hero, .page-head, .app-hero, .space")) {
       var dust = document.createElement("span"); dust.className = "dust"; dust.setAttribute("aria-hidden", "true");
       for (var i = 0; i < 8; i++) {
         var d = document.createElement("i");
@@ -72,7 +72,7 @@
     ring.classList.toggle("hot", !!hot);
     var txt = t.closest && t.closest("input, textarea, [contenteditable]");
     document.documentElement.classList.toggle("cur-text", !!txt);
-    var dk = t.closest && t.closest(".dark, .dark-card, .feat-bori, .site-footer");
+    var dk = t.closest && t.closest(".dark, .black, .op-parent");
     ring.classList.toggle("on-dark", !!dk); dot.classList.toggle("on-dark", !!dk);
   }, { passive: true });
   document.addEventListener("mouseleave", function () { document.documentElement.classList.remove("cur-on"); shown = false; });
@@ -96,12 +96,12 @@
   addEventListener("pointerup", function () { ring.classList.remove("press"); });
 
   // ---------------------------------------------------------------- 4) 카드 기울기 · 버튼 끌림
-  document.querySelectorAll(".feat-card, .feat-bori, .shop-card, .h-cta-card, .c-card, .hl, .info-cards li, .h-steps.cards li, .taste-card").forEach(function (c) {
+  document.querySelectorAll(".cta-card, .cbox").forEach(function (c) {
     c.classList.add("tilt");
     var sh = document.createElement("span"); sh.className = "sheen"; sh.setAttribute("aria-hidden", "true"); c.appendChild(sh);
     c.addEventListener("pointermove", function (e) {
       var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      var k = c.classList.contains("feat-bori") ? 2 : 4;
+      var k = 2;
       c.style.setProperty("--rx", ((0.5 - y) * k).toFixed(2) + "deg");
       c.style.setProperty("--ry", ((x - 0.5) * k).toFixed(2) + "deg");
       c.style.setProperty("--px", (x * 100).toFixed(1) + "%");

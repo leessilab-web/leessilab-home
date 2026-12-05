@@ -150,9 +150,14 @@ const PROJECTS = [
 ];
 
 // ---------------------------------------------------------------- layout
+// 2026-12-05 개편: 레퍼런스 2 — 첫 화면(어두운 램프 장면)만 연구실 분위기, 본문은 무역 앱과 같은 흰 바탕 · Pretendard.
+// 무역 서비스는 항상 "이씨연구실 Project 01"로, 이씨연구실이 만들고 운영한다는 표시와 함께 보여 준다.
 
 const btnArrow = ARROW.replace('class="arrow"', "");
-const startBtn = (label = "서비스 바로 가기", cls = "btn lamp") => `<a class="${cls}" href="${APP}" target="_blank" rel="noopener">${label} ${btnArrow}</a>`;
+const startBtn = (label = "서비스 바로 가기", cls = "btn") => `<a class="${cls}" href="${APP}" target="_blank" rel="noopener">${label} ${btnArrow}</a>`;
+const brandMark = `${logo()}<span class="bn">${INFO.name}</span><span class="be">${INFO.en}</span>`;
+// 무역 서비스가 이씨연구실 소속임을 보여 주는 표시 (카드 · 상세 · 바닥글 공통)
+const byLab = `<span class="bylab">${logo()}<span>이씨연구실이 만들고 운영합니다</span></span>`;
 
 function layout({ path, title, description, current, body }) {
   const url = SITE + path;
@@ -183,9 +188,8 @@ function layout({ path, title, description, current, body }) {
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/site.css?v=${CSS_V}">
 <script>document.documentElement.classList.remove("no-js")</script>
 </head>
@@ -193,7 +197,7 @@ function layout({ path, title, description, current, body }) {
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="${INFO.name} 홈">${logo()}<span>${INFO.name}</span></a>
+    <a class="brand" href="/" aria-label="${INFO.name} 홈">${brandMark}</a>
     <nav class="nav" aria-label="주 메뉴">${nav}${path.startsWith("/projects/trade") ? "" : '<a class="nav-cta" href="/projects/trade/">무역 서비스</a>'}</nav>
   </div>
 </header>
@@ -202,16 +206,18 @@ ${body}
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div>
-      <a class="brand" href="/">${logo()}<span>${INFO.name}</span></a>
+    <div class="f-top">
+      <a class="brand" href="/">${brandMark}</a>
+      <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/projects/trade/">무역 서비스</a><a href="/contact/">문의</a></nav>
+    </div>
+    <p class="f-family">LEESSI LAB 무역 서비스(app.leessilab.com)는 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
+    <div class="f-info">
       <p>상호 ${INFO.name} <i class="sep"></i> 대표 ${INFO.ceo} <i class="sep"></i> 사업자등록번호 ${INFO.bizNo}</p>
       ${INFO.mailOrderNo ? `<p>통신판매업신고 ${INFO.mailOrderNo} <a class="u" href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener">사업자정보 확인</a></p>` : ""}
       <p>${INFO.address}</p>
       <p>대표번호 <a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a>${INFO.email ? ` <i class="sep"></i> <a href="mailto:${INFO.email}">${INFO.email}</a>` : ""} <i class="sep"></i> 개인정보 보호책임자 ${INFO.privacyOfficer}</p>
-      <p class="legal"><a href="/trade/terms/">이용약관</a><a href="/trade/privacy/"><b>개인정보처리방침</b></a></p>
-      <p style="margin-top:14px">©${new Date().getFullYear()} ${INFO.name} ${INFO.en}</p>
     </div>
-    <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/contact/">문의</a></nav>
+    <p class="legal"><a href="/trade/terms/">이용약관</a><a href="/trade/privacy/"><b>개인정보처리방침</b></a><span>©${new Date().getFullYear()} ${INFO.name} ${INFO.en}</span></p>
   </div>
 </footer>
 <script src="/assets/site.js?v=${ver("site.js")}" defer></script>
@@ -221,35 +227,41 @@ ${body}
 }
 
 const pageHead = (h1, sub, kicker = "LEESSI LAB") => `
-<section class="dark page-head ph2">
+<section class="dark page-head">
   <div class="wrap">
-    <div><p class="eyebrow">${kicker}</p><h1>${h1}</h1><p>${sub}</p></div>
+    <div><p class="eyebrow"><i></i>${kicker}</p><h1>${h1}</h1><p>${sub}</p></div>
     ${lineArt}
   </div>
 </section>`;
+
+const secHead = (kicker, h2, sub = "") => `<header class="s-head reveal"><p class="tag"><i></i>${kicker}</p><h2>${h2}</h2>${sub ? `<p>${sub}</p>` : ""}</header>`;
 
 const projectRows = (list) => `
 <ul class="rows">
   ${list
     .map(
-      (p) => `<li><a href="/projects/${p.slug}/"><span class="t">${p.title}${p.kind ? `<span class="k"> · ${p.kind}</span>` : ""}<span class="d">${p.tagline}</span></span>${stageBar(p.stage)}${ARROW}</a></li>`
+      (p) => `<li><a href="/projects/${p.slug}/"><span class="no">Project ${String(PROJECTS.indexOf(p) + 1).padStart(2, "0")}</span><span class="t">${p.title}${p.kind ? `<span class="k">${p.kind}</span>` : ""}<span class="d">${p.tagline}</span></span>${stageBar(p.stage)}${ARROW}</a></li>`
     )
     .join("\n  ")}
 </ul>`;
 
-const homeSteps = `
-<ol class="h-steps">
-  <li><span class="n">01</span><h3>아이디어</h3><p>일하다 불편했던 것, 있으면 좋겠다 싶은 것에서 시작합니다.</p></li>
-  <li><span class="n">02</span><h3>시제품</h3><p>기획서를 길게 쓰기보다 써 볼 수 있는 버전을 먼저 만듭니다.</p></li>
-  <li><span class="n">03</span><h3>테스트</h3><p>실제 사용자에게 써 보게 하고 반응을 숫자로 확인합니다.</p></li>
-  <li><span class="n">04</span><h3>출시</h3><p>반응이 좋은 것은 정식 서비스로 내고, 아닌 것은 정리합니다.</p></li>
+const lineCols = (list) => `
+<ol class="cols">
+  ${list.map(([t, d], i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><p>${d}</p></li>`).join("\n  ")}
 </ol>`;
+
+const homeSteps = lineCols([
+  ["아이디어", "일하다 불편했던 것, 있으면 좋겠다 싶은 것에서 시작합니다."],
+  ["시제품", "기획서를 길게 쓰기보다 써 볼 수 있는 버전을 먼저 만듭니다."],
+  ["테스트", "실제 사용자에게 써 보게 하고 반응을 숫자로 확인합니다."],
+  ["출시", "반응이 좋은 것은 정식 서비스로 내고, 아닌 것은 정리합니다."],
+]);
 
 const spaceBand = (heading = "h2") => `
 <section class="dark space">
   <div class="wrap">
     <div class="reveal">
-      <p class="eyebrow">The Lab · B1</p>
+      <p class="eyebrow"><i></i>The Lab · B1</p>
       <${heading}>수원의 지하 작업실</${heading}>
       <p>이씨연구실은 수원 호매실동의 한 건물 지하 1층, 25평 공간에 있습니다. 소파와 나무 가구를 두고 회의실 겸 작업실로 씁니다.</p>
       <ul class="facts">
@@ -258,19 +270,32 @@ const spaceBand = (heading = "h2") => `
         <li><strong>${PROJECTS.length}</strong>진행 중 프로젝트</li>
       </ul>
     </div>
-    <figure class="plan reveal" style="margin:0">
+    <figure class="plan reveal">
       ${floorPlan}
-      <figcaption style="font-size:13px;color:#7d7264;margin-top:10px">공간 배치 개념도</figcaption>
+      <figcaption>공간 배치 개념도</figcaption>
     </figure>
   </div>
 </section>`;
+
 // ---------------------------------------------------------------- 공통 블록
+
+// 숫자 줄 (레퍼런스 2: 굵은 윗줄 + 큰 숫자)
+const statsRow = (list) => `
+<ul class="stats reveal">
+  ${list.map(([b, s]) => `<li><b>${b}</b><span>${s}</span></li>`).join("\n  ")}
+</ul>`;
+const TRADE_STATS = [
+  [`${SVC.countries}개국`, "관세 · 부가세 · 운임 포함 도착 원가"],
+  [`${SVC.langs}개 언어`, "바이어 화면 번역"],
+  [`첫 ${SVC.freeDeals}건`, "성사 수수료 없음"],
+  ["국세청 확인", "사업자 검증 후 공급사 공개"],
+];
 
 // 누구를 위한 서비스: 한국 제조사(셀러) · 해외 바이어
 const whoCards = `
 <div class="who">
   <article class="who-card reveal">
-    <p class="kicker">For Korean makers</p>
+    <p class="tag"><i></i>For Korean makers</p>
     <h3>한국 제조사</h3>
     <p class="who-lead">수출 담당자가 없어도 해외 바이어와 거래할 수 있습니다.</p>
     <ul>
@@ -281,8 +306,8 @@ const whoCards = `
     </ul>
     <p class="who-note">화면은 한국어로 열립니다.</p>
   </article>
-  <article class="who-card dark-card reveal">
-    <p class="kicker">For overseas buyers</p>
+  <article class="who-card reveal">
+    <p class="tag"><i></i>For overseas buyers</p>
     <h3>해외 바이어</h3>
     <p class="who-lead">자기 나라 말로, 도착 가격을 보고 공급사를 고릅니다.</p>
     <ul>
@@ -304,8 +329,8 @@ const FEATURES = [
   ["거래 기록", "문의부터 견적, 수출 건, 대금까지 거래 진행이 기록으로 남습니다."],
 ];
 const featureGrid = (list = FEATURES) => `
-<ol class="fgrid reveal">
-  ${list.map(([t, d], i) => `<li class="st" style="--i:${i}"><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><p>${d}</p></li>`).join("\n  ")}
+<ol class="cards3 reveal">
+  ${list.map(([t, d], i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><p>${d}</p></li>`).join("\n  ")}
 </ol>`;
 
 const STEPS = [
@@ -314,10 +339,6 @@ const STEPS = [
   ["견적", "바이어가 도착 원가를 보고 견적을 요청하면 앱과 이메일로 알려 드립니다."],
   ["수출", "수출 건을 만들고 서류, 통관, 선적, 대금까지 같은 화면에서 마무리합니다."],
 ];
-const stepList = `
-<ol class="h-steps">
-  ${STEPS.map(([t, d], i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><p>${d}</p></li>`).join("\n  ")}
-</ol>`;
 
 const ITEMS = [
   ["금형 · 정밀가공 부품", "HS 8480 등"],
@@ -329,64 +350,85 @@ const ITEMS = [
 ];
 const itemChips = `
 <ul class="item-chips reveal">
-  ${ITEMS.map(([t, h], i) => `<li class="st" style="--i:${i}"><b>${t}</b><span>${h}</span></li>`).join("\n  ")}
+  ${ITEMS.map(([t, h]) => `<li><b>${t}</b><span>${h}</span></li>`).join("\n  ")}
 </ul>
 <p class="fine reveal">엔드밀, 맞대기용접 관이음쇠, 다이아몬드 연삭 공구, 와이어로프는 한국이 세계 수출 3위인 품목입니다 (UN Comtrade 2024).</p>`;
 
 const pricing = `
 <ul class="price-cards reveal">
-  <li class="st" style="--i:0"><p class="k">가입 · 상품 등록</p><p class="v">무료</p><p>입점비, 등록비, 광고비가 없습니다.</p></li>
-  <li class="st" style="--i:1"><p class="k">해외 바이어</p><p class="v">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></li>
-  <li class="st" style="--i:2"><p class="k">처음 거래</p><p class="v">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></li>
-  <li class="st hi" style="--i:3"><p class="k">이후 성사된 거래</p><p class="v">${SVC.rate}</p><p>상업송장 물품 금액 기준. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한.</p></li>
+  <li><p class="k">가입 · 상품 등록</p><p class="v">무료</p><p>입점비, 등록비, 광고비가 없습니다.</p></li>
+  <li><p class="k">해외 바이어</p><p class="v">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></li>
+  <li><p class="k">처음 거래</p><p class="v">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></li>
+  <li class="hi"><p class="k">이후 성사된 거래</p><p class="v">${SVC.rate}</p><p>상업송장 물품 금액 기준. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한.</p></li>
 </ul>
 <p class="fine reveal">수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다.</p>`;
+
+const browser = (src, alt, lazy = true) =>
+  `<span class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.leessilab.com</span></span><img src="${src}" alt="${alt}" width="2880" height="1800"${lazy ? ' loading="lazy"' : ""} decoding="async"></span>`;
 
 // 실제 서비스 화면: 같은 앱이 셀러에게는 한국어로, 바이어에게는 브라우저 언어로 열림
 const shotPair = `
 <div class="shot-pair reveal">
-  <figure><span class="browserish"><span class="bar"><i></i><i></i><i></i></span><img src="/assets/trade/app-ko.png" alt="app.leessilab.com 한국어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span><figcaption>한국 제조사가 보는 화면</figcaption></figure>
-  <figure><span class="browserish"><span class="bar"><i></i><i></i><i></i></span><img src="/assets/trade/app-en.png" alt="app.leessilab.com 영어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span><figcaption>영어권 바이어가 보는 화면</figcaption></figure>
+  <figure>${browser("/assets/trade/app-ko.png", "app.leessilab.com 한국어 첫 화면")}<figcaption>한국 제조사가 보는 화면</figcaption></figure>
+  <figure>${browser("/assets/trade/app-en.png", "app.leessilab.com 영어 첫 화면")}<figcaption>영어권 바이어가 보는 화면</figcaption></figure>
+</div>`;
+
+// 운영 회사: 무역 서비스가 이씨연구실 소속임을 사업자 정보로 보여 줌
+const operatorBox = `
+<div class="operator reveal">
+  <div class="op-lock">
+    <span class="op-parent">${logo()}<b>${INFO.name}</b><em>${INFO.en}</em></span>
+    <span class="op-line" aria-hidden="true"></span>
+    <span class="op-child"><small>Project 01</small><b>LEESSI LAB 무역 서비스</b></span>
+  </div>
+  <div class="op-copy">
+    <h3>이씨연구실이 직접 만들고 운영합니다</h3>
+    <p>기획, 개발, 운영, 고객 응대까지 이씨연구실이 맡습니다. 문의는 대표번호와 메일로 받습니다.</p>
+    <dl>
+      <div><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd></div>
+      <div><dt>대표</dt><dd>${INFO.ceo}</dd></div>
+      <div><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd></div>
+      <div><dt>주소</dt><dd>${INFO.address}</dd></div>
+      <div><dt>대표번호</dt><dd><a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a> · <a href="mailto:${INFO.email}">${INFO.email}</a></dd></div>
+    </dl>
+    <a class="h-link" href="/lab/">이씨연구실 소개</a>
+  </div>
 </div>`;
 
 const ctaBand = `
-<section class="h-cta">
+<section class="section tight">
   <div class="wrap">
-    <a class="h-cta-card dark-card reveal" href="${APP}" target="_blank" rel="noopener"><p class="kicker">Get started</p><h2>지금 무료로<br>시작하세요</h2><p>가입하고 사업자 확인을 마치면 바로 상품을 등록할 수 있습니다. 바이어는 가입만 하면 됩니다.</p><span class="btn lamp">app.leessilab.com ${btnArrow}</span></a>
-    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Contact</p><h2>입점 · 제휴 문의</h2><p>입점 상담, 관세사 · 포워더 제휴, 투자 문의를 받습니다. 미리 연락 주시면 방문 상담도 가능합니다.</p><span class="btn">문의하기 ${btnArrow}</span></a>
+    <div class="cta2">
+      <a class="cta-card black reveal" href="${APP}" target="_blank" rel="noopener"><p class="tag"><i></i>Get started</p><h2>지금 무료로 시작하세요</h2><p>가입하고 사업자 확인을 마치면 바로 상품을 등록할 수 있습니다. 바이어는 가입만 하면 됩니다.</p><span class="btn white">app.leessilab.com ${btnArrow}</span></a>
+      <a class="cta-card reveal" href="/contact/"><p class="tag"><i></i>Contact</p><h2>입점 · 제휴 문의</h2><p>입점 상담, 관세사 · 포워더 제휴, 투자 문의를 받습니다. 미리 연락 주시면 연구실에서 방문 상담도 가능합니다.</p><span class="btn">문의하기 ${btnArrow}</span></a>
+    </div>
   </div>
 </section>`;
-
 
 // ---------------------------------------------------------------- 무역 서비스 소개 카드 (첫 화면 · 프로젝트 목록)
 const T = PROJECTS[0];
 const featTrade = `
-<article class="feat feat-bori feat-trade reveal">
+<article class="feat reveal">
   <a class="feat-media" href="/projects/trade/" aria-label="LEESSI LAB 무역 서비스 자세히 보기">
-    <span class="monitor"><span class="slides two"><img src="/assets/trade/app-ko.png" alt="무역 서비스 한국어 첫 화면" width="2880" height="1800" decoding="async"><img src="/assets/trade/app-en.png" alt="무역 서비스 영어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span></span>
+    <span class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.leessilab.com</span></span><span class="slides"><img src="/assets/trade/app-ko.png" alt="무역 서비스 한국어 첫 화면" width="2880" height="1800" decoding="async"><img src="/assets/trade/app-en.png" alt="무역 서비스 영어 첫 화면" width="2880" height="1800" loading="lazy" decoding="async"></span></span>
   </a>
   <div class="feat-copy">
-    <p class="feat-tag"><i></i>Project 01 · 오픈 준비 중</p>
-    <h3>LEESSI LAB<br>무역 서비스</h3>
+    <p class="tag"><i></i>이씨연구실 Project 01 · 오픈 준비 중</p>
+    <h3>LEESSI LAB 무역 서비스</h3>
     <p class="feat-sub">한국 정밀 부품 수출입 플랫폼</p>
-    <p>한국 제조사와 해외 바이어를 잇는 서비스예요. 검증된 공급사의 부품을 바이어 나라의 관세와 운임까지 더한 가격으로 보여 주고, 견적부터 서류, 통관까지 한 화면에서 처리합니다.</p>
-    <ul class="feat-points"><li><b>검증</b>국세청 사업자 확인, 상품 검토 후 공개</li><li><b>도착 원가</b>${SVC.countries}개국 관세 · 부가세 · 운임 · 환율</li><li><b>언어</b>바이어 화면 ${SVC.langs}개 언어</li></ul>
-    <div class="feat-acts"><a class="btn lamp" href="/projects/trade/">프로젝트 보기 ${btnArrow}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></div>
+    <p>한국 제조사와 해외 바이어를 잇는 서비스입니다. 검증된 공급사의 부품을 바이어 나라의 관세와 운임까지 더한 가격으로 보여 주고, 견적부터 서류, 통관까지 한 화면에서 처리합니다.</p>
+    ${byLab}
+    <div class="acts"><a class="btn black" href="/projects/trade/">프로젝트 보기 ${btnArrow}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></div>
   </div>
 </article>`;
 
-const homeCta = `
-<section class="h-cta">
+const contactBox = `
+<section class="section tight">
   <div class="wrap">
-    <a class="h-cta-card dark-card reveal" href="/projects/trade/"><p class="kicker">Project 01</p><h2>LEESSI LAB<br>무역 서비스</h2><p>한국 제조사와 해외 바이어를 잇는 수출입 플랫폼입니다. 가입과 상품 등록은 무료입니다.</p><span class="btn lamp">프로젝트 보기 ${btnArrow}</span></a>
-    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>입점 상담, 협업 제안, 제휴 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${btnArrow}</span></a>
-  </div>
-</section>`;
-
-const homeContact = `
-<section class="h-cta one">
-  <div class="wrap">
-    <a class="h-cta-card reveal" href="/contact/"><p class="kicker">Work with us</p><h2>협업 · 제휴 문의</h2><p>입점 상담, 협업 제안, 제휴 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p><span class="btn">문의하기 ${btnArrow}</span></a>
+    <a class="cbox reveal" href="/contact/">
+      <div><p class="tag"><i></i>Work with us</p><h2>협업 · 제휴 문의</h2><p>입점 상담, 협업 제안, 제휴 문의를 받습니다. 미리 연락 주시면 연구실 방문도 가능합니다.</p></div>
+      <span class="btn">문의하기 ${btnArrow}</span>
+    </a>
   </div>
 </section>`;
 
@@ -400,14 +442,14 @@ pages["/"] = layout({
   description: "이씨연구실은 앱과 웹 서비스를 직접 기획하고 만드는 작은 스튜디오입니다. 지금은 한국 제조사와 해외 바이어를 잇는 무역 서비스를 만들고 있습니다.",
   current: "",
   body: `
-<section class="dark hero hero2">
+<section class="dark hero">
   <div class="wrap">
     <div class="h-copy">
-      <p class="eyebrow">LEESSI LAB · B1 Studio</p>
+      <p class="eyebrow"><i></i>LEESSI LAB · B1 Studio</p>
       <h1>쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1>
       <p class="lead">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금은 한국 제조사와 해외 바이어를 잇는 무역 서비스를 만들고 있습니다.</p>
-      <div class="h-acts">
-        <a class="btn lamp" href="#now">만들고 있는 것 보기 ${btnArrow}</a>
+      <div class="acts">
+        <a class="btn white" href="#now">만들고 있는 것 보기 ${btnArrow}</a>
         <a class="h-link" href="/lab/">연구실 소개</a>
       </div>
     </div>
@@ -415,21 +457,33 @@ pages["/"] = layout({
   </div>
 </section>
 
-<section class="section h-now-sec" id="now">
+<section class="section first">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Projects</p><h2>지금 만들고 있는 것</h2><p>사진은 모두 실제 서비스 화면입니다.</p></header>
-    ${featTrade}
+    ${statsRow([
+      ["Project 01", "LEESSI LAB 무역 서비스"],
+      [`${SVC.countries}개국`, "도착 원가 계산"],
+      [`${SVC.langs}개 언어`, "바이어 화면 번역"],
+      ["국세청 확인", "사업자 검증 후 공급사 공개"],
+    ])}
   </div>
 </section>
 
-<section class="section h-way">
+<section class="section" id="now">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">How we work</p><h2>만드는 순서</h2></header>
+    ${secHead("Projects", "이씨연구실이 만들고 있는 것", "사진은 모두 실제 서비스 화면입니다.")}
+    ${featTrade}
+    ${featureGrid(FEATURES.slice(0, 3))}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("How we work", "만드는 순서")}
     <div class="reveal">${homeSteps}</div>
   </div>
 </section>
 
-${homeContact}`,
+${contactBox}`,
 });
 
 pages["/lab/"] = layout({
@@ -440,10 +494,10 @@ pages["/lab/"] = layout({
   body: `
 ${pageHead("연구실", "수원에 있는 작은 앱 · 웹 서비스 스튜디오입니다.", "About")}
 
-<section class="section lab-intro">
+<section class="section">
   <div class="wrap">
-    <p class="kicker reveal">이씨연구실은</p>
-    <p class="statement reveal">앱과 웹 서비스를<br><em>직접 기획하고 만드는</em> 작은 스튜디오입니다.</p>
+    <p class="tag reveal"><i></i>이씨연구실은</p>
+    <p class="statement reveal">앱과 웹 서비스를 <em>직접 기획하고 만드는</em> 작은 스튜디오입니다.</p>
     <div class="lab-cols reveal">
       <p>아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다.</p>
       <p>지금은 한국 제조사와 해외 바이어를 잇는 ‘LEESSI LAB 무역 서비스’를 만들고 있습니다.</p>
@@ -451,33 +505,33 @@ ${pageHead("연구실", "수원에 있는 작은 앱 · 웹 서비스 스튜디�
   </div>
 </section>
 
-<section class="section h-way">
+<section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Principles</p><h2>일하는 원칙</h2></header>
-    <ol class="h-steps three cards reveal">
-      <li><span class="n">01</span><h3>빨리 만든다</h3><p>처음부터 완벽하게 만들기보다 써 볼 수 있는 버전을 먼저 내놓습니다.</p></li>
-      <li><span class="n">02</span><h3>진행 상황을 공개한다</h3><p>각 프로젝트가 지금 어느 단계인지 이 사이트에 그대로 적습니다.</p></li>
-      <li><span class="n">03</span><h3>숫자로 판단한다</h3><p>감이 아니라 사용자 반응과 수치를 보고 다음 단계를 정합니다.</p></li>
-    </ol>
+    ${secHead("Principles", "일하는 원칙")}
+    ${featureGrid([
+      ["빨리 만든다", "처음부터 완벽하게 만들기보다 써 볼 수 있는 버전을 먼저 내놓습니다."],
+      ["진행 상황을 공개한다", "각 프로젝트가 지금 어느 단계인지 이 사이트에 그대로 적습니다."],
+      ["숫자로 판단한다", "감이 아니라 사용자 반응과 수치를 보고 다음 단계를 정합니다."],
+    ])}
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">How we work</p><h2>만드는 순서</h2></header>
+    ${secHead("How we work", "만드는 순서")}
     <div class="reveal">${homeSteps}</div>
   </div>
 </section>
 
-<section class="section h-now-sec">
+<section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Projects</p><h2>진행 중인 프로젝트</h2></header>
+    ${secHead("Projects", "진행 중인 프로젝트")}
     <div class="reveal">${projectRows(PROJECTS)}</div>
   </div>
 </section>
 
 ${spaceBand()}
-${homeCta}`,
+${contactBox}`,
 });
 
 pages["/projects/"] = layout({
@@ -488,17 +542,18 @@ pages["/projects/"] = layout({
   body: `
 ${pageHead("프로젝트", "이씨연구실에서 지금 만들고 있는 것입니다.", "Projects")}
 
-<section class="section h-now-sec">
+<section class="section">
   <div class="wrap">
     <div class="stage-key reveal"><span>진행 단계</span>${STAGES.map((t, i) => `<b><em>${String(i + 1).padStart(2, "0")}</em>${t}</b>`).join("<i></i>")}</div>
     ${featTrade}
   </div>
 </section>
 
-${homeContact}`,
+${contactBox}`,
 });
 
 const FAQ = [
+  ["누가 만들고 운영하나요?", `수원에 있는 ${INFO.name}(${INFO.en})이 직접 기획하고 개발해 운영합니다. 사업자등록번호는 ${INFO.bizNo}입니다.`],
   ["바이어도 비용을 내나요?", "아니요. 해외 바이어는 가입, 도착 원가 확인, 견적 요청 모두 무료입니다."],
   ["수수료는 언제, 어떻게 내나요?", `회사마다 처음 ${SVC.freeDeals}건은 무료이고, 이후 성사된 거래마다 상업송장 물품 금액의 ${SVC.rate}입니다. 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하며, 계좌이체로 냅니다.`],
   ["제조사 연락처가 바이어에게 공개되나요?", "아니요. 바이어와는 앱 안의 견적 요청과 메시지로 연락하고, 새 문의는 이메일로도 알려 드립니다."],
@@ -513,76 +568,88 @@ pages["/projects/trade/"] = layout({
   description: `${T.title} — ${T.tagline} 이씨연구실 프로젝트.`,
   current: "projects",
   body: `
-<section class="dark app-hero wide">
+<section class="dark app-hero">
   <div class="wrap">
+    <nav class="crumb" aria-label="위치"><a href="/">${INFO.name}</a><span>/</span><a href="/projects/">프로젝트</a><span>/</span><b>Project 01</b></nav>
     <div class="copy">
       <div>
-        <p class="eyebrow">LEESSI LAB · Project 01 · ${T.kind}</p>
+        <p class="eyebrow"><i></i>이씨연구실 Project 01 · ${T.kind}</p>
         <h1>${T.title}</h1>
-        <p class="tag">${T.tagline}</p>
+        <p class="sub">${T.tagline}</p>
       </div>
       <div>
         <p class="intro">이씨연구실이 직접 기획하고 만드는 수출입 플랫폼입니다. 검증된 한국 공급사의 금형 · 공구 · 배관 부품을 해외 바이어가 자기 나라 도착 원가로 보고, 제조사는 견적부터 서류, 통관까지 같은 화면에서 처리합니다.</p>
         ${stageBar(T.stage)}
-        <p class="demo">${startBtn()}</p>
+        <div class="acts">${startBtn("서비스 바로 가기", "btn white")}<a class="h-link" href="#operator">운영 회사</a></div>
       </div>
     </div>
-    <div class="visual"><figure class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.leessilab.com</span></span><img src="/assets/trade/app-ko.png" alt="LEESSI LAB 무역 서비스 첫 화면" width="2880" height="1800" decoding="async"></figure></div>
+    <div class="visual">${browser("/assets/trade/app-ko.png", "LEESSI LAB 무역 서비스 첫 화면", false)}</div>
   </div>
 </section>
 
-<section class="section h-now-sec">
+<section class="section first">
+  <div class="wrap">${statsRow(TRADE_STATS)}</div>
+</section>
+
+<section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Who it's for</p><h2>제조사와 바이어가<br>같은 거래를 봅니다</h2></header>
+    ${secHead("Who it's for", "제조사와 바이어가 같은 거래를 봅니다")}
     ${whoCards}
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Screens</p><h2>실제 서비스 화면</h2><p>app.leessilab.com 첫 화면입니다. 같은 서비스가 제조사에게는 한국어로, 바이어에게는 브라우저 언어로 열립니다.</p></header>
+    ${secHead("Screens", "실제 서비스 화면", "app.leessilab.com 첫 화면입니다. 같은 서비스가 제조사에게는 한국어로, 바이어에게는 브라우저 언어로 열립니다.")}
     ${shotPair}
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Features</p><h2>주요 기능</h2></header>
+    ${secHead("Features", "주요 기능")}
     ${featureGrid()}
-  </div>
-</section>
-
-<section class="section h-way">
-  <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">How it works</p><h2>이용 순서</h2></header>
-    <div class="reveal">${stepList}</div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Focus</p><h2>주력 품목</h2><p>한국이 세계 시장에서 강한 산업용 부품부터 시작합니다.</p></header>
+    ${secHead("How it works", "이용 순서")}
+    <div class="reveal">${lineCols(STEPS)}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("Focus", "주력 품목", "한국이 세계 시장에서 강한 산업용 부품부터 시작합니다.")}
     ${itemChips}
   </div>
 </section>
 
-<section class="section h-now-sec" id="pricing">
+<section class="section" id="pricing">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Pricing</p><h2>거래가 성사됐을 때만<br>수수료를 받습니다</h2></header>
+    ${secHead("Pricing", "거래가 성사됐을 때만 수수료를 받습니다")}
     ${pricing}
+  </div>
+</section>
+
+<section class="section" id="operator">
+  <div class="wrap">
+    ${secHead("Operator", "운영 회사")}
+    ${operatorBox}
   </div>
 </section>
 
 <section class="section">
   <div class="wrap split">
-    <div class="label reveal"><h2>만드는 이유</h2></div>
+    <div class="label reveal"><p class="tag"><i></i>Why</p><h2>만드는 이유</h2></div>
     <div class="prose reveal"><p>${T.why}</p></div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap split">
-    <div class="label reveal"><h2>자주 묻는 질문</h2></div>
+    <div class="label reveal"><p class="tag"><i></i>FAQ</p><h2>자주 묻는 질문</h2></div>
     <div class="faq reveal">
       ${FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("\n      ")}
       <p class="fine">이용 조건은 <a class="u" href="/trade/terms/">이용약관</a>과 <a class="u" href="/trade/privacy/">개인정보처리방침</a>을 따릅니다.</p>
@@ -599,15 +666,15 @@ pages["/contact/"] = layout({
   description: `이씨연구실 문의 — 대표번호 ${INFO.tel}, ${INFO.address}.`,
   current: "contact",
   body: `
-${pageHead("문의", "협업, 제휴, 입점 문의를 받습니다.", "Contact")}
+${pageHead("문의", "협업, 제휴, 무역 서비스 입점 문의를 받습니다.", "Contact")}
 
-<section class="section h-now-sec">
+<section class="section">
   <div class="wrap">
     <div class="c-cards">
-      <a class="c-card dark-card reveal" href="tel:${INFO.tel.replace(/-/g, "")}"><p class="kicker">Call</p><span class="c-big">${INFO.tel}</span><p>대표번호</p></a>
-      ${INFO.email ? `<a class="c-card reveal" href="mailto:${INFO.email}"><p class="kicker">Mail</p><span class="c-big c-mail">${INFO.email}</span><p>제안서나 자료는 메일로 보내 주세요.</p></a>` : ""}
-      <div class="c-card reveal"><p class="kicker">Visit</p><span class="c-big c-addr">${INFO.address}</span>
-        <p class="c-maps"><a class="btn" href="https://map.naver.com/p/search/${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/?q=${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">카카오맵</a></p>
+      <a class="c-card black reveal" href="tel:${INFO.tel.replace(/-/g, "")}"><p class="tag"><i></i>Call</p><span class="c-big">${INFO.tel}</span><p>대표번호</p></a>
+      ${INFO.email ? `<a class="c-card reveal" href="mailto:${INFO.email}"><p class="tag"><i></i>Mail</p><span class="c-big c-mail">${INFO.email}</span><p>제안서나 자료는 메일로 보내 주세요.</p></a>` : ""}
+      <div class="c-card reveal"><p class="tag"><i></i>Visit</p><span class="c-big c-addr">${INFO.address}</span>
+        <p class="c-maps"><a class="btn sm" href="https://map.naver.com/p/search/${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">네이버 지도</a><a class="btn sm" href="https://map.kakao.com/?q=${encodeURIComponent(INFO.addressQuery)}" target="_blank" rel="noopener">카카오맵</a></p>
       </div>
     </div>
   </div>
@@ -615,12 +682,12 @@ ${pageHead("문의", "협업, 제휴, 입점 문의를 받습니다.", "Contact"
 
 <section class="section">
   <div class="wrap">
-    <header class="h-head reveal"><p class="kicker">Inquiry</p><h2>문의 유형</h2></header>
-    <ol class="h-steps three reveal">
-      <li><span class="n">01</span><h3>협업 · 제휴</h3><p>공동 개발이나 관세사 · 포워더 제휴를 제안해 주세요.</p></li>
-      <li><span class="n">02</span><h3>무역 서비스 입점</h3><p>수출을 시작하려는 제조사라면 품목과 목표 국가를 알려 주세요.</p></li>
-      <li><span class="n">03</span><h3>방문 상담</h3><p>미리 연락 주시면 일정을 맞춰 연구실에서 뵙겠습니다.</p></li>
-    </ol>
+    ${secHead("Inquiry", "문의 유형")}
+    ${featureGrid([
+      ["협업 · 제휴", "공동 개발이나 관세사 · 포워더 제휴를 제안해 주세요."],
+      ["무역 서비스 입점", "수출을 시작하려는 제조사라면 품목과 목표 국가를 알려 주세요."],
+      ["방문 상담", "미리 연락 주시면 일정을 맞춰 연구실에서 뵙겠습니다."],
+    ])}
   </div>
 </section>`,
 });
