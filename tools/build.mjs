@@ -98,44 +98,80 @@ const heroScene = `
 
 const lineArt = `<svg class="line-art" viewBox="0 0 520 90" fill="none" aria-hidden="true"><path d="M0 78 C80 72 150 68 200 60 C250 52 280 30 330 24 C370 20 410 50 470 62 C490 66 505 68 520 70" stroke="#f2e8d8" stroke-width="1.3" stroke-linecap="round" opacity=".85"/><path d="M40 80 C120 74 180 70 220 63 C262 55 292 36 332 30 C372 26 412 54 500 70" stroke="#f2e8d8" stroke-width=".6" opacity=".4"/></svg>`;
 
-const floorPlan = `
-<svg viewBox="0 0 620 520" role="img" aria-label="지하 1층 25평 공간 배치 개념도">
+// 2026-12-05: 실제 작업실 사진 기준으로 다시 그린 배치도 (뒤쪽 벽 = 위)
+// 왼쪽 긴 가죽 소파 · 오른쪽 ㄱ자 가죽 소파와 스툴 · 가운데 낮은 테이블 · 뒤쪽 왼편 작업 데스크와 서가 · 뒤쪽 오른편 개발 데스크와 서가
+// 플로어 스탠드 두 개 · 뒤쪽 벽 가로 산수화 · 오른쪽 벽 호랑이 족자 · 왼쪽 벽 산수화 액자
+const PLAN_KEY = [
+  ["01", "라운지 소파", "검은 가죽 소파 두 조"],
+  ["02", "회의 테이블", "소파 사이 낮은 테이블"],
+  ["03", "작업 데스크", "문서 · 기획"],
+  ["04", "개발 데스크", "모니터 두 대"],
+  ["05", "서가", "양쪽 벽 두 개"],
+  ["06", "스탠드 조명", "따뜻한 간접 조명"],
+];
+const floorPlan = (() => {
+  const G = "#c9a46a", L = "#e9e2d6", M = "#6f665b", D = "#3a332c";
+  const seat = (x, y, w, h, n, vertical) => Array.from({ length: n - 1 }, (_, i) => vertical
+    ? `<line x1="${x + 6}" x2="${x + w - 4}" y1="${y + (h / n) * (i + 1)}" y2="${y + (h / n) * (i + 1)}"/>`
+    : `<line y1="${y + 6}" y2="${y + h - 4}" x1="${x + (w / n) * (i + 1)}" x2="${x + (w / n) * (i + 1)}"/>`).join("");
+  const tag = (x, y, n) => `<g><circle cx="${x}" cy="${y}" r="10" fill="#0b0a09" stroke="${G}" stroke-width="1"/><text x="${x}" y="${y + 3.6}" text-anchor="middle" font-size="9.5" font-weight="600" fill="${G}">${n}</text></g>`;
+  const lamp = (x, y) => `<circle cx="${x}" cy="${y}" r="120" fill="url(#p-glow)"/>`;
+  const lampDot = (x, y) => `<circle cx="${x}" cy="${y}" r="9" fill="none" stroke="${G}" stroke-width="1.2"/><circle cx="${x}" cy="${y}" r="3" fill="${G}"/>`;
+  return `
+<svg viewBox="0 0 640 540" role="img" aria-label="이씨연구실 지하 1층 작업실 배치도: 라운지 소파, 회의 테이블, 작업 데스크, 개발 데스크, 서가, 조명">
   <defs>
-    <radialGradient id="p-lamp" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#e0a95b" stop-opacity=".38"/><stop offset=".55" stop-color="#e0a95b" stop-opacity=".12"/><stop offset="1" stop-color="#e0a95b" stop-opacity="0"/>
-    </radialGradient>
+    <radialGradient id="p-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e0a95b" stop-opacity=".30"/><stop offset=".5" stop-color="#e0a95b" stop-opacity=".09"/><stop offset="1" stop-color="#e0a95b" stop-opacity="0"/></radialGradient>
+    <pattern id="p-floor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1d1a17" stroke-width="1"/></pattern>
+    <pattern id="p-wall" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="${M}" stroke-width="1"/></pattern>
+    <clipPath id="p-room"><rect x="48" y="48" width="544" height="400"/></clipPath>
   </defs>
-  <g font-family="Gowun Batang, serif" font-size="13" fill="#a89c8b">
-    <rect x="10" y="10" width="600" height="496" fill="none" stroke="#f2e8d8" stroke-width="3"/>
-    <!-- stairs -->
-    <g stroke="#6d6257" fill="none">
-      <rect x="10" y="10" width="92" height="150"/>
-      ${Array.from({ length: 8 }, (_, i) => `<line x1="10" x2="102" y1="${28 + i * 17}" y2="${28 + i * 17}"/>`).join("")}
-    </g>
-    <text x="24" y="182">입구 계단</text>
-    <!-- work table -->
-    <rect x="300" y="78" width="230" height="74" rx="4" fill="#2a2018" stroke="#8a6a50"/>
-    ${[330, 385, 440, 495].map((x) => `<circle cx="${x}" cy="62" r="11" fill="none" stroke="#6d6257"/><circle cx="${x}" cy="168" r="11" fill="none" stroke="#6d6257"/>`).join("")}
-    <text x="372" y="120" fill="#d6cab8">작업 테이블</text>
-    <!-- shelf -->
-    <rect x="584" y="200" width="20" height="200" fill="#2a2018" stroke="#8a6a50"/>
-    <text x="544" y="306" transform="rotate(-90 560 300)">책장</text>
-    <!-- desks -->
-    <rect x="16" y="250" width="54" height="170" fill="#1a1612" stroke="#6d6257"/>
-    <text x="80" y="340">데스크</text>
-    <!-- lamp glow -->
-    <circle cx="300" cy="380" r="170" fill="url(#p-lamp)"/>
-    <!-- sofa -->
-    <rect x="160" y="438" width="280" height="56" rx="16" fill="#060505" stroke="#f2e8d8" stroke-width="1.6"/>
-    <text x="268" y="472" fill="#f2e8d8">블랙 소파</text>
-    <!-- coffee table -->
-    <ellipse cx="300" cy="374" rx="66" ry="24" fill="none" stroke="#8a6a50"/>
-    <!-- arc lamp -->
-    <path d="M472 470 C478 410 420 360 320 372" fill="none" stroke="#e0a95b" stroke-dasharray="4 5"/>
-    <circle cx="472" cy="472" r="7" fill="#e0a95b"/>
-    <text x="486" y="477" fill="#e0a95b">조명</text>
+  <g font-family="Pretendard Variable, Pretendard, sans-serif">
+    <!-- 바닥 · 조명 -->
+    <rect x="48" y="48" width="544" height="400" fill="#0f0d0b"/>
+    <rect x="48" y="48" width="544" height="400" fill="url(#p-floor)"/>
+    <g clip-path="url(#p-room)">${lamp(300, 78)}${lamp(560, 196)}<rect x="176" y="236" width="300" height="160" fill="#c9a46a" opacity=".05"/></g>
+    <!-- 벽 (빗금 두 줄) · 입구 -->
+    <path d="M36 36H604V460H372M268 460H36Z" fill="none" stroke="${L}" stroke-width="1.4"/>
+    <path d="M48 48H592V448H372M268 448H48Z" fill="none" stroke="${L}" stroke-width="1"/>
+    <path d="M36 36H604V460H372V448H592V48H48V448H268V460H36Z" fill="url(#p-wall)" opacity=".55" fill-rule="evenodd"/>
+    <path d="M268 448 A104 104 0 0 1 372 448" fill="none" stroke="${M}" stroke-dasharray="3 4"/>
+    <text x="320" y="482" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="${M}">ENTRANCE</text>
+    <!-- 벽 그림 -->
+    <g stroke="${G}" stroke-width="3" stroke-linecap="round"><line x1="262" x2="382" y1="52" y2="52"/><line x1="588" x2="588" y1="230" y2="330"/><line x1="52" x2="52" y1="110" y2="190"/></g>
+    <!-- 서가 -->
+    <g fill="#16130f" stroke="${G}" stroke-width="1"><rect x="56" y="54" width="70" height="24"/><rect x="548" y="54" width="38" height="70"/></g>
+    <g stroke="${D}">${[73, 90, 107].map((x) => `<line x1="${x}" x2="${x}" y1="56" y2="76"/>`).join("")}${[72, 90, 108].map((y) => `<line x1="550" x2="584" y1="${y}" y2="${y}"/>`).join("")}</g>
+    <!-- 작업 데스크 (흰 데스크 + 의자) -->
+    <rect x="138" y="70" width="112" height="44" rx="2" fill="#e9e2d6" fill-opacity=".9"/>
+    <rect x="176" y="124" width="34" height="28" rx="8" fill="none" stroke="${L}" stroke-opacity=".7"/>
+    <!-- 낮은 수납장 -->
+    <rect x="292" y="62" width="62" height="28" rx="2" fill="#16130f" stroke="${M}"/>
+    <!-- 개발 데스크 (모니터 두 대) -->
+    <rect x="410" y="56" width="128" height="40" rx="2" fill="#1b1814" stroke="${G}" stroke-width="1"/>
+    <g stroke="${L}" stroke-width="2.2" stroke-linecap="round"><line x1="428" x2="466" y1="66" y2="66"/><line x1="480" x2="520" y1="66" y2="66"/></g>
+    <rect x="456" y="104" width="34" height="28" rx="8" fill="none" stroke="${L}" stroke-opacity=".7"/>
+    <!-- 스탠드 조명 -->
+    ${lampDot(300, 78)}${lampDot(560, 196)}
+    <!-- 왼쪽 긴 소파 (4인) -->
+    <g fill="#060505" stroke="${L}" stroke-width="1.3"><rect x="62" y="176" width="66" height="236" rx="12"/></g>
+    <g stroke="${L}" stroke-opacity=".35" fill="none"><rect x="80" y="186" width="40" height="216" rx="6"/>${seat(80, 186, 40, 216, 4, true)}</g>
+    <!-- 오른쪽 ㄱ자 소파 + 스툴 -->
+    <path d="M330 196H584V412H520V258H330Z" fill="#060505" stroke="${L}" stroke-width="1.3" stroke-linejoin="round"/>
+    <g stroke="${L}" stroke-opacity=".35" fill="none"><rect x="338" y="204" width="176" height="46" rx="6"/>${seat(338, 204, 176, 46, 3, false)}<rect x="528" y="258" width="48" height="146" rx="6"/>${seat(528, 258, 48, 146, 3, true)}</g>
+    <rect x="270" y="206" width="52" height="52" rx="8" fill="#060505" stroke="${L}" stroke-width="1.1"/>
+    <!-- 회의 테이블 -->
+    <rect x="300" y="290" width="150" height="88" rx="3" fill="#1b1612" stroke="${G}" stroke-width="1.4"/>
+    <rect x="306" y="296" width="138" height="76" rx="2" fill="none" stroke="${G}" stroke-opacity=".35"/>
+    <!-- 번호 -->
+    ${tag(95, 294, "01")}${tag(375, 334, "02")}${tag(194, 92, "03")}${tag(474, 82, "04")}${tag(91, 66, "05")}${tag(300, 108, "06")}
+    <!-- 치수 -->
+    <g stroke="${M}" stroke-width=".8"><line x1="48" x2="592" y1="20" y2="20"/><line x1="48" x2="48" y1="15" y2="25"/><line x1="592" x2="592" y1="15" y2="25"/><line x1="620" x2="620" y1="48" y2="448"/><line x1="615" x2="625" y1="48" y2="48"/><line x1="615" x2="625" y1="448" y2="448"/></g>
+    <text x="320" y="16" text-anchor="middle" font-size="10" letter-spacing="1.5" fill="${M}" style="paint-order:stroke" stroke="#0b0a09" stroke-width="6">B1 · 약 83㎡ (25평)</text>
+    <text x="608" y="522" text-anchor="end" font-size="10" letter-spacing="2" fill="${M}">LEESSI LAB · FLOOR PLAN</text>
   </g>
 </svg>`;
+})();
+const planKey = `<ol class="plan-key">${PLAN_KEY.map(([n, t, d]) => `<li><span>${n}</span><b>${t}</b><em>${d}</em></li>`).join("")}</ol>`;
 
 // stage: 1 기획 · 2 만드는 중 · 3 시험 중 · 4 사업화
 const PROJECTS = [
@@ -263,7 +299,7 @@ const spaceBand = (heading = "h2") => `
     <div class="reveal">
       <p class="eyebrow"><i></i>The Lab · B1</p>
       <${heading}>수원의 지하 작업실</${heading}>
-      <p>이씨연구실은 수원 호매실동의 한 건물 지하 1층, 25평 공간에 있습니다. 소파와 나무 가구를 두고 회의실 겸 작업실로 씁니다.</p>
+      <p>이씨연구실은 수원 호매실동의 한 건물 지하 1층, 25평 공간에 있습니다. 가죽 소파와 회의 테이블, 작업 데스크와 서가를 두고 회의실 겸 작업실로 씁니다. 입점 상담도 이곳에서 합니다.</p>
       <ul class="facts">
         <li><strong>B1</strong>지하 1층</li>
         <li><strong>25평</strong>약 83㎡</li>
@@ -272,7 +308,7 @@ const spaceBand = (heading = "h2") => `
     </div>
     <figure class="plan reveal">
       ${floorPlan}
-      <figcaption>공간 배치 개념도</figcaption>
+      <figcaption>${planKey}<span>실제 공간 배치를 바탕으로 그린 평면도입니다.</span></figcaption>
     </figure>
   </div>
 </section>`;
