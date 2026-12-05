@@ -463,3 +463,7 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 .c-note p { margin: 0; font-size: 15px; line-height: 1.75; color: #374151; }
 .c-note b { color: #111; }
 .c-note .acts { margin-top: 14px; }
+
+/* 소개서 · 가이드 페이지: 문서 네 개 */
+.c-cards.docs4 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 760px) { .c-cards.docs4 { grid-template-columns: 1fr; } }

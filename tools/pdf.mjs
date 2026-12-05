@@ -10,7 +10,9 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const EDGE = process.env.EDGE || "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const JOBS = [
   ["profile.html", "leessilab-company-profile.pdf", 11.69, 8.27],
+  ["trade.html", "leessilab-trade-service.pdf", 11.69, 8.27],
   ["guide.html", "leessilab-seller-guide.pdf", 8.27, 11.69],
+  ["buyer-guide.html", "leessilab-buyer-guide.pdf", 8.27, 11.69],
 ];
 const PORT = 9361;
 const proc = spawn(EDGE, ["--headless=new", `--remote-debugging-port=${PORT}`, `--user-data-dir=${join(tmpdir(), "leessi-pdf-" + Date.now())}`, "--allow-file-access-from-files", "about:blank"], { stdio: "ignore" });
