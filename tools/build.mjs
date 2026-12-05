@@ -985,7 +985,7 @@ ${pageHead("회사 소개서", "이씨연구실과 LEESSI LAB 무역 서비스�
 <section class="section first">
   <div class="wrap">
     <div class="c-cards">
-      <a class="c-card black reveal" href="${PDF_PROFILE}" download><p class="tag"><i></i>PDF · A4 가로</p><span class="c-big">회사 소개서</span><p>회사 정보, 무역 서비스, 이용 순서, 주력 품목, 요금</p></a>
+      <a class="c-card black reveal" href="${PDF_PROFILE}" download><p class="tag"><i></i>PDF · A4 가로</p><span class="c-big">회사 소개서</span><p>연구실 소개, Project 01 무역 서비스(핵심 기능 · 다른 플랫폼과 비교 · 요금), Project 02 다음 프로젝트</p></a>
       <a class="c-card reveal" href="${PDF_GUIDE}" download><p class="tag"><i></i>PDF · A4 세로</p><span class="c-big">제조사 사용 가이드</span><p>가입부터 상품 등록, 바이어 문의, 수수료까지</p></a>
       <a class="c-card reveal" href="/guide/"><p class="tag"><i></i>Web</p><span class="c-big">가이드 웹으로 보기</span><p>실제 화면으로 단계별 설명</p></a>
     </div>
@@ -1094,44 +1094,100 @@ const yymm = "2026년 12월";
     ["운영자 검토", "HS 코드, 전략물자, 서류를 확인합니다. 보통 1영업일."],
     ["공개 · 바이어 문의", "견적 요청이 메시지와 이메일로 옵니다."],
   ];
+  // 2026-12-05 개편: 연구실 중심 (Project 01 무역 서비스 + Project 02 기획) · 무역 서비스 비교표 · 핵심 기능 9개
+  const stageMini = (n, dark = false) => `<div style="display:flex;gap:6px;margin-top:14px">${STAGES.map((s, i) => `<span style="flex:1;padding-top:7px;border-top:2px solid ${i < n ? "#1450ff" : dark ? "#3a332c" : "#e5e7eb"};font-size:10px;color:${i === n - 1 ? (dark ? "#fff" : "#111") : "#9ca3af"};font-weight:${i === n - 1 ? 700 : 400}">${s}</span>`).join("")}</div>`;
+  const FEAT9 = [
+    ["검증된 공급사", "국세청 사업자 상태를 자동으로 확인하고, 서류와 상품을 운영자가 검토한 뒤 공개합니다."],
+    ["도착 원가", `${SVC.countries}개국 관세, 부가세, 운임, 환율을 공식 출처에서 받아 바이어 나라 도착 가격으로 보여 줍니다. 세율이 바뀌면 알려 줍니다.`],
+    ["AI 상품 정리 · 매칭", "AI와 이야기하면 상품 등록 초안을 만들고, 바이어 견적 요청을 정리해 맞는 공급사에 연결합니다."],
+    [`${SVC.langs}개 언어`, "제조사 화면은 한국어, 바이어 화면은 브라우저 언어로 열립니다. 상품과 회사 소개도 번역해 보여 줍니다."],
+    ["수출 서류 · 요건", "한 번 입력한 정보로 상업송장과 포장명세서를 만들고, 나라별 수출 요건과 전략물자 여부를 확인합니다."],
+    ["운임 견적 비교", "여러 포워더에게 견적 요청을 한 번에 보내고, 받은 견적을 같은 통화로 비교해 도착 원가에 반영합니다."],
+    ["통관 진행 조회", "수출신고번호나 B/L 번호로 관세청 UNI-PASS의 수리, 선적, 입항 진행을 확인합니다."],
+    ["결재 보고서 · 시장 정보", "시장, 관세, 원가를 담은 수출 검토 보고서를 만들고, 나라별 수출 통계(UN 공식 통계)를 보여 줍니다."],
+    ["내 성과", "문의, 견적, 거래, 대금까지 단계별 성사율과 첫 답장 시간을 기록으로 보여 줍니다."],
+  ];
+  const CMP = [
+    ["비용", "무료", "유료 회원 연회비", `가입 · 등록 무료, 처음 ${SVC.freeDeals}건 무료, 이후 성사 거래만 ${SVC.rate}`],
+    ["공급사 검증", "등록 상품 별도 검증 없음 (2018 국정감사)", "업체 인증은 유료 등급", "국세청 사업자 확인 + 서류 · 상품 운영자 검토 후 공개"],
+    ["품목", "전 품목 종합", "전 세계 공급사가 같은 품목으로 경쟁", "한국 금형 · 정밀가공 · 공구 · 배관 부품 특화"],
+    ["바이어가 보는 가격", "도착 원가 계산 확인 안 됨 (공개 안내 기준)", "출고가 · FOB 중심", `관세 · 부가세 · 운임 · 환율을 더한 ${SVC.countries}개국 도착 원가`],
+    ["문의 응대", "KOTRA 담당자 매칭 (평일 근무시간)", "셀러가 직접 영어로 응대", "AI가 즉시 정리 · 매칭, 앱 메시지와 이메일 알림"],
+    ["수출 서류 · 통관", "공개 안내에서 확인 안 됨", "셀러가 따로 준비", "상업송장 · 포장명세서 자동, UNI-PASS 통관 조회, 운임 견적 비교"],
+    ["성과 확인", "방문자 · 등록 수 집계 (2020 국정감사)", "노출 · 문의 통계", "문의 → 견적 → 거래 → 대금, 실제 성사율과 금액"],
+    ["제조사 준비", "등록 후 회사가 직접 운영", "교육 수강 · 연회비 · 전담 인력", "한국어 화면, 수출 담당자 없이 시작. 등록은 직접 도와 드림"],
+  ];
+  const P2 = {
+    name: "제조사 지원사업 도우미",
+    tag: "Project 02 · 기획 중 (가칭)",
+    lead: "정부와 지자체 지원사업 가운데 우리 회사가 받을 수 있는 것만 골라 알려 주고, 신청 준비까지 돕는 서비스입니다.",
+    why: [
+      ["공고가 흩어져 있습니다", "부처, 지자체, 진흥원마다 따로 올라오는 공고를 매일 찾아볼 사람이 작은 회사에는 없습니다."],
+      ["자격 확인이 어렵습니다", "업종, 지역, 업력, 매출 조건을 공고문마다 읽고 따져야 해서, 되는지 알기 전에 포기하게 됩니다."],
+      ["신청서 쓸 시간이 없습니다", "사업계획서와 제출 서류는 대표나 실무자가 본업을 하면서 써야 합니다. 마감을 놓치기 쉽습니다."],
+    ],
+    feats: [
+      ["맞춤 공고", "업종, 지역, 업력, 규모를 한 번 입력하면 맞는 공고만 골라 매일 알려 줍니다."],
+      ["자격 미리 보기", "공고문 조건을 체크리스트로 풀어 우리 회사가 해당하는지 먼저 보여 줍니다."],
+      ["마감 · 서류 관리", "신청 기간과 제출 서류를 일정으로 정리하고 마감 전에 알려 줍니다."],
+      ["신청서 초안", "회사 정보와 실적으로 사업계획서 초안을 AI가 만들고, 대표가 다듬어 제출합니다."],
+      ["무역 서비스와 연결", "무역 서비스에 등록한 회사 · 상품 정보를 그대로 쓰고, 수출바우처 같은 수출 지원사업은 수출 건과 이어집니다."],
+    ],
+  };
   const pages = [
-    pg(1, `<div class="cv">${lock}<div><p class="tag"><i></i>Company profile · ${yymm}</p><h1 style="margin-top:22px">쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1><p style="margin:20px 0 0;font-size:14px;color:#b8b0a5;line-height:1.8;max-width:520px">이씨연구실은 앱과 웹 서비스를 만드는 작은 스튜디오입니다. 지금은 한국 제조사와 해외 바이어를 잇는 무역 서비스를 만들고 있습니다.</p></div><p style="margin:0;font-size:11px;color:#8b847b">www.leessilab.com · ${INFO.tel} · ${INFO.email}</p></div>`, true),
+    pg(1, `<div class="cv">${lock}<div><p class="tag"><i></i>Company profile · ${yymm}</p><h1 style="margin-top:22px">쓰고 싶은 것을<br><em>직접 만듭니다.</em></h1><p style="margin:20px 0 0;font-size:14px;color:#b8b0a5;line-height:1.8;max-width:540px">이씨연구실은 앱과 웹 서비스를 직접 기획하고 만드는 작은 스튜디오입니다. 첫 프로젝트로 한국 제조사와 해외 바이어를 잇는 무역 서비스를 만들었고, 다음 프로젝트를 준비하고 있습니다.</p></div><p style="margin:0;font-size:11px;color:#8b847b">www.leessilab.com · ${INFO.tel} · ${INFO.email}</p></div>`, true),
     pg(2, `${head("About", "앱과 웹 서비스를 직접 기획하고 만드는 작은 스튜디오입니다.")}
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;margin-top:40px">
-        <div style="font-size:13.5px;line-height:1.9;color:#374151"><p style="margin:0">아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다.</p><p style="margin:14px 0 0">지금은 한국 제조사와 해외 바이어를 잇는 ‘LEESSI LAB 무역 서비스’를 만들고 있습니다. 기획, 개발, 운영, 고객 응대까지 이씨연구실이 직접 맡습니다.</p>
+        <div style="font-size:13.5px;line-height:1.9;color:#374151"><p style="margin:0">아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다. 기획, 개발, 운영, 고객 응대까지 이씨연구실이 직접 맡습니다.</p><p style="margin:14px 0 0">우리가 만드는 서비스에는 공통된 질문이 있습니다. 사람과 시간이 부족한 작은 회사도 큰 회사처럼 일할 수 있게 하려면 무엇을 대신해 줘야 할까.</p>
           <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:28px">${[["빨리 만든다", "써 볼 수 있는 버전을 먼저 내놓습니다."], ["진행을 공개한다", "프로젝트 단계를 사이트에 그대로 적습니다."], ["숫자로 판단한다", "사용자 반응과 수치로 다음 단계를 정합니다."]].map(([t, d]) => `<div class="line"><b style="font-size:14px">${t}</b><span>${d}</span></div>`).join("")}</div></div>
-        <dl class="dl"><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd><dt>대표</dt><dd>${INFO.ceo}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>진행 프로젝트</dt><dd>Project 01 · LEESSI LAB 무역 서비스 (app.leessilab.com)</dd></dl>
+        <dl class="dl"><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd><dt>대표</dt><dd>${INFO.ceo}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>프로젝트</dt><dd>01 LEESSI LAB 무역 서비스 (${STAGES[T.stage - 1]})<br>02 ${P2.name} (기획 중)</dd></dl>
       </div>`),
-    pg(3, `${head("Why", "무역 서비스를 만드는 이유")}
-      <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px;margin-top:40px">
+    pg(3, `${head("Projects", "이씨연구실이 만드는 것", "두 프로젝트 모두 담당자가 따로 없는 작은 제조사가 혼자서도 할 수 있게 만드는 것이 목표입니다.")}
+      <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px;margin-top:34px">
+        <div class="card" style="padding:30px;background:#111;color:#fff"><p class="tag" style="color:#9aa4b8"><i></i>Project 01 · 시험 운영 중</p><h3 style="font-size:24px;margin:18px 0 10px;color:#fff">LEESSI LAB 무역 서비스</h3><p style="color:#c7cad1;font-size:13px">${T.tagline}</p>${stageMini(T.stage, true)}<p style="margin-top:18px;font-size:11.5px;color:#9aa4b8">app.leessilab.com</p></div>
+        <div class="card" style="padding:30px"><p class="tag"><i></i>${P2.tag}</p><h3 style="font-size:24px;margin:18px 0 10px">${P2.name}</h3><p style="font-size:13px">${P2.lead}</p>${stageMini(1)}<p style="margin-top:18px;font-size:11.5px;color:#6b7280">무역 서비스와 같은 고객, 같은 회사 정보로 이어집니다.</p></div>
+      </div>`),
+    pg(4, `${head("Project 01 · Why", "무역 서비스를 만드는 이유")}
+      <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px;margin-top:36px">
         <div class="card" style="padding:28px"><p class="tag"><i></i>한국 제조사</p><h3 style="font-size:20px;margin:16px 0 12px">해외 거래를 시작하기가 어렵습니다</h3><p style="font-size:13px">작은 제조사는 담당자 한두 명이 메일, 엑셀, 전화로 바이어와 관세사, 포워더 사이의 일을 처리합니다. 서류와 관세, 물류가 얽혀 있어 수출 담당자 없이 해외 거래를 시작하기가 어렵습니다.</p></div>
         <div class="card" style="padding:28px"><p class="tag"><i></i>해외 바이어</p><h3 style="font-size:20px;margin:16px 0 12px">믿을 수 있는지, 도착하면 얼마인지 모릅니다</h3><p style="font-size:13px">해외 바이어는 한국 공급사를 믿을 수 있는지, 자기 나라에 도착하면 관세와 운임을 더해 얼마가 되는지 알기 어렵습니다.</p></div>
       </div>
-      <div style="margin:30px 0 0;padding:22px 0 0;border-top:1.5px solid #111;display:grid;grid-template-columns:180px 1fr;gap:28px"><p class="tag"><i></i>대표 ${INFO.ceo}</p><p style="margin:0;font-size:14px;line-height:1.85;color:#111">커피머신 제조 회사에서 일할 때, 회사 제품을 알리바바로 해외에 팔아 보려 했습니다. 직접 교육을 들으러 가고, 연회비를 이해하고, 회사를 설득하는 것부터가 일이었습니다. 규모가 작거나 맡을 사람이 없는 회사는 그 문턱을 넘기 어렵다는 걸 그때 알았습니다. 수출 담당자가 없는 회사도 해외에 팔 수 있게, 그 사이의 일을 서비스가 맡도록 만들고 있습니다.</p></div>`),
-    pg(4, `<div class="grid" style="grid-template-columns:.9fr 1.3fr;gap:40px;align-items:center;height:100%;padding-bottom:20px">
+      <div style="margin:28px 0 0;padding:22px 0 0;border-top:1.5px solid #111;display:grid;grid-template-columns:180px 1fr;gap:28px"><p class="tag"><i></i>대표 ${INFO.ceo}</p><p style="margin:0;font-size:14px;line-height:1.85;color:#111">커피머신 제조 회사에서 일할 때, 회사 제품을 알리바바로 해외에 팔아 보려 했습니다. 직접 교육을 들으러 가고, 연회비를 이해하고, 회사를 설득하는 것부터가 일이었습니다. 규모가 작거나 맡을 사람이 없는 회사는 그 문턱을 넘기 어렵다는 걸 그때 알았습니다. 수출 담당자가 없는 회사도 해외에 팔 수 있게, 그 사이의 일을 서비스가 맡도록 만들었습니다.</p></div>`),
+    pg(5, `<div class="grid" style="grid-template-columns:.9fr 1.3fr;gap:40px;align-items:center;height:100%;padding-bottom:20px">
         <div>${head("Project 01", "LEESSI LAB 무역 서비스", T.tagline)}
           <div class="grid" style="grid-template-columns:1fr 1fr;gap:22px 18px;margin-top:30px">${TRADE_STATS.map(([b, s]) => `<div class="line"><b>${b}</b><span>${s}</span></div>`).join("")}</div>
           <p style="margin:24px 0 0;font-size:11px;color:#6b7280">app.leessilab.com · 이씨연구실이 만들고 운영합니다</p></div>
         <div>${pShot("../assets/trade/app-ko.png", "무역 서비스 첫 화면")}<p class="cap">실제 화면 · 한국 제조사는 한국어로, 해외 바이어는 브라우저 언어로 같은 앱을 씁니다.</p></div>
       </div>`),
-    pg(5, `${head("Features", "주요 기능")}
-      <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:34px">${FEATURES.map(([t, d], i) => `<div class="card"><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><p>${d}</p></div>`).join("")}</div>`),
-    pg(6, `${head("For Korean makers", "제조사는 이렇게 시작합니다", "가입하고 아래 순서대로 입력하면 상품이 해외 바이어에게 공개됩니다. 화면은 한국어입니다.")}
-      <div class="grid" style="grid-template-columns:repeat(7,1fr);gap:12px;margin-top:36px">${steps7.map(([t, d], i) => `<div class="line"><b style="font-size:12px;color:#1450ff;letter-spacing:.06em">${String(i + 1).padStart(2, "0")}</b><b style="font-size:14px;margin-top:10px">${t}</b><span style="font-size:10.5px;line-height:1.6">${d}</span></div>`).join("")}</div>
-      <div class="grid" style="grid-template-columns:repeat(4,1fr);margin-top:34px">${STEPS.map(([t, d]) => `<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join("")}</div>
-      <p style="margin:18px 0 0;font-size:11px;color:#6b7280">자세한 화면은 제조사 사용 가이드(www.leessilab.com/guide/)를 보세요.</p>`),
-    pg(7, `${head("Focus", "주력 품목", "한국 제조사가 경쟁력을 가진 산업용 부품부터 시작합니다.")}
-      <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:34px">${ITEMS.map(([t, h]) => `<div class="card" style="padding:22px"><h3 style="font-size:17px">${t}</h3><p style="margin-top:6px">${h}</p></div>`).join("")}</div>
-      <p style="margin:18px 0 0;font-size:11px;color:#6b7280">엔드밀, 맞대기용접 관이음쇠, 다이아몬드 연삭 공구, 와이어로프는 한국이 세계 수출 3위인 품목입니다 (UN Comtrade 2024).</p>`),
-    pg(8, `${head("Pricing", "요금", "가입, 상품 등록, 바이어 이용은 무료이고 거래가 성사됐을 때만 수수료를 받습니다.")}
-      <div class="grid price" style="grid-template-columns:repeat(4,1fr);margin-top:34px">
-        <div class="card"><p class="tag" style="margin-bottom:22px">가입 · 상품 등록</p><p class="big">무료</p><p>입점비, 등록비, 광고비가 없습니다.</p></div>
-        <div class="card"><p class="tag" style="margin-bottom:22px">해외 바이어</p><p class="big">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></div>
-        <div class="card"><p class="tag" style="margin-bottom:22px">처음 거래</p><p class="big">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></div>
-        <div class="card hi"><p class="tag" style="margin-bottom:22px;color:#9aa4b8">이후 성사된 거래</p><p class="big">${SVC.rate}</p><p>상업송장 물품 금액 기준. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한.</p></div>
+    pg(6, `${head("Project 01 · Features", "핵심 기능", "견적 요청부터 서류, 운임, 통관, 대금까지 수출에 필요한 일을 한 화면에서 처리합니다.")}
+      <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px">${FEAT9.map(([t, d], i) => `<div class="card" style="padding:16px 18px"><span class="n" style="margin-bottom:12px">${String(i + 1).padStart(2, "0")}</span><h3 style="font-size:14.5px">${t}</h3><p style="font-size:11px">${d}</p></div>`).join("")}</div>`),
+    pg(7, `${head("Project 01 · Why us", "buyKOREA, 알리바바와 무엇이 다른가요", "다른 곳은 상품을 올려 두는 곳이고, 우리는 거래가 되기까지의 일을 대신합니다.")}
+      <table style="width:100%;margin-top:22px;border-collapse:collapse;font-size:10.8px;line-height:1.5">
+        <thead><tr>${["", "KOTRA buyKOREA", "알리바바", "LEESSI LAB 무역 서비스"].map((h, i) => `<th style="text-align:left;padding:9px 10px;border-bottom:1.5px solid #111;font-size:11.5px;${i === 3 ? "background:#111;color:#fff;border-radius:8px 8px 0 0" : ""}">${h}</th>`).join("")}</tr></thead>
+        <tbody>${CMP.map((r) => `<tr>${r.map((c, i) => `<td style="padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;${i === 0 ? "font-weight:600;width:110px" : i === 3 ? "font-weight:600;background:#f3f6ff;color:#111" : "color:#4b5563"}">${c}</td>`).join("")}</tr>`).join("")}</tbody>
+      </table>
+      <p style="margin:12px 0 0;font-size:9.5px;color:#6b7280;line-height:1.6">buyKOREA는 무료이고 등록된 바이어가 많습니다. 우리는 이제 시작한 서비스라 바이어 수로 경쟁하지 않고, 처음 ${SVC.freeDeals}건 수수료 면제와 품목 특화로 바이어를 모읍니다. 출처: 2018 국정감사(전자신문 2018-10-29), 2020 국정감사(더퍼블릭), KOTRA buyKOREA 안내 자료. 알리바바 항목은 공개된 서비스 안내 기준이며 회원 등급에 따라 다를 수 있습니다.</p>`),
+    pg(8, `${head("Project 01 · Focus & pricing", "주력 품목과 요금")}
+      <div class="grid" style="grid-template-columns:repeat(6,1fr);gap:10px;margin-top:28px">${ITEMS.map(([t, h]) => `<div class="card" style="padding:16px"><h3 style="font-size:13px">${t}</h3><p style="margin-top:4px;font-size:10.5px">${h}</p></div>`).join("")}</div>
+      <p style="margin:10px 0 0;font-size:10px;color:#6b7280">엔드밀, 맞대기용접 관이음쇠, 다이아몬드 연삭 공구, 와이어로프는 한국이 세계 수출 3위인 품목입니다 (UN Comtrade 2024).</p>
+      <div class="grid price" style="grid-template-columns:repeat(4,1fr);margin-top:28px">
+        <div class="card"><p class="tag" style="margin-bottom:18px">가입 · 상품 등록</p><p class="big">무료</p><p>입점비, 등록비, 광고비, 연회비가 없습니다.</p></div>
+        <div class="card"><p class="tag" style="margin-bottom:18px">해외 바이어</p><p class="big">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></div>
+        <div class="card"><p class="tag" style="margin-bottom:18px">처음 거래</p><p class="big">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></div>
+        <div class="card hi"><p class="tag" style="margin-bottom:18px;color:#9aa4b8">이후 성사된 거래</p><p class="big">${SVC.rate}</p><p>상업송장 물품 금액 기준. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한.</p></div>
       </div>
-      <p style="margin:18px 0 0;font-size:11px;color:#6b7280">수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다. ${INFO.name}은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.</p>`),
-    pg(9, `<div class="cv">${lock}<div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;align-items:end"><div><p class="tag"><i></i>Contact</p><h2 style="margin-top:16px;font-size:34px;line-height:1.3">입점 상담과 제휴 문의를<br>받습니다.</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">품목과 목표 국가를 알려 주시면 등록을 도와 드립니다. 미리 연락 주시면 연구실에서 방문 상담도 가능합니다.</p></div>
+      <p style="margin:12px 0 0;font-size:10px;color:#6b7280">수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다. ${INFO.name}은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.</p>`),
+    pg(9, `${head(P2.tag, P2.name, P2.lead)}
+      <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:32px">${P2.why.map(([t, d], i) => `<div class="line"><b style="font-size:12px;color:#1450ff;letter-spacing:.06em">문제 ${String(i + 1).padStart(2, "0")}</b><b style="font-size:16px;margin-top:10px">${t}</b><span style="font-size:12px;line-height:1.7">${d}</span></div>`).join("")}</div>
+      <div style="margin:30px 0 0;padding:22px 26px;border-radius:14px;background:#f3f6ff;display:grid;grid-template-columns:180px 1fr;gap:24px"><p class="tag"><i></i>왜 이씨연구실인가</p><p style="margin:0;font-size:13px;line-height:1.85;color:#111">무역 서비스에서 이미 국세청 확인을 거친 회사 정보, 업종, 품목, 수출 실적을 다루고 있습니다. 같은 제조사가 같은 정보로 지원사업까지 찾고 준비할 수 있으면, 회사 정보를 두 번 쓸 필요가 없습니다. 해외 판매를 준비하며 교육, 비용, 회사 설득을 혼자 감당해 본 경험도 그대로 이어집니다.</p></div>`),
+    pg(10, `${head("Project 02 · Plan", "이렇게 만들 계획입니다")}
+      <div class="grid" style="grid-template-columns:repeat(5,1fr);gap:12px;margin-top:30px">${P2.feats.map(([t, d], i) => `<div class="card" style="padding:18px"><span class="n" style="margin-bottom:14px">${String(i + 1).padStart(2, "0")}</span><h3 style="font-size:14.5px">${t}</h3><p style="font-size:11px">${d}</p></div>`).join("")}</div>
+      <div class="grid" style="grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:28px">
+        <div class="line"><b style="font-size:15px">데이터</b><span style="line-height:1.7">기업마당 등 공공기관이 공개하는 지원사업 공고를 받아 씁니다. 공고 원문 링크를 함께 보여 줍니다.</span></div>
+        <div class="line"><b style="font-size:15px">수익 모델 (검토 중)</b><span style="line-height:1.7">공고 찾기와 알림은 무료, 신청서 초안과 서류 준비 지원은 유료로 검토하고 있습니다.</span></div>
+        <div class="line"><b style="font-size:15px">진행 단계</b><span style="line-height:1.7">지금은 기획 단계입니다. 무역 서비스 입점 제조사의 의견을 먼저 듣고 만들 기능을 정합니다.</span>${stageMini(1)}</div>
+      </div>`),
+    pg(11, `<div class="cv">${lock}<div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;align-items:end"><div><p class="tag"><i></i>Contact</p><h2 style="margin-top:16px;font-size:34px;line-height:1.3">입점 상담, 협업,<br>제휴 문의를 받습니다.</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">무역 서비스 입점은 품목과 목표 국가를 알려 주시면 등록을 도와 드립니다. 다음 프로젝트에 대한 의견도 환영합니다. 미리 연락 주시면 연구실에서 방문 상담도 가능합니다.</p></div>
       <dl class="dl"><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>서비스</dt><dd>app.leessilab.com</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo} · 대표 ${INFO.ceo}</dd></dl></div><span></span></div>`, true),
   ].join("");
   mkdirSync(join(ROOT, "_print"), { recursive: true });
