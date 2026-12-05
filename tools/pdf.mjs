@@ -1,0 +1,38 @@
+// _print/*.html 을 Edge(헤드리스)로 인쇄해 assets/docs/*.pdf 를 만듭니다.
+// 먼저 node tools/build.mjs 를 실행하세요.
+import { spawn } from "node:child_process";
+import { writeFileSync, mkdirSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { tmpdir } from "node:os";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const EDGE = process.env.EDGE || "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
+const JOBS = [
+  ["profile.html", "leessilab-company-profile.pdf", 11.69, 8.27],
+  ["guide.html", "leessilab-seller-guide.pdf", 8.27, 11.69],
+];
+const PORT = 9361;
+const proc = spawn(EDGE, ["--headless=new", `--remote-debugging-port=${PORT}`, `--user-data-dir=${join(tmpdir(), "leessi-pdf-" + Date.now())}`, "--allow-file-access-from-files", "about:blank"], { stdio: "ignore" });
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let targets;
+for (let i = 0; i < 60; i++) { try { targets = await (await fetch(`http://127.0.0.1:${PORT}/json`)).json(); if (targets.find((t) => t.type === "page")) break; } catch {} await sleep(250); }
+const ws = new WebSocket(targets.find((t) => t.type === "page").webSocketDebuggerUrl);
+await new Promise((r) => ws.addEventListener("open", r));
+let id = 0; const pending = new Map();
+ws.addEventListener("message", (e) => { const m = JSON.parse(e.data); if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); } });
+const send = (method, params = {}) => new Promise((r) => { const i = ++id; pending.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
+await send("Page.enable"); await send("Runtime.enable");
+mkdirSync(join(ROOT, "assets", "docs"), { recursive: true });
+for (const [src, out, w, h] of JOBS) {
+  await send("Page.navigate", { url: pathToFileURL(join(ROOT, "_print", src)).href });
+  for (let i = 0; i < 60; i++) {
+    const r = await send("Runtime.evaluate", { expression: "document.readyState==='complete' && document.fonts.status==='loaded' && [...document.images].every(i=>i.complete)", returnByValue: true });
+    if (r.result?.result?.value) break; await sleep(250);
+  }
+  await sleep(800);
+  const r = await send("Page.printToPDF", { paperWidth: w, paperHeight: h, marginTop: 0, marginBottom: 0, marginLeft: 0, marginRight: 0, printBackground: true, preferCSSPageSize: true });
+  writeFileSync(join(ROOT, "assets", "docs", out), Buffer.from(r.result.data, "base64"));
+  console.log("wrote assets/docs/" + out);
+}
+ws.close(); proc.kill(); process.exit(0);

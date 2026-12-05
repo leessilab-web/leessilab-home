@@ -293,6 +293,27 @@ main > .section:last-child { padding-bottom: var(--section); }
 .c-card.black > p:not(.tag) { color: #c7cad1; }
 .c-maps { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px !important; }
 
+/* ---------- 사용 가이드 ---------- */
+.g-top { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(36px, 5vw, 72px); align-items: start; }
+.g-toc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
+.g-toc a { display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-top: 1px solid var(--line); text-decoration: none; font-size: 16px; font-weight: 600; }
+.g-toc a:hover { color: var(--blue); }
+.g-toc span { font-size: 13px; color: var(--blue); letter-spacing: .06em; }
+.g-side { padding: 32px; border-radius: 20px; background: var(--soft); }
+.g-side p { margin: 0; color: var(--ink-2); font-size: 15px; line-height: 1.8; }
+.g-side .acts { margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap; }
+.g-step { scroll-margin-top: 40px; }
+.g-step .wrap { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(36px, 5vw, 72px); align-items: start; }
+.g-copy { position: sticky; top: 120px; grid-row: 1 / span 3; }
+.g-copy h2 { margin: 0; font-size: clamp(24px, 2.3vw, 32px); line-height: 1.35; }
+.g-lead { margin: 16px 0 0; font-size: 16px; color: var(--ink); line-height: 1.8; }
+.g-copy ul { margin: 22px 0 0; padding: 0; list-style: none; }
+.g-copy li { position: relative; padding: 12px 0 12px 18px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--ink-2); line-height: 1.75; }
+.g-copy li::before { content: ""; position: absolute; left: 0; top: 23px; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
+.g-fig { margin: 0; grid-column: 2; }
+.g-step .wrap { row-gap: 40px; }
+.g-fig figcaption { margin-top: 12px; font-size: 13px; color: var(--mute); }
+
 /* ---------- 약관 · 방침 ---------- */
 .doc { max-width: 720px; }
 .doc .meta { font-size: 13.5px; color: var(--mute); margin: 0 0 48px; }
@@ -391,6 +412,9 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
   .rows .no, .rows .stage { grid-column: 1; }
   .rows .arrow { grid-row: 1 / span 3; grid-column: 2; }
   .cbox { flex-direction: column; align-items: flex-start; }
+  .g-top, .g-step .wrap { grid-template-columns: 1fr; }
+  .g-copy { position: static; grid-row: auto; }
+  .g-fig { grid-column: 1; }
 }
 @media (max-width: 760px) {
   .nav .nav-cta { display: none; }
@@ -414,7 +438,7 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
   .page-head { padding: 136px 0 72px; }
   .page-head h1 { font-size: 30px; }
   .stats b { font-size: 21px; }
-  .cols, .item-chips, .price-cards { grid-template-columns: 1fr; }
+  .cols, .item-chips, .price-cards, .g-toc { grid-template-columns: 1fr; }
   .facts { gap: 24px; }
   .op-copy dl div { grid-template-columns: 1fr; gap: 0; }
   .f-top nav { gap: 18px; flex-wrap: wrap; }
