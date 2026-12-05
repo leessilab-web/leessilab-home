@@ -633,8 +633,6 @@ const movedPage = (to, title) => `<!doctype html><html lang="ko"><head><meta cha
 for (const from of ["/projects/saju/", "/projects/bori/", "/projects/pet/", "/store/", "/store/bori/", "/store/saju/", "/store/order/", "/bori/", "/saju/"])
   pages[from] = movedPage("/", INFO.name);
 
-// 예전 스토어용 약관 · 방침 · 환불정책 (/terms/ /privacy/ /refund/)은 주소만 유지한다.
-// 사전예약으로 받은 연락처를 아직 보관하고 있어 개인정보처리방침은 지우지 않는다. 메뉴에는 무역 서비스 약관을 건다.
 for (const [slug, title, sub, fn] of [
   ["terms", "이용약관", "서비스 이용에 관한 약속입니다.", terms],
   ["privacy", "개인정보처리방침", "입력하신 정보를 어떻게 다루는지 알려 드립니다.", privacy],
@@ -656,6 +654,11 @@ ${pageHead(title, sub, "Policy")}
   });
 }
 
+
+// 예전 스토어용 약관 · 방침 · 환불정책은 무역 서비스 문서로 넘긴다 (2026-12-05, 사전예약 연락처 0건 확인)
+pages["/terms/"] = movedPage("/trade/terms/", "이용약관");
+pages["/privacy/"] = movedPage("/trade/privacy/", "개인정보처리방침");
+pages["/refund/"] = movedPage("/trade/terms/", "이용약관");
 
 // LEESSI LAB 무역 서비스(셀러·바이어 앱) 약관·방침 — 원본 leessilab/docs/legal, 시행일은 문서 안에 있음
 // 한국어(원본) · 영어 + 바이어 언어 번역본(content/trade/{terms,privacy}.{code}.md, 이름표 meta.{code}.json). 번역본은 "한국어가 우선" 문구를 맨 위에 둠
