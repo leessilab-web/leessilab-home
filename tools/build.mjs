@@ -240,7 +240,7 @@ const hreflangs = [`<link rel="alternate" hreflang="ko" href="${SITE}/">`, ...BU
 
 // 무역 서비스에 딸린 페이지 (머리글에 '서비스 바로 가기', 본문 위에 무역 서비스 하위 메뉴)
 const TRADE_PATHS = ["/projects/trade/", "/guide/", "/story/"];
-function layout({ path, title, description, current, body, L = null, code = "ko" }) {
+function layout({ path, title, description, current, body, L = null, code = "ko", lang = null, alts = true }) {
   const url = SITE + path;
   const fullTitle = L ? title : title ? `${title} — ${INFO.name}` : `${INFO.name} · ${INFO.en}`;
   const nav = [
@@ -252,7 +252,7 @@ function layout({ path, title, description, current, body, L = null, code = "ko"
     .map(([href, label, key]) => `<a href="${href}"${current === key ? ' aria-current="page"' : ""}>${label}</a>`)
     .join("");
   return `<!doctype html>
-<html lang="${code}"${L && L.dir ? ` dir="${L.dir}"` : ""} class="no-js">
+<html lang="${lang || code}"${L && L.dir && (!lang || lang === code) ? ` dir="${L.dir}"` : ""} class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -267,7 +267,7 @@ function layout({ path, title, description, current, body, L = null, code = "ko"
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}/assets/${L ? `projects/trade-app-${code}.jpg` : "og.png"}">
 <meta property="og:locale" content="${L ? L.locale : "ko_KR"}">
-${L || path === "/" ? hreflangs : ""}
+${(L && alts) || path === "/" ? hreflangs : ""}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -282,7 +282,7 @@ ${path === "/" || path === "/projects/trade/" ? LANG_REDIRECT : ""}
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="${L ? `/${code}/` : "/"}" aria-label="${INFO.name} · ${INFO.en}">${brandMark}</a>
-    <nav class="nav" aria-label="${L ? "LEESSI LAB" : "주 메뉴"}">${L ? bNav(code) : nav + (TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : "")}${langSwitch(code)}</nav>
+    <nav class="nav${L ? " b" : ""}" aria-label="${L ? "LEESSI LAB" : "주 메뉴"}">${L ? bNav(code) : nav + (TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : "")}${langSwitch(code)}</nav>
   </div>
 </header>
 <main id="main">
@@ -312,7 +312,7 @@ ${L ? buyerFoot(L, code) : `<footer class="site-footer">
 }
 
 // 번역본 메뉴: 연구실 · 프로젝트 · 자료 · 문의 (한국어 하위 페이지 대신 같은 페이지 안 구역과 영문 가이드로)
-function bNav(code) { const H = HOME[code]; return [["#lab", H.nav[0]], ["#now", H.nav[1]], [pdfBuyer(code), H.nav[2]], ["#contact", H.nav[3]]].map(([h, t]) => `<a href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
+function bNav(code) { const H = HOME[code]; return [[`/${code}/#lab`, H.nav[0]], [`/${code}/#now`, H.nav[1]], [pdfBuyer(code), H.nav[2]], [`/${code}/#contact`, H.nav[3]]].map(([h, t]) => `<a href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
 function buyerFoot(L, code) { const H = HOME[code]; return `<footer class="site-footer">
   <div class="wrap">
     <div class="f-top">
@@ -934,9 +934,10 @@ for (const code of Object.keys(TRADE_META)) {
       .sort((a, b) => (a === "ko" ? -1 : b === "ko" ? 1 : a === "en" ? -1 : b === "en" ? 1 : TRADE_META[a].langName.localeCompare(TRADE_META[b].langName)))
       .map((c) => `<a href="${tradePath(c, doc)}" lang="${c}" hreflang="${c}">${TRADE_META[c].langName}</a>`).join(" · ");
     const meta = `${m.effective} ${TRADE_EFFECTIVE[doc]}<br>${others}`;
-    const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${m.rep} ${INFO.ceo} · ${m.bizNo} ${INFO.bizNo} · ${INFO.address} · ${INFO.email}</p>`;
+    const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${m.rep} ${INFO.ceo} · ${m.bizNo} ${INFO.bizNo} · ${code === "ko" ? INFO.address : ADDRESS_EN} · ${INFO.email}</p>`;
     pages[path] = layout({
       path, title, description: sub, current: "",
+      ...(code === "ko" ? {} : { L: BUYER[code] || BUYER.en, code: BUYER[code] ? code : "en", lang: code, alts: false }),
       body: `
 ${pageHead(title, sub)}
 <section class="section">

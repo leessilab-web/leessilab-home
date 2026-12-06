@@ -525,3 +525,9 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 .ps-items p { margin: 6px 0 0; font-size: 14.5px; line-height: 1.7; color: var(--ink); }
 .ps-free { margin: 16px 0 0; font-size: 14px; font-weight: 600; color: var(--blue); }
 @media (max-width: 760px) { .pside { padding-top: 12px; } }
+
+/* 해외 언어판 휴대폰 머리글: 메뉴 글자가 길어 언어 버튼이 밀려나므로 문의 + 언어 버튼만 (2026-12-06) */
+@media (max-width: 560px) { .nav.b > a:not(:last-of-type) { display: none; } }
+/* 약관·방침 표: 휴대폰에서 칸이 넘치면 표 안에서만 옆으로 밀기 */
+@media (max-width: 760px) { .doc table { display: block; max-width: 100%; overflow-x: auto; } }
+.split > .doc { min-width: 0; }
