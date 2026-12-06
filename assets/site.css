@@ -372,15 +372,18 @@ main > .section:last-child { padding-bottom: var(--section); }
 .cur-dot, .cur-ring { position: fixed; left: 0; top: 0; z-index: 9999; pointer-events: none; opacity: 0; transition: opacity .3s; will-change: transform; }
 html.cur-on .cur-dot, html.cur-on .cur-ring { opacity: 1; }
 html.cur-text .cur-dot, html.cur-text .cur-ring { opacity: 0; }
-.cur-dot::before { content: ""; position: absolute; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--ink); }
+.cur-dot::before { content: ""; position: absolute; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%; background: var(--ink); transition: transform .25s cubic-bezier(.2,.7,.2,1), background .3s; }
 .cur-dot.on-dark::before { background: #fff; }
-.cur-ring::before { content: ""; position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 1px solid rgba(17,17,17,.35); transition: transform .35s cubic-bezier(.2,.7,.2,1), background .35s, border-color .35s; }
-.cur-ring.on-dark::before { border-color: rgba(255,255,255,.4); }
-.cur-ring.hot::before { transform: scale(1.6); background: rgba(20,80,255,.07); border-color: rgba(20,80,255,.55); }
-.cur-ring.press::before { transform: scale(.75); }
-.cur-wave { position: fixed; z-index: 9998; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; border: 1.5px solid rgba(20,80,255,.4); pointer-events: none; animation: curWave 1s cubic-bezier(.15,.6,.3,1) both; }
-.cur-wave.on-dark { border-color: rgba(255,255,255,.45); }
-@keyframes curWave { 0% { transform: scale(.3); opacity: 1; } 100% { transform: scale(3.6); opacity: 0; } }
+.cur-dot.hot::before { transform: scale(.6); }
+.cur-ring::before { content: ""; position: absolute; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; border: 1px solid rgba(17,17,17,.28); transition: transform .3s cubic-bezier(.2,.7,.2,1), background .3s, border-color .3s; }
+.cur-ring.on-dark::before { border-color: rgba(255,255,255,.38); }
+.cur-ring.hot::before { transform: scale(1.4); background: rgba(20,80,255,.06); border-color: rgba(20,80,255,.5); }
+.cur-ring.hot.on-dark::before { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.6); }
+.cur-ring.press::before { transform: scale(.8); transition-duration: .12s; }
+.cur-ring.hot.press::before { transform: scale(1.15); }
+.cur-wave { position: fixed; z-index: 9998; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; border: 1px solid rgba(20,80,255,.35); pointer-events: none; animation: curWave .7s cubic-bezier(.2,.7,.2,1) both; }
+.cur-wave.on-dark { border-color: rgba(255,255,255,.4); }
+@keyframes curWave { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(2.4); opacity: 0; } }
 html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button, html.has-cursor.cur-on summary, html.has-cursor.cur-on label { cursor: none; }
 
 .dark > .spot { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .8s ease; background: radial-gradient(440px circle at var(--mx, 50%) var(--my, 50%), rgba(224,169,91,.04), transparent 60%); }

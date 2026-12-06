@@ -69,36 +69,42 @@
   dot.setAttribute("aria-hidden", "true"); ring.setAttribute("aria-hidden", "true");
   document.body.appendChild(ring); document.body.appendChild(dot);
   document.documentElement.classList.add("has-cursor");
-  var mx = -100, my = -100, rx = -100, ry = -100, shown = false;
+  // 점은 마우스와 같은 프레임에 바로 붙고, 고리는 시간 기준으로 빠르게 따라옴 (화면 주사율과 무관, 멈추면 계산 정지)
+  var mx = -100, my = -100, rx = -100, ry = -100, shown = false, running = false, last = 0;
+  var place = function (el, x, y) { el.style.transform = "translate3d(" + x + "px," + y + "px,0)"; };
+  var tick = function (now) {
+    var dt = Math.min(64, now - (last || now)); last = now;
+    var k = 1 - Math.exp(-dt / 38); // 약 0.04초 만에 절반 따라옴
+    rx += (mx - rx) * k; ry += (my - ry) * k;
+    place(ring, rx, ry);
+    if (Math.abs(mx - rx) + Math.abs(my - ry) > 0.15) requestAnimationFrame(tick);
+    else { rx = mx; ry = my; place(ring, rx, ry); running = false; }
+  };
+  var hotSel = "a, button, label, select, summary, [role=tab], video, .zoom";
   addEventListener("pointermove", function (e) {
     if (e.pointerType && e.pointerType !== "mouse") return;
     mx = e.clientX; my = e.clientY;
-    if (!shown) { shown = true; rx = mx; ry = my; document.documentElement.classList.add("cur-on"); }
+    place(dot, mx, my);
+    if (!shown) { shown = true; rx = mx; ry = my; place(ring, rx, ry); document.documentElement.classList.add("cur-on"); }
+    if (!running) { running = true; last = 0; requestAnimationFrame(tick); }
     var t = e.target;
-    var hot = t.closest && t.closest("a, button, label, select, summary, [role=tab], video, .zoom");
-    ring.classList.toggle("hot", !!hot);
-    var txt = t.closest && t.closest("input, textarea, [contenteditable]");
-    document.documentElement.classList.toggle("cur-text", !!txt);
-    var dk = t.closest && t.closest(".dark, .black, .op-parent");
-    ring.classList.toggle("on-dark", !!dk); dot.classList.toggle("on-dark", !!dk);
+    if (!t.closest) return;
+    var hot = !!t.closest(hotSel);
+    ring.classList.toggle("hot", hot); dot.classList.toggle("hot", hot);
+    document.documentElement.classList.toggle("cur-text", !!t.closest("input, textarea, [contenteditable]"));
+    var dk = !!t.closest(".dark, .black, .op-parent, .site-header");
+    ring.classList.toggle("on-dark", dk); dot.classList.toggle("on-dark", dk);
   }, { passive: true });
   document.addEventListener("mouseleave", function () { document.documentElement.classList.remove("cur-on"); shown = false; });
-  (function loop() {
-    rx += (mx - rx) * 0.18; ry += (my - ry) * 0.18;
-    dot.style.transform = "translate3d(" + mx + "px," + my + "px,0)";
-    ring.style.transform = "translate3d(" + rx + "px," + ry + "px,0)";
-    requestAnimationFrame(loop);
-  })();
-  // 누르면 울림: 고리 두 개가 크게 퍼짐
+  addEventListener("blur", function () { document.documentElement.classList.remove("cur-on"); shown = false; });
+  // 누르면 고리가 살짝 조여지고, 얇은 물결 하나가 번짐
   addEventListener("pointerdown", function (e) {
     if (e.pointerType !== "mouse") return;
     ring.classList.add("press");
-    for (var k = 0; k < 2; k++) {
-      var w = document.createElement("span"); w.className = "cur-wave" + (ring.classList.contains("on-dark") ? " on-dark" : "");
-      w.style.left = e.clientX + "px"; w.style.top = e.clientY + "px"; w.style.animationDelay = (k * 0.14) + "s";
-      document.body.appendChild(w);
-      setTimeout(function (n) { return function () { n.remove(); }; }(w), 1300);
-    }
+    var w = document.createElement("span"); w.className = "cur-wave" + (ring.classList.contains("on-dark") ? " on-dark" : "");
+    w.style.left = e.clientX + "px"; w.style.top = e.clientY + "px";
+    document.body.appendChild(w);
+    setTimeout(function () { w.remove(); }, 800);
   });
   addEventListener("pointerup", function () { ring.classList.remove("press"); });
 
