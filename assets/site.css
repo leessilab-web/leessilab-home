@@ -273,7 +273,8 @@ main > .section:last-child { padding-bottom: var(--section); }
 .letter p + p { margin-top: 1.3em; }
 .letter p { color: var(--ink); font-size: 17px; line-height: 2; }
 .letter .sign { margin-top: 2em; font-weight: 600; }
-.letter .sig { display: block; width: 168px; height: auto; margin-top: 6px; }
+.label .sig { display: block; width: 210px; height: auto; margin-top: clamp(40px, 9vw, 120px); }
+@media (max-width: 960px) { .label .sig { width: 140px; margin-top: 20px; } }
 .letter .acts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
 
 .faq details { border-bottom: 1px solid var(--line); }

@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/site.css?v=da827018">
+<link rel="stylesheet" href="/assets/site.css?v=822e8ed1">
 <script>document.documentElement.classList.remove("no-js")</script>
 <script>(function(){try{if(localStorage.getItem("ll-lang")||/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=l.split("-")[0];if(!c||c==="ko")return;var S=["en","es","pt","vi","id","ar","tr","pl","hu","sk"];location.replace("/"+(S.indexOf(c)>=0?c:"en")+"/")}catch(e){}})()</script>
 </head>
@@ -76,9 +76,9 @@
     <p class="who-lead">수출 담당자가 없어도 해외 바이어와 거래할 수 있습니다.</p>
     <ul>
       <li>사업자등록번호를 넣으면 국세청 기록으로 바로 확인합니다.</li>
-      <li>상품을 한 번 등록하면 HS 코드, 원산지, 서류에 그대로 씁니다.</li>
-      <li>바이어 문의, 견적, 수출 건을 한 화면에서 관리합니다.</li>
-      <li>상업송장과 포장명세서를 자동으로 만듭니다.</li>
+      <li>제품 사진을 올리면 AI가 품명, HS 코드 후보, 사양을 채운 등록 초안을 만듭니다.</li>
+      <li>바이어 문의와 구매 요청, 견적, 수출 건을 한 화면에서 관리하고 견적서는 앱 안에서 서명합니다.</li>
+      <li>상업송장과 포장명세서를 자동으로 만들고, 포워더·관세사는 작업 링크로 결과를 바로 적어 줍니다.</li>
     </ul>
     <p class="who-note">화면은 한국어로 열립니다.</p>
   </article>
@@ -89,8 +89,8 @@
     <ul>
       <li>40개국 기준으로 관세, 부가세, 운임, 환율을 더한 도착 원가를 봅니다.</li>
       <li>사업자 확인과 상품 검토를 거친 공급사만 공개됩니다.</li>
-      <li>견적 요청과 메시지는 앱 안에서 주고받습니다.</li>
-      <li>이용료가 없습니다.</li>
+      <li>맞는 상품이 없으면 구매 요청을 올리고, 받은 견적을 도착 원가 기준으로 비교합니다.</li>
+      <li>대금은 확인된 공급사 계좌로 직접 보내고, 계좌가 바뀌면 알려 줍니다. 이용료는 없습니다.</li>
     </ul>
     <p class="who-note">화면은 브라우저 언어로 열리고, 30개 언어 중에서 바꿀 수 있습니다.</p>
   </article>
@@ -114,12 +114,15 @@
     <header class="s-head reveal"><p class="tag"><i></i>Features</p><h2>주요 기능</h2></header>
     
 <ol class="cards3 reveal">
-  <li><span class="n">01</span><h3>검증된 공급사</h3><p>국세청 사업자 상태를 자동으로 확인하고, 운영자가 상품을 검토한 뒤 공개합니다.</p></li>
-  <li><span class="n">02</span><h3>도착 원가 계산</h3><p>관세, 부가세, 운임, 환율을 공식 출처에서 받아 계산하고 기준일과 출처를 함께 표시합니다.</p></li>
-  <li><span class="n">03</span><h3>수출 서류 작성</h3><p>한 번 입력한 거래 정보로 상업송장과 포장명세서를 만들고, 빠진 항목을 알려 줍니다.</p></li>
-  <li><span class="n">04</span><h3>통관 진행 조회</h3><p>수출신고번호나 B/L 번호로 관세청 UNI-PASS의 수리, 선적, 입항 진행을 확인합니다.</p></li>
-  <li><span class="n">05</span><h3>운임 견적 비교</h3><p>여러 포워더에게 견적 요청을 한 번에 보내고, 받은 견적을 같은 통화로 비교합니다.</p></li>
-  <li><span class="n">06</span><h3>거래 기록</h3><p>문의부터 견적, 수출 건, 대금까지 거래 진행이 기록으로 남습니다.</p></li>
+  <li><span class="n">01</span><h3>검증된 공급사</h3><p>국세청 사업자 상태를 자동으로 확인하고, 공장등록·나라장터·수출신고 기록과 서류를 대조한 뒤 운영자가 상품을 검토해 공개합니다.</p></li>
+  <li><span class="n">02</span><h3>사진으로 상품 등록</h3><p>제품 사진 1~8장을 올리면 AI가 품명, HS 코드 후보, 재질, 사양을 채운 초안을 만듭니다. 가격처럼 사진에 없는 값은 지어내지 않고 비워 둡니다.</p></li>
+  <li><span class="n">03</span><h3>도착 원가 계산</h3><p>관세, 추가 관세, 부가세, 운임, 환율을 공식 출처에서 받아 계산하고 기준일과 출처를 함께 표시합니다.</p></li>
+  <li><span class="n">04</span><h3>구매 요청 연결</h3><p>바이어가 찾는 상품을 구매 요청으로 올리면 만들 수 있는 공급사에게 알림이 가고, 공급사가 값과 납기를 제안합니다.</p></li>
+  <li><span class="n">05</span><h3>수출 서류 작성</h3><p>한 번 입력한 거래 정보로 상업송장과 포장명세서를 만들고, 빠진 항목을 알려 줍니다. 견적서는 앱 안에서 서명합니다.</p></li>
+  <li><span class="n">06</span><h3>통관 진행 조회</h3><p>수출신고번호나 B/L 번호로 관세청 UNI-PASS의 수리, 선적, 입항 진행을 확인합니다.</p></li>
+  <li><span class="n">07</span><h3>운임 견적 · 작업 링크</h3><p>여러 포워더에게 견적 요청을 한 번에 보내 같은 통화로 비교하고, 포워더·관세사는 작업 링크로 부킹·신고 결과를 바로 적습니다.</p></li>
+  <li><span class="n">08</span><h3>검증된 입금 계좌</h3><p>대금은 바이어가 공급사 계좌로 직접 보냅니다. 계좌가 회사 명의인지 확인하고, 계좌가 바뀌면 바이어에게 알립니다.</p></li>
+  <li><span class="n">09</span><h3>거래 기록</h3><p>문의부터 견적, 수출 건, 대금까지 거래 진행이 기록으로 남습니다.</p></li>
 </ol>
   </div>
 </section>
@@ -130,8 +133,8 @@
     <div class="reveal">
 <ol class="cols">
   <li><span class="n">01</span><h3>가입</h3><p>이메일로 가입하고 사업자등록번호를 넣으면 바로 확인됩니다.</p></li>
-  <li><span class="n">02</span><h3>상품 등록</h3><p>사진과 사양을 올리면 운영자가 검토한 뒤 바이어에게 공개합니다.</p></li>
-  <li><span class="n">03</span><h3>견적</h3><p>바이어가 도착 원가를 보고 견적을 요청하면 앱과 이메일로 알려 드립니다.</p></li>
+  <li><span class="n">02</span><h3>상품 등록</h3><p>사진을 올리면 AI가 등록 초안을 채우고, 운영자가 검토한 뒤 바이어에게 공개합니다.</p></li>
+  <li><span class="n">03</span><h3>견적</h3><p>바이어의 견적 요청과 구매 요청을 앱과 이메일로 알려 드리고, 견적서는 앱 안에서 서명합니다.</p></li>
   <li><span class="n">04</span><h3>수출</h3><p>수출 건을 만들고 서류, 통관, 선적, 대금까지 같은 화면에서 마무리합니다.</p></li>
 </ol></div>
   </div>
@@ -139,17 +142,20 @@
 
 <section class="section">
   <div class="wrap">
-    <header class="s-head reveal"><p class="tag"><i></i>Focus</p><h2>주력 품목</h2><p>한국이 세계 시장에서 강한 산업용 부품부터 시작합니다.</p></header>
+    <header class="s-head reveal"><p class="tag"><i></i>Focus</p><h2>주력 품목</h2><p>한국이 이미 해외에 많이 파는 산업용 부품·기계 33개 분야를 다룹니다.</p></header>
     
 <ul class="item-chips reveal">
-  <li><b>금형 · 정밀가공 부품</b><span>HS 8480 등</span></li>
-  <li><b>엔드밀 · 밀링 공구</b><span>HS 8207.70</span></li>
-  <li><b>맞대기용접 관이음쇠</b><span>HS 7307.93</span></li>
-  <li><b>플랜지</b><span>HS 7307.91</span></li>
-  <li><b>다이아몬드 연삭 공구</b><span>HS 6804.21</span></li>
-  <li><b>와이어로프</b><span>HS 7312.10</span></li>
+  <li><b>공구</b><span>엔드밀 등 6개</span></li>
+  <li><b>배관 · 와이어</b><span>플랜지 등 5개</span></li>
+  <li><b>금형 · 정밀가공</b><span>사출 금형 등 4개</span></li>
+  <li><b>자동차 부품</b><span>엔진 부품 등 4개</span></li>
+  <li><b>건설기계</b><span>유압 브레이커 등 4개</span></li>
+  <li><b>전력기기</b><span>변압기 등 3개</span></li>
+  <li><b>공작기계</b><span>CNC 선반 등 3개</span></li>
+  <li><b>용접</b><span>용접기 등 2개</span></li>
+  <li><b>산업 설비</b><span>진공 펌프 등 2개</span></li>
 </ul>
-<p class="fine reveal">엔드밀, 맞대기용접 관이음쇠, 다이아몬드 연삭 공구, 와이어로프는 한국이 세계 수출 3위인 품목입니다 (UN Comtrade 2024).</p>
+<p class="fine reveal">33개 분야, HS 코드 43개. 분야마다 관세청 최근 12개월 수출 통계와 나라별 도착 가격 예시를 10개 언어 안내 페이지로 공개합니다.</p>
   </div>
 </section>
 
@@ -184,6 +190,7 @@
       <details><summary>제조사 연락처가 바이어에게 공개되나요?</summary><p>아니요. 바이어와는 앱 안의 견적 요청과 메시지로 연락하고, 새 문의는 이메일로도 알려 드립니다.</p></details>
       <details><summary>어떤 회사가 입점할 수 있나요?</summary><p>국세청 기록상 계속사업자인 한국 제조사입니다. 휴업이나 폐업 상태인 사업자는 가입할 수 없습니다.</p></details>
       <details><summary>도착 원가는 어떤 기준으로 계산하나요?</summary><p>40개국의 관세율, 부가세, 운임 지수, 환율을 공식 출처에서 받아 계산합니다. 계산 결과에는 기준일과 출처가 함께 표시됩니다.</p></details>
+      <details><summary>대금은 어떻게 주고받나요?</summary><p>바이어가 공급사 계좌로 직접 보내고, 이씨연구실을 거치지 않습니다. 계좌가 공급사 회사 명의인지 확인하고, 견적서에 적힌 계좌가 바뀌면 바이어에게 알립니다.</p></details>
       <details><summary>어떤 언어를 지원하나요?</summary><p>제조사 화면은 한국어입니다. 바이어 화면은 접속한 브라우저 언어로 열리고, 30개 언어 중에서 바꿀 수 있습니다.</p></details>
       <p class="fine">이용 조건은 <a class="u" href="/trade/terms/">이용약관</a>과 <a class="u" href="/trade/privacy/">개인정보처리방침</a>을 따릅니다.</p>
     </div>
