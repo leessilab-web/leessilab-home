@@ -290,6 +290,7 @@ ${body}
   </div>
 </footer>
 <script src="/assets/site.js?v=${ver("site.js")}" defer></script>
+<script src="/assets/ls-track.js?v=${ver("ls-track.js")}" data-site="home" defer></script>
 </body>
 </html>
 `;
@@ -808,7 +809,7 @@ pages["/refund/"] = movedPage("/trade/terms/", "이용약관");
 // LEESSI LAB 무역 서비스(셀러·바이어 앱) 약관·방침 — 원본 leessilab/docs/legal, 시행일은 문서 안에 있음
 // 한국어(원본) · 영어 + 바이어 언어 번역본(content/trade/{terms,privacy}.{code}.md, 이름표 meta.{code}.json). 번역본은 "한국어가 우선" 문구를 맨 위에 둠
 // 주소: /trade/terms/ (한국어), /trade/en/terms/, /trade/{code 소문자}/terms/ (예: /trade/zh-cn/terms/)
-const TRADE_EFFECTIVE = "2026-12-04";
+const TRADE_EFFECTIVE = { terms: "2026-12-04", privacy: "2026-12-13" };   // 방침 2026-12-13 개정: 방문 통계(Cloudflare) 추가
 const TRADE_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "content", "trade");
 const TRADE_META = {
   ko: { termsTitle: "LEESSI LAB 이용약관", termsSub: "수출입 플랫폼 LEESSI LAB의 이용 조건입니다.", privacyTitle: "LEESSI LAB 개인정보처리방침",
@@ -831,7 +832,7 @@ for (const code of Object.keys(TRADE_META)) {
     const others = Object.keys(TRADE_META).filter((c) => c !== code)
       .sort((a, b) => (a === "ko" ? -1 : b === "ko" ? 1 : a === "en" ? -1 : b === "en" ? 1 : TRADE_META[a].langName.localeCompare(TRADE_META[b].langName)))
       .map((c) => `<a href="${tradePath(c, doc)}" lang="${c}" hreflang="${c}">${TRADE_META[c].langName}</a>`).join(" · ");
-    const meta = `${m.effective} ${TRADE_EFFECTIVE}<br>${others}`;
+    const meta = `${m.effective} ${TRADE_EFFECTIVE[doc]}<br>${others}`;
     const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${m.rep} ${INFO.ceo} · ${m.bizNo} ${INFO.bizNo} · ${INFO.address} · ${INFO.email}</p>`;
     pages[path] = layout({
       path, title, description: sub, current: "",

@@ -1,0 +1,26 @@
+// 유입 기록 (정적 페이지용, 2026-12-06): 검색용 페이지(tools/seo-pages.mjs)와 회사 홈페이지(leessilab-home)에 그대로 넣음.
+// 앱 쪽 같은 일: frontend_react/src/workspace/market/track.js. 사람을 알아보는 값은 보내지 않음 (기록 서버가 날마다 바뀌는 해시만 씀)
+// data-site="seo"|"home". 홈페이지에서는 앱으로 가는 링크에 첫 유입(ls_ft)을 붙여 넘김
+(function () {
+  var S = "https://leessilab-signal.bori-ai-server.workers.dev/t", K = "leessi.ft", el = document.currentScript, site = (el && el.getAttribute("data-site")) || "seo";
+  try { if (navigator.doNotTrack === "1") return; if (/[?&]lsdebug=1/.test(location.search)) sessionStorage.setItem("lsdebug", "1"); } catch (e) { return; }
+  // 2026-12-06: 방문 기록은 바로 보냄(익명 집계). 브라우저에 첫 유입 저장·탭 표시는 처리방침 개정 시행일(2026-12-13 한국 0시)부터
+  var full = Date.now() >= Date.parse("2026-12-12T15:00:00Z");
+  var u = new URLSearchParams(location.search), t = { s: u.get("utm_source") || "", m: u.get("utm_medium") || "", c: u.get("utm_campaign") || "", ct: u.get("utm_content") || "" };
+  var C = [["gclid", "g"], ["gbraid", "g"], ["wbraid", "g"], ["msclkid", "ms"], ["fbclid", "f"], ["ttclid", "tt"], ["li_fat_id", "li"]];
+  for (var i = 0; i < C.length; i++) if (u.has(C[i][0])) { t.clk = C[i][1]; break; }
+  try { var r = document.referrer ? new URL(document.referrer) : null; if (r && r.hostname !== location.hostname && !(site === "home" && /(^|\.)leessilab\.com$/.test(r.hostname))) t.ref = r.origin + r.pathname; } catch (e) {}
+  var cur = t.s || t.m || t.c || t.clk || t.ref ? t : null, ft = null;
+  if (full) try { ft = JSON.parse(localStorage.getItem(K) || "null"); if (ft && Date.now() - ft.at > 90 * 864e5) ft = null; } catch (e) {}
+  if (full && !ft && cur) { ft = { s: t.s, m: t.m, c: t.c, clk: t.clk, ref: t.ref, site: site, at: Date.now() }; try { localStorage.setItem(K, JSON.stringify(ft)); } catch (e) {} }
+  var body = JSON.stringify({ k: "land", site: site, path: location.pathname, t: cur, ft: ft ? { s: ft.s, m: ft.m, c: ft.c, clk: ft.clk, ref: ft.ref, site: ft.site } : cur });
+  try { if (!full || !sessionStorage.getItem("leessi.landed")) { if (full) sessionStorage.setItem("leessi.landed", "1"); navigator.sendBeacon ? navigator.sendBeacon(S, new Blob([body], { type: "text/plain" })) : fetch(S, { method: "POST", body: body, keepalive: true }); } } catch (e) {}
+  ft = ft || cur;   // 시행일 전에는 이번 방문 경로를 앱으로 넘김
+  if (site !== "home" || !ft) return;
+  // 홈페이지 → 앱: 첫 유입을 주소로 넘김 (도메인이 달라 브라우저 저장 공간을 같이 못 씀)
+  var pass = btoa(unescape(encodeURIComponent(JSON.stringify({ s: ft.s, m: ft.m, c: ft.c, clk: ft.clk, ref: ft.ref, site: ft.site })))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]"); if (!a) return;
+    try { var h = new URL(a.href); if (h.hostname !== "app.leessilab.com" || h.searchParams.has("ls_ft")) return; h.searchParams.set("ls_ft", pass); a.href = h.toString(); } catch (x) {}
+  }, true);
+})();
