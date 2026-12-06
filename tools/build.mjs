@@ -14,6 +14,7 @@ import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
 import { BUYER, BUYER_ORDER, ADDRESS_EN } from "./i18n-buyer.mjs";
 import { HOME } from "./i18n-home.mjs";
+import { GUIDE as BG, GUIDE_ORDER } from "./i18n-guide.mjs";
 import { SIDE, LABELS } from "./i18n-home-side.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -23,6 +24,7 @@ const PDF_GUIDE = "/assets/docs/leessilab-seller-guide.pdf";
 const PDF_PROFILE = "/assets/docs/leessilab-company-profile.pdf";
 const PDF_TRADE = "/assets/docs/leessilab-trade-service.pdf";
 const PDF_BUYER = "/assets/docs/leessilab-buyer-guide.pdf";
+const pdfBuyer = (code) => code === "en" || !code ? PDF_BUYER : `/assets/docs/leessilab-buyer-guide-${code}.pdf`;
 
 const INFO = {
   name: "이씨연구실",
@@ -310,7 +312,7 @@ ${L ? buyerFoot(L, code) : `<footer class="site-footer">
 }
 
 // 번역본 메뉴: 연구실 · 프로젝트 · 자료 · 문의 (한국어 하위 페이지 대신 같은 페이지 안 구역과 영문 가이드로)
-function bNav(code) { const H = HOME[code]; return [["#lab", H.nav[0]], ["#now", H.nav[1]], [PDF_BUYER, H.nav[2]], ["#contact", H.nav[3]]].map(([h, t]) => `<a href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
+function bNav(code) { const H = HOME[code]; return [["#lab", H.nav[0]], ["#now", H.nav[1]], [pdfBuyer(code), H.nav[2]], ["#contact", H.nav[3]]].map(([h, t]) => `<a href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
 function buyerFoot(L, code) { const H = HOME[code]; return `<footer class="site-footer">
   <div class="wrap">
     <div class="f-top">
@@ -890,7 +892,7 @@ for (const code of BUYER_ORDER) {
 <section class="section" id="lab">
   <div class="wrap split">
     <div class="label reveal"><p class="tag"><i></i>${LABELS[code].about}</p><h2>${H.aboutH}</h2></div>
-    <div class="prose reveal"><p>${H.about}</p><p class="acts"><a class="h-link" href="${PDF_BUYER}" download>${H.guide}</a>${H.guideNote ? `<span class="h-note">${H.guideNote}</span>` : ""}<a class="h-link" href="${APP}" target="_blank" rel="noopener">${H.start}</a></p></div>
+    <div class="prose reveal"><p>${H.about}</p><p class="acts"><a class="h-link" href="${pdfBuyer(code)}" download>${H.guide}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">${H.start}</a></p></div>
   </div>
 </section>
 
@@ -1129,7 +1131,7 @@ ${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서,
       <a class="c-card black reveal" href="${PDF_PROFILE}" download><p class="tag"><i></i>PDF · A4 가로 · 11쪽</p><span class="c-big">회사 소개서</span><p>이씨연구실 소개와 프로젝트 요약. 협업 · 제휴 · 투자 상대에게 보내는 자료입니다.</p></a>
       <a class="c-card reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · A4 가로 · 17쪽</p><span class="c-big">무역 웹앱 소개서</span><p>작동 방식, 기능별 실제 화면, 신뢰 · 보안, 데이터 출처, 다른 플랫폼과 비교, 요금, 시작하는 방법.</p></a>
       <a class="c-card reveal" href="${PDF_GUIDE}" download><p class="tag"><i></i>PDF · A4 세로 · 한국어</p><span class="c-big">사용자 가이드 · 제조사용</span><p>가입부터 상품 등록, 바이어 문의, 수수료까지 실제 화면으로 따라 합니다.</p></a>
-      <a class="c-card reveal" href="${PDF_BUYER}" download><p class="tag"><i></i>PDF · A4 세로 · English</p><span class="c-big">사용자 가이드 · 바이어용</span><p>해외 바이어용 영문 가이드. 가입, 부품 검색, 도착 원가, 견적 요청, 주문 진행.</p></a>
+      <a class="c-card reveal" href="${PDF_BUYER}" download><p class="tag"><i></i>PDF · A4 세로 · 10개 언어</p><span class="c-big">사용자 가이드 · 바이어용</span><p>해외 바이어용 가이드. 가입, 부품 검색, 도착 원가, 견적 요청, 주문 진행. 여기서는 영어판, 다른 9개 언어는 각 언어 홈페이지의 자료 메뉴에서 받습니다.</p></a>
     </div>
     <p class="acts" style="margin-top:28px"><a class="h-link" href="/guide/">제조사용 가이드 웹으로 보기</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">무역 서비스 바로 가기</a></p>
   </div>
@@ -1487,67 +1489,45 @@ const yymm = "2026년 12월";
     <dl style="margin:28px 0 0;display:grid;grid-template-columns:110px 1fr">${[["대표번호", INFO.tel], ["메일", INFO.email], ["서비스", "app.leessilab.com"], ["웹 가이드", "www.leessilab.com/guide/"], ["운영", `${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
   writeFileSync(join(ROOT, "_print", "guide.html"), printDoc("LEESSI LAB 무역 서비스 제조사 사용 가이드", "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`));
 }
-// ---- 바이어 사용 가이드 (A4 세로 · 영문) — 해외 바이어용. 화면은 assets/guide-buyer/*.jpg (영어 화면)
+// ---- 바이어 사용 가이드 (A4 세로) — 10개 언어. 문구는 tools/i18n-guide.mjs, 화면 속 버튼 이름은 tools/guide-labels.json (데모 앱에서 뽑음).
+// 화면: en = assets/guide-buyer/*.jpg, 그 밖 = assets/guide-buyer/<code>/*.jpg
 {
   const W = "210mm", H = "297mm";
-  const pg = (n, body, dark = false) => `<section class="pg${dark ? " dk" : ""}" style="width:${W};height:${H}">${body}<div class="ft"><span>LEESSI LAB · Buyer guide · operated by ${INFO.en}, Korea</span><span>${String(n).padStart(2, "0")}</span></div></section>`;
+  const LBL = JSON.parse(readFileSync(join(ROOT, "tools", "guide-labels.json"), "utf8"));
+  const SHOTS = [["g01-start"], ["g02-country"], ["g03-signup", 1], ["g05-search"], ["g06-bulk"], ["g07-product", 0, ["g07b-product-more"]], ["g08-landed"], ["g09-quote"], ["g11-deals"], ["g12-order"], ["g13-report", 0, ["g14-market"]]];
   const css = `
 .st h2{font-size:24px;margin-top:12px}.st .lead{margin:10px 0 0;font-size:13px;line-height:1.75}
 .st ul{margin:16px 0 0;padding:0;list-style:none}.st li{position:relative;padding:8px 0 8px 14px;border-top:1px solid #e5e7eb;font-size:11.5px;color:#4b5563;line-height:1.65}
 .st li::before{content:"";position:absolute;left:0;top:16px;width:5px;height:5px;border-radius:50%;background:#1450ff}
+[dir=rtl] .st li{padding:8px 14px 8px 0}[dir=rtl] .st li::before{left:auto;right:0}
 .st li b{color:#111}
 .st figure{margin:18px 0 0}.cont figure{width:86%;margin:16px auto 0}
 .toc{margin:30px 0 0;padding:0;list-style:none;columns:2;column-gap:28px}.toc li{display:flex;gap:10px;padding:9px 0;border-top:1px solid #2a2622;font-size:13px;break-inside:avoid}.toc span{color:#6f8cff;font-size:11px;letter-spacing:.06em;padding-top:2px}
 `;
-  const LIVE = "Live screen · app.leessilab.com";
-  const DEMO = "Example screen · demo data (company and product names are examples)";
-  const B = [
-    { t: "Open LEESSI LAB", shot: "g01-start", live: true,
-      lead: "Go to app.leessilab.com. The site opens in your browser’s language. You can switch to any of 30 languages at the top right.",
-      list: ["Choose <b>I want to buy</b> (overseas importer) and press <b>Next</b>.", "Buying on LEESSI LAB is free. There are no membership, listing or quote fees for buyers."] },
-    { t: "Choose your import country", shot: "g02-country", live: true,
-      lead: "Pick the country you import into. Prices and required documents are then shown for that country.",
-      list: [`${SVC.countries} countries are covered: the United States, Canada, Mexico, all 27 EU member states, the United Kingdom, Türkiye, China, Japan, Taiwan, India, Vietnam, Thailand, Indonesia and Saudi Arabia.`, "You can change it any time from <b>Import country</b> in the top bar."] },
-    { t: "Sign up with your company", shot: "g03-signup", live: true,
-      lead: "Enter your company name and country, then create your account with your email address. We send a confirmation email to finish sign-up.",
-      list: ["Company website and LEI (Legal Entity Identifier) are optional. If you enter an LEI, we check it against the GLEIF registry.", "Your phone number and email are not shown to suppliers."] },
-    { t: "Search for parts", shot: "g05-search",
-      lead: "Search by part name, model number, supplier or HS code. Each result shows the landed cost per unit for your country.",
-      list: ["The strip at the top shows what we check on every supplier: <b>business status</b> with the Korean tax office, <b>factory registration</b> in the public registry, <b>export record</b> from export declarations, and an official-source <b>landed cost</b>.", "Certification tags (for example ISO 9001, IATF 16949) and an <b>FTA</b> tag appear on each card when they apply.", "Only products reviewed by LEESSI LAB are listed."] },
-    { t: "Search many parts at once", shot: "g06-bulk",
-      lead: "Choose <b>Many at once</b> and paste a list, one item per line, with the quantity. You can paste the name and quantity columns straight from Excel.",
-      list: ["Up to 40 lines in one search. Any language works.", "Can’t find the part? Choose <b>Can’t find the part you need?</b> and describe it. The AI picks matching suppliers for you."] },
-    { t: "Read the product page", shot: "g07-product", more: [["g07b-product-more", DEMO]],
-      lead: "The big number is the all-in price to your port, per unit. Change the quantity or switch between sea and air to see it update.",
-      list: ["The bar splits the price into goods, transport, duty and fees.", "Warnings show extra duties that apply to the product, such as US Section 232 duties. Savings from a free trade agreement (for example KORUS) are shown too.", "<b>At a glance</b>: minimum order, production time, transit time, total time to receive, and how fast the supplier usually replies.", "Below that: compare with what you pay now, the shipping route, tasks on your side when importing, and the documents the supplier provides."] },
-    { t: "Check the landed cost details", shot: "g08-landed",
-      lead: "Open <b>View landed cost details</b> to see every line: goods, freight, insurance, import duty, additional duties, customs fees, broker fee and port delivery.",
-      list: ["Each rate shows its official source and date, such as the USITC tariff schedule or a central bank exchange rate.", "Values marked <b>estimate</b> are market estimates. Your forwarder’s quote is final.", "Import VAT you can reclaim is shown separately and not added to the total."] },
-    { t: "Request a quote", shot: "g09-quote",
-      lead: "Press <b>Request a quote</b>. The quantity and destination port are filled in. Add a message if you like, then press <b>Send</b>.",
-      list: ["The supplier is notified in the app and by email. Replies arrive in <b>Messages</b>.", "Messages are translated automatically. You write and read in your own language and can always view the original text.", "Drawings and specifications can be attached to messages."] },
-    { t: "Track your deals", shot: "g11-deals",
-      lead: "<b>Deals</b> lists the quote requests you sent and the orders in progress.",
-      list: ["A quote request shows <b>Awaiting reply</b> until the supplier answers.", "When the supplier turns your request into an order, it moves to <b>Orders in progress</b> with its current step."] },
-    { t: "Follow an order to delivery", shot: "g12-order",
-      lead: "Open an order to see where it is: <b>Production → Export prep → Transport → Customs clearance → Receive</b>.",
-      list: ["<b>Next step</b> tells you what to prepare on your side, with a link to the official rule (for example US CBP customs bonds).", "<b>Your tasks</b> is a checklist for your import. <b>Documents</b> shows which shipping documents are ready.", "<b>Summary for your customs broker</b> prints everything your broker needs on one page.", "You pay the supplier directly. LEESSI LAB does not hold your payment."] },
-    { t: "Approval report and market data", shot: "g13-report", more: [["g14-market", DEMO]],
-      lead: "Under <b>More</b>, <b>Approval report</b> creates an import review report for your manager or purchasing team, filled in with market statistics, duties, freight, exchange rates and landed cost from official sources.",
-      list: ["Pick a product and the report is ready to print or save as PDF.", "<b>Market data</b> shows how much Korea exports of molds, tools, piping and precision parts to your country, from official UN trade statistics (UN Comtrade)."] },
-  ];
-  const toc = [...B.map((s) => s.t), "Help"];
-  let n = 1;
-  const out = [pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%"><span class="lock">${logo()}<span><b>LEESSI LAB</b><br><em>KOREA SOURCING</em></span></span><div><p class="tag"><i></i>Buyer guide · ${new Date().toLocaleString("en-US", { month: "long", year: "numeric" })}</p><h1 style="margin-top:20px;font-size:40px;line-height:1.2">How to source<br>Korean parts on<br>LEESSI LAB</h1><p style="margin:16px 0 0;font-size:13.5px;color:#b8b0a5;line-height:1.8">From sign-up to your first order, step by step with real screens.<br>Company and product names on example screens are for illustration only.</p>
+  for (const code of GUIDE_ORDER) {
+    const G = BG[code], lab = { ...LBL.en, ...Object.fromEntries(Object.entries(LBL[code] || {}).filter(([, v]) => v)) };
+    const fill = (t) => t.replace(/\{(\w+)\}/g, (m, k) => k === "countries" ? SVC.countries : k === "op" ? INFO.en : lab[k] != null ? lab[k] : m);
+    const dir = code === "ar" ? "rtl" : "ltr";
+    const pg = (n, body, dark = false) => `<section class="pg${dark ? " dk" : ""}" style="width:${W};height:${H}">${body}<div class="ft"><span>${fill(G.ft)}</span><span>${String(n).padStart(2, "0")}</span></div></section>`;
+    const dirShots = code === "en" ? "" : code + "/";
+    const toc = [...G.steps.map((s) => s[0]), G.help];
+    const month = new Date().toLocaleString(BUYER[code] ? BUYER[code].locale.replace("_", "-") : "en-US", { month: "long", year: "numeric" });
+    let n = 1;
+    const out = [pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%"><span class="lock">${logo()}<span><b>LEESSI LAB</b><br><em>KOREA SOURCING</em></span></span><div><p class="tag"><i></i>${G.cover.tag} · ${month}</p><h1 style="margin-top:20px;font-size:40px;line-height:1.2">${G.cover.h1}</h1><p style="margin:16px 0 0;font-size:13.5px;color:#b8b0a5;line-height:1.8">${G.cover.sub}</p>
     <ol class="toc">${toc.map((t, i) => `<li><span>${String(i + 1).padStart(2, "0")}</span>${t}</li>`).join("")}</ol></div><p style="margin:0;font-size:11px;color:#8b847b">app.leessilab.com · ${INFO.email}</p></div>`, true)];
-  B.forEach((s, i) => {
-    const f = [[s.shot, s.live ? LIVE : DEMO], ...(s.more || [])];
-    const fig = ([src, cap]) => `<figure>${pShot(`../assets/guide-buyer/${src}.jpg`, cap)}<p class="cap">${cap}</p></figure>`;
-    out.push(pg(n++, `<div class="st"><p class="tag"><i></i>Step ${String(i + 1).padStart(2, "0")}</p><h2>${s.t}</h2><p class="lead">${s.lead}</p><ul>${s.list.map((l) => `<li>${l}</li>`).join("")}</ul>${fig(f[0])}</div>`));
-    if (f.length > 1) out.push(pg(n++, `<div class="st cont"><p class="tag"><i></i>Step ${String(i + 1).padStart(2, "0")} · continued</p><h2>${s.t}</h2>${f.slice(1).map(fig).join("")}</div>`));
-  });
-  out.push(pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%"><span class="lock">${logo()}<span><b>LEESSI LAB</b><br><em>KOREA SOURCING</em></span></span><div><p class="tag"><i></i>Help</p><h2 style="margin-top:16px;font-size:30px;line-height:1.3">Questions?<br>Email us.</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">Tell us the part, quantity and your import country, and we will help you find a Korean supplier. You can write in your own language.</p>
-    <dl style="margin:28px 0 0;display:grid;grid-template-columns:120px 1fr">${[["Email", INFO.email], ["Service", "app.leessilab.com"], ["Fees for buyers", "None. Searching, landed cost and quote requests are free."], ["Payment", "Paid directly to the supplier under the agreed terms."], ["Operator", `${INFO.en} (${INFO.name}), Republic of Korea · Business registration ${INFO.bizNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
-  writeFileSync(join(ROOT, "_print", "buyer-guide.html"), printDoc("LEESSI LAB Buyer guide", "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`).replace('<html lang="ko">', '<html lang="en">'));
+    G.steps.forEach(([t, lead, list], i) => {
+      const [shot, live, more = []] = SHOTS[i];
+      const f = [[shot, live ? G.live : G.demo], ...more.map((m) => [m, G.demo])];
+      const fig = ([src, cap]) => `<figure>${pShot(`../assets/guide-buyer/${dirShots}${src}.jpg`, cap)}<p class="cap">${cap}</p></figure>`;
+      const num = String(i + 1).padStart(2, "0");
+      out.push(pg(n++, `<div class="st"><p class="tag"><i></i>${G.step} ${num}</p><h2>${t}</h2><p class="lead">${fill(lead)}</p><ul>${list.map((l) => `<li>${fill(l)}</li>`).join("")}</ul>${fig(f[0])}</div>`));
+      if (f.length > 1) out.push(pg(n++, `<div class="st cont"><p class="tag"><i></i>${G.step} ${num} · ${G.cont}</p><h2>${t}</h2>${f.slice(1).map(fig).join("")}</div>`));
+    });
+    const E = G.end;
+    out.push(pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%"><span class="lock">${logo()}<span><b>LEESSI LAB</b><br><em>KOREA SOURCING</em></span></span><div><p class="tag"><i></i>${G.help}</p><h2 style="margin-top:16px;font-size:30px;line-height:1.3">${E.h}</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">${E.p}</p>
+    <dl style="margin:28px 0 0;display:grid;grid-template-columns:150px 1fr">${[[E.rows[0], INFO.email], [E.rows[1], "app.leessilab.com"], [E.rows[2], E.fees], [E.rows[3], E.pay], [E.rows[4], `${INFO.en} (${INFO.name}), ${E.reg} ${INFO.bizNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
+    const file = code === "en" ? "buyer-guide.html" : `buyer-guide-${code}.html`;
+    writeFileSync(join(ROOT, "_print", file), printDoc(G.title, "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`).replace('<html lang="ko">', `<html lang="${code}" dir="${dir}">`));
+  }
 }
 console.log("wrote _print/profile.html trade.html guide.html buyer-guide.html");

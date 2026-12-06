@@ -13,6 +13,7 @@ const JOBS = [
   ["trade.html", "leessilab-trade-service.pdf", 11.69, 8.27],
   ["guide.html", "leessilab-seller-guide.pdf", 8.27, 11.69],
   ["buyer-guide.html", "leessilab-buyer-guide.pdf", 8.27, 11.69],
+  ...["es", "pt", "vi", "id", "ar", "tr", "pl", "hu", "sk"].map((c) => [`buyer-guide-${c}.html`, `leessilab-buyer-guide-${c}.pdf`, 8.27, 11.69]),
 ];
 const PORT = 9361;
 const proc = spawn(EDGE, ["--headless=new", `--remote-debugging-port=${PORT}`, `--user-data-dir=${join(tmpdir(), "leessi-pdf-" + Date.now())}`, "--allow-file-access-from-files", "about:blank"], { stdio: "ignore" });
