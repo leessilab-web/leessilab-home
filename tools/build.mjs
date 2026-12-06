@@ -258,6 +258,7 @@ function layout({ path, title, description, current, body, L = null, code = "ko"
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="naver-site-verification" content="ed1883bafda49ec1aa89f8574a900bd857cddfed">
 <title>${fullTitle}</title>
 <meta name="description" content="${description}">
 <link rel="canonical" href="${url}">
