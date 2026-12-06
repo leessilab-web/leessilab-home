@@ -259,11 +259,11 @@ function layout({ path, title, description, current, body, L = null, code = "ko"
 <link rel="canonical" href="${url}">
 <meta name="theme-color" content="#0b0a09">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="${INFO.name}">
+<meta property="og:site_name" content="${L ? INFO.en : INFO.name}">
 <meta property="og:title" content="${fullTitle}">
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}/assets/og.png">
+<meta property="og:image" content="${SITE}/assets/${L ? `projects/trade-app-${code}.jpg` : "og.png"}">
 <meta property="og:locale" content="${L ? L.locale : "ko_KR"}">
 ${L || path === "/" ? hreflangs : ""}
 <meta name="twitter:card" content="summary_large_image">
@@ -845,7 +845,7 @@ for (const code of BUYER_ORDER) {
   const stage = `<span class="stage" aria-label="${H.stageLabel}: ${H.stages[T0.stage - 1]}">${H.stages.map((_, i) => `<i class="${i < T0.stage ? "on" : ""}"></i>`).join("")}<b>${H.stages[T0.stage - 1]}</b></span>`;
   const scene = heroScene.replace(/aria-label="[^"]*"/, 'aria-hidden="true"').replace('role="img" ', "");
   pages[`/${code}/`] = layout({
-    path: `/${code}/`, title: `${INFO.en} · ${INFO.name}`, description: H.desc, current: "", L, code,
+    path: `/${code}/`, title: `${INFO.en} · ${H.trade.kind}`, description: H.desc, current: "", L, code,
     body: `
 <section class="dark hero">
   <div class="wrap">
