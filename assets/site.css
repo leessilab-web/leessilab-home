@@ -466,6 +466,7 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 
 /* 소개서 · 가이드 페이지: 문서 네 개 */
 .c-cards.docs4 { grid-template-columns: repeat(2, 1fr); }
+.c-cards.docs4 > .wide { grid-column: 1 / -1; }
 @media (max-width: 760px) { .c-cards.docs4 { grid-template-columns: 1fr; } }
 
 /* 2026-12-05 구조 개편: 프로젝트 카드 · 무역 서비스 하위 메뉴 */
