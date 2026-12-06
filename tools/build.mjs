@@ -14,7 +14,7 @@ import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
 import { BUYER, BUYER_ORDER, ADDRESS_EN } from "./i18n-buyer.mjs";
 import { HOME } from "./i18n-home.mjs";
-import { SIDE } from "./i18n-home-side.mjs";
+import { SIDE, LABELS } from "./i18n-home-side.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
@@ -864,17 +864,17 @@ for (const code of BUYER_ORDER) {
 
 <section class="section first">
   <div class="wrap">
-    ${statsRow(H.stats)}
+    ${statsRow([LABELS[code].stat, ...H.stats.slice(1)])}
   </div>
 </section>
 
 <section class="section" id="now">
   <div class="wrap">
-    ${secHead("Projects", H.projH, H.projSub)}
+    ${secHead(LABELS[code].proj, H.projH, LABELS[code].sub)}
     <div class="pcards one">
       <a class="pcard reveal" href="${APP}" target="_blank" rel="noopener">
         <span class="pc-media"><img src="/assets/projects/trade-app-${code}.jpg" alt="${H.trade.alt}" width="1200" height="750" loading="lazy" decoding="async"></span>
-        <span class="pc-body"><span class="tag"><i></i>Project 01</span><b class="pc-t">${H.trade.name}</b><span class="pc-k">${H.trade.kind}</span><span class="pc-d">${H.trade.tagline}</span><span class="pc-f">${stage}${ARROW}</span></span>
+        <span class="pc-body"><span class="tag"><i></i>${LABELS[code].p01}</span><b class="pc-t">${H.trade.name}</b><span class="pc-k">${H.trade.kind}</span><span class="pc-d">${H.trade.tagline}</span><span class="pc-f">${stage}${ARROW}</span></span>
       </a>
       <div class="pside reveal">
         <p class="tag"><i></i>${SIDE[code].k}</p>
@@ -889,7 +889,7 @@ for (const code of BUYER_ORDER) {
 
 <section class="section" id="lab">
   <div class="wrap split">
-    <div class="label reveal"><p class="tag"><i></i>About</p><h2>${H.aboutH}</h2></div>
+    <div class="label reveal"><p class="tag"><i></i>${LABELS[code].about}</p><h2>${H.aboutH}</h2></div>
     <div class="prose reveal"><p>${H.about}</p><p class="acts"><a class="h-link" href="${PDF_BUYER}" download>${H.guide}</a>${H.guideNote ? `<span class="h-note">${H.guideNote}</span>` : ""}<a class="h-link" href="${APP}" target="_blank" rel="noopener">${H.start}</a></p></div>
   </div>
 </section>
@@ -897,7 +897,7 @@ for (const code of BUYER_ORDER) {
 <section class="section tight" id="contact">
   <div class="wrap">
     <a class="cbox reveal" href="mailto:${INFO.email}">
-      <div><p class="tag"><i></i>${H.contactK}</p><h2>${H.contactH}</h2><p>${H.contact}</p></div>
+      <div><p class="tag"><i></i>${H.contactK}</p><h2>${H.contactH}</h2><p>${H.contact} ${LABELS[code].tz}</p></div>
       <span class="btn">${H.contactBtn} ${btnArrow}</span>
     </a>
   </div>
