@@ -34,6 +34,7 @@ const INFO = {
   address: "경기도 수원시 권선구 칠보로129번길 7, 지하1층 (호매실동)",
   addressQuery: "수원시 권선구 칠보로129번길 7",
   ceo: "이준연",
+  ceoEn: "LEE JUNYEON",   // 여권 영문 표기 (대표 확인 2026-12-06)
   privacyOfficer: "이준연", // 개인정보 보호책임자
   mailOrderNo: "", // 통신판매업 신고번호. 신고증을 받으면 입력하세요 (예: 제2026-수원권선-0000호)
   lawEffective: "2026년 12월 4일", // 약관·방침 시행일 (/terms/ /privacy/ /refund/)
@@ -321,7 +322,7 @@ function buyerFoot(L, code) { const H = HOME[code]; return `<footer class="site-
     </div>
     <p class="f-family">${H.family}</p>
     <div class="f-info">
-      <p>${L.company} ${INFO.name} (${INFO.en}) <i class="sep"></i> ${L.rep} ${INFO.ceo} <i class="sep"></i> ${L.bizNo} ${INFO.bizNo}</p>
+      <p>${L.company} ${INFO.name} (${INFO.en}) <i class="sep"></i> ${L.rep} ${INFO.ceo} (${INFO.ceoEn}) <i class="sep"></i> ${L.bizNo} ${INFO.bizNo}</p>
       <p>${ADDRESS_EN}</p>
       <p><a href="mailto:${INFO.email}">${INFO.email}</a></p>
     </div>
@@ -943,7 +944,7 @@ ${pageHead(title, sub)}
 <section class="section">
   <div class="wrap split">
     <div class="label"><h2>${m.section}</h2><p>${INFO.name} · ${INFO.en}</p></div>
-    <article class="doc"${code === "ko" ? "" : ` lang="${code}"`}${TRADE_RTL.has(code) ? ' dir="rtl"' : ""}><p class="meta">${meta}</p>${tradeDoc(`${doc}.${code}.md`)}${foot}</article>
+    <article class="doc"${code === "ko" ? "" : ` lang="${code}"`}${TRADE_RTL.has(code) ? ' dir="rtl"' : ""}><p class="meta">${meta}</p>${code === "ko" ? tradeDoc(`${doc}.${code}.md`) + foot : (tradeDoc(`${doc}.${code}.md`) + foot).split(INFO.ceo).join(`${INFO.ceo} (${INFO.ceoEn})`)}</article>
   </div>
 </section>`,
     });
