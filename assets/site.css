@@ -505,10 +505,7 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 .nav .lang li a { display: block; padding: 9px 12px; border: 0; border-radius: 9px; font-size: 14.5px; font-weight: 500; color: var(--ink); }
 .nav .lang li a:hover { background: var(--soft); }
 .nav .lang li a[aria-current] { font-weight: 700; color: var(--blue); }
-.price-cards.three { grid-template-columns: repeat(3, 1fr); }
 .h-note { font-size: 13px; opacity: .6; }
-@media (max-width: 900px) { .price-cards.three { grid-template-columns: 1fr; } }
-@media (max-width: 760px) { .nav a.bl { display: none; } }
 /* 오른쪽에서 왼쪽으로 쓰는 언어(아랍어): 건너뛰기 링크가 왼쪽으로 가로 스크롤을 만들지 않게 */
 [dir="rtl"] .skip { left: auto; right: -999px; }
 [dir="rtl"] .skip:focus { right: 8px; }

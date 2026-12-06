@@ -13,6 +13,7 @@ import { fileURLToPath } from "node:url";
 import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
 import { BUYER, BUYER_ORDER, ADDRESS_EN } from "./i18n-buyer.mjs";
+import { HOME } from "./i18n-home.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
@@ -224,7 +225,6 @@ const PROJECTS = [
 const btnArrow = ARROW.replace('class="arrow"', "");
 const startBtn = (label = "서비스 바로 가기", cls = "btn") => `<a class="${cls}" href="${APP}" target="_blank" rel="noopener">${label} ${btnArrow}</a>`;
 const brandMark = `${logo()}<span class="bn">${INFO.name}</span><span class="be">${INFO.en}</span>`;
-const brandMarkEn = `${logo()}<span class="bn">LEESSI LAB</span><span class="be">KOREA SOURCING</span>`;
 
 // ---- 언어 선택 (2026-12-06): 한국어 사이트 + 해외 바이어용 /{code}/ 페이지. 고른 언어는 localStorage "ll-lang"에 저장 (site.js)
 const GLOBE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9M12 3c-2.6 2.6-3.9 5.6-3.9 9s1.3 6.4 3.9 9"/></svg>`;
@@ -278,8 +278,8 @@ ${path === "/" || path === "/projects/trade/" ? LANG_REDIRECT : ""}
 <a class="skip" href="#main">${L ? L.skip : "본문으로 건너뛰기"}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="${L ? `/${code}/` : "/"}" aria-label="${L ? "LEESSI LAB" : `${INFO.name} 홈`}">${L ? brandMarkEn : brandMark}</a>
-    <nav class="nav" aria-label="${L ? "LEESSI LAB" : "주 메뉴"}">${L ? bNav(L, "bl") + `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">${L.nav.start}</a>` : nav + (TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : "")}${langSwitch(code)}</nav>
+    <a class="brand" href="${L ? `/${code}/` : "/"}" aria-label="${INFO.name} · ${INFO.en}">${brandMark}</a>
+    <nav class="nav" aria-label="${L ? "LEESSI LAB" : "주 메뉴"}">${L ? bNav(code) : nav + (TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : "")}${langSwitch(code)}</nav>
   </div>
 </header>
 <main id="main">
@@ -308,18 +308,19 @@ ${L ? buyerFoot(L, code) : `<footer class="site-footer">
 `;
 }
 
-function bNav(L, cls = "") { return [["#how", L.nav.how], ["#products", L.nav.items], ["${PDF_BUYER}", L.nav.guide], ["#contact", L.nav.contact]].map(([h, t]) => `<a${cls ? ` class="${cls}"` : ""} href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
-function buyerFoot(L, code) { return `<footer class="site-footer">
+// 번역본 메뉴: 연구실 · 프로젝트 · 자료 · 문의 (한국어 하위 페이지 대신 같은 페이지 안 구역과 영문 가이드로)
+function bNav(code) { const H = HOME[code]; return [["#lab", H.nav[0]], ["#now", H.nav[1]], [PDF_BUYER, H.nav[2]], ["#contact", H.nav[3]]].map(([h, t]) => `<a href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
+function buyerFoot(L, code) { const H = HOME[code]; return `<footer class="site-footer">
   <div class="wrap">
     <div class="f-top">
-      <a class="brand" href="/${code}/">${brandMarkEn}</a>
-      <nav aria-label="LEESSI LAB">${bNav(L)}</nav>
+      <a class="brand" href="/${code}/">${brandMark}</a>
+      <nav aria-label="${INFO.en}">${bNav(code)}</nav>
     </div>
-    <p class="f-family">${L.family}</p>
+    <p class="f-family">${H.family}</p>
     <div class="f-info">
       <p>${L.company} ${INFO.name} (${INFO.en}) <i class="sep"></i> ${L.rep} ${INFO.ceo} <i class="sep"></i> ${L.bizNo} ${INFO.bizNo}</p>
       <p>${ADDRESS_EN}</p>
-      <p><a href="mailto:${INFO.email}">${INFO.email}</a> <i class="sep"></i> app.leessilab.com</p>
+      <p><a href="mailto:${INFO.email}">${INFO.email}</a></p>
     </div>
     <p class="legal"><a href="/trade/${code}/terms/">${L.terms}</a><a href="/trade/${code}/privacy/"><b>${L.privacy}</b></a><span>©${new Date().getFullYear()} ${INFO.name} ${INFO.en}</span></p>
   </div>
@@ -835,24 +836,25 @@ pages["/terms/"] = movedPage("/trade/terms/", "이용약관");
 pages["/privacy/"] = movedPage("/trade/privacy/", "개인정보처리방침");
 pages["/refund/"] = movedPage("/trade/terms/", "이용약관");
 
-// ---------------------------------------------------------------- 해외 바이어용 페이지 /{code}/ (2026-12-06)
-// 문구는 tools/i18n-buyer.mjs. 품목 HS 코드는 ITEMS와 같게.
+// ---------------------------------------------------------------- 첫 화면 번역본 /{code}/ (2026-12-06)
+// 한국어 첫 화면(/)과 같은 구성 · 같은 디자인. 문구는 tools/i18n-home.mjs, 언어 이름표는 i18n-buyer.mjs.
+// 무역 서비스 카드 사진은 그 언어로 연 app.leessilab.com 첫 화면 (assets/projects/trade-app-{code}.jpg, 1200x750).
 for (const code of BUYER_ORDER) {
-  const L = BUYER[code];
-  const n = (t) => String(t).replace("{countries}", SVC.countries).replace("{langs}", SVC.langs);
+  const L = BUYER[code], H = HOME[code], T0 = PROJECTS[0];
+  const stage = `<span class="stage" aria-label="${H.stageLabel}: ${H.stages[T0.stage - 1]}">${H.stages.map((_, i) => `<i class="${i < T0.stage ? "on" : ""}"></i>`).join("")}<b>${H.stages[T0.stage - 1]}</b></span>`;
   const scene = heroScene.replace(/aria-label="[^"]*"/, 'aria-hidden="true"').replace('role="img" ', "");
   pages[`/${code}/`] = layout({
-    path: `/${code}/`, title: L.title, description: L.desc, current: "", L, code,
+    path: `/${code}/`, title: `${INFO.en} · ${INFO.name}`, description: H.desc, current: "", L, code,
     body: `
 <section class="dark hero">
   <div class="wrap">
     <div class="h-copy">
-      <p class="eyebrow"><i></i>${L.eyebrow}</p>
-      <h1>${L.h1}</h1>
-      <p class="lead">${L.lead}</p>
+      <p class="eyebrow"><i></i>LEESSI LAB · B1 Studio</p>
+      <h1>${H.h1}</h1>
+      <p class="lead">${H.lead}</p>
       <div class="acts">
-        ${startBtn(L.nav.start, "btn white")}
-        <a class="h-link" href="${PDF_BUYER}" download>${L.ctaGuide}</a>${L.guideNote ? `<span class="h-note">${L.guideNote}</span>` : ""}
+        <a class="btn white" href="#now">${H.btnNow} ${btnArrow}</a>
+        <a class="h-link" href="#lab">${H.btnLab}</a>
       </div>
     </div>
     ${scene}
@@ -860,54 +862,35 @@ for (const code of BUYER_ORDER) {
 </section>
 
 <section class="section first">
-  <div class="wrap">${statsRow(L.stats.map(([b, t]) => [n(b), n(t)]))}</div>
-</section>
-
-<section class="section">
   <div class="wrap">
-    ${secHead(L.whyK, L.whyH)}
-    ${featureGrid(L.why)}
+    ${statsRow(H.stats)}
   </div>
 </section>
 
-<section class="section" id="how">
+<section class="section" id="now">
   <div class="wrap">
-    ${secHead(L.howK, L.howH)}
-    <div class="reveal">${lineCols(L.how)}</div>
+    ${secHead("Projects", H.projH, H.projSub)}
+    <div class="pcards one">
+      <a class="pcard reveal" href="${APP}" target="_blank" rel="noopener">
+        <span class="pc-media"><img src="/assets/projects/trade-app-${code}.jpg" alt="${H.trade.alt}" width="1200" height="750" loading="lazy" decoding="async"></span>
+        <span class="pc-body"><span class="tag"><i></i>Project 01</span><b class="pc-t">${H.trade.name}</b><span class="pc-k">${H.trade.kind}</span><span class="pc-d">${H.trade.tagline}</span><span class="pc-f">${stage}${ARROW}</span></span>
+      </a>
+    </div>
   </div>
 </section>
 
-<section class="section" id="products">
-  <div class="wrap">
-    ${secHead(L.itemsK, L.itemsH)}
-    <ul class="item-chips reveal">
-      ${L.items.map((t, i) => `<li><b>${t}</b><span>${ITEMS[i][1].replace(" 등", "")}</span></li>`).join("\n      ")}
-    </ul>
-    <p class="fine reveal">${L.itemsNote}</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    ${secHead(L.priceK, L.priceH)}
-    <ul class="price-cards three reveal">
-      ${L.price.map(([k, v, d], i) => `<li${i === 2 ? ' class="hi"' : ""}><p class="k">${k}</p><p class="v">${v}</p><p>${d}</p></li>`).join("\n      ")}
-    </ul>
-  </div>
-</section>
-
-<section class="section">
+<section class="section" id="lab">
   <div class="wrap split">
-    <div class="label reveal"><p class="tag"><i></i>${L.opK}</p><h2>${L.opH}</h2></div>
-    <div class="prose reveal"><p>${L.op}</p><p class="fine">${L.bizNo} ${INFO.bizNo} · ${ADDRESS_EN}</p></div>
+    <div class="label reveal"><p class="tag"><i></i>About</p><h2>${H.aboutH}</h2></div>
+    <div class="prose reveal"><p>${H.about}</p><p class="acts"><a class="h-link" href="${PDF_BUYER}" download>${H.guide}</a>${H.guideNote ? `<span class="h-note">${H.guideNote}</span>` : ""}<a class="h-link" href="${APP}" target="_blank" rel="noopener">${H.start}</a></p></div>
   </div>
 </section>
 
 <section class="section tight" id="contact">
   <div class="wrap">
     <a class="cbox reveal" href="mailto:${INFO.email}">
-      <div><p class="tag"><i></i>${L.contactK}</p><h2>${L.contactH}</h2><p>${L.contact}</p></div>
-      <span class="btn">${L.contactBtn} ${btnArrow}</span>
+      <div><p class="tag"><i></i>${H.contactK}</p><h2>${H.contactH}</h2><p>${H.contact}</p></div>
+      <span class="btn">${H.contactBtn} ${btnArrow}</span>
     </a>
   </div>
 </section>`,
