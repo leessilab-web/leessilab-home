@@ -3,6 +3,8 @@
 // data-site="seo"|"home". 홈페이지에서는 앱으로 가는 링크에 첫 유입(ls_ft)을 붙여 넘김
 (function () {
   var S = "https://leessilab-signal.bori-ai-server.workers.dev/t", K = "leessi.ft", el = document.currentScript, site = (el && el.getAttribute("data-site")) || "seo";
+  // leessi.notrack: 운영자 기기 (앱에 운영자로 로그인하면 켜짐, 같은 주소 app.leessilab.com 의 검색용 페이지도 제외). 홈페이지는 주소에 ?lsnotrack=1 을 한 번 붙여 열면 그 기기 제외
+  try { if (/[?&]lsnotrack=1/.test(location.search)) localStorage.setItem("leessi.notrack", "1"); if (localStorage.getItem("leessi.notrack") === "1") return; } catch (e) { /* 저장 불가 */ }
   try { if (navigator.doNotTrack === "1") return; if (/[?&]lsdebug=1/.test(location.search)) sessionStorage.setItem("lsdebug", "1"); } catch (e) { return; }
   // 2026-12-06: 방문 기록은 바로 보냄(익명 집계). 브라우저에 첫 유입 저장·탭 표시는 처리방침 개정 시행일(2026-12-13 한국 0시)부터
   var full = Date.now() >= Date.parse("2026-12-12T15:00:00Z");
