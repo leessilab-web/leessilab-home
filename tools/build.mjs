@@ -14,6 +14,7 @@ import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
 import { BUYER, BUYER_ORDER, ADDRESS_EN } from "./i18n-buyer.mjs";
 import { HOME } from "./i18n-home.mjs";
+import { SIDE } from "./i18n-home-side.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
@@ -875,6 +876,13 @@ for (const code of BUYER_ORDER) {
         <span class="pc-media"><img src="/assets/projects/trade-app-${code}.jpg" alt="${H.trade.alt}" width="1200" height="750" loading="lazy" decoding="async"></span>
         <span class="pc-body"><span class="tag"><i></i>Project 01</span><b class="pc-t">${H.trade.name}</b><span class="pc-k">${H.trade.kind}</span><span class="pc-d">${H.trade.tagline}</span><span class="pc-f">${stage}${ARROW}</span></span>
       </a>
+      <div class="pside reveal">
+        <p class="tag"><i></i>${SIDE[code].k}</p>
+        <h3>${SIDE[code].h}</h3>
+        <ol>${SIDE[code].list.map(([t, d], i) => `<li><span class="n">0${i + 1}</span><div><b>${t}</b><p>${d}</p></div></li>`).join("")}</ol>
+        <div class="ps-items"><span>${SIDE[code].itemsK}</span><p>${SIDE[code].items.join(" · ")}</p></div>
+        <p class="ps-free">${SIDE[code].free}</p>
+      </div>
     </div>
   </div>
 </section>

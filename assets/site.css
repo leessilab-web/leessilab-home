@@ -511,3 +511,17 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 [dir="rtl"] .skip:focus { right: 8px; }
 [dir="rtl"] .btn svg, [dir="rtl"] .arrow { transform: scaleX(-1); }
 @media (max-width: 560px) { .lang summary span { display: none; } .nav { gap: 12px; } .brand { margin-right: 10px; } }
+
+/* 해외 언어판: 프로젝트 칸 오른쪽 — 바이어에게 하는 일 (2026-12-06) */
+.pside { display: flex; flex-direction: column; padding: 6px 4px 0; }
+.pside h3 { font-size: 23px; letter-spacing: -.03em; line-height: 1.35; margin: 12px 0 22px; }
+.pside ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.pside li { display: grid; grid-template-columns: 34px 1fr; gap: 10px; }
+.pside .n { font-size: 13px; font-weight: 700; color: var(--blue); padding-top: 2px; }
+.pside li b { display: block; font-size: 16px; letter-spacing: -.02em; }
+.pside li p { margin: 4px 0 0; font-size: 14.5px; line-height: 1.7; color: var(--ink-2); }
+.ps-items { margin-top: 28px; padding: 18px 20px; border-radius: 14px; background: var(--soft); }
+.ps-items span { font-size: 13px; font-weight: 700; color: var(--mute); }
+.ps-items p { margin: 6px 0 0; font-size: 14.5px; line-height: 1.7; color: var(--ink); }
+.ps-free { margin: 16px 0 0; font-size: 14px; font-weight: 600; color: var(--blue); }
+@media (max-width: 760px) { .pside { padding-top: 12px; } }
