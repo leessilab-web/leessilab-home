@@ -4,6 +4,13 @@
 // 3) 어두운 구역: 마우스를 따라 움직이는 조명, 떠다니는 먼지 빛
 // 4) 카드: 마우스 쪽으로 살짝 기울고 빛이 비침 · 버튼: 커서 쪽으로 살짝 끌려옴
 (function () {
+  // 0) 언어 선택: 고른 언어를 저장하고(다음 방문에 자동 이동 안 함), 바깥을 누르면 메뉴를 닫음
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-lang]");
+    if (a) { try { localStorage.setItem("ll-lang", a.getAttribute("data-lang")); } catch (_) {} }
+    document.querySelectorAll("details.lang[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); });
+  });
+
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var fine = window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches;
 

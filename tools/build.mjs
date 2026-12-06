@@ -12,6 +12,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
+import { BUYER, BUYER_ORDER, ADDRESS_EN } from "./i18n-buyer.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
@@ -223,13 +224,22 @@ const PROJECTS = [
 const btnArrow = ARROW.replace('class="arrow"', "");
 const startBtn = (label = "서비스 바로 가기", cls = "btn") => `<a class="${cls}" href="${APP}" target="_blank" rel="noopener">${label} ${btnArrow}</a>`;
 const brandMark = `${logo()}<span class="bn">${INFO.name}</span><span class="be">${INFO.en}</span>`;
+const brandMarkEn = `${logo()}<span class="bn">LEESSI LAB</span><span class="be">KOREA SOURCING</span>`;
+
+// ---- 언어 선택 (2026-12-06): 한국어 사이트 + 해외 바이어용 /{code}/ 페이지. 고른 언어는 localStorage "ll-lang"에 저장 (site.js)
+const GLOBE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9M12 3c-2.6 2.6-3.9 5.6-3.9 9s1.3 6.4 3.9 9"/></svg>`;
+const LANG_LIST = [["ko", "한국어", "/"], ...BUYER_ORDER.map((c) => [c, BUYER[c].name, `/${c}/`])];
+const langSwitch = (code) => `<details class="lang"><summary aria-label="${code === "ko" ? "언어" : BUYER[code].langLabel}">${GLOBE}<span>${code === "ko" ? "KO" : BUYER[code].short}</span></summary><ul>${LANG_LIST.map(([c, n, h]) => `<li><a href="${h}" lang="${c}" hreflang="${c}" data-lang="${c}"${c === code ? ' aria-current="true"' : ""}>${n}</a></li>`).join("")}</ul></details>`;
+// 브라우저 언어가 한국어가 아니고 직접 고른 적이 없으면 바이어 페이지로 (바이어 = 브라우저 언어 기본, 직접 고르면 그게 우선)
+const LANG_REDIRECT = `<script>(function(){try{if(localStorage.getItem("ll-lang")||/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=l.split("-")[0];if(!c||c==="ko")return;var S=${JSON.stringify(BUYER_ORDER)};location.replace("/"+(S.indexOf(c)>=0?c:"en")+"/")}catch(e){}})()</script>`;
+const hreflangs = [`<link rel="alternate" hreflang="ko" href="${SITE}/">`, ...BUYER_ORDER.map((c) => `<link rel="alternate" hreflang="${c}" href="${SITE}/${c}/">`), `<link rel="alternate" hreflang="x-default" href="${SITE}/en/">`].join("\n");
 // 무역 서비스가 이씨연구실 소속임을 보여 주는 표시 (카드 · 상세 · 바닥글 공통)
 
 // 무역 서비스에 딸린 페이지 (머리글에 '서비스 바로 가기', 본문 위에 무역 서비스 하위 메뉴)
 const TRADE_PATHS = ["/projects/trade/", "/guide/", "/story/"];
-function layout({ path, title, description, current, body }) {
+function layout({ path, title, description, current, body, L = null, code = "ko" }) {
   const url = SITE + path;
-  const fullTitle = title ? `${title} — ${INFO.name}` : `${INFO.name} · ${INFO.en}`;
+  const fullTitle = L ? title : title ? `${title} — ${INFO.name}` : `${INFO.name} · ${INFO.en}`;
   const nav = [
     ["/lab/", "연구실", "lab"],
     ["/projects/", "프로젝트", "projects"],
@@ -239,7 +249,7 @@ function layout({ path, title, description, current, body }) {
     .map(([href, label, key]) => `<a href="${href}"${current === key ? ' aria-current="page"' : ""}>${label}</a>`)
     .join("");
   return `<!doctype html>
-<html lang="ko" class="no-js">
+<html lang="${code}"${L && L.dir ? ` dir="${L.dir}"` : ""} class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -253,7 +263,8 @@ function layout({ path, title, description, current, body }) {
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}/assets/og.png">
-<meta property="og:locale" content="ko_KR">
+<meta property="og:locale" content="${L ? L.locale : "ko_KR"}">
+${L || path === "/" ? hreflangs : ""}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -261,19 +272,20 @@ function layout({ path, title, description, current, body }) {
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/site.css?v=${CSS_V}">
 <script>document.documentElement.classList.remove("no-js")</script>
+${path === "/" || path === "/projects/trade/" ? LANG_REDIRECT : ""}
 </head>
 <body>
-<a class="skip" href="#main">본문으로 건너뛰기</a>
+<a class="skip" href="#main">${L ? L.skip : "본문으로 건너뛰기"}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="${INFO.name} 홈">${brandMark}</a>
-    <nav class="nav" aria-label="주 메뉴">${nav}${TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : ""}</nav>
+    <a class="brand" href="${L ? `/${code}/` : "/"}" aria-label="${L ? "LEESSI LAB" : `${INFO.name} 홈`}">${L ? brandMarkEn : brandMark}</a>
+    <nav class="nav" aria-label="${L ? "LEESSI LAB" : "주 메뉴"}">${L ? bNav(L, "bl") + `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">${L.nav.start}</a>` : nav + (TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : "")}${langSwitch(code)}</nav>
   </div>
 </header>
 <main id="main">
 ${body}
 </main>
-<footer class="site-footer">
+${L ? buyerFoot(L, code) : `<footer class="site-footer">
   <div class="wrap">
     <div class="f-top">
       <a class="brand" href="/">${brandMark}</a>
@@ -288,13 +300,30 @@ ${body}
     </div>
     <p class="legal"><a href="/trade/terms/">이용약관</a><a href="/trade/privacy/"><b>개인정보처리방침</b></a><span>©${new Date().getFullYear()} ${INFO.name} ${INFO.en}</span></p>
   </div>
-</footer>
+</footer>`}
 <script src="/assets/site.js?v=${ver("site.js")}" defer></script>
 <script src="/assets/ls-track.js?v=${ver("ls-track.js")}" data-site="home" defer></script>
 </body>
 </html>
 `;
 }
+
+function bNav(L, cls = "") { return [["#how", L.nav.how], ["#products", L.nav.items], ["${PDF_BUYER}", L.nav.guide], ["#contact", L.nav.contact]].map(([h, t]) => `<a${cls ? ` class="${cls}"` : ""} href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
+function buyerFoot(L, code) { return `<footer class="site-footer">
+  <div class="wrap">
+    <div class="f-top">
+      <a class="brand" href="/${code}/">${brandMarkEn}</a>
+      <nav aria-label="LEESSI LAB">${bNav(L)}</nav>
+    </div>
+    <p class="f-family">${L.family}</p>
+    <div class="f-info">
+      <p>${L.company} ${INFO.name} (${INFO.en}) <i class="sep"></i> ${L.rep} ${INFO.ceo} <i class="sep"></i> ${L.bizNo} ${INFO.bizNo}</p>
+      <p>${ADDRESS_EN}</p>
+      <p><a href="mailto:${INFO.email}">${INFO.email}</a> <i class="sep"></i> app.leessilab.com</p>
+    </div>
+    <p class="legal"><a href="/trade/${code}/terms/">${L.terms}</a><a href="/trade/${code}/privacy/"><b>${L.privacy}</b></a><span>©${new Date().getFullYear()} ${INFO.name} ${INFO.en}</span></p>
+  </div>
+</footer>`; }
 
 const pageHead = (h1, sub, kicker = "LEESSI LAB") => `
 <section class="dark page-head">
@@ -805,6 +834,85 @@ ${pageHead(title, sub, "Policy")}
 pages["/terms/"] = movedPage("/trade/terms/", "이용약관");
 pages["/privacy/"] = movedPage("/trade/privacy/", "개인정보처리방침");
 pages["/refund/"] = movedPage("/trade/terms/", "이용약관");
+
+// ---------------------------------------------------------------- 해외 바이어용 페이지 /{code}/ (2026-12-06)
+// 문구는 tools/i18n-buyer.mjs. 품목 HS 코드는 ITEMS와 같게.
+for (const code of BUYER_ORDER) {
+  const L = BUYER[code];
+  const n = (t) => String(t).replace("{countries}", SVC.countries).replace("{langs}", SVC.langs);
+  const scene = heroScene.replace(/aria-label="[^"]*"/, 'aria-hidden="true"').replace('role="img" ', "");
+  pages[`/${code}/`] = layout({
+    path: `/${code}/`, title: L.title, description: L.desc, current: "", L, code,
+    body: `
+<section class="dark hero">
+  <div class="wrap">
+    <div class="h-copy">
+      <p class="eyebrow"><i></i>${L.eyebrow}</p>
+      <h1>${L.h1}</h1>
+      <p class="lead">${L.lead}</p>
+      <div class="acts">
+        ${startBtn(L.nav.start, "btn white")}
+        <a class="h-link" href="${PDF_BUYER}" download>${L.ctaGuide}</a>${L.guideNote ? `<span class="h-note">${L.guideNote}</span>` : ""}
+      </div>
+    </div>
+    ${scene}
+  </div>
+</section>
+
+<section class="section first">
+  <div class="wrap">${statsRow(L.stats.map(([b, t]) => [n(b), n(t)]))}</div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead(L.whyK, L.whyH)}
+    ${featureGrid(L.why)}
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    ${secHead(L.howK, L.howH)}
+    <div class="reveal">${lineCols(L.how)}</div>
+  </div>
+</section>
+
+<section class="section" id="products">
+  <div class="wrap">
+    ${secHead(L.itemsK, L.itemsH)}
+    <ul class="item-chips reveal">
+      ${L.items.map((t, i) => `<li><b>${t}</b><span>${ITEMS[i][1].replace(" 등", "")}</span></li>`).join("\n      ")}
+    </ul>
+    <p class="fine reveal">${L.itemsNote}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead(L.priceK, L.priceH)}
+    <ul class="price-cards three reveal">
+      ${L.price.map(([k, v, d], i) => `<li${i === 2 ? ' class="hi"' : ""}><p class="k">${k}</p><p class="v">${v}</p><p>${d}</p></li>`).join("\n      ")}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><p class="tag"><i></i>${L.opK}</p><h2>${L.opH}</h2></div>
+    <div class="prose reveal"><p>${L.op}</p><p class="fine">${L.bizNo} ${INFO.bizNo} · ${ADDRESS_EN}</p></div>
+  </div>
+</section>
+
+<section class="section tight" id="contact">
+  <div class="wrap">
+    <a class="cbox reveal" href="mailto:${INFO.email}">
+      <div><p class="tag"><i></i>${L.contactK}</p><h2>${L.contactH}</h2><p>${L.contact}</p></div>
+      <span class="btn">${L.contactBtn} ${btnArrow}</span>
+    </a>
+  </div>
+</section>`,
+  });
+}
 
 // LEESSI LAB 무역 서비스(셀러·바이어 앱) 약관·방침 — 원본 leessilab/docs/legal, 시행일은 문서 안에 있음
 // 한국어(원본) · 영어 + 바이어 언어 번역본(content/trade/{terms,privacy}.{code}.md, 이름표 meta.{code}.json). 번역본은 "한국어가 우선" 문구를 맨 위에 둠
