@@ -1,6 +1,6 @@
 // _print/*.html 을 Edge(헤드리스)로 인쇄해 assets/docs/*.pdf 를 만듭니다.
 // 먼저 node tools/build.mjs 를 실행하세요.
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { tmpdir } from "node:os";
@@ -19,7 +19,7 @@ const JOBS = [
 const ONLY = process.env.ONLY; if (ONLY) JOBS.splice(0, JOBS.length, ...JOBS.filter((j) => j[0] === ONLY)); // ONLY=profile-en.html node tools/pdf.mjs → 그 문서만
 const PORT = 9361;
 // 임시 브라우저 프로필 (1회 약 0.4GB) — 끝나면 지웁니다. 예전엔 남아서 C: Temp 를 채웠음 (2026-12-06)
-const PROFILE = join(tmpdir(), "leessi-pdf-" + Date.now());
+const PROFILE = join("D:/이씨연구실/작업임시", "leessi-pdf-" + Date.now()); // C: 가 아니라 D: 에 둡니다
 const proc = spawn(EDGE, ["--headless=new", `--remote-debugging-port=${PORT}`, `--user-data-dir=${PROFILE}`, "--allow-file-access-from-files", "about:blank"], { stdio: "ignore" });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let targets;
@@ -42,6 +42,6 @@ for (const [src, out, w, h] of JOBS) {
   writeFileSync(join(ROOT, "assets", "docs", out), Buffer.from(r.result.data, "base64"));
   console.log("wrote assets/docs/" + out);
 }
-ws.close(); proc.kill();
-for (let i = 0; i < 20; i++) { try { rmSync(PROFILE, { recursive: true, force: true }); break; } catch { await sleep(500); } }
+ws.close();
+try { spawnSync(process.execPath, ["D:/이씨연구실/작업임시/scap/kill.mjs", String(PORT), PROFILE, String(proc.pid)], { stdio: "ignore", timeout: 60000 }); } catch {}
 process.exit(0);
