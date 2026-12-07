@@ -30,7 +30,7 @@ export const GUIDE = {
         "Choose your import country",
         "Pick the country you import into. Prices and required documents are then shown for that country.",
         [
-          "{countries} countries are covered: the United States, Canada, Mexico, all 27 EU member states, the United Kingdom, Türkiye, China, Japan, Taiwan, India, Vietnam, Thailand, Indonesia and Saudi Arabia.",
+          "{countries} countries are covered: the United States, Canada, Mexico, all 27 EU member states, the United Kingdom, Türkiye, China, Japan, Taiwan, India, Vietnam, Thailand, Indonesia, Saudi Arabia, the United Arab Emirates and Singapore.",
           "You can change it any time from <b>{importCountry}</b> in the top bar."
         ]
       ],
@@ -154,7 +154,7 @@ export const GUIDE = {
         "Elija su país de importación",
         "Elija el país al que importa. Los precios y los documentos requeridos se muestran para ese país.",
         [
-          "Hay {countries} países disponibles: Estados Unidos, Canadá, México, los 27 Estados miembros de la UE, el Reino Unido, Turquía, China, Japón, Taiwán, India, Vietnam, Tailandia, Indonesia y Arabia Saudita.",
+          "Hay {countries} países disponibles: Estados Unidos, Canadá, México, los 27 Estados miembros de la UE, el Reino Unido, Turquía, China, Japón, Taiwán, India, Vietnam, Tailandia, Indonesia, Arabia Saudita, Emiratos Árabes Unidos y Singapur.",
           "Puede cambiarlo en cualquier momento desde <b>{importCountry}</b> en la barra superior."
         ]
       ],
@@ -278,7 +278,7 @@ export const GUIDE = {
         "Escolha o país de importação",
         "Escolha o país para onde você importa. Preços e documentos exigidos passam a ser mostrados para esse país.",
         [
-          "São {countries} países: Estados Unidos, Canadá, México, os 27 Estados-membros da UE, Reino Unido, Turquia, China, Japão, Taiwan, Índia, Vietnã, Tailândia, Indonésia e Arábia Saudita.",
+          "São {countries} países: Estados Unidos, Canadá, México, os 27 Estados-membros da UE, Reino Unido, Turquia, China, Japão, Taiwan, Índia, Vietnã, Tailândia, Indonésia, Arábia Saudita, Emirados Árabes Unidos e Singapura.",
           "Você pode mudá-lo a qualquer momento em <b>{importCountry}</b>, na barra superior."
         ]
       ],
@@ -402,7 +402,7 @@ export const GUIDE = {
         "Chọn nước nhập khẩu",
         "Chọn nước bạn nhập hàng vào. Giá và chứng từ cần có sẽ được hiển thị theo nước đó.",
         [
-          "Có {countries} nước: Hoa Kỳ, Canada, Mexico, 27 nước thành viên EU, Vương quốc Anh, Thổ Nhĩ Kỳ, Trung Quốc, Nhật Bản, Đài Loan, Ấn Độ, Việt Nam, Thái Lan, Indonesia và Ả Rập Xê Út.",
+          "Có {countries} nước: Hoa Kỳ, Canada, Mexico, 27 nước thành viên EU, Vương quốc Anh, Thổ Nhĩ Kỳ, Trung Quốc, Nhật Bản, Đài Loan, Ấn Độ, Việt Nam, Thái Lan, Indonesia, Ả Rập Xê Út, Các Tiểu vương quốc Ả Rập Thống nhất và Singapore.",
           "Bạn có thể đổi bất cứ lúc nào ở <b>{importCountry}</b> trên thanh trên cùng."
         ]
       ],
@@ -526,7 +526,7 @@ export const GUIDE = {
         "Pilih negara impor",
         "Pilih negara tujuan impor Anda. Harga dan dokumen yang diperlukan lalu ditampilkan untuk negara itu.",
         [
-          "Tersedia {countries} negara: Amerika Serikat, Kanada, Meksiko, 27 negara anggota UE, Inggris, Turki, Tiongkok, Jepang, Taiwan, India, Vietnam, Thailand, Indonesia, dan Arab Saudi.",
+          "Tersedia {countries} negara: Amerika Serikat, Kanada, Meksiko, 27 negara anggota UE, Inggris, Turki, Tiongkok, Jepang, Taiwan, India, Vietnam, Thailand, Indonesia, Arab Saudi, Uni Emirat Arab, dan Singapura.",
           "Anda bisa mengubahnya kapan saja di <b>{importCountry}</b> pada bilah atas."
         ]
       ],
@@ -650,7 +650,7 @@ export const GUIDE = {
         "اختر بلد الاستيراد",
         "اختر البلد الذي تستورد إليه، فتظهر الأسعار والمستندات المطلوبة لذلك البلد.",
         [
-          "تشمل الخدمة {countries} بلدًا: الولايات المتحدة وكندا والمكسيك ودول الاتحاد الأوروبي الـ27 والمملكة المتحدة وتركيا والصين واليابان وتايوان والهند وفيتنام وتايلاند وإندونيسيا والمملكة العربية السعودية.",
+          "تشمل الخدمة {countries} بلدًا: الولايات المتحدة وكندا والمكسيك ودول الاتحاد الأوروبي الـ27 والمملكة المتحدة وتركيا والصين واليابان وتايوان والهند وفيتنام وتايلاند وإندونيسيا والمملكة العربية السعودية والإمارات العربية المتحدة وسنغافورة.",
           "يمكنك تغييره في أي وقت من <b>{importCountry}</b> في الشريط العلوي."
         ]
       ],
@@ -774,7 +774,7 @@ export const GUIDE = {
         "İthalat ülkenizi seçin",
         "İthalat yaptığınız ülkeyi seçin. Fiyatlar ve gerekli belgeler o ülkeye göre gösterilir.",
         [
-          "{countries} ülke kapsanıyor: ABD, Kanada, Meksika, 27 AB üyesi ülke, Birleşik Krallık, Türkiye, Çin, Japonya, Tayvan, Hindistan, Vietnam, Tayland, Endonezya ve Suudi Arabistan.",
+          "{countries} ülke kapsanıyor: ABD, Kanada, Meksika, 27 AB üyesi ülke, Birleşik Krallık, Türkiye, Çin, Japonya, Tayvan, Hindistan, Vietnam, Tayland, Endonezya, Suudi Arabistan, Birleşik Arap Emirlikleri ve Singapur.",
           "Üst çubuktaki <b>{importCountry}</b> alanından istediğiniz zaman değiştirebilirsiniz."
         ]
       ],
@@ -898,7 +898,7 @@ export const GUIDE = {
         "Wybierz kraj importu",
         "Wybierz kraj, do którego importujesz. Ceny i wymagane dokumenty są wtedy pokazywane dla tego kraju.",
         [
-          "Obsługujemy {countries} krajów: Stany Zjednoczone, Kanadę, Meksyk, wszystkie 27 państw UE, Wielką Brytanię, Turcję, Chiny, Japonię, Tajwan, Indie, Wietnam, Tajlandię, Indonezję i Arabię Saudyjską.",
+          "Obsługujemy {countries} kraje: Stany Zjednoczone, Kanadę, Meksyk, wszystkie 27 państw UE, Wielką Brytanię, Turcję, Chiny, Japonię, Tajwan, Indie, Wietnam, Tajlandię, Indonezję, Arabię Saudyjską, Zjednoczone Emiraty Arabskie i Singapur.",
           "Możesz go zmienić w każdej chwili w polu <b>{importCountry}</b> na górnym pasku."
         ]
       ],
@@ -1022,7 +1022,7 @@ export const GUIDE = {
         "Válassza ki az importáló országot",
         "Válassza ki, melyik országba importál. Az árak és a szükséges okmányok ezután erre az országra jelennek meg.",
         [
-          "{countries} ország érhető el: az Egyesült Államok, Kanada, Mexikó, az EU mind a 27 tagállama, az Egyesült Királyság, Törökország, Kína, Japán, Tajvan, India, Vietnám, Thaiföld, Indonézia és Szaúd-Arábia.",
+          "{countries} ország érhető el: az Egyesült Államok, Kanada, Mexikó, az EU mind a 27 tagállama, az Egyesült Királyság, Törökország, Kína, Japán, Tajvan, India, Vietnám, Thaiföld, Indonézia, Szaúd-Arábia, az Egyesült Arab Emírségek és Szingapúr.",
           "Bármikor módosíthatja a felső sáv <b>{importCountry}</b> mezőjében."
         ]
       ],
@@ -1146,7 +1146,7 @@ export const GUIDE = {
         "Vyberte krajinu dovozu",
         "Vyberte krajinu, do ktorej dovážate. Ceny a potrebné doklady sa potom zobrazia pre túto krajinu.",
         [
-          "Pokrývame {countries} krajín: USA, Kanadu, Mexiko, všetkých 27 členských štátov EÚ, Spojené kráľovstvo, Turecko, Čínu, Japonsko, Taiwan, Indiu, Vietnam, Thajsko, Indonéziu a Saudskú Arábiu.",
+          "Pokrývame {countries} krajín: USA, Kanadu, Mexiko, všetkých 27 členských štátov EÚ, Spojené kráľovstvo, Turecko, Čínu, Japonsko, Taiwan, Indiu, Vietnam, Thajsko, Indonéziu, Saudskú Arábiu, Spojené arabské emiráty a Singapur.",
           "Kedykoľvek ju zmeníte v poli <b>{importCountry}</b> na hornej lište."
         ]
       ],

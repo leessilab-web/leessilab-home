@@ -52,7 +52,7 @@ export const PROFILE_EN = {
   "커피머신 제조 회사에서 일할 때, 회사 제품을 알리바바로 해외에 팔아 보려 했습니다. 직접 교육을 들으러 가고, 연회비를 이해하고, 회사를 설득하는 것부터가 일이었습니다. 규모가 작거나 맡을 사람이 없는 회사는 그 문턱을 넘기 어렵다는 걸 그때 알았습니다. 수출 담당자가 없는 회사도 해외에 팔 수 있게, 그 사이의 일을 서비스가 맡도록 만들었습니다.":
     "When I worked at a coffee machine maker, I tried to sell our products overseas through Alibaba. Attending the training, understanding the annual fee and persuading the company was already a job in itself. I learned then how hard that threshold is for a company that is small or has no one to take it on. So we built a service that takes over the work in between, so that a company without export staff can still sell abroad.",
   // 5 무역 서비스
-  "40개국": "40 countries", "관세 · 부가세 · 운임 포함 도착 원가": "Landed cost with duty, VAT and freight",
+  "42개국": "42 countries", "관세 · 부가세 · 운임 포함 도착 원가": "Landed cost with duty, VAT and freight",
   "30개 언어": "30 languages", "바이어 화면 번역": "Buyer screens translated",
   "첫 3건": "First 3 deals", "성사 수수료 없음": "No success fee",
   "국세청 확인": "Tax-office check", "사업자 검증 후 공급사 공개": "Suppliers listed after business verification",
@@ -67,8 +67,8 @@ export const PROFILE_EN = {
   "국세청 사업자 상태를 자동으로 확인하고, 서류와 상품을 운영자가 검토한 뒤 공개합니다.":
     "Business status is checked automatically against the Korean tax office, and documents and products are reviewed by our operator before listing.",
   "도착 원가": "Landed cost",
-  "40개국 관세, 부가세, 운임, 환율을 공식 출처에서 받아 바이어 나라 도착 가격으로 보여 줍니다. 세율이 바뀌면 알려 줍니다.":
-    "Duties, VAT, freight and exchange rates for 40 countries come from official sources and are shown as the price landed in the buyer’s country. We notify when a rate changes.",
+  "42개국 관세, 부가세, 운임, 환율을 공식 출처에서 받아 바이어 나라 도착 가격으로 보여 줍니다. 세율이 바뀌면 알려 줍니다.":
+    "Duties, VAT, freight and exchange rates for 42 countries come from official sources and are shown as the price landed in the buyer’s country. We notify when a rate changes.",
   "사진 등록 · 구매 요청": "Photo listing · Buying requests",
   "제품 사진을 올리면 AI가 등록 초안을 채우고, 바이어가 올린 구매 요청에는 공급사가 값과 납기를 제안합니다.":
     "Upload product photos and AI drafts the listing. Suppliers answer buyers’ requests with price and lead time.",
@@ -107,7 +107,7 @@ export const PROFILE_EN = {
   "바이어가 보는 가격": "Price the buyer sees",
   "도착 원가 계산 확인 안 됨 (공개 안내 기준)": "No landed-cost calculation found (per public guide)",
   "출고가 · FOB 중심": "Ex-works / FOB prices",
-  "관세 · 부가세 · 운임 · 환율을 더한 40개국 도착 원가": "Landed cost for 40 countries with duty, VAT, freight and FX",
+  "관세 · 부가세 · 운임 · 환율을 더한 42개국 도착 원가": "Landed cost for 42 countries with duty, VAT, freight and FX",
   "문의 응대": "Inquiry handling", "KOTRA 담당자 매칭 (평일 근무시간)": "Matched by KOTRA staff (weekday hours)",
   "셀러가 직접 영어로 응대": "Seller replies in English directly",
   "AI가 즉시 정리 · 매칭, 앱 메시지와 이메일 알림": "AI sorts and matches at once; in-app and email alerts",
