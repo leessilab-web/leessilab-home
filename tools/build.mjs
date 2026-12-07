@@ -41,6 +41,7 @@ const INFO = {
   lawEffective: "2026년 12월 4일", // 약관·방침 시행일 (/terms/ /privacy/ /refund/)
   email: "leessilab@gmail.com", // 비워 두면 표시하지 않습니다.
   bizNo: "776-49-01255",
+  tradeNo: "10838055", // 무역업고유번호 (한국무역협회, 2026-12-07)
 };
 
 // 무역 서비스 숫자 (앱 data/countries.js · i18n/langs.js · docs/STRATEGY.md 기준. 바뀌면 여기만 고치세요)
@@ -299,7 +300,7 @@ ${L ? buyerFoot(L, code) : `<footer class="site-footer">
     </div>
     <p class="f-family">LEESSI LAB 무역 서비스(app.leessilab.com)는 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
     <div class="f-info">
-      <p>상호 ${INFO.name} <i class="sep"></i> 대표 ${INFO.ceo} <i class="sep"></i> 사업자등록번호 ${INFO.bizNo}</p>
+      <p>상호 ${INFO.name} <i class="sep"></i> 대표 ${INFO.ceo} <i class="sep"></i> 사업자등록번호 ${INFO.bizNo} <i class="sep"></i> 무역업고유번호 ${INFO.tradeNo}</p>
       ${INFO.mailOrderNo ? `<p>통신판매업신고 ${INFO.mailOrderNo} <a class="u" href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener">사업자정보 확인</a></p>` : ""}
       <p>${INFO.address}</p>
       <p>대표번호 <a href="tel:${INFO.tel.replace(/-/g, "")}">${INFO.tel}</a>${INFO.email ? ` <i class="sep"></i> <a href="mailto:${INFO.email}">${INFO.email}</a>` : ""} <i class="sep"></i> 개인정보 보호책임자 ${INFO.privacyOfficer}</p>
@@ -324,7 +325,7 @@ function buyerFoot(L, code) { const H = HOME[code]; return `<footer class="site-
     </div>
     <p class="f-family">${H.family}</p>
     <div class="f-info">
-      <p>${L.company} ${INFO.name} (${INFO.en}) <i class="sep"></i> ${L.rep} ${INFO.ceo} (${INFO.ceoEn}) <i class="sep"></i> ${L.bizNo} ${INFO.bizNo}</p>
+      <p>${L.company} ${INFO.name} (${INFO.en}) <i class="sep"></i> ${L.rep} ${INFO.ceo} (${INFO.ceoEn}) <i class="sep"></i> ${L.bizNo} ${INFO.bizNo} <i class="sep"></i> KITA ${INFO.tradeNo}</p>
       <p>${ADDRESS_EN}</p>
       <p><a href="mailto:${INFO.email}">${INFO.email}</a></p>
     </div>
@@ -688,7 +689,7 @@ ${contactBox}`,
 });
 
 const FAQ = [
-  ["누가 만들고 운영하나요?", `수원에 있는 ${INFO.name}(${INFO.en})이 직접 기획하고 개발해 운영합니다. 사업자등록번호는 ${INFO.bizNo}입니다.`],
+  ["누가 만들고 운영하나요?", `수원에 있는 ${INFO.name}(${INFO.en})이 직접 기획하고 개발해 운영합니다. 사업자등록번호는 ${INFO.bizNo}, 무역업고유번호는 ${INFO.tradeNo}입니다.`],
   ["바이어도 비용을 내나요?", "아니요. 해외 바이어는 가입, 도착 원가 확인, 견적 요청 모두 무료입니다."],
   ["수수료는 언제, 어떻게 내나요?", `회사마다 처음 ${SVC.freeDeals}건은 무료이고, 이후 성사된 거래마다 상업송장 물품 금액의 ${SVC.rate}입니다. 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하며, 계좌이체로 냅니다.`],
   ["제조사 연락처가 바이어에게 공개되나요?", "아니요. 바이어와는 앱 안의 견적 요청과 메시지로 연락하고, 새 문의는 이메일로도 알려 드립니다."],
@@ -953,7 +954,7 @@ for (const code of Object.keys(TRADE_META)) {
       .sort((a, b) => (a === "ko" ? -1 : b === "ko" ? 1 : a === "en" ? -1 : b === "en" ? 1 : TRADE_META[a].langName.localeCompare(TRADE_META[b].langName)))
       .map((c) => `<a href="${tradePath(c, doc)}" lang="${c}" hreflang="${c}">${TRADE_META[c].langName}</a>`).join(" · ");
     const meta = `${m.effective} ${TRADE_EFFECTIVE[doc]}<br>${others}`;
-    const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${m.rep} ${INFO.ceo} · ${m.bizNo} ${INFO.bizNo} · ${code === "ko" ? INFO.address : ADDRESS_EN} · ${INFO.email}</p>`;
+    const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${m.rep} ${INFO.ceo} · ${m.bizNo} ${INFO.bizNo} · ${code === "ko" ? "무역업고유번호" : "KITA trade no."} ${INFO.tradeNo} · ${code === "ko" ? INFO.address : ADDRESS_EN} · ${INFO.email}</p>`;
     pages[path] = layout({
       path, title, description: sub, current: "",
       ...(code === "ko" ? {} : { L: BUYER[code] || BUYER.en, code: BUYER[code] ? code : "en", lang: code, alts: false }),
@@ -1335,7 +1336,7 @@ const yymm = "2026년 12월";
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;margin-top:40px">
         <div style="font-size:13.5px;line-height:1.9;color:#374151"><p style="margin:0">아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다. 기획, 개발, 운영, 고객 응대까지 이씨연구실이 직접 맡습니다.</p><p style="margin:14px 0 0">우리가 만드는 서비스에는 공통된 질문이 있습니다. 사람과 시간이 부족한 작은 회사도 큰 회사처럼 일할 수 있게 하려면 무엇을 대신해 줘야 할까.</p>
           <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:28px">${[["빨리 만든다", "써 볼 수 있는 버전을 먼저 내놓습니다."], ["진행을 공개한다", "프로젝트 단계를 사이트에 그대로 적습니다."], ["숫자로 판단한다", "사용자 반응과 수치로 다음 단계를 정합니다."]].map(([t, d]) => `<div class="line"><b style="font-size:14px">${t}</b><span>${d}</span></div>`).join("")}</div></div>
-        <dl class="dl"><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd><dt>대표</dt><dd>${INFO.ceo}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>프로젝트</dt><dd>01 LEESSI LAB 무역 서비스 (${STAGES[T.stage - 1]})<br>02 ${P2.name} (기획 중)</dd></dl>
+        <dl class="dl"><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd><dt>대표</dt><dd>${INFO.ceo}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd><dt>무역업고유번호</dt><dd>${INFO.tradeNo}</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>프로젝트</dt><dd>01 LEESSI LAB 무역 서비스 (${STAGES[T.stage - 1]})<br>02 ${P2.name} (기획 중)</dd></dl>
       </div>`),
     P(`${head("Projects", "이씨연구실이 만드는 것", "두 프로젝트 모두 담당자가 따로 없는 작은 제조사가 혼자서도 할 수 있게 만드는 것이 목표입니다.")}
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px;margin-top:34px">
@@ -1484,7 +1485,7 @@ const yymm = "2026년 12월";
         <div class="line"><b style="font-size:15px">진행 단계</b><span style="line-height:1.7">지금은 기획 단계입니다. 무역 서비스 입점 제조사의 의견을 먼저 듣고 만들 기능을 정합니다.</span>${stageMini(1)}</div>
       </div>`),
     P(`<div class="cv">${lock}<div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;align-items:end"><div><p class="tag"><i></i>Contact</p><h2 style="margin-top:16px;font-size:34px;line-height:1.3">협업, 제휴,<br>서비스 문의를 받습니다.</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">무역 서비스 가입과 입점은 app.leessilab.com에서 바로 할 수 있습니다. 등록하다 막히면 연락 주세요. 화면을 같이 보며 도와 드립니다. 다음 프로젝트에 대한 의견도 환영합니다. 미리 연락 주시면 연구실에서 방문 상담도 가능합니다.</p></div>
-      <dl class="dl"><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>서비스</dt><dd>app.leessilab.com</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo} · 대표 ${INFO.ceo}</dd></dl></div><span></span></div>`, true),
+      <dl class="dl"><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>서비스</dt><dd>app.leessilab.com</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo} · 대표 ${INFO.ceo}</dd><dt>무역업고유번호</dt><dd>${INFO.tradeNo}</dd></dl></div><span></span></div>`, true),
   ];
   // 2026-12-05: 문서 넷으로 분리 — 회사 소개서(요약) · 무역 웹앱 소개서(상세) · 사용자 가이드(제조사용 · 바이어용)
   const doc = (list, lab) => list.map((p, i) => pg(i + 1, p.body, p.dark, lab)).join("");
@@ -1493,7 +1494,7 @@ const yymm = "2026년 12월";
   prof[5] = { ...prof[5], body: prof[5].body + MORE };
   const tCover = P(`<div class="cv">${lock}<div><p class="tag"><i></i>Service brochure · ${yymm}</p><h1 style="margin-top:22px">LEESSI LAB<br><em>무역 웹앱 소개서</em></h1><p style="margin:20px 0 0;font-size:14px;color:#b8b0a5;line-height:1.8;max-width:600px">한국 금형 · 정밀가공 · 공구 · 배관 부품 제조사와 해외 바이어를 잇는 무역 서비스입니다. 바이어는 자기 나라 도착 원가를 보고 견적을 요청하고, 제조사는 한국어 화면에서 견적, 서류, 운임, 통관까지 처리합니다.</p></div><p style="margin:0;font-size:11px;color:#8b847b">app.leessilab.com · 운영 ${INFO.name} · ${INFO.tel} · ${INFO.email}</p></div>`, true);
   const tEnd = P(`<div class="cv">${lock}<div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;align-items:end"><div><p class="tag"><i></i>Start</p><h2 style="margin-top:16px;font-size:34px;line-height:1.3">가입하면 바로<br>입점이 시작됩니다.</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">app.leessilab.com에서 ‘팔고 싶어요’를 눌러 가입하세요. 따로 신청서를 내거나 기다릴 필요가 없습니다. 등록하다 막히는 부분이 있으면 연락 주세요. 화면을 같이 보며 도와 드립니다.</p></div>
-      <dl class="dl"><dt>서비스</dt><dd>app.leessilab.com</dd><dt>사용자 가이드</dt><dd>www.leessilab.com/guide/ (제조사용 · 바이어용)</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>운영</dt><dd>${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo}</dd></dl></div><span></span></div>`, true);
+      <dl class="dl"><dt>서비스</dt><dd>app.leessilab.com</dd><dt>사용자 가이드</dt><dd>www.leessilab.com/guide/ (제조사용 · 바이어용)</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>운영</dt><dd>${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo} · 무역업고유번호 ${INFO.tradeNo}</dd></dl></div><span></span></div>`, true);
   const trade = [tCover, ...[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17].map((i) => all[i]), tEnd];
   mkdirSync(join(ROOT, "_print"), { recursive: true });
   writeFileSync(join(ROOT, "_print", "profile.html"), printDoc("이씨연구실 회사 소개서", "297mm 210mm", "16mm", `<style>${css}${css2}</style>${doc(prof)}`));
@@ -1523,7 +1524,7 @@ const yymm = "2026년 12월";
     if (f.length > 1) out.push(pg(n++, `<div class="st cont"><p class="tag"><i></i>Step ${String(i + 1).padStart(2, "0")} · 이어서</p><h2>${s.t}</h2>${f.slice(1).map(fig).join("")}</div>`));
   });
   out.push(pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%">${lock}<div><p class="tag"><i></i>Help</p><h2 style="margin-top:16px;font-size:30px;line-height:1.3">막히는 곳이 있으면<br>연락 주세요.</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">화면을 같이 보면서 안내해 드립니다. 품목과 목표 국가를 알려 주시면 상품 등록도 도와 드립니다.</p>
-    <dl style="margin:28px 0 0;display:grid;grid-template-columns:110px 1fr">${[["대표번호", INFO.tel], ["메일", INFO.email], ["서비스", "app.leessilab.com"], ["웹 가이드", "www.leessilab.com/guide/"], ["운영", `${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
+    <dl style="margin:28px 0 0;display:grid;grid-template-columns:110px 1fr">${[["대표번호", INFO.tel], ["메일", INFO.email], ["서비스", "app.leessilab.com"], ["웹 가이드", "www.leessilab.com/guide/"], ["운영", `${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo} · 무역업고유번호 ${INFO.tradeNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
   writeFileSync(join(ROOT, "_print", "guide.html"), printDoc("LEESSI LAB 무역 서비스 제조사 사용 가이드", "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`));
 }
 // ---- 바이어 사용 가이드 (A4 세로) — 10개 언어. 문구는 tools/i18n-guide.mjs, 화면 속 버튼 이름은 tools/guide-labels.json (데모 앱에서 뽑음).
@@ -1562,7 +1563,7 @@ const yymm = "2026년 12월";
     });
     const E = G.end;
     out.push(pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%"><span class="lock">${logo()}<span><b>LEESSI LAB</b><br><em>KOREA SOURCING</em></span></span><div><p class="tag"><i></i>${G.help}</p><h2 style="margin-top:16px;font-size:30px;line-height:1.3">${E.h}</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">${E.p}</p>
-    <dl style="margin:28px 0 0;display:grid;grid-template-columns:150px 1fr">${[[E.rows[0], INFO.email], [E.rows[1], "app.leessilab.com"], [E.rows[2], E.fees], [E.rows[3], E.pay], [E.rows[4], `${INFO.en} (${INFO.name}), ${E.reg} ${INFO.bizNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
+    <dl style="margin:28px 0 0;display:grid;grid-template-columns:150px 1fr">${[[E.rows[0], INFO.email], [E.rows[1], "app.leessilab.com"], [E.rows[2], E.fees], [E.rows[3], E.pay], [E.rows[4], `${INFO.en} (${INFO.name}), ${E.reg} ${INFO.bizNo}, KITA trade business no. ${INFO.tradeNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
     const file = code === "en" ? "buyer-guide.html" : `buyer-guide-${code}.html`;
     writeFileSync(join(ROOT, "_print", file), printDoc(G.title, "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`).replace('<html lang="ko">', `<html lang="${code}" dir="${dir}">`));
   }
