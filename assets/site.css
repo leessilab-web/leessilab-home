@@ -537,3 +537,53 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 /* 약관·방침 표: 휴대폰에서 칸이 넘치면 표 안에서만 옆으로 밀기 */
 @media (max-width: 760px) { .doc table { display: block; max-width: 100%; overflow-x: auto; } }
 .split > .doc { min-width: 0; }
+
+/* ---------- 선 줄이기 (2026-12-07 대표 요청): 테두리·구분선 대신 옅은 회색 면과 여백 ---------- */
+.btn { border-color: transparent; box-shadow: 0 1px 2px rgba(17,24,39,.06), 0 10px 24px -14px rgba(17,24,39,.3); }
+.btn:hover { border-color: transparent; box-shadow: 0 1px 2px rgba(17,24,39,.08), 0 14px 28px -14px rgba(17,24,39,.42); }
+.btn.black, .btn.white { box-shadow: none; }
+.cbox:hover .btn { border-color: transparent; }
+.h-link { border-bottom: 0; padding: 10px 18px; border-radius: 99px; background: rgba(127,127,127,.14); }
+.h-link:hover { background: rgba(127,127,127,.24); }
+.stats { gap: 14px; }
+.stats li { border-top: 0; padding: 26px 24px 24px; border-radius: 18px; background: var(--soft); }
+.cols li { border-top: 0; padding-top: 0; }
+.cols .n { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--soft); letter-spacing: 0; }
+.rows { border-top: 0; display: grid; gap: 10px; }
+.rows a { border-bottom: 0; padding: 26px 28px; border-radius: 18px; background: var(--soft); }
+.rows a:hover { background: #eef0f3; }
+.who-card ul { border-top: 0; }
+.who-card li { border-bottom: 0; padding-top: 9px; padding-bottom: 9px; }
+.who-card li::before { top: 19px; }
+.item-chips li { border: 0; background: var(--soft); }
+.browser { border: 0; }
+.browser .bar { border-bottom: 0; }
+.app-hero .visual .browser { border: 0; }
+.plan-key { border-top: 0; }
+.operator { border: 0; background: var(--soft); }
+.op-child { border: 0; }
+.op-line { width: 4px; height: 26px; margin: 5px 0 5px 40px; border-radius: 2px; background: #d5d9e0; }
+.op-copy dl { border-top: 0; }
+.op-copy dl div { border-bottom: 0; padding: 7px 0; }
+.faq { display: grid; gap: 10px; }
+.faq details, .faq details:first-child { border: 0; border-radius: 18px; background: var(--soft); padding: 0 26px; }
+.faq summary::after { right: 0; }
+.g-toc { gap: 8px 14px; }
+.g-toc a { border-top: 0; padding: 14px 18px; border-radius: 12px; background: var(--soft); }
+.g-copy li { border-top: 0; padding-top: 7px; padding-bottom: 7px; }
+.g-copy li::before { top: 18px; }
+.doc th, .doc td { border: 0; padding: 11px 14px; }
+.doc tbody tr:nth-child(odd) { background: var(--soft); }
+.doc .note { border-left: 0; padding: 16px 20px; border-radius: 14px; background: var(--soft); }
+.site-footer { border-top: 0; background: var(--soft); }
+.subnav { border-bottom: 0; box-shadow: 0 10px 24px -22px rgba(17,24,39,.5); }
+.subnav .wrap { gap: 6px; padding-top: 9px; padding-bottom: 9px; }
+.subnav a { padding: 8px 15px; border-bottom: 0; border-radius: 99px; }
+.subnav a[aria-current="page"] { background: var(--soft); }
+@media (max-width: 760px) { .subnav .wrap { gap: 4px; } .rows a { padding: 22px 20px; } .faq details, .faq details:first-child { padding: 0 20px; } .stats { gap: 10px; row-gap: 10px; } .stats li { padding: 20px 18px; } }
+
+/* 자료 페이지: 나라별 바이어 제안서 목록 (누르는 것은 안의 버튼들) */
+.c-card.bp { min-height: 0; }
+.bp-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0 !important; }
+.bp-list .btn { background: #fff; }
+.prose .acts { margin-top: 18px; }

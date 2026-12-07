@@ -1,0 +1,8916 @@
+{
+ "last": "2026-10",
+ "fetched": "2026-12-07",
+ "countries": {
+  "US": {
+   "total": 6298054824,
+   "prev": 6577934934,
+   "list": [
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 1731462771,
+     "prev": 2198284140,
+     "share": 0.44811384829716944,
+     "rank": 1,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 1331,
+      "d": 0,
+      "x": 3000,
+      "o": 719,
+      "t": 25050,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 25050,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 875755448,
+     "prev": 962308633,
+     "share": 0.8035224126165132,
+     "rank": 1,
+     "tracked": 29,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 1347,
+      "d": 0,
+      "x": 7500,
+      "o": 766,
+      "t": 39614,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 39614,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 643521858,
+     "prev": 604337371,
+     "share": 0.24908440399224388,
+     "rank": 1,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 716,
+      "d": 0,
+      "x": 3000,
+      "o": 719,
+      "t": 24435,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 24435,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 384509989,
+     "prev": 332499103,
+     "share": 0.33929639686523405,
+     "rank": 1,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 913,
+      "d": 0,
+      "x": 2250,
+      "o": 696,
+      "t": 18858,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 18858,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 365866907,
+     "prev": 313977464,
+     "share": 0.14602267184642534,
+     "rank": 2,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 289,
+      "d": 0,
+      "x": 1250,
+      "o": 672,
+      "t": 12212,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 12212,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 280405788,
+     "prev": 287310503,
+     "share": 0.4729855079152255,
+     "rank": 1,
+     "tracked": 34,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 494,
+      "d": 0,
+      "x": 1500,
+      "o": 672,
+      "t": 12667,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 12667,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 230461885,
+     "prev": 114130592,
+     "share": 0.2705441942564773,
+     "rank": 1,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 25000,
+      "f": 519,
+      "d": 0,
+      "x": 3750,
+      "o": 743,
+      "t": 30012,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 30012,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 203599458,
+     "prev": 218716933,
+     "share": 0.319212649305882,
+     "rank": 1,
+     "tracked": 32,
+     "L": {
+      "c": "USD",
+      "g": 60000,
+      "f": 2627,
+      "d": 0,
+      "x": 7500,
+      "o": 908,
+      "t": 71035,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 71035,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 196298695,
+     "prev": 122452547,
+     "share": 0.1955429539431401,
+     "rank": 2,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 527,
+      "d": 0,
+      "x": 4500,
+      "o": 766,
+      "t": 35794,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 35794,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 151824238,
+     "prev": 101569561,
+     "share": 0.48312086245237695,
+     "rank": 1,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 494,
+      "d": 0,
+      "x": 5000,
+      "o": 672,
+      "t": 16167,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 16167,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 136600705,
+     "prev": 60644123,
+     "share": 0.3318519451499764,
+     "rank": 1,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 136109650,
+     "prev": 151509469,
+     "share": 0.296587827909237,
+     "rank": 1,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 90000,
+      "f": 7582,
+      "d": 0,
+      "x": 13500,
+      "o": 634,
+      "t": 111716,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 111716,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 116122794,
+     "prev": 178715399,
+     "share": 0.2746802374488705,
+     "rank": 2,
+     "tracked": 39,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 1757,
+      "d": 0,
+      "x": 3750,
+      "o": 766,
+      "t": 36274,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 36274,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 75188442,
+     "prev": 73365922,
+     "share": 0.18521309631967103,
+     "rank": 2,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 289,
+      "d": 0,
+      "x": 1250,
+      "o": 672,
+      "t": 12212,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 12212,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 73077001,
+     "prev": 100612190,
+     "share": 0.22379701076997796,
+     "rank": 2,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 494,
+      "d": 0,
+      "x": 1500,
+      "o": 672,
+      "t": 12667,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 12667,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 70458609,
+     "prev": 53388833,
+     "share": 0.2460915044465467,
+     "rank": 2,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 281,
+      "d": 0,
+      "x": 625,
+      "o": 666,
+      "t": 6572,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 6572,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 69323752,
+     "prev": 40498755,
+     "share": 0.6240213580184214,
+     "rank": 1,
+     "tracked": 32,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 511,
+      "d": 0,
+      "x": 2500,
+      "o": 719,
+      "t": 23730,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 23730,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 64846668,
+     "prev": 120116570,
+     "share": 0.375380130985743,
+     "rank": 1,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 732,
+      "d": 0,
+      "x": 3750,
+      "o": 766,
+      "t": 35249,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 35249,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 59311685,
+     "prev": 64528578,
+     "share": 0.13285646333629444,
+     "rank": 3,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 503,
+      "d": 0,
+      "x": 1875,
+      "o": 696,
+      "t": 18073,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 18073,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 58886753,
+     "prev": 63149482,
+     "share": 0.21212562522198275,
+     "rank": 1,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 904,
+      "d": 0,
+      "x": 5000,
+      "o": 672,
+      "t": 16577,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 16577,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 57923412,
+     "prev": 65418112,
+     "share": 0.933786853168426,
+     "rank": 1,
+     "tracked": 21,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 699,
+      "d": 0,
+      "x": 5000,
+      "o": 672,
+      "t": 16372,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 16372,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 52175854,
+     "prev": 48391288,
+     "share": 0.30994141166613565,
+     "rank": 1,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 289,
+      "d": 0,
+      "x": 5000,
+      "o": 672,
+      "t": 15962,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 15962,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 49680365,
+     "prev": 106954272,
+     "share": 0.7711049629428427,
+     "rank": 1,
+     "tracked": 34,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 503,
+      "d": 0,
+      "x": 1875,
+      "o": 696,
+      "t": 18073,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 18073,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 46959490,
+     "prev": 42341291,
+     "share": 0.2170959368597903,
+     "rank": 1,
+     "tracked": 39,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 281,
+      "d": 0,
+      "x": 625,
+      "o": 666,
+      "t": 6572,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 6572,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 35915053,
+     "prev": 22590093,
+     "share": 0.4311956681053361,
+     "rank": 1,
+     "tracked": 36,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 597,
+      "d": 0,
+      "x": 5000,
+      "o": 672,
+      "t": 16269,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 16269,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 34326981,
+     "prev": 41547948,
+     "share": 0.281379781239579,
+     "rank": 1,
+     "tracked": 22,
+     "L": {
+      "c": "USD",
+      "g": 80000,
+      "f": 7565,
+      "d": 0,
+      "x": 10000,
+      "o": 587,
+      "t": 98152,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 98152,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 28942793,
+     "prev": 30676104,
+     "share": 0.4228749810407673,
+     "rank": 1,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 281,
+      "d": 0,
+      "x": 625,
+      "o": 666,
+      "t": 6572,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 6572,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 21588105,
+     "prev": 13351702,
+     "share": 0.1746988074655167,
+     "rank": 2,
+     "tracked": 24,
+     "L": {
+      "c": "USD",
+      "g": 150000,
+      "f": 15114,
+      "d": 0,
+      "x": 18750,
+      "o": 952,
+      "t": 184816,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 184816,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 18981801,
+     "prev": 18857974,
+     "share": 0.17927680290442422,
+     "rank": 3,
+     "tracked": 35,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 1314,
+      "d": 0,
+      "x": 1250,
+      "o": 672,
+      "t": 13237,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 13237,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 12188535,
+     "prev": 11392711,
+     "share": 0.24933986037212483,
+     "rank": 1,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 281,
+      "d": 0,
+      "x": 625,
+      "o": 666,
+      "t": 6572,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 6572,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 10152125,
+     "prev": 11224458,
+     "share": 0.1589772794323892,
+     "rank": 2,
+     "tracked": 35,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 281,
+      "d": 0,
+      "x": 625,
+      "o": 666,
+      "t": 6572,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 6572,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 5038814,
+     "prev": 3072813,
+     "share": 0.06722806956498165,
+     "rank": 5,
+     "tracked": 28,
+     "L": {
+      "c": "USD",
+      "g": 40000,
+      "f": 646,
+      "d": 0,
+      "x": 5000,
+      "o": 814,
+      "t": 46460,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 46460,
+      "days": [
+       12,
+       16
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 548400,
+     "prev": 0,
+     "share": 0.011845666261702132,
+     "rank": 7,
+     "tracked": 17,
+     "L": {
+      "c": "USD",
+      "g": 60000,
+      "f": 7532,
+      "d": 0,
+      "x": 15000,
+      "o": 493,
+      "t": 83025,
+      "v": 0,
+      "r": 0,
+      "fta": "",
+      "u": 83025,
+      "days": [
+       12,
+       16
+      ]
+     }
+    }
+   ]
+  },
+  "IN": {
+   "total": 1451393521,
+   "prev": 1265835257,
+   "list": [
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 223180973,
+     "prev": 148903683,
+     "share": 0.2619969740925343,
+     "rank": 2,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 25000,
+      "f": 255,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 25675,
+      "v": 4546,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 25675,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 213811412,
+     "prev": 180102868,
+     "share": 0.21298824777838568,
+     "rank": 1,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 263,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 30683,
+      "v": 5447,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 30683,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 187602428,
+     "prev": 229748307,
+     "share": 0.04855273088685581,
+     "rank": 5,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 598,
+      "d": 1030,
+      "x": 103,
+      "o": 420,
+      "t": 22151,
+      "v": 3912,
+      "r": 5,
+      "fta": "India–Korea CEPA",
+      "u": 22151,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 151009485,
+     "prev": 142836269,
+     "share": 0.05845039620767736,
+     "rank": 5,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 334,
+      "d": 3050,
+      "x": 305,
+      "o": 420,
+      "t": 24110,
+      "v": 4264,
+      "r": 15,
+      "fta": "",
+      "u": 24110,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 146431253,
+     "prev": 129262154,
+     "share": 0.1292127589729834,
+     "rank": 3,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 414,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 15834,
+      "v": 2775,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 15834,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 106244675,
+     "prev": 82858120,
+     "share": 0.04240375671078421,
+     "rank": 5,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 142,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 10562,
+      "v": 1826,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 10562,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 81665862,
+     "prev": 40414491,
+     "share": 0.1779528536361345,
+     "rank": 2,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 90000,
+      "f": 3053,
+      "d": 0,
+      "x": 0,
+      "o": 339,
+      "t": 93393,
+      "v": 16750,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 93393,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 55079645,
+     "prev": 58729067,
+     "share": 0.05053663021741324,
+     "rank": 2,
+     "tracked": 29,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 614,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 31034,
+      "v": 5511,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 31034,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 51903515,
+     "prev": 36850020,
+     "share": 0.12785489986645143,
+     "rank": 3,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 142,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 10562,
+      "v": 1826,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 10562,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 42742018,
+     "prev": 37076893,
+     "share": 0.06701291318005226,
+     "rank": 5,
+     "tracked": 32,
+     "L": {
+      "c": "USD",
+      "g": 60000,
+      "f": 1191,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 61611,
+      "v": 11014,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 61611,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 35686136,
+     "prev": 29627747,
+     "share": 0.060194995552273735,
+     "rank": 5,
+     "tracked": 34,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 230,
+      "d": 1535,
+      "x": 153,
+      "o": 420,
+      "t": 12338,
+      "v": 2145,
+      "r": 15,
+      "fta": "",
+      "u": 12338,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 34203476,
+     "prev": 10579376,
+     "share": 0.28036740529303145,
+     "rank": 2,
+     "tracked": 22,
+     "L": {
+      "c": "USD",
+      "g": 80000,
+      "f": 3037,
+      "d": 0,
+      "x": 0,
+      "o": 339,
+      "t": 83376,
+      "v": 14947,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 83376,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 23704934,
+     "prev": 34409239,
+     "share": 0.07259593712253759,
+     "rank": 4,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 230,
+      "d": 1535,
+      "x": 153,
+      "o": 420,
+      "t": 12338,
+      "v": 2145,
+      "r": 15,
+      "fta": "",
+      "u": 12338,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 22761704,
+     "prev": 26311514,
+     "share": 0.05098556031492928,
+     "rank": 4,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 238,
+      "d": 1143,
+      "x": 114,
+      "o": 420,
+      "t": 16915,
+      "v": 2969,
+      "r": 7.5,
+      "fta": "",
+      "u": 16915,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 12125053,
+     "prev": 10826464,
+     "share": 0.1617729701003231,
+     "rank": 3,
+     "tracked": 28,
+     "L": {
+      "c": "USD",
+      "g": 40000,
+      "f": 323,
+      "d": 2016,
+      "x": 202,
+      "o": 420,
+      "t": 42961,
+      "v": 7657,
+      "r": 5,
+      "fta": "India–Korea CEPA",
+      "u": 42961,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 10514859,
+     "prev": 7274324,
+     "share": 0.04861068903332634,
+     "rank": 7,
+     "tracked": 39,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 134,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 5554,
+      "v": 924,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 5554,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 7483003,
+     "prev": 9399867,
+     "share": 0.043317116097726226,
+     "rank": 6,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 351,
+      "d": 1518,
+      "x": 152,
+      "o": 420,
+      "t": 32440,
+      "v": 5764,
+      "r": 5,
+      "fta": "India–Korea CEPA",
+      "u": 32440,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 7356142,
+     "prev": 5294061,
+     "share": 0.043697857554886414,
+     "rank": 6,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 142,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 10562,
+      "v": 1826,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 10562,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 6042637,
+     "prev": 4287754,
+     "share": 0.1236137292840719,
+     "rank": 3,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 134,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 5554,
+      "v": 924,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 5554,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 5433715,
+     "prev": 4808044,
+     "share": 0.0513196325835369,
+     "rank": 7,
+     "tracked": 35,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 581,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 11001,
+      "v": 1905,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 11001,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 5300568,
+     "prev": 7219520,
+     "share": 0.012538117855258327,
+     "rank": 10,
+     "tracked": 39,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 790,
+      "d": 2309,
+      "x": 231,
+      "o": 420,
+      "t": 33750,
+      "v": 5999,
+      "r": 7.5,
+      "fta": "",
+      "u": 33750,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 5224283,
+     "prev": 6473087,
+     "share": 0.08180969977466594,
+     "rank": 5,
+     "tracked": 35,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 134,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 5554,
+      "v": 924,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 5554,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 3871823,
+     "prev": 2760050,
+     "share": 0.013947328266237619,
+     "rank": 16,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 406,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 10826,
+      "v": 1873,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 10826,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 2820924,
+     "prev": 9234825,
+     "share": 0.008976479999146178,
+     "rank": 10,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 230,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 10650,
+      "v": 1841,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 10650,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 2777266,
+     "prev": 4669611,
+     "share": 0.03334382016298944,
+     "rank": 7,
+     "tracked": 36,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 274,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 10694,
+      "v": 1849,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 10694,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 2651890,
+     "prev": 2135229,
+     "share": 0.006442388820934496,
+     "rank": 8,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 2205309,
+     "prev": 2086483,
+     "share": 0.0077025053046322475,
+     "rank": 9,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 134,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 5554,
+      "v": 924,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 5554,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 680257,
+     "prev": 921612,
+     "share": 0.006123368754500438,
+     "rank": 10,
+     "tracked": 32,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 247,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 20667,
+      "v": 3644,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 20667,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 472488,
+     "prev": 572403,
+     "share": 0.006903388834726147,
+     "rank": 18,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 134,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 5554,
+      "v": 924,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 5554,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 301835,
+     "prev": 52133,
+     "share": 0.004865900420819338,
+     "rank": 7,
+     "tracked": 21,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 318,
+      "d": 0,
+      "x": 0,
+      "o": 420,
+      "t": 10738,
+      "v": 1857,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 10738,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 72675,
+     "prev": 7140,
+     "share": 0.001128012106631485,
+     "rank": 13,
+     "tracked": 34,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 238,
+      "d": 0,
+      "x": 8041,
+      "o": 420,
+      "t": 23700,
+      "v": 4190,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 23700,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 31278,
+     "prev": 72902,
+     "share": 0.00025311296660389745,
+     "rank": 17,
+     "tracked": 24,
+     "L": {
+      "c": "USD",
+      "g": 150000,
+      "f": 6057,
+      "d": 0,
+      "x": 0,
+      "o": 559,
+      "t": 156616,
+      "v": 28090,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 156616,
+      "days": [
+       20,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 0,
+     "prev": 30000,
+     "share": 0,
+     "rank": 13,
+     "tracked": 17,
+     "L": {
+      "c": "USD",
+      "g": 60000,
+      "f": 3004,
+      "d": 0,
+      "x": 0,
+      "o": 339,
+      "t": 63343,
+      "v": 11341,
+      "r": 0,
+      "fta": "India–Korea CEPA",
+      "u": 63343,
+      "days": [
+       20,
+       28
+      ]
+     }
+    }
+   ]
+  },
+  "VN": {
+   "total": 1322667440,
+   "prev": 1455462381,
+   "list": [
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 322449415,
+     "prev": 466009917,
+     "share": 0.08345200985948374,
+     "rank": 3,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 387,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 20667,
+      "v": 1631,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 20667,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 303396054,
+     "prev": 283694253,
+     "share": 0.12108966836058323,
+     "rank": 3,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 107,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10387,
+      "v": 809,
+      "r": 0,
+      "fta": "",
+      "u": 10387,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 189719689,
+     "prev": 187448717,
+     "share": 0.42496663019777103,
+     "rank": 1,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 168,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 15448,
+      "v": 1213,
+      "r": 0,
+      "fta": "",
+      "u": 15448,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 105418243,
+     "prev": 121741375,
+     "share": 0.10501238755415951,
+     "rank": 4,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 193,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 30473,
+      "v": 2415,
+      "r": 0,
+      "fta": "",
+      "u": 30473,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 58226447,
+     "prev": 48562881,
+     "share": 0.022537384965688263,
+     "rank": 10,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 229,
+      "d": 2023,
+      "x": 0,
+      "o": 280,
+      "t": 22532,
+      "v": 1780,
+      "r": 10,
+      "fta": "",
+      "u": 22532,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 34695301,
+     "prev": 22894808,
+     "share": 0.04072956468932358,
+     "rank": 6,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 25000,
+      "f": 185,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 25465,
+      "v": 2015,
+      "r": 0,
+      "fta": "",
+      "u": 25465,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 30463508,
+     "prev": 14879209,
+     "share": 0.6580243415913438,
+     "rank": 1,
+     "tracked": 17,
+     "L": {
+      "c": "USD",
+      "g": 60000,
+      "f": 1227,
+      "d": 0,
+      "x": 0,
+      "o": 333,
+      "t": 61560,
+      "v": 4898,
+      "r": 0,
+      "fta": "",
+      "u": 61560,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 26647228,
+     "prev": 11724525,
+     "share": 0.06303212885485851,
+     "rank": 4,
+     "tracked": 39,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 509,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 30789,
+      "v": 2441,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 30789,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 25628176,
+     "prev": 21406194,
+     "share": 0.05584471823353919,
+     "rank": 7,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 90000,
+      "f": 1276,
+      "d": 0,
+      "x": 0,
+      "o": 333,
+      "t": 91609,
+      "v": 7302,
+      "r": 0,
+      "fta": "",
+      "u": 91609,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 23871216,
+     "prev": 68557318,
+     "share": 0.0731051727785664,
+     "rank": 3,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 160,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10440,
+      "v": 813,
+      "r": 0,
+      "fta": "",
+      "u": 10440,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 21406051,
+     "prev": 40426179,
+     "share": 0.2856004380672803,
+     "rank": 2,
+     "tracked": 28,
+     "L": {
+      "c": "USD",
+      "g": 40000,
+      "f": 236,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 40516,
+      "v": 3219,
+      "r": 0,
+      "fta": "",
+      "u": 40516,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 20596118,
+     "prev": 14472822,
+     "share": 0.03474131330453107,
+     "rank": 7,
+     "tracked": 34,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 160,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10440,
+      "v": 813,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 10440,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 17923546,
+     "prev": 16202792,
+     "share": 0.028101364609800897,
+     "rank": 8,
+     "tracked": 32,
+     "L": {
+      "c": "USD",
+      "g": 60000,
+      "f": 770,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 61050,
+      "v": 4862,
+      "r": 0,
+      "fta": "",
+      "u": 61050,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 17638792,
+     "prev": 12630157,
+     "share": 0.08154496725400924,
+     "rank": 6,
+     "tracked": 39,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 99,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 5379,
+      "v": 408,
+      "r": 0,
+      "fta": "",
+      "u": 5379,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 14321560,
+     "prev": 7487487,
+     "share": 0.04557272613390929,
+     "rank": 4,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 160,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10440,
+      "v": 1016,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 10440,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 13177910,
+     "prev": 8432467,
+     "share": 0.03246139232572416,
+     "rank": 8,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 107,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10387,
+      "v": 809,
+      "r": 0,
+      "fta": "",
+      "u": 10387,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 12366352,
+     "prev": 10971963,
+     "share": 0.11131636049897907,
+     "rank": 3,
+     "tracked": 32,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 176,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 20456,
+      "v": 1614,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 20456,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 12081988,
+     "prev": 5860394,
+     "share": 0.02935146798165261,
+     "rank": 6,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 11876122,
+     "prev": 11462595,
+     "share": 0.04278092569414626,
+     "rank": 8,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 265,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10545,
+      "v": 821,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 10545,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 7811236,
+     "prev": 4494815,
+     "share": 0.006892731803292641,
+     "rank": 17,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 274,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 15554,
+      "v": 1222,
+      "r": 0,
+      "fta": "",
+      "u": 15554,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 7708345,
+     "prev": 12491685,
+     "share": 0.0070725543139075475,
+     "rank": 9,
+     "tracked": 29,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 404,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 30684,
+      "v": 2432,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 30684,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 7194272,
+     "prev": 5029367,
+     "share": 0.08637433784579164,
+     "rank": 5,
+     "tracked": 36,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 186,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10466,
+      "v": 1019,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 10466,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 7152190,
+     "prev": 6065018,
+     "share": 0.0675500579194247,
+     "rank": 5,
+     "tracked": 35,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 371,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10651,
+      "v": 830,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 10651,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 6442651,
+     "prev": 10293968,
+     "share": 0.037294794796170996,
+     "rank": 7,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 246,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 30526,
+      "v": 2420,
+      "r": 0,
+      "fta": "",
+      "u": 30526,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 5559371,
+     "prev": 4866589,
+     "share": 0.08122640085991673,
+     "rank": 3,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 99,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 5379,
+      "v": 408,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 5379,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 4728910,
+     "prev": 3263846,
+     "share": 0.016516712333794713,
+     "rank": 7,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 99,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 5379,
+      "v": 408,
+      "r": 0,
+      "fta": "",
+      "u": 5379,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 4106641,
+     "prev": 19497246,
+     "share": 0.03366231787786657,
+     "rank": 8,
+     "tracked": 22,
+     "L": {
+      "c": "USD",
+      "g": 80000,
+      "f": 1260,
+      "d": 0,
+      "x": 0,
+      "o": 333,
+      "t": 81593,
+      "v": 6501,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 81593,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 3861053,
+     "prev": 8894577,
+     "share": 0.02293590091190013,
+     "rank": 10,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 107,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10387,
+      "v": 1011,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 10387,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 3393896,
+     "prev": 3496394,
+     "share": 0.05314674048600347,
+     "rank": 6,
+     "tracked": 35,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 99,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 5379,
+      "v": 408,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 5379,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 2306805,
+     "prev": 2019936,
+     "share": 0.04719012060150949,
+     "rank": 7,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 99,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 5379,
+      "v": 408,
+      "r": 0,
+      "fta": "",
+      "u": 5379,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 314400,
+     "prev": 0,
+     "share": 0.002544239295999276,
+     "rank": 12,
+     "tracked": 24,
+     "L": {
+      "c": "USD",
+      "g": 150000,
+      "f": 2503,
+      "d": 0,
+      "x": 0,
+      "o": 547,
+      "t": 153050,
+      "v": 12200,
+      "r": 0,
+      "fta": "",
+      "u": 153050,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 183756,
+     "prev": 173078,
+     "share": 0.002962341669216884,
+     "rank": 9,
+     "tracked": 21,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 213,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 10493,
+      "v": 817,
+      "r": 0,
+      "fta": "",
+      "u": 10493,
+      "days": [
+       5,
+       10
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 198,
+     "prev": 9809,
+     "share": 0.0000030732218385006404,
+     "rank": 19,
+     "tracked": 34,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 168,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 15448,
+      "v": 1213,
+      "r": 0,
+      "fta": "",
+      "u": 15448,
+      "days": [
+       5,
+       10
+      ]
+     }
+    }
+   ]
+  },
+  "SA": {
+   "total": 318250576,
+   "prev": 488666759,
+   "list": [
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 125756475,
+     "prev": 124669166,
+     "share": 0.29746802693821633,
+     "rank": 1,
+     "tracked": 39,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 2032,
+      "d": 4805,
+      "x": 0,
+      "o": 548,
+      "t": 37385,
+      "v": 5526,
+      "r": 15,
+      "fta": "",
+      "u": 37385,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 58995592,
+     "prev": 124533794,
+     "share": 0.1877302442837128,
+     "rank": 2,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 541,
+      "d": 1581,
+      "x": 0,
+      "o": 516,
+      "t": 12637,
+      "v": 1818,
+      "r": 15,
+      "fta": "",
+      "u": 12637,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 35805049,
+     "prev": 48260836,
+     "share": 0.009266580006564126,
+     "rank": 12,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 1529,
+      "d": 1507,
+      "x": 0,
+      "o": 532,
+      "t": 23569,
+      "v": 3455,
+      "r": 7,
+      "fta": "",
+      "u": 23569,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 16887166,
+     "prev": 18586717,
+     "share": 0.015494298548258137,
+     "rank": 8,
+     "tracked": 29,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 1546,
+      "d": 4732,
+      "x": 0,
+      "o": 547,
+      "t": 36825,
+      "v": 5442,
+      "r": 15,
+      "fta": "",
+      "u": 36825,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 16406204,
+     "prev": 18612638,
+     "share": 0.006547948713321347,
+     "rank": 17,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 298,
+      "d": 515,
+      "x": 0,
+      "o": 515,
+      "t": 11328,
+      "v": 1622,
+      "r": 5,
+      "fta": "",
+      "u": 11328,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 11417214,
+     "prev": 34769916,
+     "share": 0.02557422998846901,
+     "rank": 8,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 549,
+      "d": 0,
+      "x": 0,
+      "o": 523,
+      "t": 16072,
+      "v": 2332,
+      "r": 0,
+      "fta": "",
+      "u": 16072,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 11006056,
+     "prev": 13016751,
+     "share": 0.009711880708766165,
+     "rank": 14,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 1035,
+      "d": 962,
+      "x": 0,
+      "o": 524,
+      "t": 17521,
+      "v": 2550,
+      "r": 6,
+      "fta": "",
+      "u": 17521,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 8361860,
+     "prev": 22736912,
+     "share": 0.10039238447743028,
+     "rank": 4,
+     "tracked": 36,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 662,
+      "d": 1599,
+      "x": 0,
+      "o": 516,
+      "t": 12777,
+      "v": 1839,
+      "r": 15,
+      "fta": "",
+      "u": 12777,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 6638967,
+     "prev": 16176722,
+     "share": 0.14340442633926662,
+     "rank": 2,
+     "tracked": 17,
+     "L": {
+      "c": "USD",
+      "g": 60000,
+      "f": 9017,
+      "d": 5521,
+      "x": 0,
+      "o": 468,
+      "t": 75006,
+      "v": 11181,
+      "r": 8,
+      "fta": "",
+      "u": 75006,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 4481119,
+     "prev": 1038885,
+     "share": 0.004463866895450986,
+     "rank": 14,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 574,
+      "d": 0,
+      "x": 0,
+      "o": 546,
+      "t": 31119,
+      "v": 4586,
+      "r": 0,
+      "fta": "",
+      "u": 31119,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 3802293,
+     "prev": 4065453,
+     "share": 0.02258684754806823,
+     "rank": 11,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 298,
+      "d": 1545,
+      "x": 0,
+      "o": 515,
+      "t": 12358,
+      "v": 1776,
+      "r": 15,
+      "fta": "",
+      "u": 12358,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 3219314,
+     "prev": 4739160,
+     "share": 0.0012460818525202085,
+     "rank": 24,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 800,
+      "d": 1040,
+      "x": 0,
+      "o": 531,
+      "t": 22371,
+      "v": 3276,
+      "r": 5,
+      "fta": "",
+      "u": 22371,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 3147290,
+     "prev": 2106872,
+     "share": 0.029725108224086076,
+     "rank": 9,
+     "tracked": 35,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 1513,
+      "d": 1727,
+      "x": 0,
+      "o": 517,
+      "t": 13757,
+      "v": 1986,
+      "r": 15,
+      "fta": "",
+      "u": 13757,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 2247664,
+     "prev": 2351226,
+     "share": 0.03283998442672811,
+     "rank": 8,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 289,
+      "d": 264,
+      "x": 0,
+      "o": 508,
+      "t": 6062,
+      "v": 833,
+      "r": 5,
+      "fta": "",
+      "u": 6062,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 1823315,
+     "prev": 29211195,
+     "share": 0.016412664773184205,
+     "rank": 5,
+     "tracked": 32,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 557,
+      "d": 3084,
+      "x": 0,
+      "o": 531,
+      "t": 24171,
+      "v": 3546,
+      "r": 15,
+      "fta": "",
+      "u": 24171,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 1453099,
+     "prev": 10963209,
+     "share": 0.003166355039095937,
+     "rank": 15,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 90000,
+      "f": 9066,
+      "d": 4953,
+      "x": 0,
+      "o": 498,
+      "t": 104518,
+      "v": 15603,
+      "r": 5,
+      "fta": "",
+      "u": 104518,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 1284426,
+     "prev": 1327892,
+     "share": 0.0015078154778264967,
+     "rank": 22,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 25000,
+      "f": 565,
+      "d": 3835,
+      "x": 0,
+      "o": 538,
+      "t": 29938,
+      "v": 4410,
+      "r": 15,
+      "fta": "",
+      "u": 29938,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 1101045,
+     "prev": 1031655,
+     "share": 0.008910057110889068,
+     "rank": 9,
+     "tracked": 24,
+     "L": {
+      "c": "USD",
+      "g": 150000,
+      "f": 18083,
+      "d": 25212,
+      "x": 0,
+      "o": 627,
+      "t": 193922,
+      "v": 28994,
+      "r": 15,
+      "fta": "",
+      "u": 193922,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 941312,
+     "prev": 386532,
+     "share": 0.002286783352933754,
+     "rank": 15,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 940346,
+     "prev": 2668801,
+     "share": 0.0014743179617118082,
+     "rank": 26,
+     "tracked": 32,
+     "L": {
+      "c": "USD",
+      "g": 60000,
+      "f": 3054,
+      "d": 3153,
+      "x": 0,
+      "o": 595,
+      "t": 66801,
+      "v": 9931,
+      "r": 5,
+      "fta": "",
+      "u": 66801,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 790362,
+     "prev": 1514457,
+     "share": 0.0024204695130576213,
+     "rank": 20,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 541,
+      "d": 527,
+      "x": 0,
+      "o": 516,
+      "t": 11583,
+      "v": 1660,
+      "r": 5,
+      "fta": "",
+      "u": 11583,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 734365,
+     "prev": 1140881,
+     "share": 0.0026453765376763323,
+     "rank": 25,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 1027,
+      "d": 551,
+      "x": 0,
+      "o": 517,
+      "t": 12095,
+      "v": 1737,
+      "r": 5,
+      "fta": "",
+      "u": 12095,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 303151,
+     "prev": 64945,
+     "share": 0.004887115736981473,
+     "rank": 6,
+     "tracked": 21,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 784,
+      "d": 1294,
+      "x": 0,
+      "o": 516,
+      "t": 12594,
+      "v": 1812,
+      "r": 12,
+      "fta": "",
+      "u": 12594,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 233974,
+     "prev": 133084,
+     "share": 0.001081672836115396,
+     "rank": 25,
+     "tracked": 39,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 289,
+      "d": 264,
+      "x": 0,
+      "o": 508,
+      "t": 6062,
+      "v": 833,
+      "r": 5,
+      "fta": "",
+      "u": 6062,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 218377,
+     "prev": 278135,
+     "share": 0.0005379321509947075,
+     "rank": 26,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 298,
+      "d": 515,
+      "x": 0,
+      "o": 515,
+      "t": 11328,
+      "v": 1622,
+      "r": 5,
+      "fta": "",
+      "u": 11328,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 79904,
+     "prev": 255935,
+     "share": 0.0001347812193679047,
+     "rank": 27,
+     "tracked": 34,
+     "L": {
+      "c": "USD",
+      "g": 10000,
+      "f": 541,
+      "d": 527,
+      "x": 0,
+      "o": 516,
+      "t": 11583,
+      "v": 1660,
+      "r": 5,
+      "fta": "",
+      "u": 11583,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 71570,
+     "prev": 69174,
+     "share": 0.0011207509648449064,
+     "rank": 25,
+     "tracked": 35,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 289,
+      "d": 793,
+      "x": 0,
+      "o": 508,
+      "t": 6591,
+      "v": 912,
+      "r": 15,
+      "fta": "",
+      "u": 6591,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 67947,
+     "prev": 59313,
+     "share": 0.0002373191819984625,
+     "rank": 32,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 289,
+      "d": 264,
+      "x": 0,
+      "o": 508,
+      "t": 6062,
+      "v": 833,
+      "r": 5,
+      "fta": "",
+      "u": 6062,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 19840,
+     "prev": 221159,
+     "share": 0.00040586525204078727,
+     "rank": 21,
+     "tracked": 33,
+     "L": {
+      "c": "USD",
+      "g": 5000,
+      "f": 289,
+      "d": 264,
+      "x": 0,
+      "o": 508,
+      "t": 6062,
+      "v": 833,
+      "r": 5,
+      "fta": "",
+      "u": 6062,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 15280,
+     "prev": 10030,
+     "share": 0.00020386640645058928,
+     "rank": 19,
+     "tracked": 28,
+     "L": {
+      "c": "USD",
+      "g": 40000,
+      "f": 712,
+      "d": 2036,
+      "x": 0,
+      "o": 561,
+      "t": 43308,
+      "v": 6412,
+      "r": 5,
+      "fta": "",
+      "u": 43308,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 0,
+     "prev": 3262505,
+     "share": 0,
+     "rank": 37,
+     "tracked": 37,
+     "L": {
+      "c": "USD",
+      "g": 30000,
+      "f": 817,
+      "d": 1541,
+      "x": 0,
+      "o": 546,
+      "t": 32904,
+      "v": 4854,
+      "r": 5,
+      "fta": "",
+      "u": 32904,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 0,
+     "prev": 402809,
+     "share": 0,
+     "rank": 21,
+     "tracked": 22,
+     "L": {
+      "c": "USD",
+      "g": 80000,
+      "f": 9050,
+      "d": 4452,
+      "x": 0,
+      "o": 498,
+      "t": 94000,
+      "v": 14025,
+      "r": 5,
+      "fta": "",
+      "u": 94000,
+      "days": [
+       18,
+       28
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 34,
+     "L": {
+      "c": "USD",
+      "g": 15000,
+      "f": 549,
+      "d": 777,
+      "x": 0,
+      "o": 523,
+      "t": 16850,
+      "v": 2449,
+      "r": 5,
+      "fta": "",
+      "u": 16850,
+      "days": [
+       18,
+       28
+      ]
+     }
+    }
+   ]
+  },
+  "MX": {
+   "total": 1320757399,
+   "prev": 1352952772,
+   "list": [
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 463918701,
+     "prev": 580050918,
+     "share": 0.12006518296784904,
+     "rank": 2,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 396078,
+      "f": 19693,
+      "d": 0,
+      "x": 0,
+      "o": 21007,
+      "t": 436778,
+      "v": 67112,
+      "r": 0,
+      "fta": "",
+      "u": 22055,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 270063862,
+     "prev": 177070487,
+     "share": 0.10453210760420449,
+     "rank": 3,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 396078,
+      "f": 10549,
+      "d": 20331,
+      "x": 0,
+      "o": 20934,
+      "t": 447892,
+      "v": 68890,
+      "r": 5,
+      "fta": "",
+      "u": 22616,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 112365307,
+     "prev": 69767757,
+     "share": 0.13190806559920618,
+     "rank": 3,
+     "tracked": 37,
+     "L": {
+      "c": "MXN",
+      "g": 495098,
+      "f": 7664,
+      "d": 0,
+      "x": 0,
+      "o": 21703,
+      "t": 524465,
+      "v": 81142,
+      "r": 0,
+      "fta": "",
+      "u": 26483,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 106755149,
+     "prev": 103270969,
+     "share": 0.3269357376954153,
+     "rank": 1,
+     "tracked": 37,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 7174,
+      "d": 0,
+      "x": 0,
+      "o": 19322,
+      "t": 224536,
+      "v": 33153,
+      "r": 0,
+      "fta": "",
+      "u": 11338,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 99541904,
+     "prev": 117926042,
+     "share": 0.03972858573612501,
+     "rank": 6,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 4126,
+      "d": 10108,
+      "x": 0,
+      "o": 19298,
+      "t": 231572,
+      "v": 34279,
+      "r": 5,
+      "fta": "",
+      "u": 11693,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 87200391,
+     "prev": 97961689,
+     "share": 0.08686467345662593,
+     "rank": 5,
+     "tracked": 37,
+     "L": {
+      "c": "MXN",
+      "g": 594117,
+      "f": 7828,
+      "d": 0,
+      "x": 0,
+      "o": 22496,
+      "t": 624441,
+      "v": 97138,
+      "r": 0,
+      "fta": "",
+      "u": 31531,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 55518337,
+     "prev": 53512361,
+     "share": 0.09364774176684847,
+     "rank": 3,
+     "tracked": 34,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 7174,
+      "d": 51303,
+      "x": 0,
+      "o": 19322,
+      "t": 275839,
+      "v": 41362,
+      "r": 25,
+      "fta": "",
+      "u": 13929,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 24902650,
+     "prev": 31141885,
+     "share": 0.33225220985580933,
+     "rank": 1,
+     "tracked": 28,
+     "L": {
+      "c": "MXN",
+      "g": 792156,
+      "f": 9679,
+      "d": 0,
+      "x": 0,
+      "o": 24095,
+      "t": 825930,
+      "v": 129376,
+      "r": 0,
+      "fta": "",
+      "u": 41705,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 19014132,
+     "prev": 20652723,
+     "share": 0.04259110714742741,
+     "rank": 5,
+     "tracked": 33,
+     "L": {
+      "c": "MXN",
+      "g": 297059,
+      "f": 7338,
+      "d": 0,
+      "x": 0,
+      "o": 20116,
+      "t": 324512,
+      "v": 49149,
+      "r": 0,
+      "fta": "",
+      "u": 16386,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 11986138,
+     "prev": 10354938,
+     "share": 0.010576717255918838,
+     "rank": 13,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 297059,
+      "f": 13434,
+      "d": 77623,
+      "x": 0,
+      "o": 20165,
+      "t": 408280,
+      "v": 62552,
+      "r": 25,
+      "fta": "",
+      "u": 20616,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 11581058,
+     "prev": 22792282,
+     "share": 0.09493044455505353,
+     "rank": 3,
+     "tracked": 22,
+     "L": {
+      "c": "MXN",
+      "g": 1584313,
+      "f": 110684,
+      "d": 0,
+      "x": 0,
+      "o": 24705,
+      "t": 1719702,
+      "v": 273425,
+      "r": 0,
+      "fta": "",
+      "u": 86836,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 11524323,
+     "prev": 20605387,
+     "share": 0.025111914744431873,
+     "rank": 9,
+     "tracked": 33,
+     "L": {
+      "c": "MXN",
+      "g": 1782352,
+      "f": 111011,
+      "d": 0,
+      "x": 0,
+      "o": 26292,
+      "t": 1919655,
+      "v": 305418,
+      "r": 0,
+      "fta": "",
+      "u": 96933,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 7507715,
+     "prev": 9015043,
+     "share": 0.043460167299630995,
+     "rank": 5,
+     "tracked": 37,
+     "L": {
+      "c": "MXN",
+      "g": 594117,
+      "f": 10876,
+      "d": 0,
+      "x": 0,
+      "o": 22521,
+      "t": 627514,
+      "v": 97630,
+      "r": 0,
+      "fta": "",
+      "u": 31686,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 5772400,
+     "prev": 4007414,
+     "share": 0.0142192609496506,
+     "rank": 13,
+     "tracked": 37,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 4126,
+      "d": 0,
+      "x": 0,
+      "o": 19298,
+      "t": 221463,
+      "v": 32662,
+      "r": 0,
+      "fta": "",
+      "u": 11183,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 4522375,
+     "prev": 4173817,
+     "share": 0.016290788258664292,
+     "rank": 14,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 13270,
+      "d": 73958,
+      "x": 0,
+      "o": 19371,
+      "t": 304639,
+      "v": 45970,
+      "r": 35,
+      "fta": "",
+      "u": 15383,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 4398470,
+     "prev": 6436253,
+     "share": 0.0415420875643477,
+     "rank": 8,
+     "tracked": 35,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 19366,
+      "d": 54351,
+      "x": 0,
+      "o": 19420,
+      "t": 291177,
+      "v": 43816,
+      "r": 25,
+      "fta": "",
+      "u": 14703,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 4168869,
+     "prev": 3239860,
+     "share": 0.019272877989107998,
+     "rank": 11,
+     "tracked": 39,
+     "L": {
+      "c": "MXN",
+      "g": 99020,
+      "f": 3963,
+      "d": 0,
+      "x": 0,
+      "o": 18505,
+      "t": 121487,
+      "v": 16665,
+      "r": 0,
+      "fta": "",
+      "u": 6134,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 4058001,
+     "prev": 2055903,
+     "share": 0.024105835593655835,
+     "rank": 9,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 4126,
+      "d": 0,
+      "x": 0,
+      "o": 19298,
+      "t": 221463,
+      "v": 32662,
+      "r": 0,
+      "fta": "",
+      "u": 11183,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 4045379,
+     "prev": 5303073,
+     "share": 0.04856876866210657,
+     "rank": 6,
+     "tracked": 36,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 8698,
+      "d": 0,
+      "x": 0,
+      "o": 19335,
+      "t": 226072,
+      "v": 33399,
+      "r": 0,
+      "fta": "",
+      "u": 11416,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 2651728,
+     "prev": 4515926,
+     "share": 0.004157501834403645,
+     "rank": 17,
+     "tracked": 32,
+     "L": {
+      "c": "MXN",
+      "g": 1188234,
+      "f": 39288,
+      "d": 0,
+      "x": 0,
+      "o": 27501,
+      "t": 1255023,
+      "v": 198031,
+      "r": 0,
+      "fta": "",
+      "u": 63373,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 2565104,
+     "prev": 1770289,
+     "share": 0.040168265794711874,
+     "rank": 8,
+     "tracked": 35,
+     "L": {
+      "c": "MXN",
+      "g": 99020,
+      "f": 3963,
+      "d": 5149,
+      "x": 0,
+      "o": 18505,
+      "t": 126636,
+      "v": 17489,
+      "r": 5,
+      "fta": "",
+      "u": 6395,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 2055583,
+     "prev": 1924885,
+     "share": 0.004862335869526715,
+     "rank": 16,
+     "tracked": 39,
+     "L": {
+      "c": "MXN",
+      "g": 594117,
+      "f": 26116,
+      "d": 0,
+      "x": 0,
+      "o": 22643,
+      "t": 642876,
+      "v": 100088,
+      "r": 0,
+      "fta": "",
+      "u": 32462,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 906361,
+     "prev": 399615,
+     "share": 0.018541352606095764,
+     "rank": 9,
+     "tracked": 33,
+     "L": {
+      "c": "MXN",
+      "g": 99020,
+      "f": 3963,
+      "d": 0,
+      "x": 0,
+      "o": 18505,
+      "t": 121487,
+      "v": 16665,
+      "r": 0,
+      "fta": "",
+      "u": 6134,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 817000,
+     "prev": 1855144,
+     "share": 0.0066114615293619864,
+     "rank": 10,
+     "tracked": 24,
+     "L": {
+      "c": "MXN",
+      "g": 2970586,
+      "f": 221041,
+      "d": 0,
+      "x": 0,
+      "o": 39055,
+      "t": 3230682,
+      "v": 514802,
+      "r": 0,
+      "fta": "",
+      "u": 163134,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 680354,
+     "prev": 616756,
+     "share": 0.0016528230823593996,
+     "rank": 18,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 626179,
+     "prev": 880869,
+     "share": 0.005636582825791326,
+     "rank": 11,
+     "tracked": 32,
+     "L": {
+      "c": "MXN",
+      "g": 396078,
+      "f": 7501,
+      "d": 0,
+      "x": 0,
+      "o": 20909,
+      "t": 424488,
+      "v": 65146,
+      "r": 0,
+      "fta": "",
+      "u": 21435,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 500976,
+     "prev": 378806,
+     "share": 0.007319618963583765,
+     "rank": 17,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 99020,
+      "f": 3963,
+      "d": 0,
+      "x": 0,
+      "o": 18505,
+      "t": 121487,
+      "v": 16665,
+      "r": 0,
+      "fta": "",
+      "u": 6134,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 346506,
+     "prev": 169932,
+     "share": 0.00558604433288527,
+     "rank": 5,
+     "tracked": 21,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 10222,
+      "d": 10413,
+      "x": 0,
+      "o": 19347,
+      "t": 238021,
+      "v": 35311,
+      "r": 5,
+      "fta": "",
+      "u": 12019,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 228632,
+     "prev": 389527,
+     "share": 0.00020977424309593179,
+     "rank": 14,
+     "tracked": 29,
+     "L": {
+      "c": "MXN",
+      "g": 594117,
+      "f": 20020,
+      "d": 30707,
+      "x": 0,
+      "o": 22594,
+      "t": 667438,
+      "v": 104017,
+      "r": 5,
+      "fta": "",
+      "u": 33702,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 200165,
+     "prev": 182843,
+     "share": 0.0006369463051925875,
+     "rank": 17,
+     "tracked": 33,
+     "L": {
+      "c": "MXN",
+      "g": 198039,
+      "f": 7174,
+      "d": 71825,
+      "x": 0,
+      "o": 19322,
+      "t": 296360,
+      "v": 44645,
+      "r": 35,
+      "fta": "",
+      "u": 14965,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 197860,
+     "prev": 220896,
+     "share": 0.0006910676461097001,
+     "rank": 23,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 99020,
+      "f": 3963,
+      "d": 0,
+      "x": 0,
+      "o": 18505,
+      "t": 121487,
+      "v": 16665,
+      "r": 0,
+      "fta": "",
+      "u": 6134,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 135790,
+     "prev": 130385,
+     "share": 0.002107640370959606,
+     "rank": 9,
+     "tracked": 34,
+     "L": {
+      "c": "MXN",
+      "g": 297059,
+      "f": 7338,
+      "d": 30440,
+      "x": 0,
+      "o": 20116,
+      "t": 354952,
+      "v": 54020,
+      "r": 10,
+      "fta": "",
+      "u": 17923,
+      "days": [
+       15,
+       20
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 0,
+     "prev": 178098,
+     "share": 0,
+     "rank": 14,
+     "tracked": 17,
+     "L": {
+      "c": "MXN",
+      "g": 1188234,
+      "f": 110030,
+      "d": 0,
+      "x": 0,
+      "o": 21532,
+      "t": 1319796,
+      "v": 209441,
+      "r": 0,
+      "fta": "",
+      "u": 66643,
+      "days": [
+       15,
+       20
+      ]
+     }
+    }
+   ]
+  },
+  "HU": {
+   "total": 84959568,
+   "prev": 56310168,
+   "list": [
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 25013380,
+     "prev": 32659,
+     "share": 0.14479581064668065,
+     "rank": 3,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 495,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 28741,
+      "v": 7633,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 31043,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 12453556,
+     "prev": 17840316,
+     "share": 0.012405610375231054,
+     "rank": 13,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 366,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 28612,
+      "v": 7598,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 30904,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 10686908,
+     "prev": 8122427,
+     "share": 0.004136521668390544,
+     "rank": 22,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 479,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19467,
+      "v": 5129,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 21027,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 9533431,
+     "prev": 6173288,
+     "share": 0.011191500965093307,
+     "rank": 12,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 23146,
+      "f": 358,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 23976,
+      "v": 6346,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 25896,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 9048466,
+     "prev": 8227569,
+     "share": 0.0023418019655740527,
+     "rank": 25,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 865,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19853,
+      "v": 5233,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 21443,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 8525201,
+     "prev": 5913018,
+     "share": 0.003402528636042552,
+     "rank": 21,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 207,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9936,
+      "v": 2556,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10732,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 1766796,
+     "prev": 1665247,
+     "share": 0.002980212745974376,
+     "rank": 16,
+     "tracked": 34,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 335,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10065,
+      "v": 2590,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10871,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 1392557,
+     "prev": 1074201,
+     "share": 0.0034303117196075447,
+     "rank": 17,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 207,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9936,
+      "v": 2556,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10732,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 1374289,
+     "prev": 985527,
+     "share": 0.006353402857891012,
+     "rank": 21,
+     "tracked": 39,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 199,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5300,
+      "v": 1304,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5724,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 1215829,
+     "prev": 628479,
+     "share": 0.003723454603828796,
+     "rank": 17,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 335,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10065,
+      "v": 2590,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10871,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 929433,
+     "prev": 226825,
+     "share": 0.0022579250153692693,
+     "rank": 16,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 816919,
+     "prev": 729541,
+     "share": 0.0018298749929667707,
+     "rank": 17,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 343,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14702,
+      "v": 3842,
+      "r": 0,
+      "fta": "",
+      "u": 15880,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 582640,
+     "prev": 710768,
+     "share": 0.002098823045640435,
+     "rank": 28,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 593,
+      "d": 0,
+      "x": 5950,
+      "o": 471,
+      "t": 16272,
+      "v": 4266,
+      "r": 0,
+      "fta": "",
+      "u": 17576,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 484954,
+     "prev": 239051,
+     "share": 0.0028807832709961804,
+     "rank": 22,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 207,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9936,
+      "v": 2556,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10732,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 440349,
+     "prev": 117729,
+     "share": 0.0010416143438675156,
+     "rank": 21,
+     "tracked": 39,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 1137,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 29384,
+      "v": 7806,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 31738,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 280013,
+     "prev": 2421125,
+     "share": 0.003735945292503197,
+     "rank": 11,
+     "tracked": 28,
+     "L": {
+      "c": "EUR",
+      "g": 37034,
+      "f": 446,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 37950,
+      "v": 10119,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 40990,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 178634,
+     "prev": 85843,
+     "share": 0.00015762886346659831,
+     "rank": 31,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 600,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14959,
+      "v": 3912,
+      "r": 0,
+      "fta": "",
+      "u": 16157,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 96999,
+     "prev": 80758,
+     "share": 0.00033878939960070147,
+     "rank": 31,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 199,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5300,
+      "v": 1304,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5724,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 75771,
+     "prev": 0,
+     "share": 0.00016510773709660405,
+     "rank": 32,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 83326,
+      "f": 4653,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 88450,
+      "v": 23754,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 95535,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 55419,
+     "prev": 153755,
+     "share": 0.0008097113700912792,
+     "rank": 31,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 199,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5300,
+      "v": 1304,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5724,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 3389,
+     "prev": 9294,
+     "share": 0.00006932849491765262,
+     "rank": 24,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 199,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5300,
+      "v": 1304,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5724,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 2197,
+     "prev": 70049,
+     "share": 0.00003440393837870979,
+     "rank": 28,
+     "tracked": 35,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 199,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5300,
+      "v": 1304,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5724,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 1560,
+     "prev": 38541,
+     "share": 0.000014733681621196102,
+     "rank": 33,
+     "tracked": 35,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 850,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10579,
+      "v": 2729,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 11427,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 472,
+     "prev": 14531,
+     "share": 0.000001501954168065852,
+     "rank": 27,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 335,
+      "d": 0,
+      "x": 4221,
+      "o": 471,
+      "t": 14286,
+      "v": 3730,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 15431,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 406,
+     "prev": 12274,
+     "share": 0.000004874430820156842,
+     "rank": 27,
+     "tracked": 36,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 400,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10129,
+      "v": 2608,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10941,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 0,
+     "prev": 73304,
+     "share": 0,
+     "rank": 24,
+     "tracked": 29,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 880,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 29127,
+      "v": 7737,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 31460,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 0,
+     "prev": 12558,
+     "share": 0,
+     "rank": 32,
+     "tracked": 32,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 351,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19339,
+      "v": 5094,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 20888,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 0,
+     "prev": 143650,
+     "share": 0,
+     "rank": 32,
+     "tracked": 32,
+     "L": {
+      "c": "EUR",
+      "g": 55550,
+      "f": 1698,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 57719,
+      "v": 15457,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 62343,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 0,
+     "prev": 99918,
+     "share": 0,
+     "rank": 19,
+     "tracked": 22,
+     "L": {
+      "c": "EUR",
+      "g": 74067,
+      "f": 4638,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 79176,
+      "v": 21250,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 85518,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 0,
+     "prev": 407923,
+     "share": 0,
+     "rank": 20,
+     "tracked": 24,
+     "L": {
+      "c": "EUR",
+      "g": 138876,
+      "f": 9260,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 148607,
+      "v": 39997,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 160511,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 17,
+     "L": {
+      "c": "EUR",
+      "g": 55550,
+      "f": 4607,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 60629,
+      "v": 16243,
+      "r": 0,
+      "fta": "",
+      "u": 65485,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 34,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 343,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14702,
+      "v": 3842,
+      "r": 0,
+      "fta": "",
+      "u": 15880,
+      "days": [
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 21,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 464,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10194,
+      "v": 2625,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 11010,
+      "days": [
+       30,
+       40
+      ]
+     }
+    }
+   ]
+  },
+  "PL": {
+   "total": 196172264,
+   "prev": 212847313,
+   "list": [
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 57269795,
+     "prev": 44084332,
+     "share": 0.05704930889132032,
+     "rank": 7,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 299,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 28546,
+      "v": 6457,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 30832,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 25612021,
+     "prev": 40027188,
+     "share": 0.01022212084846131,
+     "rank": 13,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 173,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9903,
+      "v": 2169,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10696,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 21164498,
+     "prev": 26339891,
+     "share": 0.008192023790006272,
+     "rank": 17,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 379,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19367,
+      "v": 4346,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 20918,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 15690749,
+     "prev": 19610781,
+     "share": 0.0040608680907381536,
+     "rank": 19,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 665,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19653,
+      "v": 4412,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 21227,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 13382754,
+     "prev": 11995891,
+     "share": 0.02997698288523834,
+     "rank": 6,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 276,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14635,
+      "v": 3258,
+      "r": 0,
+      "fta": "",
+      "u": 15807,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 13095679,
+     "prev": 21362869,
+     "share": 0.040105283113673125,
+     "rank": 6,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 269,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9998,
+      "v": 2191,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10799,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 12879669,
+     "prev": 14355569,
+     "share": 0.015119722169655642,
+     "rank": 10,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 23146,
+      "f": 292,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 23909,
+      "v": 5391,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 25824,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 8195858,
+     "prev": 5736820,
+     "share": 0.12834310131663887,
+     "rank": 3,
+     "tracked": 35,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 6809021,
+     "prev": 6255961,
+     "share": 0.011485384374770596,
+     "rank": 12,
+     "tracked": 34,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 269,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9998,
+      "v": 2191,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10799,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 6138600,
+     "prev": 7227734,
+     "share": 0.022112857249705437,
+     "rank": 13,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 459,
+      "d": 0,
+      "x": 5869,
+      "o": 471,
+      "t": 16058,
+      "v": 3585,
+      "r": 0,
+      "fta": "",
+      "u": 17344,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 2418653,
+     "prev": 1990585,
+     "share": 0.014000939569463466,
+     "rank": 12,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 394,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 28641,
+      "v": 6479,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 30935,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 2083473,
+     "prev": 1678773,
+     "share": 0.009631993934710065,
+     "rank": 19,
+     "tracked": 39,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 1349749,
+     "prev": 1067664,
+     "share": 0.0033248619720618717,
+     "rank": 18,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 173,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9903,
+      "v": 2169,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10696,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 969787,
+     "prev": 720678,
+     "share": 0.003387184975830323,
+     "rank": 14,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 969491,
+     "prev": 413565,
+     "share": 0.0022932622348420494,
+     "rank": 19,
+     "tracked": 39,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 870,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 29117,
+      "v": 6588,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 31449,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 946134,
+     "prev": 1426537,
+     "share": 0.0014833926558801122,
+     "rank": 25,
+     "tracked": 32,
+     "L": {
+      "c": "EUR",
+      "g": 55550,
+      "f": 1297,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 57319,
+      "v": 13075,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 61910,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 900437,
+     "prev": 993129,
+     "share": 0.013156030909090404,
+     "rank": 14,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 830053,
+     "prev": 953325,
+     "share": 0.00783957476328121,
+     "rank": 12,
+     "tracked": 35,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 649,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10379,
+      "v": 2279,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 11210,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 813474,
+     "prev": 1729073,
+     "share": 0.0007178195756666009,
+     "rank": 23,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 467,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14826,
+      "v": 3301,
+      "r": 0,
+      "fta": "",
+      "u": 16013,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 631500,
+     "prev": 501321,
+     "share": 0.0013760612368387043,
+     "rank": 21,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 83326,
+      "f": 3353,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 87150,
+      "v": 19936,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 94130,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 610654,
+     "prev": 1793202,
+     "share": 0.0036274818386216046,
+     "rank": 19,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 173,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9903,
+      "v": 2169,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10696,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 557076,
+     "prev": 0,
+     "share": 0.004566376606606323,
+     "rank": 13,
+     "tracked": 22,
+     "L": {
+      "c": "EUR",
+      "g": 74067,
+      "f": 3337,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 77876,
+      "v": 17803,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 84114,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 551881,
+     "prev": 143359,
+     "share": 0.008896907217990614,
+     "rank": 3,
+     "tracked": 21,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 364,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10093,
+      "v": 2213,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10902,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 530725,
+     "prev": 0,
+     "share": 0.011463878969259416,
+     "rank": 8,
+     "tracked": 17,
+     "L": {
+      "c": "EUR",
+      "g": 55550,
+      "f": 3307,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 59328,
+      "v": 13537,
+      "r": 0,
+      "fta": "",
+      "u": 64081,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 514646,
+     "prev": 1015555,
+     "share": 0.0068664287051158355,
+     "rank": 9,
+     "tracked": 28,
+     "L": {
+      "c": "EUR",
+      "g": 37034,
+      "f": 362,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 37867,
+      "v": 8601,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 40900,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 496358,
+     "prev": 180893,
+     "share": 0.010153954877644207,
+     "rank": 15,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 278338,
+     "prev": 75224,
+     "share": 0.0002553804510078881,
+     "rank": 12,
+     "tracked": 29,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 680,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 28926,
+      "v": 6545,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 31243,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 275576,
+     "prev": 569965,
+     "share": 0.0006694726182902928,
+     "rank": 23,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 89840,
+     "prev": 88258,
+     "share": 0.0008086994311037143,
+     "rank": 18,
+     "tracked": 32,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 284,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19272,
+      "v": 4324,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 20816,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 86326,
+     "prev": 14682,
+     "share": 0.0013398936789414458,
+     "rank": 10,
+     "tracked": 34,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 276,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14635,
+      "v": 3258,
+      "r": 0,
+      "fta": "",
+      "u": 15807,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 29275,
+     "prev": 141755,
+     "share": 0.00009315616158925386,
+     "rank": 22,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 269,
+      "d": 0,
+      "x": 4192,
+      "o": 471,
+      "t": 14190,
+      "v": 3155,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 15327,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 174,
+     "prev": 36680,
+     "share": 0.000002089041780067218,
+     "rank": 29,
+     "tracked": 36,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 316,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10046,
+      "v": 2202,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10851,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 0,
+     "prev": 316054,
+     "share": 0,
+     "rank": 23,
+     "tracked": 24,
+     "L": {
+      "c": "EUR",
+      "g": 138876,
+      "f": 6660,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 146007,
+      "v": 33473,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 157702,
+      "days": [
+       35,
+       40
+      ]
+     }
+    }
+   ]
+  },
+  "SK": {
+   "total": 428766614,
+   "prev": 645103211,
+   "list": [
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 225525576,
+     "prev": 346127205,
+     "share": 0.058367488717316326,
+     "rank": 4,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 665,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19653,
+      "v": 4412,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 21227,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 119525354,
+     "prev": 146671581,
+     "share": 0.0462640098280111,
+     "rank": 7,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 379,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19367,
+      "v": 4346,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 20918,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 28625818,
+     "prev": 27685596,
+     "share": 0.048285726064323624,
+     "rank": 6,
+     "tracked": 34,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 269,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9998,
+      "v": 2191,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10799,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 21194452,
+     "prev": 50379657,
+     "share": 0.02111285432277629,
+     "rank": 11,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 299,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 28546,
+      "v": 6457,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 30832,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 14800277,
+     "prev": 15692391,
+     "share": 0.005907000470002051,
+     "rank": 19,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 173,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9903,
+      "v": 2169,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10696,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 8791893,
+     "prev": 12595187,
+     "share": 0.026925015332929354,
+     "rank": 10,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 269,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9998,
+      "v": 2191,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10799,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 4438663,
+     "prev": 32816264,
+     "share": 0.0052106425533707595,
+     "rank": 16,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 23146,
+      "f": 292,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 23909,
+      "v": 5391,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 25824,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 1610922,
+     "prev": 2965920,
+     "share": 0.009325199428408799,
+     "rank": 15,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 394,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 28641,
+      "v": 6479,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 30935,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 1162676,
+     "prev": 1551931,
+     "share": 0.004188265796054234,
+     "rank": 21,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 459,
+      "d": 0,
+      "x": 5869,
+      "o": 471,
+      "t": 16058,
+      "v": 3585,
+      "r": 0,
+      "fta": "",
+      "u": 17344,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 1033063,
+     "prev": 154755,
+     "share": 0.002251081471911801,
+     "rank": 17,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 83326,
+      "f": 3353,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 87150,
+      "v": 19936,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 94130,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 654312,
+     "prev": 410461,
+     "share": 0.006179759415979528,
+     "rank": 19,
+     "tracked": 35,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 649,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10379,
+      "v": 2279,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 11210,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 374967,
+     "prev": 431402,
+     "share": 0.0009236632285544378,
+     "rank": 22,
+     "tracked": 37,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 173,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9903,
+      "v": 2169,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10696,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 189219,
+     "prev": 168749,
+     "share": 0.0008747683604884266,
+     "rank": 27,
+     "tracked": 39,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 162381,
+     "prev": 156042,
+     "share": 0.003321814792925155,
+     "rank": 18,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 149040,
+     "prev": 62111,
+     "share": 0.002402682918544616,
+     "rank": 12,
+     "tracked": 21,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 364,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10093,
+      "v": 2213,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10902,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 139427,
+     "prev": 246788,
+     "share": 0.0003123124577153646,
+     "rank": 20,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 276,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14635,
+      "v": 3258,
+      "r": 0,
+      "fta": "",
+      "u": 15807,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 119003,
+     "prev": 543991,
+     "share": 0.0001050097273705767,
+     "rank": 32,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 467,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14826,
+      "v": 3301,
+      "r": 0,
+      "fta": "",
+      "u": 16013,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 94011,
+     "prev": 0,
+     "share": 0.0007706123242854961,
+     "rank": 14,
+     "tracked": 22,
+     "L": {
+      "c": "EUR",
+      "g": 74067,
+      "f": 3337,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 77876,
+      "v": 17803,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 84114,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 85784,
+     "prev": 16686,
+     "share": 0.0005095846453872663,
+     "rank": 27,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 173,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 9903,
+      "v": 2169,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10696,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 35924,
+     "prev": 122600,
+     "share": 0.0005248754264631103,
+     "rank": 33,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 35415,
+     "prev": 28861,
+     "share": 0.0001236943327957901,
+     "rank": 35,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 14870,
+     "prev": 1656545,
+     "share": 0.000036124545802162216,
+     "rank": 29,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 1355,
+     "prev": 526,
+     "share": 0.000016268112712592417,
+     "rank": 26,
+     "tracked": 36,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 316,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 10046,
+      "v": 2202,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 10851,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 1321,
+     "prev": 4220966,
+     "share": 0.000017624837887514948,
+     "rank": 21,
+     "tracked": 28,
+     "L": {
+      "c": "EUR",
+      "g": 37034,
+      "f": 362,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 37867,
+      "v": 8601,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 40900,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 882,
+     "prev": 2080,
+     "share": 0.000013811685776068289,
+     "rank": 30,
+     "tracked": 35,
+     "L": {
+      "c": "EUR",
+      "g": 4629,
+      "f": 166,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 5266,
+      "v": 1103,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 5688,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 9,
+     "prev": 259,
+     "share": 2.1288862004472908e-8,
+     "rank": 33,
+     "tracked": 39,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 870,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 29117,
+      "v": 6588,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 31449,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 0,
+     "prev": 9,
+     "share": 0,
+     "rank": 33,
+     "tracked": 33,
+     "L": {
+      "c": "EUR",
+      "g": 9258,
+      "f": 269,
+      "d": 0,
+      "x": 4192,
+      "o": 471,
+      "t": 14190,
+      "v": 3155,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 15327,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 0,
+     "prev": 337717,
+     "share": 0,
+     "rank": 29,
+     "tracked": 29,
+     "L": {
+      "c": "EUR",
+      "g": 27775,
+      "f": 680,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 28926,
+      "v": 6545,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 31243,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 32,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 284,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19272,
+      "v": 4324,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 20816,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 32,
+     "L": {
+      "c": "EUR",
+      "g": 55550,
+      "f": 1297,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 57319,
+      "v": 13075,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 61910,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 24,
+     "L": {
+      "c": "EUR",
+      "g": 138876,
+      "f": 6660,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 146007,
+      "v": 33473,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 157702,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 17,
+     "L": {
+      "c": "EUR",
+      "g": 55550,
+      "f": 3307,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 59328,
+      "v": 13537,
+      "r": 0,
+      "fta": "",
+      "u": 64081,
+      "days": [
+       35,
+       40
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 0,
+     "prev": 56931,
+     "share": 0,
+     "rank": 34,
+     "tracked": 34,
+     "L": {
+      "c": "EUR",
+      "g": 13888,
+      "f": 276,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 14635,
+      "v": 3258,
+      "r": 0,
+      "fta": "",
+      "u": 15807,
+      "days": [
+       35,
+       40
+      ]
+     }
+    }
+   ]
+  },
+  "ID": {
+   "total": 221524642,
+   "prev": 231390477,
+   "list": [
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 40845126,
+     "prev": 42342259,
+     "share": 0.01580969432385326,
+     "rank": 13,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 368124000,
+      "f": 4328804,
+      "d": 0,
+      "x": 0,
+      "o": 18054265,
+      "t": 390507069,
+      "v": 40969808,
+      "r": 0,
+      "fta": "",
+      "u": 21216,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 34762912,
+     "prev": 36786931,
+     "share": 0.030675225933189495,
+     "rank": 8,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 276093000,
+      "f": 5184607,
+      "d": 0,
+      "x": 0,
+      "o": 15774885,
+      "t": 297052493,
+      "v": 30940537,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 16139,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 28049474,
+     "prev": 26724493,
+     "share": 0.02794148479953627,
+     "rank": 9,
+     "tracked": 37,
+     "L": {
+      "c": "IDR",
+      "g": 552186000,
+      "f": 3624851,
+      "d": 0,
+      "x": 0,
+      "o": 22638216,
+      "t": 578449067,
+      "v": 61139194,
+      "r": 0,
+      "fta": "IK-CEPA / AKFTA / RCEP",
+      "u": 31427,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 21519262,
+     "prev": 24015487,
+     "share": 0.06590235564779098,
+     "rank": 5,
+     "tracked": 37,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 3017446,
+      "d": 0,
+      "x": 0,
+      "o": 13419931,
+      "t": 200499378,
+      "v": 20578739,
+      "r": 0,
+      "fta": "",
+      "u": 10893,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 18771348,
+     "prev": 28095228,
+     "share": 0.004858147186813164,
+     "rank": 17,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 368124000,
+      "f": 7351768,
+      "d": 0,
+      "x": 0,
+      "o": 18129839,
+      "t": 393605608,
+      "v": 41302335,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 21384,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 14949362,
+     "prev": 18518135,
+     "share": 0.005966502408044849,
+     "rank": 18,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 2009792,
+      "d": 0,
+      "x": 0,
+      "o": 13394740,
+      "t": 199466531,
+      "v": 20467897,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 10837,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 9812613,
+     "prev": 1603884,
+     "share": 0.031224777531710095,
+     "rank": 6,
+     "tracked": 33,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 3017446,
+      "d": 0,
+      "x": 0,
+      "o": 13419931,
+      "t": 200499378,
+      "v": 20578739,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 10893,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 8771469,
+     "prev": 9097893,
+     "share": 0.010297017283576713,
+     "rank": 14,
+     "tracked": 37,
+     "L": {
+      "c": "IDR",
+      "g": 460155000,
+      "f": 3473000,
+      "d": 0,
+      "x": 0,
+      "o": 20333645,
+      "t": 483961645,
+      "v": 50999080,
+      "r": 0,
+      "fta": "",
+      "u": 26293,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 7062980,
+     "prev": 5164205,
+     "share": 0.015820871442363858,
+     "rank": 12,
+     "tracked": 33,
+     "L": {
+      "c": "IDR",
+      "g": 276093000,
+      "f": 3169298,
+      "d": 0,
+      "x": 0,
+      "o": 15724502,
+      "t": 294986800,
+      "v": 30718853,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 16026,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 5526495,
+     "prev": 4679340,
+     "share": 0.013072532158156612,
+     "rank": 9,
+     "tracked": 39,
+     "L": {
+      "c": "IDR",
+      "g": 552186000,
+      "f": 9670780,
+      "d": 0,
+      "x": 0,
+      "o": 22789365,
+      "t": 584646145,
+      "v": 61804246,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 31764,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 4726034,
+     "prev": 5100402,
+     "share": 0.010298198244468358,
+     "rank": 12,
+     "tracked": 33,
+     "L": {
+      "c": "IDR",
+      "g": 1656558000,
+      "f": 33006169,
+      "d": 0,
+      "x": 0,
+      "o": 49785928,
+      "t": 1739350097,
+      "v": 185852059,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 94498,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 4360697,
+     "prev": 6079285,
+     "share": 0.015708381433913066,
+     "rank": 15,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 5032756,
+      "d": 0,
+      "x": 0,
+      "o": 13470314,
+      "t": 202565070,
+      "v": 20800423,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 11005,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 2979882,
+     "prev": 2051613,
+     "share": 0.007340399098670697,
+     "rank": 15,
+     "tracked": 37,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 2009792,
+      "d": 0,
+      "x": 0,
+      "o": 13394740,
+      "t": 199466531,
+      "v": 20467897,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 10837,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 2828331,
+     "prev": 1524982,
+     "share": 0.0044343881879290396,
+     "rank": 15,
+     "tracked": 32,
+     "L": {
+      "c": "IDR",
+      "g": 1104372000,
+      "f": 14612507,
+      "d": 0,
+      "x": 0,
+      "o": 36717558,
+      "t": 1155702065,
+      "v": 123088296,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 62789,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 2744512,
+     "prev": 2032616,
+     "share": 0.022496886229796887,
+     "rank": 9,
+     "tracked": 22,
+     "L": {
+      "c": "IDR",
+      "g": 1472496000,
+      "f": 32702467,
+      "d": 0,
+      "x": 0,
+      "o": 45176786,
+      "t": 1550375253,
+      "v": 165571831,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 84231,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 2017127,
+     "prev": 1461694,
+     "share": 0.00932527324786062,
+     "rank": 20,
+     "tracked": 39,
+     "L": {
+      "c": "IDR",
+      "g": 92031000,
+      "f": 1857940,
+      "d": 0,
+      "x": 0,
+      "o": 11090169,
+      "t": 104979109,
+      "v": 10327783,
+      "r": 0,
+      "fta": "",
+      "u": 5703,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 1824228,
+     "prev": 2013508,
+     "share": 0.01722922727978931,
+     "rank": 10,
+     "tracked": 35,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 7048066,
+      "d": 0,
+      "x": 0,
+      "o": 13520697,
+      "t": 204630763,
+      "v": 21022107,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 11117,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 1673801,
+     "prev": 978353,
+     "share": 0.009689189252161232,
+     "rank": 14,
+     "tracked": 37,
+     "L": {
+      "c": "IDR",
+      "g": 552186000,
+      "f": 4632506,
+      "d": 0,
+      "x": 0,
+      "o": 22663408,
+      "t": 579481914,
+      "v": 61250036,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 31483,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 1572553,
+     "prev": 2276710,
+     "share": 0.014155417592168736,
+     "rank": 8,
+     "tracked": 32,
+     "L": {
+      "c": "IDR",
+      "g": 368124000,
+      "f": 3321149,
+      "d": 0,
+      "x": 0,
+      "o": 18029074,
+      "t": 389474222,
+      "v": 40858966,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 21160,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 1013503,
+     "prev": 762817,
+     "share": 0.02189208295629813,
+     "rank": 4,
+     "tracked": 17,
+     "L": {
+      "c": "IDR",
+      "g": 1104372000,
+      "f": 32095062,
+      "d": 0,
+      "x": 0,
+      "o": 35958501,
+      "t": 1172425563,
+      "v": 125011377,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 63697,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 850308,
+     "prev": 721943,
+     "share": 0.01739468098449081,
+     "rank": 12,
+     "tracked": 33,
+     "L": {
+      "c": "IDR",
+      "g": 92031000,
+      "f": 1857940,
+      "d": 0,
+      "x": 0,
+      "o": 11090169,
+      "t": 104979109,
+      "v": 10327783,
+      "r": 0,
+      "fta": "",
+      "u": 5703,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 781769,
+     "prev": 3889569,
+     "share": 0.000717288044765665,
+     "rank": 11,
+     "tracked": 29,
+     "L": {
+      "c": "IDR",
+      "g": 552186000,
+      "f": 7655471,
+      "d": 0,
+      "x": 0,
+      "o": 22738982,
+      "t": 582580452,
+      "v": 61582562,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 31651,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 754601,
+     "prev": 917103,
+     "share": 0.011816680156810552,
+     "rank": 13,
+     "tracked": 35,
+     "L": {
+      "c": "IDR",
+      "g": 92031000,
+      "f": 1857940,
+      "d": 0,
+      "x": 0,
+      "o": 11090169,
+      "t": 104979109,
+      "v": 10327783,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 5703,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 739324,
+     "prev": 1639376,
+     "share": 0.00986409208656253,
+     "rank": 8,
+     "tracked": 28,
+     "L": {
+      "c": "IDR",
+      "g": 736248000,
+      "f": 4432381,
+      "d": 0,
+      "x": 0,
+      "o": 27259955,
+      "t": 767940335,
+      "v": 81474842,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 41722,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 567847,
+     "prev": 815959,
+     "share": 0.006817563837274883,
+     "rank": 11,
+     "tracked": 36,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 3521274,
+      "d": 0,
+      "x": 0,
+      "o": 13432527,
+      "t": 201015801,
+      "v": 20634160,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 10921,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 536927,
+     "prev": 768374,
+     "share": 0.0013043876263562578,
+     "rank": 19,
+     "tracked": 38,
+     "L": null
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 499542,
+     "prev": 491641,
+     "share": 0.002967440699035319,
+     "rank": 20,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 2009792,
+      "d": 0,
+      "x": 0,
+      "o": 13394740,
+      "t": 199466531,
+      "v": 20467897,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 10837,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 443766,
+     "prev": 543312,
+     "share": 0.0007485397801614136,
+     "rank": 22,
+     "tracked": 34,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 3017446,
+      "d": 0,
+      "x": 0,
+      "o": 13419931,
+      "t": 200499378,
+      "v": 20578739,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 10893,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 274784,
+     "prev": 184344,
+     "share": 0.0009597408878429588,
+     "rank": 21,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 92031000,
+      "f": 1857940,
+      "d": 0,
+      "x": 0,
+      "o": 11090169,
+      "t": 104979109,
+      "v": 10327783,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 5703,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 173152,
+     "prev": 38520,
+     "share": 0.002791393939290374,
+     "rank": 10,
+     "tracked": 21,
+     "L": {
+      "c": "IDR",
+      "g": 184062000,
+      "f": 4025101,
+      "d": 0,
+      "x": 0,
+      "o": 13445123,
+      "t": 201532224,
+      "v": 20689581,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 10949,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 90876,
+     "prev": 66721,
+     "share": 0.0013277635913389828,
+     "rank": 29,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 92031000,
+      "f": 1857940,
+      "d": 0,
+      "x": 0,
+      "o": 11090169,
+      "t": 104979109,
+      "v": 10327783,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 5703,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 37,
+     "prev": 3780,
+     "share": 5.742889294167863e-7,
+     "rank": 20,
+     "tracked": 34,
+     "L": {
+      "c": "IDR",
+      "g": 276093000,
+      "f": 3169298,
+      "d": 0,
+      "x": 0,
+      "o": 15724502,
+      "t": 294986800,
+      "v": 30718853,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 16026,
+      "days": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 21,
+     "tracked": 24,
+     "L": {
+      "c": "IDR",
+      "g": 2760930000,
+      "f": 65101231,
+      "d": 0,
+      "x": 0,
+      "o": 81253034,
+      "t": 2907284265,
+      "v": 310863435,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 157951,
+      "days": [
+       9,
+       12
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

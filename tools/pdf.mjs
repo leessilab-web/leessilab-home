@@ -1,7 +1,7 @@
 // _print/*.html 을 Edge(헤드리스)로 인쇄해 assets/docs/*.pdf 를 만듭니다.
 // 먼저 node tools/build.mjs 를 실행하세요.
 import { spawn, spawnSync } from "node:child_process";
-import { writeFileSync, mkdirSync, rmSync } from "node:fs";
+import { writeFileSync, mkdirSync, rmSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -15,6 +15,8 @@ const JOBS = [
   ["guide.html", "leessilab-seller-guide.pdf", 8.27, 11.69],
   ["buyer-guide.html", "leessilab-buyer-guide.pdf", 8.27, 11.69],
   ...["es", "pt", "vi", "id", "ar", "tr", "pl", "hu", "sk"].map((c) => [`buyer-guide-${c}.html`, `leessilab-buyer-guide-${c}.pdf`, 8.27, 11.69]),
+  // 나라별 바이어 제안서 (tools/buyer-proposal/build.mjs 가 _print/ 에 만든 것)
+  ...readdirSync(join(ROOT, "_print")).filter((f) => /^buyer-proposal-[a-z-]+.html$/.test(f)).map((f) => [f, `leessilab-${f.replace(".html", ".pdf")}`, 8.27, 11.69]),
 ];
 const ONLY = process.env.ONLY; if (ONLY) JOBS.splice(0, JOBS.length, ...JOBS.filter((j) => j[0] === ONLY)); // ONLY=profile-en.html node tools/pdf.mjs → 그 문서만
 const PORT = 9361;

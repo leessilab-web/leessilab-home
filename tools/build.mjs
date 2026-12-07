@@ -1157,13 +1157,21 @@ ${GUIDE.map((s, i) => `
 ${tradeCta}`,
 });
 
+// 나라별 바이어 제안서 PDF (tools/buyer-proposal) — 한국어·번역본 자료 페이지에 같은 목록
+const BP_ED = [["US", ["en"]], ["IN", ["en"]], ["VN", ["en", "vi"]], ["SA", ["en", "ar"]], ["MX", ["en", "es"]], ["HU", ["en", "hu"]], ["PL", ["en", "pl"]], ["SK", ["en", "sk"]], ["ID", ["en", "id"]]];
+const BP_STR = (l) => { const f = join(dirname(fileURLToPath(import.meta.url)), "buyer-proposal", `strings.${l}.json`); const en = JSON.parse(readFileSync(f.replace(`.${l}.json`, ".en.json"), "utf8")); return existsSync(f) ? { ...en, ...JSON.parse(readFileSync(f, "utf8")) } : en; };
+const bpChips = (pageLang) => { const dn = new Intl.DisplayNames([pageLang], { type: "region" }), ln = (l) => new Intl.DisplayNames([pageLang === "ko" ? "ko" : l], { type: "language" }).of(l);
+  const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+  return BP_ED.flatMap(([cc, ls]) => [...ls].sort((a, b) => (a === pageLang ? -1 : b === pageLang ? 1 : 0)).map((l) => `<a class="btn sm" href="/assets/docs/leessilab-buyer-proposal-${cc.toLowerCase()}${l === "en" ? "" : "-" + l}.pdf" download>${dn.of(cc)} · ${cap(ln(l))}</a>`)).join(""); };
+const bpCard = (title, desc, tag, pageLang) => `<div class="c-card wide bp reveal"><p class="tag"><i></i>${tag}</p><span class="c-big">${title}</span><p>${desc}</p><p class="bp-list">${bpChips(pageLang)}</p></div>`;
+
 pages["/about/"] = layout({
   path: "/about/",
   title: "소개서 · 가이드",
   description: "이씨연구실 회사 소개서, LEESSI LAB 무역 웹앱 소개서, 제조사 입점 제안서, 사용자 가이드(제조사용 · 바이어용 영문) PDF 받기.",
   current: "about",
   body: `
-${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서, 제조사 입점 제안서, 사용자 가이드(제조사용 · 바이어용)를 받을 수 있습니다.", "Downloads")}
+${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서, 제조사 입점 제안서, 나라별 바이어 제안서, 사용자 가이드(제조사용 · 바이어용)를 받을 수 있습니다.", "Downloads")}
 <section class="section first">
   <div class="wrap">
     <div class="c-cards docs4">
@@ -1172,6 +1180,7 @@ ${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서,
       <a class="c-card reveal" href="${PDF_GUIDE}" download><p class="tag"><i></i>PDF · A4 세로 · 한국어</p><span class="c-big">사용자 가이드 · 제조사용</span><p>가입부터 상품 등록, 바이어 문의, 수수료까지 실제 화면으로 따라 합니다.</p></a>
       <a class="c-card reveal" href="${PDF_BUYER}" download><p class="tag"><i></i>PDF · A4 세로 · 10개 언어</p><span class="c-big">사용자 가이드 · 바이어용</span><p>해외 바이어용 가이드. 가입, 부품 검색, 도착 원가, 견적 요청, 주문 진행. 여기서는 영어판, 다른 9개 언어는 각 언어 홈페이지의 자료 메뉴에서 받습니다.</p></a>
       <a class="c-card wide reveal" href="${PDF_PROPOSAL}" download><p class="tag"><i></i>PDF · A4 세로 · 40쪽 · 한국어</p><span class="c-big">입점 제안서 · 제조사용</span><p>33개 분야마다 한 장씩, 지난 12개월 한국 수출액(관세청)과 많이 사 간 나라, 바이어가 보는 나라별 도착 가격. 앞쪽에는 바이어를 설득하는 방법, 대신 해 드리는 일, 수수료, 등록 방법.</p></a>
+      ${bpCard("바이어 제안서 · 나라별", "해외 바이어에게 보내는 5쪽 제안서. 그 나라가 한국에서 이미 많이 사 가는 품목(관세청 최근 12개월), 그 나라 관세·운임을 넣은 도착 가격 예시, LEESSI LAB을 쓰는 이유와 시작 방법. 9개 나라, 영어판과 현지어판.", "PDF · A4 세로 · 5쪽 · 9개 나라", "ko")}
     </div>
     <p class="acts" style="margin-top:28px"><a class="h-link" href="/guide/">제조사용 가이드 웹으로 보기</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">무역 서비스 바로 가기</a></p>
   </div>
@@ -1212,6 +1221,7 @@ ${pageHead(X.docsT, X.docsSub, "Downloads")}
       <a class="c-card black reveal" href="${PDF_PROFILE_EN}" download><p class="tag"><i></i>PDF · 11 ${X.pages} · ${BUYER.en.name}</p><span class="c-big">${X.profile}</span><p>${X.profileD}</p></a>
       <a class="c-card reveal" href="${pdfBuyer(code)}" download><p class="tag"><i></i>PDF · ${L.name}</p><span class="c-big">${X.guide}</span><p>${X.guideD}</p></a>
       <a class="c-card wide reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · 17 ${X.pages}${koTag}</p><span class="c-big">${X.brochure}</span><p>${X.brochureD}</p></a>
+      ${bpCard(BP_STR(code).cardT, BP_STR(code).cardD, `PDF · 5 ${X.pages}`, code)}
     </div>
     <p class="acts" style="margin-top:28px"><a class="h-link" href="/${code}/lab/">${X.linkLab}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">${X.openApp}</a></p>
   </div>
