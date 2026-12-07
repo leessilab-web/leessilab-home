@@ -14,6 +14,7 @@ import { terms, privacy, refund } from "./legal.mjs";
 import { tradeDoc } from "./trade-legal.mjs";
 import { BUYER, BUYER_ORDER, ADDRESS_EN } from "./i18n-buyer.mjs";
 import { HOME } from "./i18n-home.mjs";
+import { PAGES as HPAGES } from "./i18n-home-pages.mjs";
 import { GUIDE as BG, GUIDE_ORDER } from "./i18n-guide.mjs";
 import { SIDE, LABELS } from "./i18n-home-side.mjs";
 
@@ -316,7 +317,7 @@ ${L ? buyerFoot(L, code) : `<footer class="site-footer">
 }
 
 // 번역본 메뉴: 연구실 · 프로젝트 · 자료 · 문의 (한국어 하위 페이지 대신 같은 페이지 안 구역과 영문 가이드로)
-function bNav(code) { const H = HOME[code]; return [[`/${code}/#lab`, H.nav[0]], [`/${code}/#now`, H.nav[1]], [pdfBuyer(code), H.nav[2]], [`/${code}/#contact`, H.nav[3]]].map(([h, t]) => `<a href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
+function bNav(code) { const H = HOME[code]; return [[`/${code}/lab/`, H.nav[0]], [`/${code}/#now`, H.nav[1]], [`/${code}/about/`, H.nav[2]], [`/${code}/#contact`, H.nav[3]]].map(([h, t]) => `<a href="${h}"${h.endsWith(".pdf") ? " download" : ""}>${t}</a>`).join(""); }
 function buyerFoot(L, code) { const H = HOME[code]; return `<footer class="site-footer">
   <div class="wrap">
     <div class="f-top">
@@ -912,7 +913,7 @@ for (const code of BUYER_ORDER) {
 <section class="section" id="lab">
   <div class="wrap split">
     <div class="label reveal"><p class="tag"><i></i>${LABELS[code].about}</p><h2>${H.aboutH}</h2></div>
-    <div class="prose reveal"><p>${H.about}</p><p class="acts"><a class="h-link" href="${pdfBuyer(code)}" download>${H.guide}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">${H.start}</a></p></div>
+    <div class="prose reveal"><p>${H.about}</p><p class="acts"><a class="h-link" href="/${code}/lab/">${HPAGES[code].linkLab}</a><a class="h-link" href="/${code}/about/">${HPAGES[code].linkDocs}</a></p></div>
   </div>
 </section>
 
@@ -1175,6 +1176,46 @@ ${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서,
 </section>
 `,
 });
+
+// ---- 번역본 하위 페이지: 연구실 소개 /{code}/lab/ · 소개서·자료 /{code}/about/ (2026-12-07, 문구는 tools/i18n-home-pages.mjs)
+for (const code of BUYER_ORDER) {
+  const L = BUYER[code], H = HOME[code], X = HPAGES[code];
+  const koTag = code === "ko" ? "" : ` · ${X.ko}`;
+  pages[`/${code}/lab/`] = layout({
+    path: `/${code}/lab/`, title: `${H.nav[0]} · ${INFO.en}`, description: X.labSub, current: "", L, code, alts: false,
+    body: `
+${pageHead(H.aboutH, X.labSub, LABELS[code].about)}
+<section class="section">
+  <div class="wrap">
+    <p class="tag reveal"><i></i>${X.whoK}</p>
+    <p class="statement reveal">${X.who}</p>
+    <div class="lab-cols reveal"><p>${X.p1}</p><p>${X.p2}</p></div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    ${secHead("Principles", X.prH)}
+    ${featureGrid(X.pr)}
+    <p class="acts" style="margin-top:28px"><a class="h-link" href="/${code}/about/">${X.linkDocs}</a><a class="h-link" href="/${code}/#contact">${H.contactBtn}</a></p>
+  </div>
+</section>`,
+  });
+  pages[`/${code}/about/`] = layout({
+    path: `/${code}/about/`, title: `${X.docsT} · ${INFO.en}`, description: X.docsSub, current: "", L, code, alts: false,
+    body: `
+${pageHead(X.docsT, X.docsSub, "Downloads")}
+<section class="section first">
+  <div class="wrap">
+    <div class="c-cards docs4">
+      <a class="c-card black reveal" href="${PDF_PROFILE}" download><p class="tag"><i></i>PDF · 11 ${X.pages}${koTag}</p><span class="c-big">${X.profile}</span><p>${X.profileD}</p></a>
+      <a class="c-card reveal" href="${pdfBuyer(code)}" download><p class="tag"><i></i>PDF · ${L.name}</p><span class="c-big">${X.guide}</span><p>${X.guideD}</p></a>
+      <a class="c-card wide reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · 17 ${X.pages}${koTag}</p><span class="c-big">${X.brochure}</span><p>${X.brochureD}</p></a>
+    </div>
+    <p class="acts" style="margin-top:28px"><a class="h-link" href="/${code}/lab/">${X.linkLab}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">${X.openApp}</a></p>
+  </div>
+</section>`,
+  });
+}
 
 pages["/404.html"] = layout({
   path: "/404.html",
