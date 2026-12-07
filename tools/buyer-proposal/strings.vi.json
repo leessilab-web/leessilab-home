@@ -17,7 +17,7 @@
  "p2colCat": "Danh mục",
  "p2colVal": "12 tháng tính đến {month}",
  "p2colChg": "so với 12 tháng trước đó",
- "p2colRank": "{country} trong 40 thị trường của Hàn Quốc được theo dõi",
+ "p2colRank": "{country} trong 42 thị trường của Hàn Quốc được theo dõi",
  "rank": "Thứ {r}",
  "p2note": "Nguồn: Cơ quan Hải quan Hàn Quốc (Korea Customs Service), thống kê xuất khẩu hằng tháng theo mặt hàng và quốc gia. Mã HS của từng danh mục được liệt kê tại app.leessilab.com/suppliers. Số liệu theo giá FOB Hàn Quốc, tính bằng đô la Mỹ.",
  "p3lead": "Mỗi ví dụ là một đơn hàng điển hình trong danh mục đó, được tính bằng chính công cụ mà ứng dụng sử dụng: biểu thuế chính thức của {country}, tỷ giá của ngân hàng trung ương, cùng cước biển và phí hải quan ước tính. Trên ứng dụng, bạn nhận được con số này cho đúng sản phẩm và số lượng bạn yêu cầu.",

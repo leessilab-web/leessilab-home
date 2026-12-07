@@ -17,7 +17,7 @@
  "p2colCat": "Kategória",
  "p2colVal": "12 hónap {month} hónapig",
  "p2colChg": "az előző 12 hónaphoz képest",
- "p2colRank": "{country} Korea 40 követett piaca között",
+ "p2colRank": "{country} Korea 42 követett piaca között",
  "rank": "{r}. hely",
  "p2note": "Forrás: Koreai Vámszolgálat (Korea Customs Service), termék és ország szerinti havi exportstatisztika. Az egyes kategóriák HS-kódjai az app.leessilab.com/suppliers oldalon találhatók. Az adatok FOB Korea értékek, amerikai dollárban.",
  "p3lead": "Minden példa egy, az adott kategóriára jellemző rendelés, ugyanazzal a motorral számolva, amelyet az alkalmazás használ: a hivatalos vámtarifa (ország: {country}), a központi banki árfolyam, valamint a becsült tengeri fuvardíj és vámkezelési díjak alapján. Az alkalmazásban ezt az összeget pontosan arra a termékre és mennyiségre kapja meg, amelyre ajánlatot kér.",

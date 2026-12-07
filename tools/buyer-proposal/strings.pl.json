@@ -17,7 +17,7 @@
  "p2colCat": "Kategoria",
  "p2colVal": "12 miesięcy do: {month}",
  "p2colChg": "wobec poprzednich 12 miesięcy",
- "p2colRank": "{country} wśród 40 śledzonych rynków Korei",
+ "p2colRank": "{country} wśród 42 śledzonych rynków Korei",
  "rank": "{r}. miejsce",
  "p2note": "Źródło: Koreańska Służba Celna (Korea Customs Service), miesięczne statystyki eksportu według towarów i krajów. Kody HS dla każdej kategorii są podane na app.leessilab.com/suppliers. Wartości FOB Korea w dolarach amerykańskich.",
  "p3lead": "Każdy przykład to typowe zamówienie w danej kategorii, wyliczone tym samym silnikiem, którego używa aplikacja: oficjalna taryfa celna (kraj: {country}), kurs banku centralnego oraz szacunkowy fracht morski i opłaty celne. W aplikacji otrzymasz tę kwotę dla dokładnie tego produktu i tej ilości, o które zapytasz.",

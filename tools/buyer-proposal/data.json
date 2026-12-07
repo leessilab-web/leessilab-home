@@ -15,9 +15,9 @@
      "name": "Auto parts",
      "now": 1731462771,
      "prev": 2198284140,
-     "share": 0.44811384829716944,
+     "share": 0.431925555595069,
      "rank": 1,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -47,9 +47,9 @@
      "name": "Distribution and power transformers",
      "now": 875755448,
      "prev": 962308633,
-     "share": 0.8035224126165132,
+     "share": 0.7951806441695852,
      "rank": 1,
-     "tracked": 29,
+     "tracked": 31,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -78,9 +78,9 @@
      "name": "Engine parts",
      "now": 643521858,
      "prev": 604337371,
-     "share": 0.24908440399224388,
+     "share": 0.21929392173759213,
      "rank": 1,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -108,9 +108,9 @@
      "name": "Construction machinery parts",
      "now": 384509989,
      "prev": 332499103,
-     "share": 0.33929639686523405,
+     "share": 0.32887179119693916,
      "rank": 1,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -141,9 +141,9 @@
      "name": "Precision machined parts",
      "now": 365866907,
      "prev": 313977464,
-     "share": 0.14602267184642534,
+     "share": 0.1446380476106691,
      "rank": 2,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -171,9 +171,9 @@
      "name": "Automotive metal fittings",
      "now": 280405788,
      "prev": 287310503,
-     "share": 0.4729855079152255,
+     "share": 0.46580099084722937,
      "rank": 1,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -201,9 +201,9 @@
      "name": "Stamping and press dies",
      "now": 230461885,
      "prev": 114130592,
-     "share": 0.2705441942564773,
+     "share": 0.270533002259492,
      "rank": 1,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 25000,
@@ -231,9 +231,9 @@
      "name": "CNC lathes",
      "now": 203599458,
      "prev": 218716933,
-     "share": 0.319212649305882,
+     "share": 0.3159323325825229,
      "rank": 1,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "USD",
       "g": 60000,
@@ -262,9 +262,9 @@
      "name": "Plastic injection molds",
      "now": 196298695,
      "prev": 122452547,
-     "share": 0.1955429539431401,
+     "share": 0.19534421834047272,
      "rank": 2,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -293,9 +293,9 @@
      "name": "Butt-weld pipe fittings",
      "now": 151824238,
      "prev": 101569561,
-     "share": 0.48312086245237695,
+     "share": 0.4724324606059908,
      "rank": 1,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -323,10 +323,26 @@
      "name": "Vacuum pumps",
      "now": 136600705,
      "prev": 60644123,
-     "share": 0.3318519451499764,
+     "share": 0.3073480286197317,
      "rank": 1,
-     "tracked": 38,
-     "L": null
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 408,
+      "d": 0,
+      "x": 2500,
+      "o": 719,
+      "t": 23628,
+      "v": 0,
+      "r": 0,
+      "fta": "KORUS",
+      "u": 23628,
+      "days": [
+       12,
+       16
+      ]
+     }
     },
     {
      "slug": "machining-centers",
@@ -337,9 +353,9 @@
      "name": "Machining centers",
      "now": 136109650,
      "prev": 151509469,
-     "share": 0.296587827909237,
+     "share": 0.2941198982124284,
      "rank": 1,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 90000,
@@ -367,9 +383,9 @@
      "name": "Industrial heat exchangers",
      "now": 116122794,
      "prev": 178715399,
-     "share": 0.2746802374488705,
+     "share": 0.24373764285708394,
      "rank": 2,
-     "tracked": 39,
+     "tracked": 41,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -397,9 +413,9 @@
      "name": "Carbide inserts",
      "now": 75188442,
      "prev": 73365922,
-     "share": 0.18521309631967103,
+     "share": 0.1834645434161478,
      "rank": 2,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -428,9 +444,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 73077001,
      "prev": 100612190,
-     "share": 0.22379701076997796,
+     "share": 0.22280008479189942,
      "rank": 2,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -458,9 +474,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 70458609,
      "prev": 53388833,
-     "share": 0.2460915044465467,
+     "share": 0.24157844630620173,
      "rank": 2,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -488,9 +504,9 @@
      "name": "Medium-voltage vacuum circuit breakers",
      "now": 69323752,
      "prev": 40498755,
-     "share": 0.6240213580184214,
+     "share": 0.6190025884640717,
      "rank": 1,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -518,9 +534,9 @@
      "name": "Welding machines",
      "now": 64846668,
      "prev": 120116570,
-     "share": 0.375380130985743,
+     "share": 0.3744168994363209,
      "rank": 1,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -548,9 +564,9 @@
      "name": "Reactors and inductors",
      "now": 59311685,
      "prev": 64528578,
-     "share": 0.13285646333629444,
+     "share": 0.13023901386022357,
      "rank": 3,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -578,9 +594,9 @@
      "name": "Steel wire rope",
      "now": 58886753,
      "prev": 63149482,
-     "share": 0.21212562522198275,
+     "share": 0.20116645673976746,
      "rank": 1,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -608,9 +624,9 @@
      "name": "Copper pipe fittings",
      "now": 57923412,
      "prev": 65418112,
-     "share": 0.933786853168426,
+     "share": 0.9273509146276154,
      "rank": 1,
-     "tracked": 21,
+     "tracked": 23,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -638,9 +654,9 @@
      "name": "Instrumentation tube fittings",
      "now": 52175854,
      "prev": 48391288,
-     "share": 0.30994141166613565,
+     "share": 0.2950343859422462,
      "rank": 1,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -668,9 +684,9 @@
      "name": "Hydraulic breakers",
      "now": 49680365,
      "prev": 106954272,
-     "share": 0.7711049629428427,
+     "share": 0.769582735399463,
      "rank": 1,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -698,9 +714,9 @@
      "name": "End mills and milling cutters",
      "now": 46959490,
      "prev": 42341291,
-     "share": 0.2170959368597903,
+     "share": 0.21444598654520397,
      "rank": 1,
-     "tracked": 39,
+     "tracked": 41,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -728,9 +744,9 @@
      "name": "Steel flanges",
      "now": 35915053,
      "prev": 22590093,
-     "share": 0.4311956681053361,
+     "share": 0.39932960535819373,
      "rank": 1,
-     "tracked": 36,
+     "tracked": 38,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -788,9 +804,9 @@
      "name": "Circular saw blades",
      "now": 28942793,
      "prev": 30676104,
-     "share": 0.4228749810407673,
+     "share": 0.41815369239589373,
      "rank": 1,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -820,7 +836,7 @@
      "prev": 13351702,
      "share": 0.1746988074655167,
      "rank": 2,
-     "tracked": 24,
+     "tracked": 25,
      "L": {
       "c": "USD",
       "g": 150000,
@@ -848,9 +864,9 @@
      "name": "Flux-cored welding wire",
      "now": 18981801,
      "prev": 18857974,
-     "share": 0.17927680290442422,
+     "share": 0.16791319771498014,
      "rank": 3,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -878,9 +894,9 @@
      "name": "Taps and threading dies",
      "now": 12188535,
      "prev": 11392711,
-     "share": 0.24933986037212483,
+     "share": 0.24745440525843923,
      "rank": 1,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -908,9 +924,9 @@
      "name": "Abrasive cloth",
      "now": 10152125,
      "prev": 11224458,
-     "share": 0.1589772794323892,
+     "share": 0.15875720845337324,
      "rank": 2,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -939,9 +955,9 @@
      "name": "Die casting molds",
      "now": 5038814,
      "prev": 3072813,
-     "share": 0.06722806956498165,
+     "share": 0.06711617739666943,
      "rank": 5,
-     "tracked": 28,
+     "tracked": 30,
      "L": {
       "c": "USD",
       "g": 40000,
@@ -969,9 +985,9 @@
      "name": "Truck-mounted cranes",
      "now": 548400,
      "prev": 0,
-     "share": 0.011845666261702132,
+     "share": 0.011760668844935259,
      "rank": 7,
-     "tracked": 17,
+     "tracked": 18,
      "L": {
       "c": "USD",
       "g": 60000,
@@ -1005,9 +1021,9 @@
      "name": "Stamping and press dies",
      "now": 223180973,
      "prev": 148903683,
-     "share": 0.2619969740925343,
+     "share": 0.2619861356808942,
      "rank": 2,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 25000,
@@ -1036,9 +1052,9 @@
      "name": "Plastic injection molds",
      "now": 213811412,
      "prev": 180102868,
-     "share": 0.21298824777838568,
+     "share": 0.21277178205088307,
      "rank": 1,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -1066,9 +1082,9 @@
      "name": "Auto parts",
      "now": 187602428,
      "prev": 229748307,
-     "share": 0.04855273088685581,
+     "share": 0.046798743988058826,
      "rank": 5,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -1097,9 +1113,9 @@
      "name": "Engine parts",
      "now": 151009485,
      "prev": 142836269,
-     "share": 0.05845039620767736,
-     "rank": 5,
-     "tracked": 40,
+     "share": 0.05145973174577714,
+     "rank": 6,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -1127,9 +1143,9 @@
      "name": "Construction machinery parts",
      "now": 146431253,
      "prev": 129262154,
-     "share": 0.1292127589729834,
+     "share": 0.1252428021091597,
      "rank": 3,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -1160,9 +1176,9 @@
      "name": "Precision machined parts",
      "now": 106244675,
      "prev": 82858120,
-     "share": 0.04240375671078421,
+     "share": 0.04200167346928173,
      "rank": 5,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1190,9 +1206,9 @@
      "name": "Machining centers",
      "now": 81665862,
      "prev": 40414491,
-     "share": 0.1779528536361345,
+     "share": 0.17647209451255091,
      "rank": 2,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 90000,
@@ -1222,9 +1238,9 @@
      "name": "Distribution and power transformers",
      "now": 55079645,
      "prev": 58729067,
-     "share": 0.05053663021741324,
+     "share": 0.05001198415808436,
      "rank": 2,
-     "tracked": 29,
+     "tracked": 31,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -1252,9 +1268,9 @@
      "name": "Carbide inserts",
      "now": 51903515,
      "prev": 36850020,
-     "share": 0.12785489986645143,
+     "share": 0.12664785208833265,
      "rank": 3,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1282,9 +1298,9 @@
      "name": "CNC lathes",
      "now": 42742018,
      "prev": 37076893,
-     "share": 0.06701291318005226,
+     "share": 0.06632427010696748,
      "rank": 5,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "USD",
       "g": 60000,
@@ -1312,9 +1328,9 @@
      "name": "Automotive metal fittings",
      "now": 35686136,
      "prev": 29627747,
-     "share": 0.060194995552273735,
+     "share": 0.059280650470413906,
      "rank": 5,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1373,9 +1389,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 23704934,
      "prev": 34409239,
-     "share": 0.07259593712253759,
+     "share": 0.07227255132139836,
      "rank": 4,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1403,9 +1419,9 @@
      "name": "Reactors and inductors",
      "now": 22761704,
      "prev": 26311514,
-     "share": 0.05098556031492928,
+     "share": 0.04998107679352401,
      "rank": 4,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -1434,9 +1450,9 @@
      "name": "Die casting molds",
      "now": 12125053,
      "prev": 10826464,
-     "share": 0.1617729701003231,
+     "share": 0.1615037205366221,
      "rank": 3,
-     "tracked": 28,
+     "tracked": 30,
      "L": {
       "c": "USD",
       "g": 40000,
@@ -1464,9 +1480,9 @@
      "name": "End mills and milling cutters",
      "now": 10514859,
      "prev": 7274324,
-     "share": 0.04861068903332634,
+     "share": 0.04801732965240289,
      "rank": 7,
-     "tracked": 39,
+     "tracked": 41,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -1494,9 +1510,9 @@
      "name": "Welding machines",
      "now": 7483003,
      "prev": 9399867,
-     "share": 0.043317116097726226,
+     "share": 0.04320596367006378,
      "rank": 6,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -1524,9 +1540,9 @@
      "name": "Instrumentation tube fittings",
      "now": 7356142,
      "prev": 5294061,
-     "share": 0.043697857554886414,
+     "share": 0.0415961536130097,
      "rank": 6,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1554,9 +1570,9 @@
      "name": "Taps and threading dies",
      "now": 6042637,
      "prev": 4287754,
-     "share": 0.1236137292840719,
+     "share": 0.12267898849432188,
      "rank": 3,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -1584,9 +1600,9 @@
      "name": "Flux-cored welding wire",
      "now": 5433715,
      "prev": 4808044,
-     "share": 0.0513196325835369,
+     "share": 0.04806669615395574,
      "rank": 7,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1614,9 +1630,9 @@
      "name": "Industrial heat exchangers",
      "now": 5300568,
      "prev": 7219520,
-     "share": 0.012538117855258327,
-     "rank": 10,
-     "tracked": 39,
+     "share": 0.01112570500261721,
+     "rank": 11,
+     "tracked": 41,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -1644,9 +1660,9 @@
      "name": "Abrasive cloth",
      "now": 5224283,
      "prev": 6473087,
-     "share": 0.08180969977466594,
+     "share": 0.08169645126024493,
      "rank": 5,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -1674,9 +1690,9 @@
      "name": "Steel wire rope",
      "now": 3871823,
      "prev": 2760050,
-     "share": 0.013947328266237619,
-     "rank": 16,
-     "tracked": 40,
+     "share": 0.013226759404335585,
+     "rank": 18,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1705,9 +1721,9 @@
      "name": "Butt-weld pipe fittings",
      "now": 2820924,
      "prev": 9234825,
-     "share": 0.008976479999146178,
-     "rank": 10,
-     "tracked": 33,
+     "share": 0.008777887404924727,
+     "rank": 12,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1735,9 +1751,9 @@
      "name": "Steel flanges",
      "now": 2777266,
      "prev": 4669611,
-     "share": 0.03334382016298944,
-     "rank": 7,
-     "tracked": 36,
+     "share": 0.0308796575005675,
+     "rank": 8,
+     "tracked": 38,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1765,10 +1781,26 @@
      "name": "Vacuum pumps",
      "now": 2651890,
      "prev": 2135229,
-     "share": 0.006442388820934496,
-     "rank": 8,
-     "tracked": 38,
-     "L": null
+     "share": 0.0059666834341475785,
+     "rank": 9,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 203,
+      "d": 1010,
+      "x": 101,
+      "o": 420,
+      "t": 21734,
+      "v": 3836,
+      "r": 5,
+      "fta": "India–Korea CEPA",
+      "u": 21734,
+      "days": [
+       20,
+       28
+      ]
+     }
     },
     {
      "slug": "diamond-grinding-wheels",
@@ -1779,9 +1811,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 2205309,
      "prev": 2086483,
-     "share": 0.0077025053046322475,
-     "rank": 9,
-     "tracked": 40,
+     "share": 0.007561249496780208,
+     "rank": 10,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -1809,9 +1841,9 @@
      "name": "Medium-voltage vacuum circuit breakers",
      "now": 680257,
      "prev": 921612,
-     "share": 0.006123368754500438,
-     "rank": 10,
-     "tracked": 32,
+     "share": 0.006074120798031878,
+     "rank": 11,
+     "tracked": 34,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -1839,9 +1871,9 @@
      "name": "Circular saw blades",
      "now": 472488,
      "prev": 572403,
-     "share": 0.006903388834726147,
-     "rank": 18,
-     "tracked": 40,
+     "share": 0.006826314302588249,
+     "rank": 19,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -1869,9 +1901,9 @@
      "name": "Copper pipe fittings",
      "now": 301835,
      "prev": 52133,
-     "share": 0.004865900420819338,
+     "share": 0.004832363178409212,
      "rank": 7,
-     "tracked": 21,
+     "tracked": 23,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -1899,9 +1931,9 @@
      "name": "Hydraulic breakers",
      "now": 72675,
      "prev": 7140,
-     "share": 0.001128012106631485,
-     "rank": 13,
-     "tracked": 34,
+     "share": 0.001125785313677868,
+     "rank": 14,
+     "tracked": 36,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -1931,7 +1963,7 @@
      "prev": 72902,
      "share": 0.00025311296660389745,
      "rank": 17,
-     "tracked": 24,
+     "tracked": 25,
      "L": {
       "c": "USD",
       "g": 150000,
@@ -1960,8 +1992,8 @@
      "now": 0,
      "prev": 30000,
      "share": 0,
-     "rank": 13,
-     "tracked": 17,
+     "rank": 14,
+     "tracked": 18,
      "L": {
       "c": "USD",
       "g": 60000,
@@ -1995,9 +2027,9 @@
      "name": "Auto parts",
      "now": 322449415,
      "prev": 466009917,
-     "share": 0.08345200985948374,
+     "share": 0.08043727249459871,
      "rank": 3,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -2028,9 +2060,9 @@
      "name": "Precision machined parts",
      "now": 303396054,
      "prev": 283694253,
-     "share": 0.12108966836058323,
+     "share": 0.1199414652261543,
      "rank": 3,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2058,9 +2090,9 @@
      "name": "Reactors and inductors",
      "now": 189719689,
      "prev": 187448717,
-     "share": 0.42496663019777103,
+     "share": 0.4165942209402465,
      "rank": 1,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -2089,9 +2121,9 @@
      "name": "Plastic injection molds",
      "now": 105418243,
      "prev": 121741375,
-     "share": 0.10501238755415951,
+     "share": 0.1049056606191957,
      "rank": 4,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -2120,9 +2152,9 @@
      "name": "Engine parts",
      "now": 58226447,
      "prev": 48562881,
-     "share": 0.022537384965688263,
-     "rank": 10,
-     "tracked": 40,
+     "share": 0.01984191485143937,
+     "rank": 12,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -2150,9 +2182,9 @@
      "name": "Stamping and press dies",
      "now": 34695301,
      "prev": 22894808,
-     "share": 0.04072956468932358,
+     "share": 0.0407278797699097,
      "rank": 6,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 25000,
@@ -2180,9 +2212,9 @@
      "name": "Truck-mounted cranes",
      "now": 30463508,
      "prev": 14879209,
-     "share": 0.6580243415913438,
+     "share": 0.6533027524490082,
      "rank": 1,
-     "tracked": 17,
+     "tracked": 18,
      "L": {
       "c": "USD",
       "g": 60000,
@@ -2210,9 +2242,9 @@
      "name": "Industrial heat exchangers",
      "now": 26647228,
      "prev": 11724525,
-     "share": 0.06303212885485851,
-     "rank": 4,
-     "tracked": 39,
+     "share": 0.05593159032493902,
+     "rank": 5,
+     "tracked": 41,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -2240,9 +2272,9 @@
      "name": "Machining centers",
      "now": 25628176,
      "prev": 21406194,
-     "share": 0.05584471823353919,
+     "share": 0.055380030119026834,
      "rank": 7,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 90000,
@@ -2271,9 +2303,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 23871216,
      "prev": 68557318,
-     "share": 0.0731051727785664,
+     "share": 0.07277951853669729,
      "rank": 3,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2302,9 +2334,9 @@
      "name": "Die casting molds",
      "now": 21406051,
      "prev": 40426179,
-     "share": 0.2856004380672803,
+     "share": 0.28512509417457227,
      "rank": 2,
-     "tracked": 28,
+     "tracked": 30,
      "L": {
       "c": "USD",
       "g": 40000,
@@ -2332,9 +2364,9 @@
      "name": "Automotive metal fittings",
      "now": 20596118,
      "prev": 14472822,
-     "share": 0.03474131330453107,
+     "share": 0.034213602509540406,
      "rank": 7,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2362,9 +2394,9 @@
      "name": "CNC lathes",
      "now": 17923546,
      "prev": 16202792,
-     "share": 0.028101364609800897,
+     "share": 0.0278125872807095,
      "rank": 8,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "USD",
       "g": 60000,
@@ -2392,9 +2424,9 @@
      "name": "End mills and milling cutters",
      "now": 17638792,
      "prev": 12630157,
-     "share": 0.08154496725400924,
+     "share": 0.08054960034501336,
      "rank": 6,
-     "tracked": 39,
+     "tracked": 41,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -2423,9 +2455,9 @@
      "name": "Butt-weld pipe fittings",
      "now": 14321560,
      "prev": 7487487,
-     "share": 0.04557272613390929,
+     "share": 0.04456449062182241,
      "rank": 4,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2453,9 +2485,9 @@
      "name": "Carbide inserts",
      "now": 13177910,
      "prev": 8432467,
-     "share": 0.03246139232572416,
+     "share": 0.03215493202172068,
      "rank": 8,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2483,9 +2515,9 @@
      "name": "Medium-voltage vacuum circuit breakers",
      "now": 12366352,
      "prev": 10971963,
-     "share": 0.11131636049897907,
+     "share": 0.11042108479439847,
      "rank": 3,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -2513,10 +2545,26 @@
      "name": "Vacuum pumps",
      "now": 12081988,
      "prev": 5860394,
-     "share": 0.02935146798165261,
-     "rank": 6,
-     "tracked": 38,
-     "L": null
+     "share": 0.027184158336571215,
+     "rank": 7,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 150,
+      "d": 0,
+      "x": 0,
+      "o": 280,
+      "t": 20430,
+      "v": 1612,
+      "r": 0,
+      "fta": "Korea–Vietnam FTA",
+      "u": 20430,
+      "days": [
+       5,
+       10
+      ]
+     }
     },
     {
      "slug": "steel-wire-rope",
@@ -2527,9 +2575,9 @@
      "name": "Steel wire rope",
      "now": 11876122,
      "prev": 11462595,
-     "share": 0.04278092569414626,
+     "share": 0.04057071006358936,
      "rank": 8,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2557,9 +2605,9 @@
      "name": "Construction machinery parts",
      "now": 7811236,
      "prev": 4494815,
-     "share": 0.006892731803292641,
-     "rank": 17,
-     "tracked": 40,
+     "share": 0.006680958228063132,
+     "rank": 19,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -2589,9 +2637,9 @@
      "name": "Distribution and power transformers",
      "now": 7708345,
      "prev": 12491685,
-     "share": 0.0070725543139075475,
-     "rank": 9,
-     "tracked": 29,
+     "share": 0.00699913058671763,
+     "rank": 10,
+     "tracked": 31,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -2619,9 +2667,9 @@
      "name": "Steel flanges",
      "now": 7194272,
      "prev": 5029367,
-     "share": 0.08637433784579164,
+     "share": 0.07999113348376524,
      "rank": 5,
-     "tracked": 36,
+     "tracked": 38,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2649,9 +2697,9 @@
      "name": "Flux-cored welding wire",
      "now": 7152190,
      "prev": 6065018,
-     "share": 0.0675500579194247,
+     "share": 0.0632683428492957,
      "rank": 5,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2679,9 +2727,9 @@
      "name": "Welding machines",
      "now": 6442651,
      "prev": 10293968,
-     "share": 0.037294794796170996,
+     "share": 0.03719909574336668,
      "rank": 7,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -2709,9 +2757,9 @@
      "name": "Circular saw blades",
      "now": 5559371,
      "prev": 4866589,
-     "share": 0.08122640085991673,
+     "share": 0.08031952932284912,
      "rank": 3,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -2739,9 +2787,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 4728910,
      "prev": 3263846,
-     "share": 0.016516712333794713,
-     "rank": 7,
-     "tracked": 40,
+     "share": 0.016213813283226474,
+     "rank": 8,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -2799,9 +2847,9 @@
      "name": "Instrumentation tube fittings",
      "now": 3861053,
      "prev": 8894577,
-     "share": 0.02293590091190013,
-     "rank": 10,
-     "tracked": 40,
+     "share": 0.021832769636036385,
+     "rank": 12,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2829,9 +2877,9 @@
      "name": "Abrasive cloth",
      "now": 3393896,
      "prev": 3496394,
-     "share": 0.05314674048600347,
+     "share": 0.0530731698773478,
      "rank": 6,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -2859,9 +2907,9 @@
      "name": "Taps and threading dies",
      "now": 2306805,
      "prev": 2019936,
-     "share": 0.04719012060150949,
+     "share": 0.04683327892336478,
      "rank": 7,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -2891,7 +2939,7 @@
      "prev": 0,
      "share": 0.002544239295999276,
      "rank": 12,
-     "tracked": 24,
+     "tracked": 25,
      "L": {
       "c": "USD",
       "g": 150000,
@@ -2919,9 +2967,9 @@
      "name": "Copper pipe fittings",
      "now": 183756,
      "prev": 173078,
-     "share": 0.002962341669216884,
-     "rank": 9,
-     "tracked": 21,
+     "share": 0.0029419243235932323,
+     "rank": 11,
+     "tracked": 23,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -2949,9 +2997,9 @@
      "name": "Hydraulic breakers",
      "now": 198,
      "prev": 9809,
-     "share": 0.0000030732218385006404,
-     "rank": 19,
-     "tracked": 34,
+     "share": 0.000003067155034168804,
+     "rank": 21,
+     "tracked": 36,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -2985,9 +3033,9 @@
      "name": "Industrial heat exchangers",
      "now": 125756475,
      "prev": 124669166,
-     "share": 0.29746802693821633,
+     "share": 0.2639583989902603,
      "rank": 1,
-     "tracked": 39,
+     "tracked": 41,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -3016,9 +3064,9 @@
      "name": "Butt-weld pipe fittings",
      "now": 58995592,
      "prev": 124533794,
-     "share": 0.1877302442837128,
+     "share": 0.18357696413050403,
      "rank": 2,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3046,9 +3094,9 @@
      "name": "Auto parts",
      "now": 35805049,
      "prev": 48260836,
-     "share": 0.009266580006564126,
-     "rank": 12,
-     "tracked": 40,
+     "share": 0.00893182108299207,
+     "rank": 13,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -3078,9 +3126,9 @@
      "name": "Distribution and power transformers",
      "now": 16887166,
      "prev": 18586717,
-     "share": 0.015494298548258137,
+     "share": 0.015333444477845506,
      "rank": 8,
-     "tracked": 29,
+     "tracked": 31,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -3111,9 +3159,9 @@
      "name": "Precision machined parts",
      "now": 16406204,
      "prev": 18612638,
-     "share": 0.006547948713321347,
+     "share": 0.006485859392750024,
      "rank": 17,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3141,9 +3189,9 @@
      "name": "Reactors and inductors",
      "now": 11417214,
      "prev": 34769916,
-     "share": 0.02557422998846901,
+     "share": 0.02507038355749189,
      "rank": 8,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -3171,9 +3219,9 @@
      "name": "Construction machinery parts",
      "now": 11006056,
      "prev": 13016751,
-     "share": 0.009711880708766165,
-     "rank": 14,
-     "tracked": 40,
+     "share": 0.009413491077689061,
+     "rank": 16,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -3201,9 +3249,9 @@
      "name": "Steel flanges",
      "now": 8361860,
      "prev": 22736912,
-     "share": 0.10039238447743028,
+     "share": 0.09297322361908991,
      "rank": 4,
-     "tracked": 36,
+     "tracked": 38,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3231,9 +3279,9 @@
      "name": "Truck-mounted cranes",
      "now": 6638967,
      "prev": 16176722,
-     "share": 0.14340442633926662,
+     "share": 0.14237544193919274,
      "rank": 2,
-     "tracked": 17,
+     "tracked": 18,
      "L": {
       "c": "USD",
       "g": 60000,
@@ -3262,9 +3310,9 @@
      "name": "Plastic injection molds",
      "now": 4481119,
      "prev": 1038885,
-     "share": 0.004463866895450986,
+     "share": 0.004459330146568936,
      "rank": 14,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -3292,9 +3340,9 @@
      "name": "Instrumentation tube fittings",
      "now": 3802293,
      "prev": 4065453,
-     "share": 0.02258684754806823,
-     "rank": 11,
-     "tracked": 40,
+     "share": 0.021500504436927876,
+     "rank": 13,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3323,9 +3371,9 @@
      "name": "Engine parts",
      "now": 3219314,
      "prev": 4739160,
-     "share": 0.0012460818525202085,
-     "rank": 24,
-     "tracked": 40,
+     "share": 0.001097050525305909,
+     "rank": 26,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -3353,9 +3401,9 @@
      "name": "Flux-cored welding wire",
      "now": 3147290,
      "prev": 2106872,
-     "share": 0.029725108224086076,
-     "rank": 9,
-     "tracked": 35,
+     "share": 0.027840958191289636,
+     "rank": 11,
+     "tracked": 37,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3383,9 +3431,9 @@
      "name": "Circular saw blades",
      "now": 2247664,
      "prev": 2351226,
-     "share": 0.03283998442672811,
+     "share": 0.03247333458333908,
      "rank": 8,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -3413,9 +3461,9 @@
      "name": "Medium-voltage vacuum circuit breakers",
      "now": 1823315,
      "prev": 29211195,
-     "share": 0.016412664773184205,
+     "share": 0.01628066387095391,
      "rank": 5,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "USD",
       "g": 20000,
@@ -3443,9 +3491,9 @@
      "name": "Machining centers",
      "now": 1453099,
      "prev": 10963209,
-     "share": 0.003166355039095937,
-     "rank": 15,
-     "tracked": 33,
+     "share": 0.003140007559879711,
+     "rank": 17,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 90000,
@@ -3473,9 +3521,9 @@
      "name": "Stamping and press dies",
      "now": 1284426,
      "prev": 1327892,
-     "share": 0.0015078154778264967,
+     "share": 0.0015077531018205042,
      "rank": 22,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 25000,
@@ -3505,7 +3553,7 @@
      "prev": 1031655,
      "share": 0.008910057110889068,
      "rank": 9,
-     "tracked": 24,
+     "tracked": 25,
      "L": {
       "c": "USD",
       "g": 150000,
@@ -3533,10 +3581,26 @@
      "name": "Vacuum pumps",
      "now": 941312,
      "prev": 386532,
-     "share": 0.002286783352933754,
-     "rank": 15,
-     "tracked": 38,
-     "L": null
+     "share": 0.0021179274844598853,
+     "rank": 16,
+     "tracked": 40,
+     "L": {
+      "c": "USD",
+      "g": 20000,
+      "f": 436,
+      "d": 3065,
+      "x": 0,
+      "o": 531,
+      "t": 24032,
+      "v": 3525,
+      "r": 15,
+      "fta": "",
+      "u": 24032,
+      "days": [
+       18,
+       28
+      ]
+     }
     },
     {
      "slug": "cnc-lathes",
@@ -3547,9 +3611,9 @@
      "name": "CNC lathes",
      "now": 940346,
      "prev": 2668801,
-     "share": 0.0014743179617118082,
-     "rank": 26,
-     "tracked": 32,
+     "share": 0.0014591674660285445,
+     "rank": 28,
+     "tracked": 34,
      "L": {
       "c": "USD",
       "g": 60000,
@@ -3578,9 +3642,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 790362,
      "prev": 1514457,
-     "share": 0.0024204695130576213,
-     "rank": 20,
-     "tracked": 37,
+     "share": 0.0024096872915774854,
+     "rank": 21,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3608,9 +3672,9 @@
      "name": "Steel wire rope",
      "now": 734365,
      "prev": 1140881,
-     "share": 0.0026453765376763323,
-     "rank": 25,
-     "tracked": 40,
+     "share": 0.0025087069243518883,
+     "rank": 27,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3638,9 +3702,9 @@
      "name": "Copper pipe fittings",
      "now": 303151,
      "prev": 64945,
-     "share": 0.004887115736981473,
+     "share": 0.004853432272261106,
      "rank": 6,
-     "tracked": 21,
+     "tracked": 23,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3668,9 +3732,9 @@
      "name": "End mills and milling cutters",
      "now": 233974,
      "prev": 133084,
-     "share": 0.001081672836115396,
-     "rank": 25,
-     "tracked": 39,
+     "share": 0.0010684695522870363,
+     "rank": 27,
+     "tracked": 41,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -3698,9 +3762,9 @@
      "name": "Carbide inserts",
      "now": 218377,
      "prev": 278135,
-     "share": 0.0005379321509947075,
-     "rank": 26,
-     "tracked": 37,
+     "share": 0.0005328536611729248,
+     "rank": 28,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3728,9 +3792,9 @@
      "name": "Automotive metal fittings",
      "now": 79904,
      "prev": 255935,
-     "share": 0.0001347812193679047,
-     "rank": 27,
-     "tracked": 34,
+     "share": 0.0001327339304874014,
+     "rank": 29,
+     "tracked": 36,
      "L": {
       "c": "USD",
       "g": 10000,
@@ -3758,9 +3822,9 @@
      "name": "Abrasive cloth",
      "now": 71570,
      "prev": 69174,
-     "share": 0.0011207509648449064,
-     "rank": 25,
-     "tracked": 35,
+     "share": 0.0011191995182297226,
+     "rank": 26,
+     "tracked": 37,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -3788,9 +3852,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 67947,
      "prev": 59313,
-     "share": 0.0002373191819984625,
-     "rank": 32,
-     "tracked": 40,
+     "share": 0.00023296699898187726,
+     "rank": 34,
+     "tracked": 42,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -3818,9 +3882,9 @@
      "name": "Taps and threading dies",
      "now": 19840,
      "prev": 221159,
-     "share": 0.00040586525204078727,
-     "rank": 21,
-     "tracked": 33,
+     "share": 0.00040279618513032407,
+     "rank": 23,
+     "tracked": 35,
      "L": {
       "c": "USD",
       "g": 5000,
@@ -3849,9 +3913,9 @@
      "name": "Die casting molds",
      "now": 15280,
      "prev": 10030,
-     "share": 0.00020386640645058928,
-     "rank": 19,
-     "tracked": 28,
+     "share": 0.00020352709796811493,
+     "rank": 20,
+     "tracked": 30,
      "L": {
       "c": "USD",
       "g": 40000,
@@ -3880,8 +3944,8 @@
      "now": 0,
      "prev": 3262505,
      "share": 0,
-     "rank": 37,
-     "tracked": 37,
+     "rank": 39,
+     "tracked": 39,
      "L": {
       "c": "USD",
       "g": 30000,
@@ -3941,7 +4005,7 @@
      "prev": 0,
      "share": 0,
      "rank": 0,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "USD",
       "g": 15000,
@@ -3975,9 +4039,9 @@
      "name": "Auto parts",
      "now": 463918701,
      "prev": 580050918,
-     "share": 0.12006518296784904,
+     "share": 0.11572778002303792,
      "rank": 2,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "MXN",
       "g": 396078,
@@ -4006,9 +4070,9 @@
      "name": "Engine parts",
      "now": 270063862,
      "prev": 177070487,
-     "share": 0.10453210760420449,
-     "rank": 3,
-     "tracked": 40,
+     "share": 0.09203007276495631,
+     "rank": 4,
+     "tracked": 42,
      "L": {
       "c": "MXN",
       "g": 396078,
@@ -4036,9 +4100,9 @@
      "name": "Stamping and press dies",
      "now": 112365307,
      "prev": 69767757,
-     "share": 0.13190806559920618,
+     "share": 0.1319026087655211,
      "rank": 3,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "MXN",
       "g": 495098,
@@ -4067,9 +4131,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 106755149,
      "prev": 103270969,
-     "share": 0.3269357376954153,
+     "share": 0.32547937003013927,
      "rank": 1,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4100,9 +4164,9 @@
      "name": "Precision machined parts",
      "now": 99541904,
      "prev": 117926042,
-     "share": 0.03972858573612501,
+     "share": 0.03935186914844051,
      "rank": 6,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4131,9 +4195,9 @@
      "name": "Plastic injection molds",
      "now": 87200391,
      "prev": 97961689,
-     "share": 0.08686467345662593,
+     "share": 0.0867763905352432,
      "rank": 5,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "MXN",
       "g": 594117,
@@ -4161,9 +4225,9 @@
      "name": "Automotive metal fittings",
      "now": 55518337,
      "prev": 53512361,
-     "share": 0.09364774176684847,
+     "share": 0.09222525886231134,
      "rank": 3,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4192,9 +4256,9 @@
      "name": "Die casting molds",
      "now": 24902650,
      "prev": 31141885,
-     "share": 0.33225220985580933,
+     "share": 0.3316992203020731,
      "rank": 1,
-     "tracked": 28,
+     "tracked": 30,
      "L": {
       "c": "MXN",
       "g": 792156,
@@ -4222,9 +4286,9 @@
      "name": "Reactors and inductors",
      "now": 19014132,
      "prev": 20652723,
-     "share": 0.04259110714742741,
+     "share": 0.04175200554643019,
      "rank": 5,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "MXN",
       "g": 297059,
@@ -4252,9 +4316,9 @@
      "name": "Construction machinery parts",
      "now": 11986138,
      "prev": 10354938,
-     "share": 0.010576717255918838,
-     "rank": 13,
-     "tracked": 40,
+     "share": 0.010251756225749697,
+     "rank": 15,
+     "tracked": 42,
      "L": {
       "c": "MXN",
       "g": 297059,
@@ -4312,9 +4376,9 @@
      "name": "Machining centers",
      "now": 11524323,
      "prev": 20605387,
-     "share": 0.025111914744431873,
+     "share": 0.024902956606876497,
      "rank": 9,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "MXN",
       "g": 1782352,
@@ -4342,9 +4406,9 @@
      "name": "Welding machines",
      "now": 7507715,
      "prev": 9015043,
-     "share": 0.043460167299630995,
+     "share": 0.04334864780024716,
      "rank": 5,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "MXN",
       "g": 594117,
@@ -4372,9 +4436,9 @@
      "name": "Carbide inserts",
      "now": 5772400,
      "prev": 4007414,
-     "share": 0.0142192609496506,
+     "share": 0.014085020280316109,
      "rank": 13,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4402,9 +4466,9 @@
      "name": "Steel wire rope",
      "now": 4522375,
      "prev": 4173817,
-     "share": 0.016290788258664292,
-     "rank": 14,
-     "tracked": 40,
+     "share": 0.015449147871992636,
+     "rank": 16,
+     "tracked": 42,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4432,9 +4496,9 @@
      "name": "Flux-cored welding wire",
      "now": 4398470,
      "prev": 6436253,
-     "share": 0.0415420875643477,
+     "share": 0.0389089087359734,
      "rank": 8,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4462,9 +4526,9 @@
      "name": "End mills and milling cutters",
      "now": 4168869,
      "prev": 3239860,
-     "share": 0.019272877989107998,
+     "share": 0.01903762637717569,
      "rank": 11,
-     "tracked": 39,
+     "tracked": 41,
      "L": {
       "c": "MXN",
       "g": 99020,
@@ -4492,9 +4556,9 @@
      "name": "Instrumentation tube fittings",
      "now": 4058001,
      "prev": 2055903,
-     "share": 0.024105835593655835,
-     "rank": 9,
-     "tracked": 40,
+     "share": 0.022946434823817564,
+     "rank": 11,
+     "tracked": 42,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4522,9 +4586,9 @@
      "name": "Steel flanges",
      "now": 4045379,
      "prev": 5303073,
-     "share": 0.04856876866210657,
-     "rank": 6,
-     "tracked": 36,
+     "share": 0.04497945748804337,
+     "rank": 7,
+     "tracked": 38,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4552,9 +4616,9 @@
      "name": "CNC lathes",
      "now": 2651728,
      "prev": 4515926,
-     "share": 0.004157501834403645,
-     "rank": 17,
-     "tracked": 32,
+     "share": 0.0041147782054232595,
+     "rank": 19,
+     "tracked": 34,
      "L": {
       "c": "MXN",
       "g": 1188234,
@@ -4582,9 +4646,9 @@
      "name": "Abrasive cloth",
      "now": 2565104,
      "prev": 1770289,
-     "share": 0.040168265794711874,
+     "share": 0.040112661184981614,
      "rank": 8,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "MXN",
       "g": 99020,
@@ -4612,9 +4676,9 @@
      "name": "Industrial heat exchangers",
      "now": 2055583,
      "prev": 1924885,
-     "share": 0.004862335869526715,
-     "rank": 16,
-     "tracked": 39,
+     "share": 0.004314596108642487,
+     "rank": 18,
+     "tracked": 41,
      "L": {
       "c": "MXN",
       "g": 594117,
@@ -4642,9 +4706,9 @@
      "name": "Taps and threading dies",
      "now": 906361,
      "prev": 399615,
-     "share": 0.018541352606095764,
+     "share": 0.018401146832202904,
      "rank": 9,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "MXN",
       "g": 99020,
@@ -4674,7 +4738,7 @@
      "prev": 1855144,
      "share": 0.0066114615293619864,
      "rank": 10,
-     "tracked": 24,
+     "tracked": 25,
      "L": {
       "c": "MXN",
       "g": 2970586,
@@ -4702,10 +4766,26 @@
      "name": "Vacuum pumps",
      "now": 680354,
      "prev": 616756,
-     "share": 0.0016528230823593996,
-     "rank": 18,
-     "tracked": 38,
-     "L": null
+     "share": 0.0015307787808529168,
+     "rank": 19,
+     "tracked": 40,
+     "L": {
+      "c": "MXN",
+      "g": 396078,
+      "f": 5977,
+      "d": 0,
+      "x": 0,
+      "o": 20897,
+      "t": 422952,
+      "v": 64900,
+      "r": 0,
+      "fta": "",
+      "u": 21357,
+      "days": [
+       15,
+       20
+      ]
+     }
     },
     {
      "slug": "vacuum-circuit-breakers",
@@ -4716,9 +4796,9 @@
      "name": "Medium-voltage vacuum circuit breakers",
      "now": 626179,
      "prev": 880869,
-     "share": 0.005636582825791326,
-     "rank": 11,
-     "tracked": 32,
+     "share": 0.00559124990583089,
+     "rank": 12,
+     "tracked": 34,
      "L": {
       "c": "MXN",
       "g": 396078,
@@ -4746,9 +4826,9 @@
      "name": "Circular saw blades",
      "now": 500976,
      "prev": 378806,
-     "share": 0.007319618963583765,
-     "rank": 17,
-     "tracked": 40,
+     "share": 0.007237897330838986,
+     "rank": 18,
+     "tracked": 42,
      "L": {
       "c": "MXN",
       "g": 99020,
@@ -4776,9 +4856,9 @@
      "name": "Copper pipe fittings",
      "now": 346506,
      "prev": 169932,
-     "share": 0.00558604433288527,
+     "share": 0.005547543643042929,
      "rank": 5,
-     "tracked": 21,
+     "tracked": 23,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4808,9 +4888,9 @@
      "name": "Distribution and power transformers",
      "now": 228632,
      "prev": 389527,
-     "share": 0.00020977424309593179,
-     "rank": 14,
-     "tracked": 29,
+     "share": 0.00020759647165538456,
+     "rank": 16,
+     "tracked": 31,
      "L": {
       "c": "MXN",
       "g": 594117,
@@ -4839,9 +4919,9 @@
      "name": "Butt-weld pipe fittings",
      "now": 200165,
      "prev": 182843,
-     "share": 0.0006369463051925875,
-     "rank": 17,
-     "tracked": 33,
+     "share": 0.0006228547215049954,
+     "rank": 19,
+     "tracked": 35,
      "L": {
       "c": "MXN",
       "g": 198039,
@@ -4869,9 +4949,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 197860,
      "prev": 220896,
-     "share": 0.0006910676461097001,
-     "rank": 23,
-     "tracked": 40,
+     "share": 0.0006783941957489548,
+     "rank": 25,
+     "tracked": 42,
      "L": {
       "c": "MXN",
       "g": 99020,
@@ -4899,9 +4979,9 @@
      "name": "Hydraulic breakers",
      "now": 135790,
      "prev": 130385,
-     "share": 0.002107640370959606,
+     "share": 0.002103479707524151,
      "rank": 9,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "MXN",
       "g": 297059,
@@ -4930,8 +5010,8 @@
      "now": 0,
      "prev": 178098,
      "share": 0,
-     "rank": 14,
-     "tracked": 17,
+     "rank": 15,
+     "tracked": 18,
      "L": {
       "c": "MXN",
       "g": 1188234,
@@ -4965,9 +5045,9 @@
      "name": "Welding machines",
      "now": 25013380,
      "prev": 32659,
-     "share": 0.14479581064668065,
+     "share": 0.14442426223075147,
      "rank": 3,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -4996,9 +5076,9 @@
      "name": "Plastic injection molds",
      "now": 12453556,
      "prev": 17840316,
-     "share": 0.012405610375231054,
+     "share": 0.012393002217255209,
      "rank": 13,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -5027,9 +5107,9 @@
      "name": "Engine parts",
      "now": 10686908,
      "prev": 8122427,
-     "share": 0.004136521668390544,
-     "rank": 22,
-     "tracked": 40,
+     "share": 0.003641793883819945,
+     "rank": 24,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -5057,9 +5137,9 @@
      "name": "Stamping and press dies",
      "now": 9533431,
      "prev": 6173288,
-     "share": 0.011191500965093307,
+     "share": 0.011191037989920594,
      "rank": 12,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 23146,
@@ -5087,9 +5167,9 @@
      "name": "Auto parts",
      "now": 9048466,
      "prev": 8227569,
-     "share": 0.0023418019655740527,
-     "rank": 25,
-     "tracked": 40,
+     "share": 0.0022572034292576144,
+     "rank": 27,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -5120,9 +5200,9 @@
      "name": "Precision machined parts",
      "now": 8525201,
      "prev": 5913018,
-     "share": 0.003402528636042552,
-     "rank": 21,
-     "tracked": 40,
+     "share": 0.003370264991275977,
+     "rank": 23,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5150,9 +5230,9 @@
      "name": "Automotive metal fittings",
      "now": 1766796,
      "prev": 1665247,
-     "share": 0.002980212745974376,
-     "rank": 16,
-     "tracked": 34,
+     "share": 0.0029349441510990544,
+     "rank": 17,
+     "tracked": 36,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5180,9 +5260,9 @@
      "name": "Carbide inserts",
      "now": 1392557,
      "prev": 1074201,
-     "share": 0.0034303117196075447,
-     "rank": 17,
-     "tracked": 37,
+     "share": 0.003397926960449061,
+     "rank": 18,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5210,9 +5290,9 @@
      "name": "End mills and milling cutters",
      "now": 1374289,
      "prev": 985527,
-     "share": 0.006353402857891012,
-     "rank": 21,
-     "tracked": 39,
+     "share": 0.0062758509601194955,
+     "rank": 22,
+     "tracked": 41,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -5241,9 +5321,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 1215829,
      "prev": 628479,
-     "share": 0.003723454603828796,
+     "share": 0.0037068681060468023,
      "rank": 17,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5271,10 +5351,26 @@
      "name": "Vacuum pumps",
      "now": 929433,
      "prev": 226825,
-     "share": 0.0022579250153692693,
-     "rank": 16,
-     "tracked": 38,
-     "L": null
+     "share": 0.0020912000438366926,
+     "rank": 17,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 286,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19274,
+      "v": 5077,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 20818,
+      "days": [
+       30,
+       40
+      ]
+     }
     },
     {
      "slug": "reactors-inductors",
@@ -5285,9 +5381,9 @@
      "name": "Reactors and inductors",
      "now": 816919,
      "prev": 729541,
-     "share": 0.0018298749929667707,
-     "rank": 17,
-     "tracked": 33,
+     "share": 0.0017938240156839243,
+     "rank": 19,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -5315,9 +5411,9 @@
      "name": "Steel wire rope",
      "now": 582640,
      "prev": 710768,
-     "share": 0.002098823045640435,
-     "rank": 28,
-     "tracked": 40,
+     "share": 0.0019903903405042236,
+     "rank": 30,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5345,9 +5441,9 @@
      "name": "Instrumentation tube fittings",
      "now": 484954,
      "prev": 239051,
-     "share": 0.0028807832709961804,
-     "rank": 22,
-     "tracked": 40,
+     "share": 0.0027422283418731598,
+     "rank": 24,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5375,9 +5471,9 @@
      "name": "Industrial heat exchangers",
      "now": 440349,
      "prev": 117729,
-     "share": 0.0010416143438675156,
-     "rank": 21,
-     "tracked": 39,
+     "share": 0.0009242769967666646,
+     "rank": 23,
+     "tracked": 41,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -5406,9 +5502,9 @@
      "name": "Die casting molds",
      "now": 280013,
      "prev": 2421125,
-     "share": 0.003735945292503197,
+     "share": 0.0037297273091194873,
      "rank": 11,
-     "tracked": 28,
+     "tracked": 30,
      "L": {
       "c": "EUR",
       "g": 37034,
@@ -5436,9 +5532,9 @@
      "name": "Construction machinery parts",
      "now": 178634,
      "prev": 85843,
-     "share": 0.00015762886346659831,
-     "rank": 31,
-     "tracked": 40,
+     "share": 0.0001527858449177351,
+     "rank": 33,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -5466,9 +5562,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 96999,
      "prev": 80758,
-     "share": 0.00033878939960070147,
-     "rank": 31,
-     "tracked": 40,
+     "share": 0.00033257636001947274,
+     "rank": 33,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -5496,9 +5592,9 @@
      "name": "Machining centers",
      "now": 75771,
      "prev": 0,
-     "share": 0.00016510773709660405,
-     "rank": 32,
-     "tracked": 33,
+     "share": 0.00016373386315704958,
+     "rank": 34,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 83326,
@@ -5526,9 +5622,9 @@
      "name": "Circular saw blades",
      "now": 55419,
      "prev": 153755,
-     "share": 0.0008097113700912792,
-     "rank": 31,
-     "tracked": 40,
+     "share": 0.0008006711542624112,
+     "rank": 33,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -5556,9 +5652,9 @@
      "name": "Taps and threading dies",
      "now": 3389,
      "prev": 9294,
-     "share": 0.00006932849491765262,
-     "rank": 24,
-     "tracked": 33,
+     "share": 0.00006880424755073932,
+     "rank": 26,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -5586,9 +5682,9 @@
      "name": "Abrasive cloth",
      "now": 2197,
      "prev": 70049,
-     "share": 0.00003440393837870979,
-     "rank": 28,
-     "tracked": 35,
+     "share": 0.000034356313281412606,
+     "rank": 30,
+     "tracked": 37,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -5616,9 +5712,9 @@
      "name": "Flux-cored welding wire",
      "now": 1560,
      "prev": 38541,
-     "share": 0.000014733681621196102,
-     "rank": 33,
-     "tracked": 35,
+     "share": 0.000013799775291889794,
+     "rank": 35,
+     "tracked": 37,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5647,9 +5743,9 @@
      "name": "Butt-weld pipe fittings",
      "now": 472,
      "prev": 14531,
-     "share": 0.000001501954168065852,
-     "rank": 27,
-     "tracked": 33,
+     "share": 0.0000014687254442602746,
+     "rank": 29,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5677,9 +5773,9 @@
      "name": "Steel flanges",
      "now": 406,
      "prev": 12274,
-     "share": 0.000004874430820156842,
-     "rank": 27,
-     "tracked": 36,
+     "share": 0.000004514202436939928,
+     "rank": 29,
+     "tracked": 38,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5710,8 +5806,8 @@
      "now": 0,
      "prev": 73304,
      "share": 0,
-     "rank": 24,
-     "tracked": 29,
+     "rank": 26,
+     "tracked": 31,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -5740,8 +5836,8 @@
      "now": 0,
      "prev": 12558,
      "share": 0,
-     "rank": 32,
-     "tracked": 32,
+     "rank": 34,
+     "tracked": 34,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -5770,8 +5866,8 @@
      "now": 0,
      "prev": 143650,
      "share": 0,
-     "rank": 32,
-     "tracked": 32,
+     "rank": 34,
+     "tracked": 34,
      "L": {
       "c": "EUR",
       "g": 55550,
@@ -5830,8 +5926,8 @@
      "now": 0,
      "prev": 407923,
      "share": 0,
-     "rank": 20,
-     "tracked": 24,
+     "rank": 21,
+     "tracked": 25,
      "L": {
       "c": "EUR",
       "g": 138876,
@@ -5861,7 +5957,7 @@
      "prev": 0,
      "share": 0,
      "rank": 0,
-     "tracked": 17,
+     "tracked": 18,
      "L": {
       "c": "EUR",
       "g": 55550,
@@ -5891,7 +5987,7 @@
      "prev": 0,
      "share": 0,
      "rank": 0,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -5921,7 +6017,7 @@
      "prev": 0,
      "share": 0,
      "rank": 0,
-     "tracked": 21,
+     "tracked": 23,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -5956,9 +6052,9 @@
      "name": "Plastic injection molds",
      "now": 57269795,
      "prev": 44084332,
-     "share": 0.05704930889132032,
+     "share": 0.05699132813284425,
      "rank": 7,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -5989,9 +6085,9 @@
      "name": "Precision machined parts",
      "now": 25612021,
      "prev": 40027188,
-     "share": 0.01022212084846131,
+     "share": 0.01012519209014839,
      "rank": 13,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6020,9 +6116,9 @@
      "name": "Engine parts",
      "now": 21164498,
      "prev": 26339891,
-     "share": 0.008192023790006272,
-     "rank": 17,
-     "tracked": 40,
+     "share": 0.007212258154605566,
+     "rank": 19,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -6050,9 +6146,9 @@
      "name": "Auto parts",
      "now": 15690749,
      "prev": 19610781,
-     "share": 0.0040608680907381536,
-     "rank": 19,
-     "tracked": 40,
+     "share": 0.003914167600388893,
+     "rank": 21,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -6080,9 +6176,9 @@
      "name": "Reactors and inductors",
      "now": 13382754,
      "prev": 11995891,
-     "share": 0.02997698288523834,
+     "share": 0.029386396351645756,
      "rank": 6,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -6111,9 +6207,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 13095679,
      "prev": 21362869,
-     "share": 0.040105283113673125,
+     "share": 0.03992663015286432,
      "rank": 6,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6141,9 +6237,9 @@
      "name": "Stamping and press dies",
      "now": 12879669,
      "prev": 14355569,
-     "share": 0.015119722169655642,
+     "share": 0.0151190966900167,
      "rank": 10,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 23146,
@@ -6171,9 +6267,9 @@
      "name": "Abrasive cloth",
      "now": 8195858,
      "prev": 5736820,
-     "share": 0.12834310131663887,
+     "share": 0.128165436985877,
      "rank": 3,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -6201,9 +6297,9 @@
      "name": "Automotive metal fittings",
      "now": 6809021,
      "prev": 6255961,
-     "share": 0.011485384374770596,
-     "rank": 12,
-     "tracked": 34,
+     "share": 0.011310924610798663,
+     "rank": 13,
+     "tracked": 36,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6231,9 +6327,9 @@
      "name": "Steel wire rope",
      "now": 6138600,
      "prev": 7227734,
-     "share": 0.022112857249705437,
-     "rank": 13,
-     "tracked": 40,
+     "share": 0.020970427955889104,
+     "rank": 15,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6261,9 +6357,9 @@
      "name": "Welding machines",
      "now": 2418653,
      "prev": 1990585,
-     "share": 0.014000939569463466,
+     "share": 0.013965012929767737,
      "rank": 12,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -6291,9 +6387,9 @@
      "name": "End mills and milling cutters",
      "now": 2083473,
      "prev": 1678773,
-     "share": 0.009631993934710065,
-     "rank": 19,
-     "tracked": 39,
+     "share": 0.009514422386727278,
+     "rank": 20,
+     "tracked": 41,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -6321,9 +6417,9 @@
      "name": "Carbide inserts",
      "now": 1349749,
      "prev": 1067664,
-     "share": 0.0033248619720618717,
-     "rank": 18,
-     "tracked": 37,
+     "share": 0.0032934727389537085,
+     "rank": 19,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6351,9 +6447,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 969787,
      "prev": 720678,
-     "share": 0.003387184975830323,
-     "rank": 14,
-     "tracked": 40,
+     "share": 0.003325067582698836,
+     "rank": 15,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -6381,9 +6477,9 @@
      "name": "Industrial heat exchangers",
      "now": 969491,
      "prev": 413565,
-     "share": 0.0022932622348420494,
-     "rank": 19,
-     "tracked": 39,
+     "share": 0.0020349273641414203,
+     "rank": 21,
+     "tracked": 41,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -6411,9 +6507,9 @@
      "name": "CNC lathes",
      "now": 946134,
      "prev": 1426537,
-     "share": 0.0014833926558801122,
-     "rank": 25,
-     "tracked": 32,
+     "share": 0.0014681489061509816,
+     "rank": 27,
+     "tracked": 34,
      "L": {
       "c": "EUR",
       "g": 55550,
@@ -6441,9 +6537,9 @@
      "name": "Circular saw blades",
      "now": 900437,
      "prev": 993129,
-     "share": 0.013156030909090404,
+     "share": 0.013009147262321276,
      "rank": 14,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -6471,9 +6567,9 @@
      "name": "Flux-cored welding wire",
      "now": 830053,
      "prev": 953325,
-     "share": 0.00783957476328121,
-     "rank": 12,
-     "tracked": 35,
+     "share": 0.0073426569745891025,
+     "rank": 14,
+     "tracked": 37,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6501,9 +6597,9 @@
      "name": "Construction machinery parts",
      "now": 813474,
      "prev": 1729073,
-     "share": 0.0007178195756666009,
-     "rank": 23,
-     "tracked": 40,
+     "share": 0.0006957651533784702,
+     "rank": 25,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -6531,9 +6627,9 @@
      "name": "Machining centers",
      "now": 631500,
      "prev": 501321,
-     "share": 0.0013760612368387043,
-     "rank": 21,
-     "tracked": 33,
+     "share": 0.0013646109274481901,
+     "rank": 23,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 83326,
@@ -6561,9 +6657,9 @@
      "name": "Instrumentation tube fittings",
      "now": 610654,
      "prev": 1793202,
-     "share": 0.0036274818386216046,
-     "rank": 19,
-     "tracked": 40,
+     "share": 0.0034530134938122225,
+     "rank": 21,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6621,9 +6717,9 @@
      "name": "Copper pipe fittings",
      "now": 551881,
      "prev": 143359,
-     "share": 0.008896907217990614,
+     "share": 0.008835587069967546,
      "rank": 3,
-     "tracked": 21,
+     "tracked": 23,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6651,9 +6747,9 @@
      "name": "Truck-mounted cranes",
      "now": 530725,
      "prev": 0,
-     "share": 0.011463878969259416,
+     "share": 0.011381621029774372,
      "rank": 8,
-     "tracked": 17,
+     "tracked": 18,
      "L": {
       "c": "EUR",
       "g": 55550,
@@ -6682,9 +6778,9 @@
      "name": "Die casting molds",
      "now": 514646,
      "prev": 1015555,
-     "share": 0.0068664287051158355,
+     "share": 0.00685500044901168,
      "rank": 9,
-     "tracked": 28,
+     "tracked": 30,
      "L": {
       "c": "EUR",
       "g": 37034,
@@ -6712,9 +6808,9 @@
      "name": "Taps and threading dies",
      "now": 496358,
      "prev": 180893,
-     "share": 0.010153954877644207,
+     "share": 0.010077172825550271,
      "rank": 15,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -6744,9 +6840,9 @@
      "name": "Distribution and power transformers",
      "now": 278338,
      "prev": 75224,
-     "share": 0.0002553804510078881,
-     "rank": 12,
-     "tracked": 29,
+     "share": 0.0002527292186903689,
+     "rank": 14,
+     "tracked": 31,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -6774,10 +6870,26 @@
      "name": "Vacuum pumps",
      "now": 275576,
      "prev": 569965,
-     "share": 0.0006694726182902928,
-     "rank": 23,
-     "tracked": 38,
-     "L": null
+     "share": 0.0006200388228956153,
+     "rank": 24,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 236,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19224,
+      "v": 4313,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 20764,
+      "days": [
+       35,
+       40
+      ]
+     }
     },
     {
      "slug": "vacuum-circuit-breakers",
@@ -6788,9 +6900,9 @@
      "name": "Medium-voltage vacuum circuit breakers",
      "now": 89840,
      "prev": 88258,
-     "share": 0.0008086994311037143,
-     "rank": 18,
-     "tracked": 32,
+     "share": 0.0008021953651269799,
+     "rank": 20,
+     "tracked": 34,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -6818,9 +6930,9 @@
      "name": "Hydraulic breakers",
      "now": 86326,
      "prev": 14682,
-     "share": 0.0013398936789414458,
-     "rank": 10,
-     "tracked": 34,
+     "share": 0.001337248613533617,
+     "rank": 11,
+     "tracked": 36,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -6849,9 +6961,9 @@
      "name": "Butt-weld pipe fittings",
      "now": 29275,
      "prev": 141755,
-     "share": 0.00009315616158925386,
-     "rank": 22,
-     "tracked": 33,
+     "share": 0.00009109520631508377,
+     "rank": 24,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6879,9 +6991,9 @@
      "name": "Steel flanges",
      "now": 174,
      "prev": 36680,
-     "share": 0.000002089041780067218,
-     "rank": 29,
-     "tracked": 36,
+     "share": 0.000001934658187259969,
+     "rank": 31,
+     "tracked": 38,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -6910,8 +7022,8 @@
      "now": 0,
      "prev": 316054,
      "share": 0,
-     "rank": 23,
-     "tracked": 24,
+     "rank": 24,
+     "tracked": 25,
      "L": {
       "c": "EUR",
       "g": 138876,
@@ -6945,9 +7057,9 @@
      "name": "Auto parts",
      "now": 225525576,
      "prev": 346127205,
-     "share": 0.058367488717316326,
+     "share": 0.0562589397509477,
      "rank": 4,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -6976,9 +7088,9 @@
      "name": "Engine parts",
      "now": 119525354,
      "prev": 146671581,
-     "share": 0.0462640098280111,
-     "rank": 7,
-     "tracked": 40,
+     "share": 0.04073083656737887,
+     "rank": 8,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -7006,9 +7118,9 @@
      "name": "Automotive metal fittings",
      "now": 28625818,
      "prev": 27685596,
-     "share": 0.048285726064323624,
+     "share": 0.0475522794422933,
      "rank": 6,
-     "tracked": 34,
+     "tracked": 36,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7037,9 +7149,9 @@
      "name": "Plastic injection molds",
      "now": 21194452,
      "prev": 50379657,
-     "share": 0.02111285432277629,
+     "share": 0.021091396756838698,
      "rank": 11,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -7070,9 +7182,9 @@
      "name": "Precision machined parts",
      "now": 14800277,
      "prev": 15692391,
-     "share": 0.005907000470002051,
+     "share": 0.005850988784227732,
      "rank": 19,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7101,9 +7213,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 8791893,
      "prev": 12595187,
-     "share": 0.026925015332929354,
+     "share": 0.026805075182016663,
      "rank": 10,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7131,9 +7243,9 @@
      "name": "Stamping and press dies",
      "now": 4438663,
      "prev": 32816264,
-     "share": 0.0052106425533707595,
+     "share": 0.005210426997106804,
      "rank": 16,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 23146,
@@ -7161,9 +7273,9 @@
      "name": "Welding machines",
      "now": 1610922,
      "prev": 2965920,
-     "share": 0.009325199428408799,
+     "share": 0.009301270814311646,
      "rank": 15,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -7191,9 +7303,9 @@
      "name": "Steel wire rope",
      "now": 1162676,
      "prev": 1551931,
-     "share": 0.004188265796054234,
-     "rank": 21,
-     "tracked": 40,
+     "share": 0.00397188500538255,
+     "rank": 23,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7221,9 +7333,9 @@
      "name": "Machining centers",
      "now": 1033063,
      "prev": 154755,
-     "share": 0.002251081471911801,
-     "rank": 17,
-     "tracked": 33,
+     "share": 0.0022323500531154544,
+     "rank": 19,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 83326,
@@ -7251,9 +7363,9 @@
      "name": "Flux-cored welding wire",
      "now": 654312,
      "prev": 410461,
-     "share": 0.006179759415979528,
-     "rank": 19,
-     "tracked": 35,
+     "share": 0.0057880503658891,
+     "rank": 21,
+     "tracked": 37,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7281,9 +7393,9 @@
      "name": "Carbide inserts",
      "now": 374967,
      "prev": 431402,
-     "share": 0.0009236632285544378,
-     "rank": 22,
-     "tracked": 37,
+     "share": 0.0009149431431379133,
+     "rank": 24,
+     "tracked": 39,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7311,9 +7423,9 @@
      "name": "End mills and milling cutters",
      "now": 189219,
      "prev": 168749,
-     "share": 0.0008747683604884266,
-     "rank": 27,
-     "tracked": 39,
+     "share": 0.0008640906263695997,
+     "rank": 29,
+     "tracked": 41,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -7341,9 +7453,9 @@
      "name": "Taps and threading dies",
      "now": 162381,
      "prev": 156042,
-     "share": 0.003321814792925155,
-     "rank": 18,
-     "tracked": 33,
+     "share": 0.0032966959343572154,
+     "rank": 19,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -7371,9 +7483,9 @@
      "name": "Copper pipe fittings",
      "now": 149040,
      "prev": 62111,
-     "share": 0.002402682918544616,
-     "rank": 12,
-     "tracked": 21,
+     "share": 0.0023861229085762386,
+     "rank": 14,
+     "tracked": 23,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7401,9 +7513,9 @@
      "name": "Reactors and inductors",
      "now": 139427,
      "prev": 246788,
-     "share": 0.0003123124577153646,
-     "rank": 20,
-     "tracked": 33,
+     "share": 0.00030615948586672914,
+     "rank": 22,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -7431,9 +7543,9 @@
      "name": "Construction machinery parts",
      "now": 119003,
      "prev": 543991,
-     "share": 0.0001050097273705767,
-     "rank": 32,
-     "tracked": 40,
+     "share": 0.00010178338895588315,
+     "rank": 34,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -7491,9 +7603,9 @@
      "name": "Instrumentation tube fittings",
      "now": 85784,
      "prev": 16686,
-     "share": 0.0005095846453872663,
-     "rank": 27,
-     "tracked": 40,
+     "share": 0.0004850755248523512,
+     "rank": 29,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7521,9 +7633,9 @@
      "name": "Circular saw blades",
      "now": 35924,
      "prev": 122600,
-     "share": 0.0005248754264631103,
-     "rank": 33,
-     "tracked": 40,
+     "share": 0.0005190153295029297,
+     "rank": 35,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -7551,9 +7663,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 35415,
      "prev": 28861,
-     "share": 0.0001236943327957901,
-     "rank": 35,
-     "tracked": 40,
+     "share": 0.00012142590944328938,
+     "rank": 37,
+     "tracked": 42,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -7581,10 +7693,26 @@
      "name": "Vacuum pumps",
      "now": 14870,
      "prev": 1656545,
-     "share": 0.000036124545802162216,
-     "rank": 29,
-     "tracked": 38,
-     "L": null
+     "share": 0.00003345711272555592,
+     "rank": 31,
+     "tracked": 40,
+     "L": {
+      "c": "EUR",
+      "g": 18517,
+      "f": 236,
+      "d": 0,
+      "x": 0,
+      "o": 471,
+      "t": 19224,
+      "v": 4313,
+      "r": 0,
+      "fta": "EU–Korea FTA",
+      "u": 20764,
+      "days": [
+       35,
+       40
+      ]
+     }
     },
     {
      "slug": "steel-flanges",
@@ -7595,9 +7723,9 @@
      "name": "Steel flanges",
      "now": 1355,
      "prev": 526,
-     "share": 0.000016268112712592417,
-     "rank": 26,
-     "tracked": 36,
+     "share": 0.000015065872665156655,
+     "rank": 28,
+     "tracked": 38,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7626,9 +7754,9 @@
      "name": "Die casting molds",
      "now": 1321,
      "prev": 4220966,
-     "share": 0.000017624837887514948,
-     "rank": 21,
-     "tracked": 28,
+     "share": 0.000017595503692138732,
+     "rank": 22,
+     "tracked": 30,
      "L": {
       "c": "EUR",
       "g": 37034,
@@ -7656,9 +7784,9 @@
      "name": "Abrasive cloth",
      "now": 882,
      "prev": 2080,
-     "share": 0.000013811685776068289,
-     "rank": 30,
-     "tracked": 35,
+     "share": 0.00001379256636968863,
+     "rank": 32,
+     "tracked": 37,
      "L": {
       "c": "EUR",
       "g": 4629,
@@ -7686,9 +7814,9 @@
      "name": "Industrial heat exchangers",
      "now": 9,
      "prev": 259,
-     "share": 2.1288862004472908e-8,
-     "rank": 33,
-     "tracked": 39,
+     "share": 1.8890682097381808e-8,
+     "rank": 35,
+     "tracked": 41,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -7718,8 +7846,8 @@
      "now": 0,
      "prev": 9,
      "share": 0,
-     "rank": 33,
-     "tracked": 33,
+     "rank": 35,
+     "tracked": 35,
      "L": {
       "c": "EUR",
       "g": 9258,
@@ -7750,8 +7878,8 @@
      "now": 0,
      "prev": 337717,
      "share": 0,
-     "rank": 29,
-     "tracked": 29,
+     "rank": 31,
+     "tracked": 31,
      "L": {
       "c": "EUR",
       "g": 27775,
@@ -7781,7 +7909,7 @@
      "prev": 0,
      "share": 0,
      "rank": 0,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "EUR",
       "g": 18517,
@@ -7811,7 +7939,7 @@
      "prev": 0,
      "share": 0,
      "rank": 0,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "EUR",
       "g": 55550,
@@ -7841,7 +7969,7 @@
      "prev": 0,
      "share": 0,
      "rank": 0,
-     "tracked": 24,
+     "tracked": 25,
      "L": {
       "c": "EUR",
       "g": 138876,
@@ -7871,7 +7999,7 @@
      "prev": 0,
      "share": 0,
      "rank": 0,
-     "tracked": 17,
+     "tracked": 18,
      "L": {
       "c": "EUR",
       "g": 55550,
@@ -7900,8 +8028,8 @@
      "now": 0,
      "prev": 56931,
      "share": 0,
-     "rank": 34,
-     "tracked": 34,
+     "rank": 36,
+     "tracked": 36,
      "L": {
       "c": "EUR",
       "g": 13888,
@@ -7936,9 +8064,9 @@
      "name": "Engine parts",
      "now": 40845126,
      "prev": 42342259,
-     "share": 0.01580969432385326,
-     "rank": 13,
-     "tracked": 40,
+     "share": 0.013918855673751005,
+     "rank": 15,
+     "tracked": 42,
      "L": {
       "c": "IDR",
       "g": 368124000,
@@ -7966,9 +8094,9 @@
      "name": "Construction machinery parts",
      "now": 34762912,
      "prev": 36786931,
-     "share": 0.030675225933189495,
+     "share": 0.029732754580431904,
      "rank": 8,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "IDR",
       "g": 276093000,
@@ -7997,9 +8125,9 @@
      "name": "Plastic injection molds",
      "now": 28049474,
      "prev": 26724493,
-     "share": 0.02794148479953627,
+     "share": 0.02791308711141158,
      "rank": 9,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "IDR",
       "g": 552186000,
@@ -8028,9 +8156,9 @@
      "name": "Ignition, starter and vehicle lighting parts",
      "now": 21519262,
      "prev": 24015487,
-     "share": 0.06590235564779098,
+     "share": 0.06560878706912314,
      "rank": 5,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8058,9 +8186,9 @@
      "name": "Auto parts",
      "now": 18771348,
      "prev": 28095228,
-     "share": 0.004858147186813164,
-     "rank": 17,
-     "tracked": 40,
+     "share": 0.004682644668984562,
+     "rank": 19,
+     "tracked": 42,
      "L": {
       "c": "IDR",
       "g": 368124000,
@@ -8091,9 +8219,9 @@
      "name": "Precision machined parts",
      "now": 14949362,
      "prev": 18518135,
-     "share": 0.005966502408044849,
+     "share": 0.0059099265097106125,
      "rank": 18,
-     "tracked": 40,
+     "tracked": 42,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8122,9 +8250,9 @@
      "name": "Butt-weld pipe fittings",
      "now": 9812613,
      "prev": 1603884,
-     "share": 0.031224777531710095,
+     "share": 0.03053397116054904,
      "rank": 6,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8152,9 +8280,9 @@
      "name": "Stamping and press dies",
      "now": 8771469,
      "prev": 9097893,
-     "share": 0.010297017283576713,
+     "share": 0.010296591311817415,
      "rank": 14,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "IDR",
       "g": 460155000,
@@ -8182,9 +8310,9 @@
      "name": "Reactors and inductors",
      "now": 7062980,
      "prev": 5164205,
-     "share": 0.015820871442363858,
+     "share": 0.015509179179692531,
      "rank": 12,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "IDR",
       "g": 276093000,
@@ -8212,9 +8340,9 @@
      "name": "Industrial heat exchangers",
      "now": 5526495,
      "prev": 4679340,
-     "share": 0.013072532158156612,
-     "rank": 9,
-     "tracked": 39,
+     "share": 0.011599917795307784,
+     "rank": 10,
+     "tracked": 41,
      "L": {
       "c": "IDR",
       "g": 552186000,
@@ -8242,9 +8370,9 @@
      "name": "Machining centers",
      "now": 4726034,
      "prev": 5100402,
-     "share": 0.010298198244468358,
+     "share": 0.01021250615976513,
      "rank": 12,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "IDR",
       "g": 1656558000,
@@ -8272,9 +8400,9 @@
      "name": "Steel wire rope",
      "now": 4360697,
      "prev": 6079285,
-     "share": 0.015708381433913066,
-     "rank": 15,
-     "tracked": 40,
+     "share": 0.014896830266829855,
+     "rank": 17,
+     "tracked": 42,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8302,9 +8430,9 @@
      "name": "Carbide inserts",
      "now": 2979882,
      "prev": 2051613,
-     "share": 0.007340399098670697,
-     "rank": 15,
-     "tracked": 37,
+     "share": 0.007271100132171874,
+     "rank": 16,
+     "tracked": 39,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8332,9 +8460,9 @@
      "name": "CNC lathes",
      "now": 2828331,
      "prev": 1524982,
-     "share": 0.0044343881879290396,
-     "rank": 15,
-     "tracked": 32,
+     "share": 0.004388819198848062,
+     "rank": 17,
+     "tracked": 34,
      "L": {
       "c": "IDR",
       "g": 1104372000,
@@ -8392,9 +8520,9 @@
      "name": "End mills and milling cutters",
      "now": 2017127,
      "prev": 1461694,
-     "share": 0.00932527324786062,
-     "rank": 20,
-     "tracked": 39,
+     "share": 0.00921144564180675,
+     "rank": 21,
+     "tracked": 41,
      "L": {
       "c": "IDR",
       "g": 92031000,
@@ -8422,9 +8550,9 @@
      "name": "Flux-cored welding wire",
      "now": 1824228,
      "prev": 2013508,
-     "share": 0.01722922727978931,
-     "rank": 10,
-     "tracked": 35,
+     "share": 0.016137138769983038,
+     "rank": 12,
+     "tracked": 37,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8452,9 +8580,9 @@
      "name": "Welding machines",
      "now": 1673801,
      "prev": 978353,
-     "share": 0.009689189252161232,
+     "share": 0.009664326634229123,
      "rank": 14,
-     "tracked": 37,
+     "tracked": 39,
      "L": {
       "c": "IDR",
       "g": 552186000,
@@ -8482,9 +8610,9 @@
      "name": "Medium-voltage vacuum circuit breakers",
      "now": 1572553,
      "prev": 2276710,
-     "share": 0.014155417592168736,
+     "share": 0.014041570881751198,
      "rank": 8,
-     "tracked": 32,
+     "tracked": 34,
      "L": {
       "c": "IDR",
       "g": 368124000,
@@ -8512,9 +8640,9 @@
      "name": "Truck-mounted cranes",
      "now": 1013503,
      "prev": 762817,
-     "share": 0.02189208295629813,
+     "share": 0.02173499846161273,
      "rank": 4,
-     "tracked": 17,
+     "tracked": 18,
      "L": {
       "c": "IDR",
       "g": 1104372000,
@@ -8542,9 +8670,9 @@
      "name": "Taps and threading dies",
      "now": 850308,
      "prev": 721943,
-     "share": 0.01739468098449081,
+     "share": 0.017263146098074375,
      "rank": 12,
-     "tracked": 33,
+     "tracked": 35,
      "L": {
       "c": "IDR",
       "g": 92031000,
@@ -8574,9 +8702,9 @@
      "name": "Distribution and power transformers",
      "now": 781769,
      "prev": 3889569,
-     "share": 0.000717288044765665,
-     "rank": 11,
-     "tracked": 29,
+     "share": 0.0007098415184644246,
+     "rank": 13,
+     "tracked": 31,
      "L": {
       "c": "IDR",
       "g": 552186000,
@@ -8604,9 +8732,9 @@
      "name": "Abrasive cloth",
      "now": 754601,
      "prev": 917103,
-     "share": 0.011816680156810552,
+     "share": 0.011800322420786179,
      "rank": 13,
-     "tracked": 35,
+     "tracked": 37,
      "L": {
       "c": "IDR",
       "g": 92031000,
@@ -8635,9 +8763,9 @@
      "name": "Die casting molds",
      "now": 739324,
      "prev": 1639376,
-     "share": 0.00986409208656253,
+     "share": 0.009847674618990747,
      "rank": 8,
-     "tracked": 28,
+     "tracked": 30,
      "L": {
       "c": "IDR",
       "g": 736248000,
@@ -8665,9 +8793,9 @@
      "name": "Steel flanges",
      "now": 567847,
      "prev": 815959,
-     "share": 0.006817563837274883,
-     "rank": 11,
-     "tracked": 36,
+     "share": 0.00631373475667248,
+     "rank": 13,
+     "tracked": 38,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8695,10 +8823,26 @@
      "name": "Vacuum pumps",
      "now": 536927,
      "prev": 768374,
-     "share": 0.0013043876263562578,
-     "rank": 19,
-     "tracked": 38,
-     "L": null
+     "share": 0.0012080717662672875,
+     "rank": 20,
+     "tracked": 40,
+     "L": {
+      "c": "IDR",
+      "g": 368124000,
+      "f": 2817321,
+      "d": 0,
+      "x": 0,
+      "o": 18016478,
+      "t": 388957799,
+      "v": 40803545,
+      "r": 0,
+      "fta": "IK-CEPA",
+      "u": 21132,
+      "days": [
+       9,
+       12
+      ]
+     }
     },
     {
      "slug": "instrumentation-tube-fittings",
@@ -8709,9 +8853,9 @@
      "name": "Instrumentation tube fittings",
      "now": 499542,
      "prev": 491641,
-     "share": 0.002967440699035319,
-     "rank": 20,
-     "tracked": 40,
+     "share": 0.002824717870882603,
+     "rank": 22,
+     "tracked": 42,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8739,9 +8883,9 @@
      "name": "Automotive metal fittings",
      "now": 443766,
      "prev": 543312,
-     "share": 0.0007485397801614136,
-     "rank": 22,
-     "tracked": 34,
+     "share": 0.0007371696710636786,
+     "rank": 24,
+     "tracked": 36,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8769,9 +8913,9 @@
      "name": "Diamond and CBN grinding wheels",
      "now": 274784,
      "prev": 184344,
-     "share": 0.0009597408878429588,
-     "rank": 21,
-     "tracked": 40,
+     "share": 0.0009421402541427313,
+     "rank": 22,
+     "tracked": 42,
      "L": {
       "c": "IDR",
       "g": 92031000,
@@ -8799,9 +8943,9 @@
      "name": "Copper pipe fittings",
      "now": 173152,
      "prev": 38520,
-     "share": 0.002791393939290374,
-     "rank": 10,
-     "tracked": 21,
+     "share": 0.0027721548165981808,
+     "rank": 12,
+     "tracked": 23,
      "L": {
       "c": "IDR",
       "g": 184062000,
@@ -8829,9 +8973,9 @@
      "name": "Circular saw blades",
      "now": 90876,
      "prev": 66721,
-     "share": 0.0013277635913389828,
-     "rank": 29,
-     "tracked": 40,
+     "share": 0.0013129394578529183,
+     "rank": 30,
+     "tracked": 42,
      "L": {
       "c": "IDR",
       "g": 92031000,
@@ -8859,9 +9003,9 @@
      "name": "Hydraulic breakers",
      "now": 37,
      "prev": 3780,
-     "share": 5.742889294167863e-7,
-     "rank": 20,
-     "tracked": 34,
+     "share": 5.731552336578068e-7,
+     "rank": 22,
+     "tracked": 36,
      "L": {
       "c": "IDR",
       "g": 276093000,
@@ -8890,8 +9034,8 @@
      "now": 0,
      "prev": 0,
      "share": 0,
-     "rank": 21,
-     "tracked": 24,
+     "rank": 22,
+     "tracked": 25,
      "L": {
       "c": "IDR",
       "g": 2760930000,
@@ -8907,6 +9051,2018 @@
       "days": [
        9,
        12
+      ]
+     }
+    }
+   ]
+  },
+  "AE": {
+   "total": 326284155,
+   "prev": 529812397,
+   "list": [
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 125436206,
+     "prev": 163668690,
+     "share": 0.031290943054465205,
+     "rank": 8,
+     "tracked": 42,
+     "L": {
+      "c": "AED",
+      "g": 73450,
+      "f": 5616,
+      "d": 0,
+      "x": 0,
+      "o": 2086,
+      "t": 81153,
+      "v": 3953,
+      "r": 0,
+      "fta": "Korea–UAE CEPA",
+      "u": 22097,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 60930082,
+     "prev": 90919655,
+     "share": 0.020763236660056184,
+     "rank": 11,
+     "tracked": 42,
+     "L": {
+      "c": "AED",
+      "g": 73450,
+      "f": 2938,
+      "d": 3437,
+      "x": 0,
+      "o": 2076,
+      "t": 81902,
+      "v": 3991,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 22301,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 50881465,
+     "prev": 144362544,
+     "share": 0.10679839777378433,
+     "rank": 4,
+     "tracked": 41,
+     "L": {
+      "c": "AED",
+      "g": 110175,
+      "f": 7462,
+      "d": 5294,
+      "x": 0,
+      "o": 2076,
+      "t": 125007,
+      "v": 6147,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 34039,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 14051685,
+     "prev": 23560415,
+     "share": 0.012018420710742998,
+     "rank": 14,
+     "tracked": 42,
+     "L": {
+      "c": "AED",
+      "g": 55088,
+      "f": 3801,
+      "d": 2650,
+      "x": 0,
+      "o": 2076,
+      "t": 63614,
+      "v": 3077,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 17322,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 13601260,
+     "prev": 18926118,
+     "share": 0.005376981776176573,
+     "rank": 20,
+     "tracked": 42,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 1093,
+      "d": 1513,
+      "x": 0,
+      "o": 2076,
+      "t": 41407,
+      "v": 1967,
+      "r": 4,
+      "fta": "Korea–UAE CEPA",
+      "u": 11275,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 10124953,
+     "prev": 15618492,
+     "share": 0.009193396018390256,
+     "rank": 9,
+     "tracked": 31,
+     "L": {
+      "c": "AED",
+      "g": 110175,
+      "f": 5677,
+      "d": 5213,
+      "x": 0,
+      "o": 2076,
+      "t": 123141,
+      "v": 6053,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 33531,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 8564079,
+     "prev": 7699232,
+     "share": 0.014226369977405564,
+     "rank": 12,
+     "tracked": 36,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 1985,
+      "d": 1742,
+      "x": 0,
+      "o": 2076,
+      "t": 42528,
+      "v": 2023,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 11580,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 6924792,
+     "prev": 8266361,
+     "share": 0.023656184104766106,
+     "rank": 13,
+     "tracked": 42,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 3770,
+      "d": 2025,
+      "x": 0,
+      "o": 2076,
+      "t": 44596,
+      "v": 2126,
+      "r": 5,
+      "fta": "",
+      "u": 12143,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 5956000,
+     "prev": 4049969,
+     "share": 0.013078427405181484,
+     "rank": 14,
+     "tracked": 35,
+     "L": {
+      "c": "AED",
+      "g": 55088,
+      "f": 2015,
+      "d": 0,
+      "x": 0,
+      "o": 2086,
+      "t": 59189,
+      "v": 2855,
+      "r": 0,
+      "fta": "",
+      "u": 16117,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 4633179,
+     "prev": 6986305,
+     "share": 0.05151504416891354,
+     "rank": 6,
+     "tracked": 38,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 2432,
+      "d": 1958,
+      "x": 0,
+      "o": 2076,
+      "t": 43191,
+      "v": 2056,
+      "r": 5,
+      "fta": "",
+      "u": 11761,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 4400942,
+     "prev": 4120651,
+     "share": 0.02488563427322993,
+     "rank": 9,
+     "tracked": 42,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 1093,
+      "d": 1891,
+      "x": 0,
+      "o": 2076,
+      "t": 41785,
+      "v": 1985,
+      "r": 5,
+      "fta": "",
+      "u": 11378,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 3910213,
+     "prev": 4070024,
+     "share": 0.03458978252783736,
+     "rank": 9,
+     "tracked": 37,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 5556,
+      "d": 1903,
+      "x": 0,
+      "o": 2076,
+      "t": 46260,
+      "v": 2209,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 12596,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 3907760,
+     "prev": 7737326,
+     "share": 0.012159801995895192,
+     "rank": 10,
+     "tracked": 35,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 1985,
+      "d": 1936,
+      "x": 0,
+      "o": 2076,
+      "t": 42722,
+      "v": 2032,
+      "r": 5,
+      "fta": "",
+      "u": 11633,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 3107619,
+     "prev": 3171765,
+     "share": 0.0075827864733032475,
+     "rank": 14,
+     "tracked": 39,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 1093,
+      "d": 1702,
+      "x": 0,
+      "o": 2076,
+      "t": 41596,
+      "v": 1976,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 11326,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 2994578,
+     "prev": 9892072,
+     "share": 0.004646790428294295,
+     "rank": 16,
+     "tracked": 34,
+     "L": {
+      "c": "AED",
+      "g": 220350,
+      "f": 11214,
+      "d": 10420,
+      "x": 0,
+      "o": 2076,
+      "t": 244061,
+      "v": 12099,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 66456,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 1503908,
+     "prev": 5217906,
+     "share": 0.003249800935355111,
+     "rank": 16,
+     "tracked": 35,
+     "L": {
+      "c": "AED",
+      "g": 330525,
+      "f": 33296,
+      "d": 16372,
+      "x": 0,
+      "o": 2466,
+      "t": 382658,
+      "v": 19010,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 104196,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 1186357,
+     "prev": 1207543,
+     "share": 0.0036170126931380697,
+     "rank": 18,
+     "tracked": 39,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 1985,
+      "d": 1742,
+      "x": 0,
+      "o": 2076,
+      "t": 42528,
+      "v": 2023,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 11580,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 764291,
+     "prev": 986791,
+     "share": 0.006824473484063497,
+     "rank": 10,
+     "tracked": 34,
+     "L": {
+      "c": "AED",
+      "g": 73450,
+      "f": 2046,
+      "d": 3775,
+      "x": 0,
+      "o": 2076,
+      "t": 81347,
+      "v": 3964,
+      "r": 5,
+      "fta": "",
+      "u": 22150,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 702474,
+     "prev": 797635,
+     "share": 0.010149058417137318,
+     "rank": 16,
+     "tracked": 42,
+     "L": {
+      "c": "AED",
+      "g": 18363,
+      "f": 1062,
+      "d": 874,
+      "x": 0,
+      "o": 2076,
+      "t": 22375,
+      "v": 1015,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 6093,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 519541,
+     "prev": 1876103,
+     "share": 0.0005170148000261924,
+     "rank": 21,
+     "tracked": 39,
+     "L": {
+      "c": "AED",
+      "g": 110175,
+      "f": 2106,
+      "d": 0,
+      "x": 0,
+      "o": 2086,
+      "t": 114368,
+      "v": 5614,
+      "r": 0,
+      "fta": "",
+      "u": 31142,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 485772,
+     "prev": 810296,
+     "share": 0.0022183344788462745,
+     "rank": 24,
+     "tracked": 41,
+     "L": {
+      "c": "AED",
+      "g": 18363,
+      "f": 1062,
+      "d": 874,
+      "x": 0,
+      "o": 2076,
+      "t": 22375,
+      "v": 1015,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 6093,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 404172,
+     "prev": 193184,
+     "share": 0.002333640752042598,
+     "rank": 17,
+     "tracked": 39,
+     "L": {
+      "c": "AED",
+      "g": 110175,
+      "f": 2999,
+      "d": 5093,
+      "x": 0,
+      "o": 2076,
+      "t": 120343,
+      "v": 5913,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 32769,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 334589,
+     "prev": 3143855,
+     "share": 0.007175401947771779,
+     "rank": 10,
+     "tracked": 18,
+     "L": {
+      "c": "AED",
+      "g": 220350,
+      "f": 33114,
+      "d": 11406,
+      "x": 0,
+      "o": 2466,
+      "t": 267336,
+      "v": 13243,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 72794,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 244429,
+     "prev": 33832,
+     "share": 0.003913296003894132,
+     "rank": 8,
+     "tracked": 23,
+     "L": {
+      "c": "AED",
+      "g": 36725,
+      "f": 2878,
+      "d": 1782,
+      "x": 0,
+      "o": 2076,
+      "t": 43461,
+      "v": 2069,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 11834,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 208573,
+     "prev": 475659,
+     "share": 0.0007151254047808893,
+     "rank": 24,
+     "tracked": 42,
+     "L": {
+      "c": "AED",
+      "g": 18363,
+      "f": 1062,
+      "d": 874,
+      "x": 0,
+      "o": 2076,
+      "t": 22375,
+      "v": 1015,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 6093,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 138017,
+     "prev": 1207374,
+     "share": 0.0003105346554837291,
+     "rank": 28,
+     "tracked": 40,
+     "L": {
+      "c": "AED",
+      "g": 73450,
+      "f": 1599,
+      "d": 3377,
+      "x": 0,
+      "o": 2076,
+      "t": 80503,
+      "v": 3921,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 21920,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 124954,
+     "prev": 206206,
+     "share": 0.0016643668193395177,
+     "rank": 13,
+     "tracked": 30,
+     "L": {
+      "c": "AED",
+      "g": 146900,
+      "f": 2613,
+      "d": 6728,
+      "x": 0,
+      "o": 2076,
+      "t": 158318,
+      "v": 7812,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 43109,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 121590,
+     "prev": 262022,
+     "share": 0.002468547789818352,
+     "rank": 21,
+     "tracked": 35,
+     "L": {
+      "c": "AED",
+      "g": 18363,
+      "f": 1062,
+      "d": 874,
+      "x": 0,
+      "o": 2076,
+      "t": 22375,
+      "v": 1015,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 6093,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 78237,
+     "prev": 70270,
+     "share": 0.0012234569331806455,
+     "rank": 25,
+     "tracked": 37,
+     "L": {
+      "c": "AED",
+      "g": 18363,
+      "f": 1062,
+      "d": 971,
+      "x": 0,
+      "o": 2076,
+      "t": 22472,
+      "v": 1020,
+      "r": 5,
+      "fta": "",
+      "u": 6119,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 30438,
+     "prev": 114582,
+     "share": 0.000035730348741938036,
+     "rank": 28,
+     "tracked": 39,
+     "L": {
+      "c": "AED",
+      "g": 91813,
+      "f": 2076,
+      "d": 4225,
+      "x": 0,
+      "o": 2076,
+      "t": 100190,
+      "v": 4906,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 27281,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 12000,
+     "prev": 0,
+     "share": 0.00018588818388901843,
+     "rank": 19,
+     "tracked": 36,
+     "L": {
+      "c": "AED",
+      "g": 55088,
+      "f": 2015,
+      "d": 2570,
+      "x": 0,
+      "o": 2076,
+      "t": 61749,
+      "v": 2984,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 16814,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 22,
+     "L": {
+      "c": "AED",
+      "g": 293800,
+      "f": 33235,
+      "d": 14717,
+      "x": 0,
+      "o": 2466,
+      "t": 344217,
+      "v": 17088,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 93728,
+      "days": [
+       22,
+       25
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 0,
+     "prev": 159520,
+     "share": 0,
+     "rank": 18,
+     "tracked": 25,
+     "L": {
+      "c": "AED",
+      "g": 550875,
+      "f": 66409,
+      "d": 27778,
+      "x": 0,
+      "o": 3566,
+      "t": 648628,
+      "v": 32253,
+      "r": 4.5,
+      "fta": "Korea–UAE CEPA",
+      "u": 176618,
+      "days": [
+       22,
+       25
+      ]
+     }
+    }
+   ]
+  },
+  "SG": {
+   "total": 418473403,
+   "prev": 381788115,
+   "list": [
+    {
+     "slug": "engine-parts",
+     "g": "auto",
+     "hs": [
+      "840991",
+      "840999"
+     ],
+     "name": "Engine parts",
+     "now": 290038068,
+     "prev": 249425012,
+     "share": 0.09883671330541569,
+     "rank": 3,
+     "tracked": 42,
+     "L": {
+      "c": "SGD",
+      "g": 25927,
+      "f": 305,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 26754,
+      "v": 2361,
+      "r": 0,
+      "fta": "",
+      "u": 20638,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-pumps",
+     "g": "equip",
+     "hs": [
+      "841410"
+     ],
+     "name": "Vacuum pumps",
+     "now": 32680099,
+     "prev": 30539031,
+     "share": 0.07352937162914105,
+     "rank": 4,
+     "tracked": 40,
+     "L": {
+      "c": "SGD",
+      "g": 25927,
+      "f": 198,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 26647,
+      "v": 2351,
+      "r": 0,
+      "fta": "",
+      "u": 20556,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "construction-machinery-parts",
+     "g": "construct",
+     "hs": [
+      "843149"
+     ],
+     "name": "Construction machinery parts",
+     "now": 21870388,
+     "prev": 17643483,
+     "share": 0.01870576547162743,
+     "rank": 11,
+     "tracked": 42,
+     "L": {
+      "c": "SGD",
+      "g": 19445,
+      "f": 365,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 20332,
+      "v": 1783,
+      "r": 0,
+      "fta": "",
+      "u": 15684,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "auto-parts",
+     "g": "auto",
+     "hs": [
+      "870899"
+     ],
+     "name": "Auto parts",
+     "now": 19379925,
+     "prev": 12920711,
+     "share": 0.0048344584782387835,
+     "rank": 18,
+     "tracked": 42,
+     "L": {
+      "c": "SGD",
+      "g": 25927,
+      "f": 518,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 26967,
+      "v": 2380,
+      "r": 0,
+      "fta": "",
+      "u": 20802,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "precision-machined-parts",
+     "g": "mold",
+     "hs": [
+      "848790",
+      "732690",
+      "761699",
+      "846693"
+     ],
+     "name": "Precision machined parts",
+     "now": 10384430,
+     "prev": 14133991,
+     "share": 0.004105273398639633,
+     "rank": 22,
+     "tracked": 42,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 142,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13627,
+      "v": 1179,
+      "r": 0,
+      "fta": "",
+      "u": 10512,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "steel-wire-rope",
+     "g": "pipe",
+     "hs": [
+      "731210"
+     ],
+     "name": "Steel wire rope",
+     "now": 8198506,
+     "prev": 10437826,
+     "share": 0.02800739247042071,
+     "rank": 12,
+     "tracked": 42,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 354,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13840,
+      "v": 1199,
+      "r": 0,
+      "fta": "",
+      "u": 10676,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "diamond-grinding-wheels",
+     "g": "tool",
+     "hs": [
+      "680421"
+     ],
+     "name": "Diamond and CBN grinding wheels",
+     "now": 5140151,
+     "prev": 4049652,
+     "share": 0.017623817869570332,
+     "rank": 7,
+     "tracked": 42,
+     "L": {
+      "c": "SGD",
+      "g": 6482,
+      "f": 131,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 7134,
+      "v": 595,
+      "r": 0,
+      "fta": "",
+      "u": 5503,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "instrumentation-tube-fittings",
+     "g": "pipe",
+     "hs": [
+      "730729"
+     ],
+     "name": "Instrumentation tube fittings",
+     "now": 4104724,
+     "prev": 6203940,
+     "share": 0.02321063541772408,
+     "rank": 10,
+     "tracked": 42,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 142,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13627,
+      "v": 1179,
+      "r": 0,
+      "fta": "",
+      "u": 10512,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "cnc-lathes",
+     "g": "machine",
+     "hs": [
+      "845811"
+     ],
+     "name": "CNC lathes",
+     "now": 3627865,
+     "prev": 3795730,
+     "share": 0.005629483806113543,
+     "rank": 15,
+     "tracked": 34,
+     "L": {
+      "c": "SGD",
+      "g": 77782,
+      "f": 1029,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 79333,
+      "v": 7093,
+      "r": 0,
+      "fta": "",
+      "u": 61196,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "flux-cored-welding-wire",
+     "g": "weld",
+     "hs": [
+      "831120"
+     ],
+     "name": "Flux-cored welding wire",
+     "now": 3255256,
+     "prev": 3896512,
+     "share": 0.028796026485625646,
+     "rank": 10,
+     "tracked": 37,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 496,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13982,
+      "v": 1211,
+      "r": 0,
+      "fta": "",
+      "u": 10785,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "butt-weld-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "730793",
+      "730723"
+     ],
+     "name": "Butt-weld pipe fittings",
+     "now": 3202056,
+     "prev": 9784926,
+     "share": 0.0099638583075133,
+     "rank": 11,
+     "tracked": 35,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 213,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13698,
+      "v": 1186,
+      "r": 0,
+      "fta": "",
+      "u": 10566,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "reactors-inductors",
+     "g": "power",
+     "hs": [
+      "850450"
+     ],
+     "name": "Reactors and inductors",
+     "now": 3016114,
+     "prev": 2369409,
+     "share": 0.006622905976284678,
+     "rank": 16,
+     "tracked": 35,
+     "L": {
+      "c": "SGD",
+      "g": 19445,
+      "f": 223,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 20190,
+      "v": 1770,
+      "r": 0,
+      "fta": "",
+      "u": 15575,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "heat-exchangers",
+     "g": "equip",
+     "hs": [
+      "841950"
+     ],
+     "name": "Industrial heat exchangers",
+     "now": 2787619,
+     "prev": 3217524,
+     "share": 0.005851113815291264,
+     "rank": 16,
+     "tracked": 41,
+     "L": {
+      "c": "SGD",
+      "g": 38891,
+      "f": 681,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 40094,
+      "v": 3561,
+      "r": 0,
+      "fta": "",
+      "u": 30928,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "machining-centers",
+     "g": "machine",
+     "hs": [
+      "845710"
+     ],
+     "name": "Machining centers",
+     "now": 2346830,
+     "prev": 1403686,
+     "share": 0.005071274525515813,
+     "rank": 15,
+     "tracked": 35,
+     "L": {
+      "c": "SGD",
+      "g": 116672,
+      "f": 2325,
+      "d": 0,
+      "x": 0,
+      "o": 798,
+      "t": 119795,
+      "v": 10710,
+      "r": 0,
+      "fta": "",
+      "u": 92409,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "end-mills",
+     "g": "tool",
+     "hs": [
+      "820770"
+     ],
+     "name": "End mills and milling cutters",
+     "now": 2187182,
+     "prev": 1482307,
+     "share": 0.009988021627660614,
+     "rank": 17,
+     "tracked": 41,
+     "L": {
+      "c": "SGD",
+      "g": 6482,
+      "f": 131,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 7134,
+      "v": 595,
+      "r": 0,
+      "fta": "",
+      "u": 5503,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "steel-flanges",
+     "g": "pipe",
+     "hs": [
+      "730791"
+     ],
+     "name": "Steel flanges",
+     "now": 2013413,
+     "prev": 2503743,
+     "share": 0.022386585889572735,
+     "rank": 10,
+     "tracked": 38,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 248,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13733,
+      "v": 1189,
+      "r": 0,
+      "fta": "",
+      "u": 10594,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "power-transformers",
+     "g": "power",
+     "hs": [
+      "850421",
+      "850422",
+      "850434"
+     ],
+     "name": "Distribution and power transformers",
+     "now": 1308494,
+     "prev": 5281572,
+     "share": 0.0011881046291955665,
+     "rank": 12,
+     "tracked": 31,
+     "L": {
+      "c": "SGD",
+      "g": 38891,
+      "f": 539,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 39952,
+      "v": 3549,
+      "r": 0,
+      "fta": "",
+      "u": 30818,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "carbide-inserts",
+     "g": "tool",
+     "hs": [
+      "820900"
+     ],
+     "name": "Carbide inserts",
+     "now": 761446,
+     "prev": 896353,
+     "share": 0.0018579762927665407,
+     "rank": 22,
+     "tracked": 39,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 142,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13627,
+      "v": 1179,
+      "r": 0,
+      "fta": "",
+      "u": 10512,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "automotive-metal-fittings",
+     "g": "auto",
+     "hs": [
+      "830230"
+     ],
+     "name": "Automotive metal fittings",
+     "now": 579923,
+     "prev": 386232,
+     "share": 0.0009633492587360494,
+     "rank": 23,
+     "tracked": 36,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 213,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13698,
+      "v": 1186,
+      "r": 0,
+      "fta": "",
+      "u": 10566,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "plastic-injection-molds",
+     "g": "mold",
+     "hs": [
+      "848071",
+      "848079"
+     ],
+     "name": "Plastic injection molds",
+     "now": 501752,
+     "prev": 377686,
+     "share": 0.0004993122967056346,
+     "rank": 23,
+     "tracked": 39,
+     "L": {
+      "c": "SGD",
+      "g": 38891,
+      "f": 255,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 39668,
+      "v": 3523,
+      "r": 0,
+      "fta": "",
+      "u": 30599,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "ignition-and-lighting-parts",
+     "g": "auto",
+     "hs": [
+      "851190",
+      "851290"
+     ],
+     "name": "Ignition, starter and vehicle lighting parts",
+     "now": 274723,
+     "prev": 195939,
+     "share": 0.0008375864753164266,
+     "rank": 25,
+     "tracked": 39,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 213,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13698,
+      "v": 1186,
+      "r": 0,
+      "fta": "",
+      "u": 10566,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "taps-and-dies",
+     "g": "tool",
+     "hs": [
+      "820740"
+     ],
+     "name": "Taps and threading dies",
+     "now": 250871,
+     "prev": 242738,
+     "share": 0.005093240008055924,
+     "rank": 18,
+     "tracked": 35,
+     "L": {
+      "c": "SGD",
+      "g": 6482,
+      "f": 131,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 7134,
+      "v": 595,
+      "r": 0,
+      "fta": "",
+      "u": 5503,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "copper-pipe-fittings",
+     "g": "pipe",
+     "hs": [
+      "741210"
+     ],
+     "name": "Copper pipe fittings",
+     "now": 186072,
+     "prev": 153197,
+     "share": 0.0029790033671806084,
+     "rank": 10,
+     "tracked": 23,
+     "L": {
+      "c": "SGD",
+      "g": 12964,
+      "f": 283,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 13769,
+      "v": 1192,
+      "r": 0,
+      "fta": "",
+      "u": 10621,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "vacuum-circuit-breakers",
+     "g": "power",
+     "hs": [
+      "853521"
+     ],
+     "name": "Medium-voltage vacuum circuit breakers",
+     "now": 136424,
+     "prev": 53149,
+     "share": 0.0012181511630908626,
+     "rank": 18,
+     "tracked": 34,
+     "L": {
+      "c": "SGD",
+      "g": 25927,
+      "f": 234,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 26683,
+      "v": 2355,
+      "r": 0,
+      "fta": "",
+      "u": 20583,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "hydraulic-breakers",
+     "g": "construct",
+     "hs": [
+      "843069"
+     ],
+     "name": "Hydraulic breakers",
+     "now": 115437,
+     "prev": 131783,
+     "share": 0.001788197856966385,
+     "rank": 10,
+     "tracked": 36,
+     "L": {
+      "c": "SGD",
+      "g": 19445,
+      "f": 223,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 20190,
+      "v": 1770,
+      "r": 0,
+      "fta": "",
+      "u": 15575,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "circular-saw-blades",
+     "g": "tool",
+     "hs": [
+      "820239"
+     ],
+     "name": "Circular saw blades",
+     "now": 70301,
+     "prev": 62953,
+     "share": 0.0010156802326963996,
+     "rank": 31,
+     "tracked": 42,
+     "L": {
+      "c": "SGD",
+      "g": 6482,
+      "f": 131,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 7134,
+      "v": 595,
+      "r": 0,
+      "fta": "",
+      "u": 5503,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "welding-machines",
+     "g": "weld",
+     "hs": [
+      "851580"
+     ],
+     "name": "Welding machines",
+     "now": 40246,
+     "prev": 172789,
+     "share": 0.00023237558689544652,
+     "rank": 28,
+     "tracked": 39,
+     "L": {
+      "c": "SGD",
+      "g": 38891,
+      "f": 326,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 39739,
+      "v": 3530,
+      "r": 0,
+      "fta": "",
+      "u": 30654,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "abrasive-cloth",
+     "g": "tool",
+     "hs": [
+      "680510"
+     ],
+     "name": "Abrasive cloth",
+     "now": 10285,
+     "prev": 19149,
+     "share": 0.0001608350851612784,
+     "rank": 29,
+     "tracked": 37,
+     "L": {
+      "c": "SGD",
+      "g": 6482,
+      "f": 131,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 7134,
+      "v": 595,
+      "r": 0,
+      "fta": "",
+      "u": 5503,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "stamping-dies",
+     "g": "mold",
+     "hs": [
+      "820730"
+     ],
+     "name": "Stamping and press dies",
+     "now": 4803,
+     "prev": 7092,
+     "share": 0.000005638112392651567,
+     "rank": 29,
+     "tracked": 39,
+     "L": {
+      "c": "SGD",
+      "g": 32409,
+      "f": 245,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 33175,
+      "v": 2939,
+      "r": 0,
+      "fta": "",
+      "u": 25591,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "die-casting-molds",
+     "g": "mold",
+     "hs": [
+      "848041",
+      "848049"
+     ],
+     "name": "Die casting molds",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 30,
+     "tracked": 30,
+     "L": {
+      "c": "SGD",
+      "g": 51854,
+      "f": 312,
+      "d": 0,
+      "x": 0,
+      "o": 522,
+      "t": 52688,
+      "v": 4695,
+      "r": 0,
+      "fta": "",
+      "u": 40643,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "mechanical-presses",
+     "g": "machine",
+     "hs": [
+      "846262"
+     ],
+     "name": "Mechanical presses",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 22,
+     "L": {
+      "c": "SGD",
+      "g": 103709,
+      "f": 2303,
+      "d": 0,
+      "x": 0,
+      "o": 798,
+      "t": 106810,
+      "v": 9541,
+      "r": 0,
+      "fta": "",
+      "u": 82392,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "concrete-pumps",
+     "g": "construct",
+     "hs": [
+      "841340"
+     ],
+     "name": "Concrete pumps",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 25,
+     "L": {
+      "c": "SGD",
+      "g": 194454,
+      "f": 4585,
+      "d": 0,
+      "x": 0,
+      "o": 1198,
+      "t": 200237,
+      "v": 17914,
+      "r": 0,
+      "fta": "",
+      "u": 154461,
+      "days": [
+       10,
+       14
+      ]
+     }
+    },
+    {
+     "slug": "truck-mounted-cranes",
+     "g": "construct",
+     "hs": [
+      "842691"
+     ],
+     "name": "Truck-mounted cranes",
+     "now": 0,
+     "prev": 0,
+     "share": 0,
+     "rank": 0,
+     "tracked": 18,
+     "L": {
+      "c": "SGD",
+      "g": 77782,
+      "f": 2260,
+      "d": 0,
+      "x": 0,
+      "o": 798,
+      "t": 80840,
+      "v": 7204,
+      "r": 0,
+      "fta": "",
+      "u": 62359,
+      "days": [
+       10,
+       14
       ]
      }
     }

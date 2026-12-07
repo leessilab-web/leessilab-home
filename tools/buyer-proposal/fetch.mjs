@@ -10,7 +10,7 @@ const cfg = JSON.parse((html0.match(/window\.LEESSI_CONFIG=(\{[^<]*?\})<\/script
 const H = { apikey: cfg.supabaseAnonKey, Authorization: `Bearer ${cfg.supabaseAnonKey}` };
 const get = async q => { const r = await fetch(`${cfg.supabaseUrl}/rest/v1/${q}`, { headers: H }); if (!r.ok) throw new Error(`${q.split("?")[0]} ${r.status}`); return r.json(); };
 const getAll = async q => { const out = []; for (let o = 0; o < 40000; o += 1000) { const r = await get(`${q}&limit=1000&offset=${o}`); out.push(...r); if (r.length < 1000) break; } return out; };
-const CC = ["US", "IN", "VN", "SA", "MX", "HU", "PL", "SK", "ID"];
+const CC = ["US", "IN", "VN", "SA", "MX", "HU", "PL", "SK", "ID", "AE", "SG"];
 const allHs = [...new Set(cats.flatMap(c => c.hs))];
 const rows = []; for (const c of cats) { for (let t = 0; t < 3; t++) { try { rows.push(...await getAll(`market_monthly_12?select=partner,hs,usd12,prev12,last_ym&hs=in.(${c.hs.join(",")})`)); break; } catch (e) { if (t === 2) throw e; await new Promise(r => setTimeout(r, 2000)); } } }
 const last = rows.find(r => r.last_ym)?.last_ym;

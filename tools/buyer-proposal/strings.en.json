@@ -17,7 +17,7 @@
  "p2colCat": "Category",
  "p2colVal": "12 months to {month}",
  "p2colChg": "vs. previous 12 months",
- "p2colRank": "{country} among Korea's 40 tracked markets",
+ "p2colRank": "{country} among Korea's 42 tracked markets",
  "rank": "No. {r}",
  "p2note": "Source: Korea Customs Service, monthly export statistics by item and country. HS codes per category are listed on app.leessilab.com/suppliers. Figures are FOB Korea in US dollars.",
  "p3lead": "Each example is a typical order in that category, calculated by the same engine the app uses: official tariff schedule of {country}, the central bank exchange rate, and estimated sea freight and customs fees. On the app you get this figure for the exact product and quantity you ask for.",

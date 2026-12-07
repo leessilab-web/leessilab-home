@@ -1158,7 +1158,7 @@ ${tradeCta}`,
 });
 
 // 나라별 바이어 제안서 PDF (tools/buyer-proposal) — 한국어·번역본 자료 페이지에 같은 목록
-const BP_ED = [["US", ["en"]], ["IN", ["en"]], ["VN", ["en", "vi"]], ["SA", ["en", "ar"]], ["MX", ["en", "es"]], ["HU", ["en", "hu"]], ["PL", ["en", "pl"]], ["SK", ["en", "sk"]], ["ID", ["en", "id"]]];
+const BP_ED = [["US", ["en"]], ["IN", ["en"]], ["VN", ["en", "vi"]], ["SA", ["en", "ar"]], ["MX", ["en", "es"]], ["HU", ["en", "hu"]], ["PL", ["en", "pl"]], ["SK", ["en", "sk"]], ["ID", ["en", "id"]], ["AE", ["en", "ar"]], ["SG", ["en"]]];
 const BP_STR = (l) => { const f = join(dirname(fileURLToPath(import.meta.url)), "buyer-proposal", `strings.${l}.json`); const en = JSON.parse(readFileSync(f.replace(`.${l}.json`, ".en.json"), "utf8")); return existsSync(f) ? { ...en, ...JSON.parse(readFileSync(f, "utf8")) } : en; };
 const bpChips = (pageLang) => { const dn = new Intl.DisplayNames([pageLang], { type: "region" }), ln = (l) => new Intl.DisplayNames([pageLang === "ko" ? "ko" : l], { type: "language" }).of(l);
   const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);

@@ -17,7 +17,7 @@
  "p2colCat": "Kategória",
  "p2colVal": "12 mesiacov do: {month}",
  "p2colChg": "oproti predchádzajúcim 12 mesiacom",
- "p2colRank": "{country} medzi 40 sledovanými trhmi Kórey",
+ "p2colRank": "{country} medzi 42 sledovanými trhmi Kórey",
  "rank": "{r}. miesto",
  "p2note": "Zdroj: Kórejská colná služba (Korea Customs Service), mesačná štatistika vývozu podľa tovaru a krajiny. Kódy HS pre jednotlivé kategórie sú uvedené na app.leessilab.com/suppliers. Údaje sú v hodnotách FOB Kórea v amerických dolároch.",
  "p3lead": "Každý príklad je typická objednávka v danej kategórii, vypočítaná rovnakým nástrojom, aký používa aplikácia: oficiálny colný sadzobník (krajina: {country}), kurz centrálnej banky a odhad námornej prepravy a colných poplatkov. V aplikácii dostanete tento údaj presne pre produkt a množstvo, o ktoré požiadate.",

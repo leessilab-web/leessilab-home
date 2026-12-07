@@ -17,7 +17,7 @@
  "p2colCat": "Categoría",
  "p2colVal": "12 meses hasta {month}",
  "p2colChg": "vs. 12 meses anteriores",
- "p2colRank": "{country} entre los 40 mercados de Corea que seguimos",
+ "p2colRank": "{country} entre los 42 mercados de Corea que seguimos",
  "rank": "N.º {r}",
  "p2note": "Fuente: Servicio de Aduanas de Corea (Korea Customs Service), estadísticas mensuales de exportación por producto y país. Los códigos HS de cada categoría se indican en app.leessilab.com/suppliers. Cifras FOB Corea en dólares estadounidenses.",
  "p3lead": "Cada ejemplo es un pedido típico de esa categoría, calculado con el mismo motor que usa la app: la tarifa arancelaria oficial de {country}, el tipo de cambio del banco central y estimaciones de flete marítimo y tasas aduaneras. En la app obtiene esta cifra para el producto y la cantidad exactos que solicite.",

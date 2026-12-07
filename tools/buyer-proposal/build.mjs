@@ -4,7 +4,7 @@ import fs from "node:fs"; import path from "node:path"; import { fileURLToPath }
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.join(HERE, "../..");
 const D = JSON.parse(fs.readFileSync(path.join(HERE, "data.json"), "utf8"));
 const CATS = JSON.parse(fs.readFileSync(path.join(ROOT, "../leessilab/tools/seo-pages.i18n.json"), "utf8"));
-export const EDITIONS = [["US", ["en"]], ["IN", ["en"]], ["VN", ["en", "vi"]], ["SA", ["en", "ar"]], ["MX", ["en", "es"]], ["HU", ["en", "hu"]], ["PL", ["en", "pl"]], ["SK", ["en", "sk"]], ["ID", ["en", "id"]]];
+export const EDITIONS = [["US", ["en"]], ["IN", ["en"]], ["VN", ["en", "vi"]], ["SA", ["en", "ar"]], ["MX", ["en", "es"]], ["HU", ["en", "hu"]], ["PL", ["en", "pl"]], ["SK", ["en", "sk"]], ["ID", ["en", "id"]], ["AE", ["en", "ar"]], ["SG", ["en"]]];
 export const fileOf = (cc, l) => `buyer-proposal-${cc.toLowerCase()}${l === "en" ? "" : "-" + l}`;
 const LOC = { en: "en-US", vi: "vi-VN", ar: "ar-SA-u-nu-latn", es: "es-MX", hu: "hu-HU", pl: "pl-PL", sk: "sk-SK", id: "id-ID" };
 const logo = (fs.readFileSync(path.join(ROOT, "_print/buyer-guide.html"), "utf8").match(/<svg class="" viewBox="195 520 862 305"[\s\S]*?<\/svg>/) || [""])[0];
@@ -41,7 +41,7 @@ const fill = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => (k in o ? o[k] : `{${k}
 function page(cc, lang) {
   const S = { ...JSON.parse(fs.readFileSync(path.join(HERE, "strings.en.json"), "utf8")), ...(lang === "en" ? {} : JSON.parse(fs.readFileSync(path.join(HERE, `strings.${lang}.json`), "utf8"))) };
   const loc = LOC[lang], C = D.countries[cc];
-  const country = lang === "en" && cc === "US" ? "the United States" : new Intl.DisplayNames([loc], { type: "region" }).of(cc);
+  const country = lang === "en" && cc === "AE" ? "the United Arab Emirates" : lang === "en" && cc === "US" ? "the United States" : new Intl.DisplayNames([loc], { type: "region" }).of(cc);
   const Country = country.replace(/^the /, "");
   const month = new Date(`${D.last}-01T00:00:00Z`).toLocaleDateString(loc, { month: "long", year: "numeric", timeZone: "UTC" });
   const fetched = new Date(`${D.fetched}T00:00:00Z`).toLocaleDateString(loc, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });

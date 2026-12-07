@@ -17,7 +17,7 @@
  "p2colCat": "Kategori",
  "p2colVal": "12 bulan hingga {month}",
  "p2colChg": "vs. 12 bulan sebelumnya",
- "p2colRank": "{country} di antara 40 pasar Korea yang dipantau",
+ "p2colRank": "{country} di antara 42 pasar Korea yang dipantau",
  "rank": "Ke-{r}",
  "p2note": "Sumber: Bea Cukai Korea (Korea Customs Service), statistik ekspor bulanan menurut barang dan negara. Kode HS per kategori tercantum di app.leessilab.com/suppliers. Angka adalah nilai FOB Korea dalam dolar AS.",
  "p3lead": "Setiap contoh adalah pesanan tipikal di kategori tersebut, dihitung dengan mesin yang sama dengan yang dipakai aplikasi: buku tarif resmi {country}, kurs bank sentral, serta perkiraan ongkos kirim laut dan biaya kepabeanan. Di aplikasi, Anda mendapatkan angka ini untuk produk dan jumlah persis yang Anda minta.",
