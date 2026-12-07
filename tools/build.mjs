@@ -15,6 +15,7 @@ import { tradeDoc } from "./trade-legal.mjs";
 import { BUYER, BUYER_ORDER, ADDRESS_EN } from "./i18n-buyer.mjs";
 import { HOME } from "./i18n-home.mjs";
 import { PAGES as HPAGES } from "./i18n-home-pages.mjs";
+import { PROFILE_EN } from "./i18n-profile-en.mjs";
 import { GUIDE as BG, GUIDE_ORDER } from "./i18n-guide.mjs";
 import { SIDE, LABELS } from "./i18n-home-side.mjs";
 
@@ -24,6 +25,7 @@ const APP = "https://app.leessilab.com"; // 무역 서비스 (셀러 · 바이�
 const PDF_GUIDE = "/assets/docs/leessilab-seller-guide.pdf";
 const PDF_PROFILE = "/assets/docs/leessilab-company-profile.pdf";
 const PDF_TRADE = "/assets/docs/leessilab-trade-service.pdf";
+const PDF_PROFILE_EN = "/assets/docs/leessilab-company-profile-en.pdf"; // 회사 소개서 영문판 (문구: tools/i18n-profile-en.mjs)
 const PDF_BUYER = "/assets/docs/leessilab-buyer-guide.pdf";
 const PDF_PROPOSAL = "/assets/docs/leessilab-seller-proposal.pdf"; // 제조사 입점 제안서 (원본: ../입점제안서/build.mjs)
 const pdfBuyer = (code) => code === "en" || !code ? PDF_BUYER : `/assets/docs/leessilab-buyer-guide-${code}.pdf`;
@@ -1207,7 +1209,7 @@ ${pageHead(X.docsT, X.docsSub, "Downloads")}
 <section class="section first">
   <div class="wrap">
     <div class="c-cards docs4">
-      <a class="c-card black reveal" href="${PDF_PROFILE}" download><p class="tag"><i></i>PDF · 11 ${X.pages}${koTag}</p><span class="c-big">${X.profile}</span><p>${X.profileD}</p></a>
+      <a class="c-card black reveal" href="${PDF_PROFILE_EN}" download><p class="tag"><i></i>PDF · 11 ${X.pages} · ${BUYER.en.name}</p><span class="c-big">${X.profile}</span><p>${X.profileD}</p></a>
       <a class="c-card reveal" href="${pdfBuyer(code)}" download><p class="tag"><i></i>PDF · ${L.name}</p><span class="c-big">${X.guide}</span><p>${X.guideD}</p></a>
       <a class="c-card wide reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · 17 ${X.pages}${koTag}</p><span class="c-big">${X.brochure}</span><p>${X.brochureD}</p></a>
     </div>
@@ -1539,6 +1541,15 @@ const yymm = "2026년 12월";
   const trade = [tCover, ...[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17].map((i) => all[i]), tEnd];
   mkdirSync(join(ROOT, "_print"), { recursive: true });
   writeFileSync(join(ROOT, "_print", "profile.html"), printDoc("이씨연구실 회사 소개서", "297mm 210mm", "16mm", `<style>${css}${css2}</style>${doc(prof)}`));
+  // 회사 소개서 영문판: 한국어판의 글자를 tools/i18n-profile-en.mjs 표로 바꿈 (2026-12-07). 표에 없는 한글이 남으면 경고.
+  {
+    const miss = new Set();
+    const en = readFileSync(join(ROOT, "_print", "profile.html"), "utf8")
+      .replace('<html lang="ko">', '<html lang="en">').replace("../assets/trade/app-ko.png", "../assets/trade/app-en.png")
+      .replace(/>([^<>]+)</g, (m, t) => { const k = t.trim(); if (!/[가-힣]/.test(k)) return m; const e = PROFILE_EN[k]; if (e == null) { miss.add(k); return m; } return ">" + t.replace(k, e) + "<"; });
+    if (miss.size) console.warn("영문 소개서: 영문 없음 " + miss.size + "개: " + [...miss].join(" | "));
+    writeFileSync(join(ROOT, "_print", "profile-en.html"), en);
+  }
   writeFileSync(join(ROOT, "_print", "trade.html"), printDoc("LEESSI LAB 무역 웹앱 소개서", "297mm 210mm", "16mm", `<style>${css}${css2}</style>${doc(trade, `LEESSI LAB 무역 웹앱 소개서 · ${INFO.name}`)}`));
 }
 

@@ -10,11 +10,13 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const EDGE = process.env.EDGE || "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const JOBS = [
   ["profile.html", "leessilab-company-profile.pdf", 11.69, 8.27],
+  ["profile-en.html", "leessilab-company-profile-en.pdf", 11.69, 8.27],
   ["trade.html", "leessilab-trade-service.pdf", 11.69, 8.27],
   ["guide.html", "leessilab-seller-guide.pdf", 8.27, 11.69],
   ["buyer-guide.html", "leessilab-buyer-guide.pdf", 8.27, 11.69],
   ...["es", "pt", "vi", "id", "ar", "tr", "pl", "hu", "sk"].map((c) => [`buyer-guide-${c}.html`, `leessilab-buyer-guide-${c}.pdf`, 8.27, 11.69]),
 ];
+const ONLY = process.env.ONLY; if (ONLY) JOBS.splice(0, JOBS.length, ...JOBS.filter((j) => j[0] === ONLY)); // ONLY=profile-en.html node tools/pdf.mjs → 그 문서만
 const PORT = 9361;
 // 임시 브라우저 프로필 (1회 약 0.4GB) — 끝나면 지웁니다. 예전엔 남아서 C: Temp 를 채웠음 (2026-12-06)
 const PROFILE = join(tmpdir(), "leessi-pdf-" + Date.now());
