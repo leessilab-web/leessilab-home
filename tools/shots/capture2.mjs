@@ -27,7 +27,7 @@ const FIND = `const own=e=>[...e.childNodes].filter(n=>n.nodeType===3).map(n=>n.
 const esc=s=>s.replace(/[.*+?^$()|[\\]\\\\]/g,'\\\\$&');
 const findL=(cands,count)=>{ const els=[...document.body.querySelectorAll('*')]; for(const c of cands){ let src=esc(c).replace(/\\\\?\\{[a-z]+\\\\?\\}/gi,'[^]*?'); if(count) src='^'+src+'(\\\\s*[0-9]+(\\\\s*/\\\\s*[0-9]+)?)?$'; else src='^[·•]?\\\\s*'+src+'$'; const r=new RegExp(src); const el=els.find(e=>{const t=own(e); return t&&r.test(t)}); if(el) return own(el);} return null; };`;
 for (const code of codes) {
-  const out = code === "en" ? "dbg/en" : join(ASSETS, code.toLowerCase());
+  const out = code === "en" ? ASSETS : join(ASSETS, code.toLowerCase());
   mkdirSync(out, { recursive: true });
   const D = code === "en" ? EN : JSON.parse(readFileSync(DICT + code + ".json", "utf8"));
   const tr = (ko, en) => (code === "en" ? en : D[ko] || en);
@@ -37,7 +37,9 @@ for (const code of codes) {
   const E = (x) => b.ev(FIND + x);
   const sw = async (lang) => E(`const s=langSel(); if(s){ setv(s,${JSON.stringify(lang)}); } await sleep(1300); return s?s.value:'nosel'`);
   const read = async (where) => { for (const k of WHERE[where] || []) if (L[k] == null) { const t = await E(`return findL(${JSON.stringify(CAND[k])}, ${COUNT.includes(k)})`); if (t) L[k] = COUNT.includes(k) ? t.replace(/\s*[0-9]+(\s*\/\s*[0-9]+)?$/, "").trim() : t.replace(/^[·•]\s*/, ""); } };
+  const ONLY = process.env.ONLY || "";
   const snap = async (name, { after = "clean();" } = {}) => {
+    if (ONLY && !name.startsWith(ONLY)) return;
     const v = await sw(code); if (v !== code) console.log("LANG SWITCH FAIL", code, name, v);
     await E(`rep(); ${after} await sleep(300); rep();`);
     await read(name.split("-")[0]);
@@ -56,7 +58,8 @@ for (const code of codes) {
   try { await b.realClick("Sign in"); } catch { console.log("no sign in btn"); } await sleep(3500); await b.send("Input.dispatchMouseEvent", { type: "mouseMoved", x: 1300, y: 140 });
   const nav = (label) => b.ev(`const x=[...document.querySelectorAll('nav button, nav a, header button, header a')].find(x=>x.textContent.trim().startsWith(${JSON.stringify(label)})); if(!x) throw new Error('nav '+${JSON.stringify(label)}); x.click(); await sleep(1500);`);
   await step("search", async () => { await nav("Search"); await b.ev(`clean(); await sleep(300)`); await snap("g05-search"); });
-  await step("bulk", async () => { await b.ev(`click('Many at once'); await sleep(1200);`); await snap("g06-bulk"); await b.ev(`click('One at a time'); await sleep(800);`); });
+  await step("bulk", async () => { const leaf = (t) => b.ev(`const e=[...document.querySelectorAll('main *, [role=tab], button')].filter(x=>x.children.length===0&&x.textContent.trim()===${JSON.stringify(t)}).pop(); if(!e) return false; (e.closest('button,a,[role=tab],[role=button],label')||e).click(); await sleep(1200); return true`); const SEEDL = JSON.parse(readFileSync(new URL("../guide-labels.json", import.meta.url), "utf8"))[code.toLowerCase()] || {}; await sw(code); if (!(await leaf(L.manyAtOnce || SEEDL.manyAtOnce || "Many at once"))) console.log("NO BULK TAB", code); await E(`rep(); clean(); await sleep(300); rep();`); await read("g06"); await b.shot(join(out, "g06-bulk.jpg")); await sw("en"); await leaf('One at a time'); });
+  if (ONLY === "g06") { b.close(); await sleep(500); continue; }
   await step("product", async () => { await b.ev(`const t=[...document.querySelectorAll('*')].find(x=>x.children.length===0&&x.textContent.trim()==='Aluminium Mounting Bracket'); (t.closest('button,a,[role=button],li,article')||t).click(); await sleep(2200);`); await snap("g07-product"); });
   await step("more", async () => { await snap("g07b-product-more", { after: "clean(); window.scrollBy(0,900); const sc=document.querySelector('.ws-main,main'); if(sc) sc.scrollTop+=900;" }); });
   // dialogs close when the language changes, so open them after switching, using the app's own dictionary text

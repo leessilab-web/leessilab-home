@@ -596,3 +596,4 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 /* 번역본 품목 칩: 글이 길어서 두 줄로 쌓음 */
 html:not(:lang(ko)) .item-chips li { flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
 html:not(:lang(ko)) .item-chips span { white-space: normal; }
+.fx-src { display: block; margin-top: 6px; white-space: nowrap; }

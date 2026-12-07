@@ -21,6 +21,7 @@ import { SIDE, LABELS } from "./i18n-home-side.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
+const APP_URL = "https://app.leessilab.com";
 // ---- 번역 원문 (tools/i18n-src, 영어 원문 = *.en.json)
 // base.<code>.json: 나중에 더한 언어(독일어·일본어·중국어 간체·번체)의 기본 문구. trade.<code>.json: 무역 서비스 소개 · 바이어 가이드 · 만든 계기 페이지 문구 (모든 언어)
 const SRC_DIR = join(ROOT, "tools", "i18n-src");
@@ -31,6 +32,36 @@ for (const c of ["de", "ja", "zh-cn", "zh-tw"]) {
   BUYER_ORDER.push(c); GUIDE_ORDER.push(c);
 }
 const TR = Object.fromEntries(BUYER_ORDER.map((c) => [c, srcJson(`trade.${c}.json`)]));
+// ---- 환율: 번역본 요금표에 금액을 달러와 그 나라 통화로 같이 적음 (2026-12-07 대표 요청)
+// 중앙은행 고시만 씀. 유럽중앙은행 기준환율(달러 환산) · 베트남 중앙은행 중심환율 · 대만 중앙은행 종가와 사우디 고정환율(앱 fx_rates).
+// 빌드할 때 받아 적고(못 받으면 tools/fx-cache.json 의 지난 값), 유럽중앙은행 통화는 화면에서 다시 받아 고침 (assets/site.js)
+const FX_CCY = { es: "MXN", pt: "BRL", vi: "VND", id: "IDR", ar: "SAR", tr: "TRY", pl: "PLN", hu: "HUF", sk: "EUR", de: "EUR", ja: "JPY", "zh-cn": "CNY", "zh-tw": "TWD" };
+const FX_ECB = ["USD", "BRL", "MXN", "IDR", "TRY", "PLN", "HUF", "JPY", "CNY"];
+const FX = await (async () => {
+  const file = join(ROOT, "tools", "fx-cache.json"), fx = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {};
+  const get = async (u, o = {}) => { const r = await fetch(u, { ...o, signal: AbortSignal.timeout(25000) }); if (!r.ok) throw new Error(u + " " + r.status); return r.text(); };
+  const today = new Date().toISOString().slice(0, 10);
+  try {
+    const rows = (await get(`https://data-api.ecb.europa.eu/service/data/EXR/D.${FX_ECB.join("+")}.EUR.SP00.A?lastNObservations=1&format=csvdata`)).trim().split(/\r?\n/).map((l) => l.split(","));
+    const h = rows[0], ci = h.indexOf("CURRENCY"), ti = h.indexOf("TIME_PERIOD"), vi = h.indexOf("OBS_VALUE"), per = {}; let date = "";
+    for (const r of rows.slice(1)) { per[r[ci]] = Number(r[vi]); if (r[ti] > date) date = r[ti]; }
+    if (!(per.USD > 0)) throw new Error("ECB USD");
+    fx.EUR = { v: 1 / per.USD, date, src: "ECB" };
+    for (const c of FX_ECB) if (c !== "USD" && per[c] > 0) fx[c] = { v: per[c] / per.USD, date, src: "ECB" };
+  } catch (e) { console.log("FX ECB 못 받음 (지난 값 사용):", e.message); }
+  try {
+    const m = (await get("https://sbv.gov.vn/vi/trang-chu", { headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" } })).replace(/<[^>]+>/g, " ").match(/gi\S{1,3}\s+([0-9]{2},[0-9]{3})(?:\.[0-9]+)?\s*VND\s+[-+]?[0-9.]+\s*\(/i);
+    if (!m) throw new Error("SBV 값 없음");
+    fx.VND = { v: Number(m[1].replace(",", "")), date: today, src: "SBV" };
+  } catch (e) { console.log("FX VND 못 받음 (지난 값 사용):", e.message); }
+  try {
+    const cfg = JSON.parse(((await get(APP_URL + "/")).match(/window\.LEESSI_CONFIG=(\{[^<]*?\})<\/script>/) || [])[1]);
+    const rows = JSON.parse(await get(cfg.supabaseUrl + "/rest/v1/fx_rates?select=currency,per_usd,as_of&currency=in.(TWD,SAR)", { headers: { apikey: cfg.supabaseAnonKey, Authorization: "Bearer " + cfg.supabaseAnonKey } }));
+    for (const r of rows) if (Number(r.per_usd) > 0) fx[r.currency] = { v: Number(r.per_usd), date: r.as_of, src: r.currency === "TWD" ? "CBC" : "SAMA" };
+  } catch (e) { console.log("FX TWD·SAR 못 받음 (지난 값 사용):", e.message); }
+  writeFileSync(file, JSON.stringify(fx, null, 1));
+  return fx;
+})();
 const HL = (c) => ({ "zh-cn": "zh-Hans", "zh-tw": "zh-Hant" })[c] || c; // html lang · hreflang 값
 const APP = "https://app.leessilab.com"; // 무역 서비스 (셀러 · 바이어 앱)
 const PDF_GUIDE = "/assets/docs/leessilab-seller-guide.pdf";
@@ -1247,10 +1278,17 @@ ${pageHead(X.docsT, X.docsSub, "Downloads")}
 // 문구는 tools/i18n-src/trade.<code>.json (바이어가 읽는 글이라 바이어 쪽 설명이 앞). 가이드 본문은 바이어 가이드 PDF와 같은 문구(i18n-guide · base.<code>.json)와 같은 화면 그림
 const GUIDE_LBL = JSON.parse(readFileSync(join(ROOT, "tools", "guide-labels.json"), "utf8"));
 const GUIDE_SHOTS = [["g01-start"], ["g02-country"], ["g03-signup", 1], ["g05-search"], ["g06-bulk"], ["g07-product", 0, ["g07b-product-more"]], ["g08-landed"], ["g09-quote"], ["g11-deals"], ["g12-order"], ["g13-report", 0, ["g14-market"]]];
-const COMMA_DEC = new Set(["de", "pt", "vi", "id", "pl", "hu", "sk"]);
 for (const code of BUYER_ORDER) {
   const L = BUYER[code], H = HOME[code], T0 = PROJECTS[0], base = `/${code}`;
-  const vals = { countries: SVC.countries, langs: SVC.langs, free: SVC.freeDeals, rate: code === "tr" ? "%0,5" : COMMA_DEC.has(code) ? "0,5%" : "0.5%", min: "USD 20", max: "USD 500", cap: "USD 3000",
+  // 금액 · 비율은 그 나라 표기대로 (예: 독일어 20 $ · 0,5 %, 터키어 %0,5)
+  const nloc = L.locale.replace("_", "-") + (code === "ar" ? "-u-nu-latn" : "");
+  const usd = (n) => new Intl.NumberFormat(nloc, { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(n).replace(/ /g, " ");
+  const pct = new Intl.NumberFormat(nloc, { style: "percent", maximumFractionDigits: 1 }).format(0.005).replace(/ /g, " ");
+  const ccy = FX_CCY[code], fxr = ccy && FX[ccy];
+  const local = (n) => new Intl.NumberFormat(nloc, { style: "currency", currency: ccy, currencyDisplay: ccy === "MXN" || ccy === "TWD" ? "code" : "symbol", maximumFractionDigits: 0 }).format(Math.round(Number((n * fxr.v).toPrecision(3)))).replace(/ /g, " ");
+  const both = (n) => fxr ? `${usd(n)} (≈ <span class="fx" data-usd="${n}" data-ccy="${ccy}" data-loc="${nloc}">${local(n)}</span>)` : usd(n);
+  const fxSrc = fxr ? ` <span class="fx-src" data-ccy="${ccy}" data-loc="${nloc}">1 USD = ${new Intl.NumberFormat(nloc, { maximumSignificantDigits: 5 }).format(fxr.v)} ${ccy} · ${fxr.src} ${fxr.date}</span>` : "";
+  const vals = { countries: SVC.countries, langs: SVC.langs, free: SVC.freeDeals, rate: pct, min: both(20), max: both(500), cap: both(3000),
     email: `<a class="u" href="mailto:${INFO.email}">${INFO.email}</a>`, bizNo: INFO.bizNo, tradeNo: INFO.tradeNo,
     terms: `<a class="u" href="/trade/${code}/terms/">${L.terms}</a>`, privacy: `<a class="u" href="/trade/${code}/privacy/">${L.privacy}</a>` };
   const fillT = (v) => typeof v === "string" ? v.replace(/\{(\w+)\}/g, (m, k) => (vals[k] != null ? vals[k] : m)) : Array.isArray(v) ? v.map(fillT) : Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fillT(x)]));
@@ -1341,7 +1379,7 @@ ${tNav("projects/trade/")}
     <ul class="item-chips reveal">
       ${t.groups.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join("\n      ")}
     </ul>
-    <p class="fine reveal">${t.focusNote} <a class="u" href="${APP}/products/" target="_blank" rel="noopener">${t.focusLink}</a></p>
+    <p class="fine reveal">${t.focusNote} <a class="u" href="${APP}${code === "en" ? "" : "/" + ({ "zh-cn": "zh-CN", "zh-tw": "zh-TW" }[code] || code)}/suppliers/" target="_blank" rel="noopener">${t.focusLink}</a></p>
   </div>
 </section>
 
@@ -1351,7 +1389,7 @@ ${tNav("projects/trade/")}
     <ul class="price-cards reveal">
       ${t.price.map(([k, v, d], i) => `<li${i === 3 ? ' class="hi"' : ""}><p class="k">${k}</p><p class="v">${v}</p><p>${d}</p></li>`).join("\n      ")}
     </ul>
-    <p class="fine reveal">${t.priceNote}</p>
+    <p class="fine reveal">${t.priceNote}${fxSrc}</p>
   </div>
 </section>
 

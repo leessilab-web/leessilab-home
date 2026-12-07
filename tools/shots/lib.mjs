@@ -1,4 +1,6 @@
-import { spawn } from "node:child_process";
+import { spawn, execSync } from "node:child_process";
+// 헤드리스 Edge 는 자식 프로세스가 남으므로 끝낼 때 딸린 것까지 같이 끔
+const killTree = (p) => { try { execSync(`taskkill /F /T /PID ${p.pid}`, { stdio: "ignore" }); } catch { try { p.kill(); } catch {} } };
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
@@ -25,7 +27,7 @@ export async function launch(port) {
   const shot = async (file) => { await sleep(600); const r = await send("Page.captureScreenshot", { format: "jpeg", quality: 90 }); writeFileSync(file, Buffer.from(r.result.data, "base64")); console.log("saved", file); };
   const go = async (url, wait = 3000) => { await send("Page.navigate", { url }); await sleep(wait); for (let i = 0; i < 40; i++) { const r = await send("Runtime.evaluate", { expression: "document.body&&document.body.innerText.length", returnByValue: true }); if ((r.result?.result?.value || 0) > 50) break; await sleep(500); } await sleep(800); };
   const realClick = async (text) => { const r = await ev("const b=[...document.querySelectorAll('button')].filter(x=>x.textContent.trim()==='" + text + "').pop(); if(!b) return null; b.scrollIntoView({block:'center'}); const q=b.getBoundingClientRect(); return [q.x+q.width/2,q.y+q.height/2]"); if (!r) throw new Error("no button " + text); for (const type of ["mousePressed", "mouseReleased"]) await send("Input.dispatchMouseEvent", { type, x: r[0], y: r[1], button: "left", clickCount: 1 }); };
-  const close = () => { ws.close(); proc.kill(); };
+  const close = () => { ws.close(); killTree(proc); };
   return { send, ev, shot, go, realClick, close };
 }
 export const HELP = `

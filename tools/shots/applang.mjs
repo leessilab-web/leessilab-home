@@ -1,5 +1,7 @@
 // app.leessilab.com 첫 화면을 바이어 언어별로 캡처 (Edge 헤드리스, 언어마다 새 프로필)
-import { spawn } from "node:child_process";
+import { spawn, execSync } from "node:child_process";
+// 헤드리스 Edge 는 자식 프로세스가 남으므로 끝낼 때 딸린 것까지 같이 끔
+const killTree = (p) => { try { execSync(`taskkill /F /T /PID ${p.pid}`, { stdio: "ignore" }); } catch { try { p.kill(); } catch {} } };
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
@@ -26,7 +28,7 @@ for (const c of codes) {
   const r = await send("Page.captureScreenshot", { format: "png" });
   writeFileSync(join(OUT, `app-${c}.png`), Buffer.from(r.result.data, "base64"));
   console.log(c, info.result.result.value);
-  ws.close(); proc.kill();
+  ws.close(); killTree(proc);
   await sleep(500);
 }
 process.exit(0);

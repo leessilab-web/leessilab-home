@@ -132,3 +132,24 @@
     b.addEventListener("pointerleave", function () { b.style.setProperty("--bx", "0px"); b.style.setProperty("--by", "0px"); });
   });
 })();
+
+// 요금표의 현지 통화 금액: 유럽중앙은행(ECB) 오늘 기준환율로 다시 계산 (빌드 때 적어 둔 값이 기본, 못 받으면 그대로 둠)
+(function () {
+  var els = document.querySelectorAll(".fx[data-ccy]"); if (!els.length || !window.fetch || !window.Intl) return;
+  var ccy = els[0].getAttribute("data-ccy"), ECB = ["EUR", "BRL", "MXN", "IDR", "TRY", "PLN", "HUF", "JPY", "CNY"];
+  if (ECB.indexOf(ccy) < 0) return;
+  fetch("https://data-api.ecb.europa.eu/service/data/EXR/D.USD" + (ccy === "EUR" ? "" : "+" + ccy) + ".EUR.SP00.A?lastNObservations=1&format=csvdata")
+    .then(function (r) { return r.ok ? r.text() : Promise.reject(); })
+    .then(function (t) {
+      var rows = t.trim().split(/\r?\n/).map(function (l) { return l.split(","); }), h = rows[0];
+      var ci = h.indexOf("CURRENCY"), ti = h.indexOf("TIME_PERIOD"), vi = h.indexOf("OBS_VALUE"), per = {}, date = "";
+      rows.slice(1).forEach(function (r) { per[r[ci]] = Number(r[vi]); if (r[ti] > date) date = r[ti]; });
+      var rate = ccy === "EUR" ? 1 / per.USD : per[ccy] / per.USD; if (!(rate > 0) || !date) return;
+      Array.prototype.forEach.call(els, function (e) {
+        var loc = e.getAttribute("data-loc"), n = Math.round(Number((Number(e.getAttribute("data-usd")) * rate).toPrecision(3)));
+        e.textContent = new Intl.NumberFormat(loc, { style: "currency", currency: ccy, currencyDisplay: ccy === "MXN" ? "code" : "symbol", maximumFractionDigits: 0 }).format(n).replace(/ /g, " ");
+      });
+      var s = document.querySelector(".fx-src");
+      if (s) s.textContent = "1 USD = " + new Intl.NumberFormat(s.getAttribute("data-loc"), { maximumSignificantDigits: 5 }).format(rate) + " " + ccy + " · ECB " + date;
+    }).catch(function () {});
+})();
