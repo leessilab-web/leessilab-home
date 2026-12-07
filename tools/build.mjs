@@ -957,7 +957,7 @@ for (const code of Object.keys(TRADE_META)) {
       .sort((a, b) => (a === "ko" ? -1 : b === "ko" ? 1 : a === "en" ? -1 : b === "en" ? 1 : TRADE_META[a].langName.localeCompare(TRADE_META[b].langName)))
       .map((c) => `<a href="${tradePath(c, doc)}" lang="${c}" hreflang="${c}">${TRADE_META[c].langName}</a>`).join(" · ");
     const meta = `${m.effective} ${TRADE_EFFECTIVE[doc]}<br>${others}`;
-    const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${m.rep} ${INFO.ceo} · ${m.bizNo} ${INFO.bizNo} · ${code === "ko" ? "무역업고유번호" : "KITA trade no."} ${INFO.tradeNo} · ${code === "ko" ? INFO.address : ADDRESS_EN} · ${INFO.email}</p>`;
+    const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · ${m.rep} ${INFO.ceo} · ${m.bizNo} ${INFO.bizNo} · ${code === "ko" ? "무역업고유번호" : "KITA trade no."} ${INFO.tradeNo} · ${code === "ko" ? `통신판매업신고 ${INFO.mailOrderNo} (<a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener">사업자정보 확인</a>)` : `Mail-order sales reg. no. ${INFO.mailOrderNo}`} · ${code === "ko" ? INFO.address : ADDRESS_EN} · ${INFO.email}</p>`;
     pages[path] = layout({
       path, title, description: sub, current: "",
       ...(code === "ko" ? {} : { L: BUYER[code] || BUYER.en, code: BUYER[code] ? code : "en", lang: code, alts: false }),
