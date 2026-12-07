@@ -14,7 +14,7 @@ const JOBS = [
   ["trade.html", "leessilab-trade-service.pdf", 11.69, 8.27],
   ["guide.html", "leessilab-seller-guide.pdf", 8.27, 11.69],
   ["buyer-guide.html", "leessilab-buyer-guide.pdf", 8.27, 11.69],
-  ...["es", "pt", "vi", "id", "ar", "tr", "pl", "hu", "sk"].map((c) => [`buyer-guide-${c}.html`, `leessilab-buyer-guide-${c}.pdf`, 8.27, 11.69]),
+  ...["es", "pt", "vi", "id", "ar", "tr", "pl", "hu", "sk", "de", "ja", "zh-cn", "zh-tw"].map((c) => [`buyer-guide-${c}.html`, `leessilab-buyer-guide-${c}.pdf`, 8.27, 11.69]),
   // 나라별 바이어 제안서 (tools/buyer-proposal/build.mjs 가 _print/ 에 만든 것)
   ...readdirSync(join(ROOT, "_print")).filter((f) => /^buyer-proposal-[a-z-]+.html$/.test(f)).map((f) => [f, `leessilab-${f.replace(".html", ".pdf")}`, 8.27, 11.69]),
 ];

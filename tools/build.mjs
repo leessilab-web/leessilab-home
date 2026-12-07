@@ -21,6 +21,17 @@ import { SIDE, LABELS } from "./i18n-home-side.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.leessilab.com";
+// ---- 번역 원문 (tools/i18n-src, 영어 원문 = *.en.json)
+// base.<code>.json: 나중에 더한 언어(독일어·일본어·중국어 간체·번체)의 기본 문구. trade.<code>.json: 무역 서비스 소개 · 바이어 가이드 · 만든 계기 페이지 문구 (모든 언어)
+const SRC_DIR = join(ROOT, "tools", "i18n-src");
+const srcJson = (f) => JSON.parse(readFileSync(join(SRC_DIR, f), "utf8"));
+for (const c of ["de", "ja", "zh-cn", "zh-tw"]) {
+  const b = srcJson(`base.${c}.json`);
+  BUYER[c] = b.buyer; HOME[c] = b.home; HPAGES[c] = b.pages; SIDE[c] = b.side; LABELS[c] = b.labels; BG[c] = b.guide;
+  BUYER_ORDER.push(c); GUIDE_ORDER.push(c);
+}
+const TR = Object.fromEntries(BUYER_ORDER.map((c) => [c, srcJson(`trade.${c}.json`)]));
+const HL = (c) => ({ "zh-cn": "zh-Hans", "zh-tw": "zh-Hant" })[c] || c; // html lang · hreflang 값
 const APP = "https://app.leessilab.com"; // 무역 서비스 (셀러 · 바이어 앱)
 const PDF_GUIDE = "/assets/docs/leessilab-seller-guide.pdf";
 const PDF_PROFILE = "/assets/docs/leessilab-company-profile.pdf";
@@ -237,17 +248,20 @@ const brandMark = `${logo()}<span class="bn">${INFO.name}</span><span class="be"
 
 // ---- 언어 선택 (2026-12-06): 한국어 사이트 + 해외 바이어용 /{code}/ 페이지. 고른 언어는 localStorage "ll-lang"에 저장 (site.js)
 const GLOBE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9M12 3c-2.6 2.6-3.9 5.6-3.9 9s1.3 6.4 3.9 9"/></svg>`;
-const LANG_LIST = [["ko", "한국어", "/"], ...BUYER_ORDER.map((c) => [c, BUYER[c].name, `/${c}/`])];
-const langSwitch = (code) => `<details class="lang"><summary aria-label="${code === "ko" ? "언어" : BUYER[code].langLabel}">${GLOBE}<span>${code === "ko" ? "KO" : BUYER[code].short}</span></summary><ul>${LANG_LIST.map(([c, n, h]) => `<li><a href="${h}" lang="${c}" hreflang="${c}" data-lang="${c}"${c === code ? ' aria-current="true"' : ""}>${n}</a></li>`).join("")}</ul></details>`;
+const LANG_LIST = [["ko", "한국어"], ...BUYER_ORDER.map((c) => [c, BUYER[c].name])];
+// 모든 언어에 같은 페이지가 있는 주소 (한국어 /{sub}, 번역본 /{code}/{sub}). 언어를 바꾸면 같은 페이지의 그 언어판으로 감
+const KO_SUBS = ["", "lab/", "about/", "projects/trade/", "guide/", "story/"];
+const subOf = (path, code) => { const p = code === "ko" ? path.slice(1) : path.startsWith(`/${code}/`) ? path.slice(code.length + 2) : null; return KO_SUBS.includes(p) ? p : null; };
+const langSwitch = (code, sub = "") => `<details class="lang"><summary aria-label="${code === "ko" ? "언어" : BUYER[code].langLabel}">${GLOBE}<span>${code === "ko" ? "KO" : BUYER[code].short}</span></summary><ul>${LANG_LIST.map(([c, n]) => `<li><a href="${c === "ko" ? "/" + sub : `/${c}/${sub}`}" lang="${HL(c)}" hreflang="${HL(c)}" data-lang="${c}"${c === code ? ' aria-current="true"' : ""}>${n}</a></li>`).join("")}</ul></details>`;
 // 브라우저 언어가 한국어가 아니고 직접 고른 적이 없으면 바이어 페이지로 (바이어 = 브라우저 언어 기본, 직접 고르면 그게 우선)
-const LANG_REDIRECT = `<script>(function(){try{if(localStorage.getItem("ll-lang")||/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=l.split("-")[0];if(!c||c==="ko")return;var S=${JSON.stringify(BUYER_ORDER)};location.replace("/"+(S.indexOf(c)>=0?c:"en")+"/")}catch(e){}})()</script>`;
-const hreflangs = [`<link rel="alternate" hreflang="ko" href="${SITE}/">`, ...BUYER_ORDER.map((c) => `<link rel="alternate" hreflang="${c}" href="${SITE}/${c}/">`), `<link rel="alternate" hreflang="x-default" href="${SITE}/en/">`].join("\n");
+const langRedirect = (sub) => `<script>(function(){try{if(localStorage.getItem("ll-lang")||/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=l.split("-")[0];if(!c||c==="ko")return;if(c==="zh")c=/^zh-(tw|hk|mo|hant)/.test(l)?"zh-tw":"zh-cn";var S=${JSON.stringify(BUYER_ORDER)};location.replace("/"+(S.indexOf(c)>=0?c:"en")+"/${sub}")}catch(e){}})()</script>`;
+const hreflangsFor = (sub) => [`<link rel="alternate" hreflang="ko" href="${SITE}/${sub}">`, ...BUYER_ORDER.map((c) => `<link rel="alternate" hreflang="${HL(c)}" href="${SITE}/${c}/${sub}">`), `<link rel="alternate" hreflang="x-default" href="${SITE}/en/${sub}">`].join("\n");
 // 무역 서비스가 이씨연구실 소속임을 보여 주는 표시 (카드 · 상세 · 바닥글 공통)
 
 // 무역 서비스에 딸린 페이지 (머리글에 '서비스 바로 가기', 본문 위에 무역 서비스 하위 메뉴)
 const TRADE_PATHS = ["/projects/trade/", "/guide/", "/story/"];
 function layout({ path, title, description, current, body, L = null, code = "ko", lang = null, alts = true }) {
-  const url = SITE + path;
+  const url = SITE + path, sub = subOf(path, code), tradeSub = L && sub != null && TRADE_PATHS.includes("/" + sub);
   const fullTitle = L ? title : title ? `${title} — ${INFO.name}` : `${INFO.name} · ${INFO.en}`;
   const nav = [
     ["/lab/", "연구실", "lab"],
@@ -258,7 +272,7 @@ function layout({ path, title, description, current, body, L = null, code = "ko"
     .map(([href, label, key]) => `<a href="${href}"${current === key ? ' aria-current="page"' : ""}>${label}</a>`)
     .join("");
   return `<!doctype html>
-<html lang="${lang || code}"${L && L.dir && (!lang || lang === code) ? ` dir="${L.dir}"` : ""} class="no-js">
+<html lang="${HL(lang || code)}"${L && L.dir && (!lang || lang === code) ? ` dir="${L.dir}"` : ""} class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -274,7 +288,7 @@ function layout({ path, title, description, current, body, L = null, code = "ko"
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}/assets/${L ? `projects/trade-app-${code}.jpg` : "og.png"}">
 <meta property="og:locale" content="${L ? L.locale : "ko_KR"}">
-${(L && alts) || path === "/" ? hreflangs : ""}
+${sub != null && alts ? hreflangsFor(sub) : ""}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -282,14 +296,14 @@ ${(L && alts) || path === "/" ? hreflangs : ""}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/site.css?v=${CSS_V}">
 <script>document.documentElement.classList.remove("no-js")</script>
-${path === "/" || path === "/projects/trade/" ? LANG_REDIRECT : ""}
+${!L && ["/", "/projects/trade/", "/story/"].includes(path) ? langRedirect(sub) : ""}
 </head>
 <body>
 <a class="skip" href="#main">${L ? L.skip : "본문으로 건너뛰기"}</a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="${L ? `/${code}/` : "/"}" aria-label="${INFO.name} · ${INFO.en}">${brandMark}</a>
-    <nav class="nav${L ? " b" : ""}" aria-label="${L ? "LEESSI LAB" : "주 메뉴"}">${L ? bNav(code) : nav + (TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : "")}${langSwitch(code)}</nav>
+    <nav class="nav${L ? " b" : ""}" aria-label="${L ? "LEESSI LAB" : "주 메뉴"}">${L ? bNav(code) + (tradeSub ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">${TR[code].open}</a>` : "") : nav + (TRADE_PATHS.some((p) => path.startsWith(p)) ? `<a class="nav-cta" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a>` : "")}${langSwitch(code, sub || "")}</nav>
   </div>
 </header>
 <main id="main">
@@ -897,7 +911,7 @@ for (const code of BUYER_ORDER) {
   <div class="wrap">
     ${secHead(LABELS[code].proj, H.projH, LABELS[code].sub)}
     <div class="pcards one">
-      <a class="pcard reveal" href="${APP}" target="_blank" rel="noopener">
+      <a class="pcard reveal" href="/${code}/projects/trade/">
         <span class="pc-media"><img src="/assets/projects/trade-app-${code}.jpg" alt="${H.trade.alt}" width="1200" height="750" loading="lazy" decoding="async"></span>
         <span class="pc-body"><span class="tag"><i></i>${LABELS[code].p01}</span><b class="pc-t">${H.trade.name}</b><span class="pc-k">${H.trade.kind}</span><span class="pc-d">${H.trade.tagline}</span><span class="pc-f">${stage}${ARROW}</span></span>
       </a>
@@ -1128,7 +1142,7 @@ ${tradeNav("/guide/")}
     </ol>
     <div class="g-side reveal">
       <p>LEESSI LAB 무역 서비스는 ${INFO.name}이 만들고 운영합니다. 화면 예시의 회사와 상품 정보(예시정밀)는 설명을 위한 가상의 값입니다.</p>
-      <div class="acts"><a class="btn black sm" href="${PDF_GUIDE}" download>제조사용 가이드 PDF</a><a class="btn sm" href="${PDF_BUYER}" download>바이어용 가이드 PDF (English)</a><a class="btn sm" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></div>
+      <div class="acts"><a class="btn black sm" href="${PDF_GUIDE}" download>제조사용 가이드 PDF</a><a class="btn sm" href="/en/guide/">바이어용 가이드 (14개 언어)</a><a class="btn sm" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></div>
     </div>
   </div>
 </section>
@@ -1178,7 +1192,7 @@ ${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서,
       <a class="c-card black reveal" href="${PDF_PROFILE}" download><p class="tag"><i></i>PDF · A4 가로 · 11쪽</p><span class="c-big">회사 소개서</span><p>이씨연구실 소개와 프로젝트 요약. 협업 · 제휴 · 투자 상대에게 보내는 자료입니다.</p></a>
       <a class="c-card reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · A4 가로 · 17쪽</p><span class="c-big">무역 웹앱 소개서</span><p>작동 방식, 기능별 실제 화면, 신뢰 · 보안, 데이터 출처, 다른 플랫폼과 비교, 요금, 시작하는 방법.</p></a>
       <a class="c-card reveal" href="${PDF_GUIDE}" download><p class="tag"><i></i>PDF · A4 세로 · 한국어</p><span class="c-big">사용자 가이드 · 제조사용</span><p>가입부터 상품 등록, 바이어 문의, 수수료까지 실제 화면으로 따라 합니다.</p></a>
-      <a class="c-card reveal" href="${PDF_BUYER}" download><p class="tag"><i></i>PDF · A4 세로 · 10개 언어</p><span class="c-big">사용자 가이드 · 바이어용</span><p>해외 바이어용 가이드. 가입, 부품 검색, 도착 원가, 견적 요청, 주문 진행. 여기서는 영어판, 다른 9개 언어는 각 언어 홈페이지의 자료 메뉴에서 받습니다.</p></a>
+      <a class="c-card reveal" href="${PDF_BUYER}" download><p class="tag"><i></i>PDF · A4 세로 · 14개 언어</p><span class="c-big">사용자 가이드 · 바이어용</span><p>해외 바이어용 가이드. 가입, 부품 검색, 도착 원가, 견적 요청, 주문 진행. 여기서는 영어판, 다른 13개 언어(독일어 · 일본어 · 중국어 포함)는 각 언어 홈페이지의 자료 메뉴에서 받습니다.</p></a>
       <a class="c-card wide reveal" href="${PDF_PROPOSAL}" download><p class="tag"><i></i>PDF · A4 세로 · 40쪽 · 한국어</p><span class="c-big">입점 제안서 · 제조사용</span><p>33개 분야마다 한 장씩, 지난 12개월 한국 수출액(관세청)과 많이 사 간 나라, 바이어가 보는 나라별 도착 가격. 앞쪽에는 바이어를 설득하는 방법, 대신 해 드리는 일, 수수료, 등록 방법.</p></a>
       ${bpCard("바이어 제안서 · 나라별", "해외 바이어에게 보내는 5쪽 제안서. 그 나라가 한국에서 이미 많이 사 가는 품목(관세청 최근 12개월), 그 나라 관세·운임을 넣은 도착 가격 예시, LEESSI LAB을 쓰는 이유와 시작 방법. 9개 나라, 영어판과 현지어판.", "PDF · A4 세로 · 5쪽 · 9개 나라", "ko")}
     </div>
@@ -1193,7 +1207,7 @@ for (const code of BUYER_ORDER) {
   const L = BUYER[code], H = HOME[code], X = HPAGES[code];
   const koTag = code === "ko" ? "" : ` · ${X.ko}`;
   pages[`/${code}/lab/`] = layout({
-    path: `/${code}/lab/`, title: `${H.nav[0]} · ${INFO.en}`, description: X.labSub, current: "", L, code, alts: false,
+    path: `/${code}/lab/`, title: `${H.nav[0]} · ${INFO.en}`, description: X.labSub, current: "", L, code,
     body: `
 ${pageHead(H.aboutH, X.labSub, LABELS[code].about)}
 <section class="section">
@@ -1212,7 +1226,7 @@ ${pageHead(H.aboutH, X.labSub, LABELS[code].about)}
 </section>`,
   });
   pages[`/${code}/about/`] = layout({
-    path: `/${code}/about/`, title: `${X.docsT} · ${INFO.en}`, description: X.docsSub, current: "", L, code, alts: false,
+    path: `/${code}/about/`, title: `${X.docsT} · ${INFO.en}`, description: X.docsSub, current: "", L, code,
     body: `
 ${pageHead(X.docsT, X.docsSub, "Downloads")}
 <section class="section first">
@@ -1226,6 +1240,222 @@ ${pageHead(X.docsT, X.docsSub, "Downloads")}
     <p class="acts" style="margin-top:28px"><a class="h-link" href="/${code}/lab/">${X.linkLab}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">${X.openApp}</a></p>
   </div>
 </section>`,
+  });
+}
+
+// ---- 번역본 무역 서비스 페이지 (2026-12-07): 서비스 소개 /{code}/projects/trade/ · 바이어 가이드 /{code}/guide/ · 만든 계기 /{code}/story/
+// 문구는 tools/i18n-src/trade.<code>.json (바이어가 읽는 글이라 바이어 쪽 설명이 앞). 가이드 본문은 바이어 가이드 PDF와 같은 문구(i18n-guide · base.<code>.json)와 같은 화면 그림
+const GUIDE_LBL = JSON.parse(readFileSync(join(ROOT, "tools", "guide-labels.json"), "utf8"));
+const GUIDE_SHOTS = [["g01-start"], ["g02-country"], ["g03-signup", 1], ["g05-search"], ["g06-bulk"], ["g07-product", 0, ["g07b-product-more"]], ["g08-landed"], ["g09-quote"], ["g11-deals"], ["g12-order"], ["g13-report", 0, ["g14-market"]]];
+const COMMA_DEC = new Set(["de", "pt", "vi", "id", "pl", "hu", "sk"]);
+for (const code of BUYER_ORDER) {
+  const L = BUYER[code], H = HOME[code], T0 = PROJECTS[0], base = `/${code}`;
+  const vals = { countries: SVC.countries, langs: SVC.langs, free: SVC.freeDeals, rate: code === "tr" ? "%0,5" : COMMA_DEC.has(code) ? "0,5%" : "0.5%", min: "USD 20", max: "USD 500", cap: "USD 3000",
+    email: `<a class="u" href="mailto:${INFO.email}">${INFO.email}</a>`, bizNo: INFO.bizNo, tradeNo: INFO.tradeNo,
+    terms: `<a class="u" href="/trade/${code}/terms/">${L.terms}</a>`, privacy: `<a class="u" href="/trade/${code}/privacy/">${L.privacy}</a>` };
+  const fillT = (v) => typeof v === "string" ? v.replace(/\{(\w+)\}/g, (m, k) => (vals[k] != null ? vals[k] : m)) : Array.isArray(v) ? v.map(fillT) : Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fillT(x)]));
+  const t = fillT(TR[code]), plain = (x) => x.replace(/<[^>]+>/g, "");
+  const stage = `<span class="stage" aria-label="${H.stageLabel}: ${H.stages[T0.stage - 1]}">${H.stages.map((_, i) => `<i class="${i < T0.stage ? "on" : ""}"></i>`).join("")}<b>${H.stages[T0.stage - 1]}</b></span>`;
+  const tNav = (cur) => `
+<nav class="subnav" aria-label="${H.trade.name}"><div class="wrap">${[["projects/trade/", t.nav[0]], ["guide/", t.nav[1]], ["story/", t.nav[2]]].map(([h, x]) => `<a href="${base}/${h}"${cur === h ? ' aria-current="page"' : ""}>${x}</a>`).join("")}<a href="${pdfBuyer(code)}" download>${t.nav[3]}</a></div></nav>`;
+  const cta = `
+<section class="section tight">
+  <div class="wrap">
+    <a class="cbox black reveal" href="${APP}" target="_blank" rel="noopener">
+      <div><p class="tag"><i></i>Get started</p><h2>${t.ctaH}</h2><p>${t.ctaP}</p></div>
+      <span class="btn white">app.leessilab.com ${btnArrow}</span>
+    </a>
+  </div>
+</section>`;
+  const shot = (src, alt, w, h, lazy = true) => `<span class="browser"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.leessilab.com</span></span><img src="${src}" alt="${alt}" width="${w}" height="${h}"${lazy ? ' loading="lazy"' : ""} decoding="async"></span>`;
+  const who = (w) => `<article class="who-card reveal">
+    <p class="tag"><i></i>${w.tag}</p>
+    <h3>${w.h}</h3>
+    <p class="who-lead">${w.lead}</p>
+    <ul>${w.list.map((l) => `<li>${l}</li>`).join("")}</ul>
+    <p class="who-note">${w.note}</p>
+  </article>`;
+
+  pages[`${base}/projects/trade/`] = layout({
+    path: `${base}/projects/trade/`, title: `${H.trade.name} · ${INFO.en}`, description: t.desc, current: "", L, code,
+    body: `
+<section class="dark app-hero">
+  <div class="wrap">
+    <nav class="crumb" aria-label="${INFO.en}"><a href="${base}/">${INFO.en}</a><span>/</span><a href="${base}/#now">${t.crumb}</a><span>/</span><b>Project 01</b></nav>
+    <div class="copy">
+      <div>
+        <p class="eyebrow"><i></i>LEESSI LAB Project 01 · ${H.trade.kind}</p>
+        <h1>${H.trade.name}</h1>
+        <p class="sub">${H.trade.tagline}</p>
+      </div>
+      <div>
+        <p class="intro">${t.intro}</p>
+        ${stage}
+        <div class="acts">${startBtn(t.open, "btn white")}<a class="h-link" href="${pdfBuyer(code)}" download>${t.nav[3]}</a></div>
+      </div>
+    </div>
+    <div class="visual">${shot(`/assets/trade/app-${code}.jpg`, t.altBuyer, 1920, 1200, false)}</div>
+  </div>
+</section>
+${tNav("projects/trade/")}
+
+<section class="section first">
+  <div class="wrap">${statsRow(t.stats)}</div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("Who it's for", t.whoH)}
+    <div class="who">${who(t.buyers)}${who(t.makers)}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("Screens", t.screensH, t.screensSub)}
+    <div class="shot-pair reveal">
+      <figure>${shot(`/assets/trade/app-${code}.jpg`, t.altBuyer, 1920, 1200)}<figcaption>${t.capBuyer}</figcaption></figure>
+      <figure>${shot("/assets/trade/app-ko.png", t.altKo, 2880, 1800)}<figcaption>${t.capKo}</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("Features", t.featH)}
+    ${featureGrid(t.features)}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("How it works", t.stepsH)}
+    <div class="reveal">${lineCols(t.steps)}</div>
+    <p class="acts reveal" style="margin-top:28px"><a class="h-link" href="${base}/guide/">${t.nav[1]}</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("Focus", t.focusH, t.focusSub)}
+    <ul class="item-chips reveal">
+      ${t.groups.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join("\n      ")}
+    </ul>
+    <p class="fine reveal">${t.focusNote} <a class="u" href="${APP}/products/" target="_blank" rel="noopener">${t.focusLink}</a></p>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="wrap">
+    ${secHead("Pricing", t.priceH)}
+    <ul class="price-cards reveal">
+      ${t.price.map(([k, v, d], i) => `<li${i === 3 ? ' class="hi"' : ""}><p class="k">${k}</p><p class="v">${v}</p><p>${d}</p></li>`).join("\n      ")}
+    </ul>
+    <p class="fine reveal">${t.priceNote}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><p class="tag"><i></i>Why</p><h2>${t.whyH}</h2></div>
+    <div class="prose reveal"><p>${t.why}</p><p class="acts"><a class="h-link" href="${base}/story/">${t.nav[2]}</a></p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><p class="tag"><i></i>FAQ</p><h2>${t.faqH}</h2></div>
+    <div class="faq reveal">
+      ${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("\n      ")}
+      <p class="fine">${t.faqFine}</p>
+    </div>
+  </div>
+</section>
+
+${cta}`,
+  });
+
+  // 바이어 가이드 (웹): PDF와 같은 문구 · 같은 화면
+  const G = BG[code], lab = { ...GUIDE_LBL.en, ...Object.fromEntries(Object.entries(GUIDE_LBL[code] || {}).filter(([, v]) => v)) };
+  const gf = (x) => x.replace(/\{(\w+)\}/g, (m, k) => (k === "countries" ? SVC.countries : k === "op" ? INFO.en : lab[k] != null ? lab[k] : m));
+  const gdir = code === "en" ? "" : code + "/";
+  const gfig = (name, cap) => `<figure class="g-fig reveal">${shot(`/assets/guide-buyer/${gdir}${name}.jpg`, plain(cap), 1600, 1000)}<figcaption>${cap}</figcaption></figure>`;
+  pages[`${base}/guide/`] = layout({
+    path: `${base}/guide/`, title: `${t.guide.title} · ${H.trade.name}`, description: t.guide.desc, current: "", L, code,
+    body: `
+${pageHead(t.guide.title, t.guide.sub, t.guide.kicker)}
+${tNav("guide/")}
+
+<section class="section first">
+  <div class="wrap g-top">
+    <ol class="g-toc reveal">
+      ${G.steps.map((st, i) => `<li><a href="#s${i + 1}"><span>${String(i + 1).padStart(2, "0")}</span>${plain(st[0])}</a></li>`).join("\n      ")}
+    </ol>
+    <div class="g-side reveal">
+      <p>${G.cover.sub.replace(/<br>/g, " ")}</p>
+      <div class="acts"><a class="btn black sm" href="${pdfBuyer(code)}" download>${t.guide.pdf}</a><a class="btn sm" href="${APP}" target="_blank" rel="noopener">${t.open}</a></div>
+    </div>
+  </div>
+</section>
+
+${G.steps.map(([st, lead, list], i) => { const [s0, live, more = []] = GUIDE_SHOTS[i]; return `
+<section class="section g-step" id="s${i + 1}">
+  <div class="wrap">
+    <div class="g-copy reveal">
+      <p class="tag"><i></i>${t.guide.stepWord} ${String(i + 1).padStart(2, "0")}</p>
+      <h2>${st}</h2>
+      <p class="g-lead">${gf(lead)}</p>
+      <ul>${list.map((l) => `<li>${gf(l)}</li>`).join("")}</ul>
+    </div>
+    ${gfig(s0, live ? G.live : G.demo)}
+    ${more.map((m) => gfig(m, G.demo)).join("")}
+  </div>
+</section>`; }).join("")}
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("Help", G.end.h.replace(/<br>/g, " "), G.end.p)}
+    ${lineCols([[G.end.rows[0], `<a class="u" href="mailto:${INFO.email}">${INFO.email}</a>`], [G.end.rows[2], G.end.fees], [G.end.rows[3], G.end.pay]])}
+  </div>
+</section>
+
+${cta}`,
+  });
+
+  const S = t.story;
+  pages[`${base}/story/`] = layout({
+    path: `${base}/story/`, title: `${S.title} · ${H.trade.name}`, description: S.desc, current: "", L, code,
+    body: `
+${pageHead(S.h1, S.sub, S.kicker)}
+${tNav("story/")}
+
+<section class="section first">
+  <div class="wrap split">
+    <div class="label reveal"><p class="tag"><i></i>From the founder</p><h2>${S.labelH}</h2><p>${S.labelP}</p><img class="sig" src="/assets/sign-ceo.svg" alt="${S.sigAlt}" width="210" height="195"></div>
+    <article class="prose letter reveal">
+      ${S.paras.map((p) => `<p>${p}</p>`).join("\n      ")}
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${secHead("What we built", S.fixH, S.fixSub)}
+    ${lineCols(S.fix)}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="label reveal"><p class="tag"><i></i>Promise</p><h2>${S.endH}</h2></div>
+    <article class="prose letter reveal">
+      ${S.end.map((p) => `<p>${p}</p>`).join("\n      ")}
+      <p class="sign">${S.sign}</p>
+    </article>
+  </div>
+</section>
+
+${cta}`,
   });
 }
 
@@ -1589,7 +1819,7 @@ const yymm = "2026년 12월";
     <dl style="margin:28px 0 0;display:grid;grid-template-columns:110px 1fr">${[["대표번호", INFO.tel], ["메일", INFO.email], ["서비스", "app.leessilab.com"], ["웹 가이드", "www.leessilab.com/guide/"], ["운영", `${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo} · 무역업고유번호 ${INFO.tradeNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
   writeFileSync(join(ROOT, "_print", "guide.html"), printDoc("LEESSI LAB 무역 서비스 제조사 사용 가이드", "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`));
 }
-// ---- 바이어 사용 가이드 (A4 세로) — 10개 언어. 문구는 tools/i18n-guide.mjs, 화면 속 버튼 이름은 tools/guide-labels.json (데모 앱에서 뽑음).
+// ---- 바이어 사용 가이드 (A4 세로) — 14개 언어. 문구는 tools/i18n-guide.mjs, 화면 속 버튼 이름은 tools/guide-labels.json (데모 앱에서 뽑음).
 // 화면: en = assets/guide-buyer/*.jpg, 그 밖 = assets/guide-buyer/<code>/*.jpg
 {
   const W = "210mm", H = "297mm";
@@ -1607,7 +1837,7 @@ const yymm = "2026년 12월";
   for (const code of GUIDE_ORDER) {
     const G = BG[code], lab = { ...LBL.en, ...Object.fromEntries(Object.entries(LBL[code] || {}).filter(([, v]) => v)) };
     const fill = (t) => t.replace(/\{(\w+)\}/g, (m, k) => k === "countries" ? SVC.countries : k === "op" ? INFO.en : lab[k] != null ? lab[k] : m);
-    const dir = code === "ar" ? "rtl" : "ltr";
+    const dir = BUYER[code] && BUYER[code].dir === "rtl" ? "rtl" : "ltr";
     const pg = (n, body, dark = false) => `<section class="pg${dark ? " dk" : ""}" style="width:${W};height:${H}">${body}<div class="ft"><span>${fill(G.ft)}</span><span>${String(n).padStart(2, "0")}</span></div></section>`;
     const dirShots = code === "en" ? "" : code + "/";
     const toc = [...G.steps.map((s) => s[0]), G.help];
@@ -1627,7 +1857,7 @@ const yymm = "2026년 12월";
     out.push(pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%"><span class="lock">${logo()}<span><b>LEESSI LAB</b><br><em>KOREA SOURCING</em></span></span><div><p class="tag"><i></i>${G.help}</p><h2 style="margin-top:16px;font-size:30px;line-height:1.3">${E.h}</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">${E.p}</p>
     <dl style="margin:28px 0 0;display:grid;grid-template-columns:150px 1fr">${[[E.rows[0], INFO.email], [E.rows[1], "app.leessilab.com"], [E.rows[2], E.fees], [E.rows[3], E.pay], [E.rows[4], `${INFO.en} (${INFO.name}), ${E.reg} ${INFO.bizNo}, KITA trade business no. ${INFO.tradeNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
     const file = code === "en" ? "buyer-guide.html" : `buyer-guide-${code}.html`;
-    writeFileSync(join(ROOT, "_print", file), printDoc(G.title, "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`).replace('<html lang="ko">', `<html lang="${code}" dir="${dir}">`));
+    writeFileSync(join(ROOT, "_print", file), printDoc(G.title, "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`).replace('<html lang="ko">', `<html lang="${HL(code)}" dir="${dir}">`));
   }
 }
 console.log("wrote _print/profile.html trade.html guide.html buyer-guide.html");

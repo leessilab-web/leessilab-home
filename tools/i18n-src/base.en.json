@@ -1,0 +1,272 @@
+{
+ "buyer": {
+  "name": "English",
+  "short": "EN",
+  "locale": "en_US",
+  "skip": "Skip to content",
+  "langLabel": "Language",
+  "company": "Company",
+  "rep": "Representative",
+  "bizNo": "Business reg. no.",
+  "terms": "Terms of Service",
+  "privacy": "Privacy Policy"
+ },
+ "home": {
+  "desc": "LEESSI LAB (이씨연구실) is a small studio in Suwon, Korea that plans and builds apps and web services. We are building a trade service for small manufacturers and overseas buyers.",
+  "nav": [
+   "Lab",
+   "Projects",
+   "Documents",
+   "Contact"
+  ],
+  "h1": "We build what<br><em>we want to use.</em>",
+  "lead": "LEESSI LAB is a small studio that builds apps and web services. We turn what slowed us down at work into services, and we are now running two projects for small manufacturers.",
+  "btnNow": "See what we’re building",
+  "btnLab": "About the lab",
+  "stats": [
+   [
+    "2",
+    "projects in progress"
+   ],
+   [
+    "In-house",
+    "planning, development, operations and support"
+   ],
+   [
+    "Open",
+    "we show each project’s stage as it is"
+   ],
+   [
+    "B1 · 83 m²",
+    "our studio in Homaesil-dong, Suwon"
+   ]
+  ],
+  "projH": "What LEESSI LAB is building",
+  "projSub": "Both projects aim to let small manufacturers without dedicated staff do it on their own. The trade service below is open to buyers worldwide.",
+  "trade": {
+   "name": "LEESSI LAB Trade Service",
+   "kind": "Export–import platform",
+   "tagline": "Connecting Korean makers and overseas buyers, from landed cost to documents and customs on one screen.",
+   "alt": "LEESSI LAB Trade Service screen"
+  },
+  "stageLabel": "Stage",
+  "stages": [
+   "Planning",
+   "Building",
+   "Testing",
+   "Launched"
+  ],
+  "aboutH": "The lab",
+  "about": "When we have an idea, we first build a version people can use, then decide whether to continue based on how real users respond. We handle everything ourselves, from planning and development to operations and customer support.",
+  "guide": "Buyer guide (PDF)",
+  "start": "Open the trade service",
+  "guideNote": "",
+  "contactK": "Work with us",
+  "contactH": "Partnerships and inquiries",
+  "contact": "We welcome collaboration proposals, partnerships and investment inquiries. Let us know in advance and you are welcome to visit the lab.",
+  "contactBtn": "Contact us",
+  "family": "LEESSI LAB Trade Service (app.leessilab.com) is developed and operated by 이씨연구실."
+ },
+ "pages": {
+  "labSub": "A small app and web service studio in Suwon, Korea.",
+  "whoK": "LEESSI LAB is",
+  "who": "a small studio that <em>plans and builds</em> apps and web services itself.",
+  "p1": "When we have an idea, we first build a version people can use, then decide whether to continue based on how real users respond.",
+  "p2": "We are now running two projects for small manufacturers: the LEESSI LAB Trade Service and a helper for government support programs in Korea.",
+  "prH": "How we work",
+  "pr": [
+   [
+    "Build fast",
+    "Rather than making it perfect from the start, we first put out a version people can try."
+   ],
+   [
+    "Show progress",
+    "We write on this site which stage each project is at, as it is."
+   ],
+   [
+    "Decide by numbers",
+    "We choose the next step from user response and figures, not from a hunch."
+   ]
+  ],
+  "docsT": "Brochures and guides",
+  "docsSub": "Company profile, trade service brochure and the buyer guide.",
+  "profile": "Company profile",
+  "profileD": "About LEESSI LAB and a summary of our projects. For partners, collaborators and investors.",
+  "brochure": "Trade service brochure",
+  "brochureD": "How it works, real screens for each feature, trust and security, data sources and pricing.",
+  "guide": "Buyer guide",
+  "guideD": "Sign-up, part search, landed cost, quote requests and order progress, step by step.",
+  "ko": "in Korean",
+  "pages": "pages",
+  "linkLab": "About the lab",
+  "linkDocs": "Company profile and documents",
+  "openApp": "Open the trade service"
+ },
+ "side": {
+  "k": "Why LEESSI LAB",
+  "h": "What you need to decide, on one screen",
+  "list": [
+   [
+    "Landed cost first",
+    "Duty, extra duties, VAT, freight and exchange rates from official sources, with the source and date shown on every line."
+   ],
+   [
+    "Verified suppliers",
+    "Every supplier is checked against Korean public records: business status with the National Tax Service, factory registration and export records. Products are reviewed before they are listed."
+   ],
+   [
+    "In your language",
+    "The service opens in your browser’s language. Messages with suppliers are translated automatically, and the original text is always available."
+   ],
+   [
+    "Simple quote requests",
+    "Quantity and destination port are filled in for you. Attach drawings and specifications; replies arrive in Messages and by email."
+   ]
+  ],
+  "itemsK": "Products",
+  "items": [
+   "Molds and precision machined parts",
+   "End mills and milling tools",
+   "Butt-weld pipe fittings",
+   "Flanges",
+   "Diamond grinding tools",
+   "Wire rope"
+  ],
+  "free": "Free for buyers"
+ },
+ "labels": {
+  "proj": "Projects",
+  "about": "About",
+  "p01": "Project 01",
+  "stat": [
+   "1",
+   "service open to buyers worldwide"
+  ],
+  "sub": "It lets small manufacturers without dedicated export staff reach overseas buyers on their own. It is open to buyers worldwide.",
+  "tz": "We are in Korea (UTC+9). Feel free to write in your own language."
+ },
+ "guide": {
+  "title": "LEESSI LAB Buyer guide",
+  "ft": "LEESSI LAB · Buyer guide · operated by {op}, Korea",
+  "step": "Step",
+  "cont": "continued",
+  "help": "Help",
+  "live": "Live screen · app.leessilab.com",
+  "demo": "Example screen · demo data (company and product names are examples)",
+  "cover": {
+   "tag": "Buyer guide",
+   "h1": "How to source<br>Korean parts on<br>LEESSI LAB",
+   "sub": "From sign-up to your first order, step by step with real screens.<br>Company and product names on example screens are for illustration only."
+  },
+  "steps": [
+   [
+    "Open LEESSI LAB",
+    "Go to app.leessilab.com. The site opens in your browser’s language. You can switch to any of 30 languages at the top right.",
+    [
+     "Choose <b>{iwantbuy}</b> (overseas importer) and press <b>{next}</b>.",
+     "Buying on LEESSI LAB is free. There are no membership, listing or quote fees for buyers."
+    ]
+   ],
+   [
+    "Choose your import country",
+    "Pick the country you import into. Prices and required documents are then shown for that country.",
+    [
+     "{countries} countries are covered: the United States, Canada, Mexico, all 27 EU member states, the United Kingdom, Türkiye, China, Japan, Taiwan, India, Vietnam, Thailand, Indonesia, Saudi Arabia, the United Arab Emirates and Singapore.",
+     "You can change it any time from <b>{importCountry}</b> in the top bar."
+    ]
+   ],
+   [
+    "Sign up with your company",
+    "Enter your company name and country, then create your account with your email address. We send a confirmation email to finish sign-up.",
+    [
+     "Company website and LEI (Legal Entity Identifier) are optional. If you enter an LEI, we check it against the GLEIF registry.",
+     "Your phone number and email are not shown to suppliers."
+    ]
+   ],
+   [
+    "Search for parts",
+    "Search by part name, model number, supplier or HS code. Each result shows the landed cost per unit for your country.",
+    [
+     "The strip at the top shows what we check on every supplier: business status with the Korean tax office, factory registration in the public registry, export record from export declarations, and an official-source landed cost.",
+     "Certification tags (for example ISO 9001, IATF 16949) and an FTA tag appear on each card when they apply.",
+     "Only products reviewed by LEESSI LAB are listed."
+    ]
+   ],
+   [
+    "Search many parts at once",
+    "Choose <b>{manyAtOnce}</b> and paste a list, one item per line, with the quantity. You can paste the name and quantity columns straight from Excel.",
+    [
+     "Up to 40 lines in one search. Any language works.",
+     "Can’t find the part? Choose <b>{cantFind}</b> and describe it. The AI picks matching suppliers for you."
+    ]
+   ],
+   [
+    "Read the product page",
+    "The big number is the all-in price to your port, per unit. Change the quantity or switch between sea and air to see it update.",
+    [
+     "The bar splits the price into goods, transport, duty and fees.",
+     "The card below the price shows how many times the supplier price you pay in the end, and any additional duties such as US Section 232. Press <b>{seeWhy}</b> to see the reasons. Savings from a free trade agreement (for example KORUS) are shown too.",
+     "<b>{atAGlance}</b>: minimum order, production time, transit time, total time to receive, and how fast the supplier usually replies.",
+     "Below that: compare with what you pay now, the shipping route, tasks on your side when importing, and the documents the supplier provides."
+    ]
+   ],
+   [
+    "Check the landed cost details",
+    "Press <b>{seeWhy}</b> and open <b>{amountsByItem}</b> to see every line: goods, freight, insurance, import duty, additional duties, customs fees, broker fee and port charges.",
+    [
+     "Each rate shows its official source and date, such as the USITC tariff schedule or a central bank exchange rate.",
+     "Values marked <b>{estimate}</b> are market estimates. Your forwarder’s quote is final.",
+     "Import VAT you can reclaim is shown separately and not added to the total."
+    ]
+   ],
+   [
+    "Request a quote",
+    "Press <b>{requestQuote}</b>. The quantity and destination port are filled in. Add a message if you like, then press <b>{send}</b>.",
+    [
+     "The supplier is notified in the app and by email. Replies arrive in <b>{messages}</b>.",
+     "Messages are translated automatically. You write and read in your own language and can always view the original text.",
+     "Drawings and specifications can be attached to messages."
+    ]
+   ],
+   [
+    "Track your deals",
+    "<b>{deals}</b> lists the quote requests you sent and the orders in progress.",
+    [
+     "A quote request shows <b>{awaitingReply}</b> until the supplier answers.",
+     "When the supplier turns your request into an order, it moves to <b>{ordersInProgress}</b> with its current step."
+    ]
+   ],
+   [
+    "Follow an order to delivery",
+    "Open an order to see where it is: <b>{production} → {exportPrep} → {transport} → {customsClearance} → {receive}</b>.",
+    [
+     "<b>{nextStep}</b> tells you what to prepare on your side, with a link to the official rule (for example US CBP customs bonds).",
+     "<b>{yourTasks}</b> is a checklist for your import. <b>{documents}</b> shows which shipping documents are ready.",
+     "You pay the supplier directly. LEESSI LAB does not hold your payment."
+    ]
+   ],
+   [
+    "Approval report and market data",
+    "Under <b>{more}</b>, <b>{approvalReport}</b> creates an import review report for your manager or purchasing team, filled in with market statistics, duties, freight, exchange rates and landed cost from official sources.",
+    [
+     "Pick a product and the report is ready to print or save as PDF.",
+     "<b>{marketData}</b> shows how much Korea exports of molds, tools, piping and precision parts to your country, from official UN trade statistics (UN Comtrade)."
+    ]
+   ]
+  ],
+  "end": {
+   "h": "Questions?<br>Email us.",
+   "p": "Tell us the part, quantity and your import country, and we will help you find a Korean supplier. You can write in your own language.",
+   "rows": [
+    "Email",
+    "Service",
+    "Fees for buyers",
+    "Payment",
+    "Operator"
+   ],
+   "fees": "None. Searching, landed cost and quote requests are free.",
+   "pay": "Paid directly to the supplier under the agreed terms.",
+   "reg": "Republic of Korea · Business registration"
+  }
+ }
+}

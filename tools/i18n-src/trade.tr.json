@@ -1,0 +1,143 @@
+{
+  "nav": ["Hizmet hakkında", "Alıcı rehberi", "Neden kurduk", "Alıcı rehberi (PDF)"],
+  "crumb": "Projeler",
+  "desc": "LEESSI LAB Trade Service, doğrulanmış Koreli üreticileri yurt dışındaki alıcılarla buluşturur ve sipariş vermeden önce ülkenizdeki varış maliyetini gösterir. Alıcılar için ücretsizdir.",
+  "intro": "LEESSI LAB’in tasarladığı, geliştirdiği ve işlettiği bir ihracat-ithalat platformu. Yurt dışındaki alıcılar, doğrulanmış Koreli tedarikçilerin kalıplarını, takımlarını, boru tesisatı parçalarını ve makine parçalarını kendi ülkelerindeki varış maliyetiyle görür; üreticiler ise teklifleri, belgeleri ve gümrük işlemlerini aynı ekrandan yürütür.",
+  "open": "Hizmeti açın",
+  "stats": [
+    ["{countries} ülke", "Gümrük vergisi, KDV ve navlun dahil varış maliyeti"],
+    ["{langs} dil", "Alıcı ekranları çevrildi"],
+    ["Ücretsiz", "Alıcılardan ücret alınmaz"],
+    ["Kontrol edildi", "Tedarikçiler listelenmeden önce Kore vergi kayıtlarıyla doğrulanır"]
+  ],
+  "whoH": "Alıcı ve üretici aynı işleme bakar",
+  "buyers": {
+    "tag": "Yurt dışındaki alıcılar için",
+    "h": "Yurt dışındaki alıcılar",
+    "lead": "Tedarikçinizi kendi dilinizde, varış fiyatı önünüzdeyken seçin.",
+    "list": [
+      "{countries} ülke için varış maliyetini görün: gümrük vergisi, KDV, navlun ve döviz kuru hesaba katılmıştır.",
+      "Yalnızca işletme kontrolünden ve ürün incelemesinden geçen tedarikçiler gösterilir.",
+      "Uygun bir ürün bulamazsanız satın alma talebi yayınlayın ve gelen teklifleri varış maliyetine göre karşılaştırın.",
+      "Ödemeyi doğrudan tedarikçiye, bizim kontrol ettiğimiz bir banka hesabına yaparsınız; bu hesap değişirse sizi uyarırız. Alıcılardan ücret alınmaz."
+    ],
+    "note": "Ekran tarayıcınızın dilinde açılır ve {langs} dil arasında geçiş yapabilirsiniz."
+  },
+  "makers": {
+    "tag": "Koreli üreticiler için",
+    "h": "Koreli üreticiler",
+    "lead": "İhracat ekipleri olmasa da yurt dışındaki alıcılarla ticaret yapabilirler.",
+    "list": [
+      "İşletme kayıt numarası, Kore Ulusal Vergi Servisi kayıtlarından anında kontrol edilir.",
+      "Ürün fotoğraflarını yüklediklerinde yapay zekâ ürün kaydının taslağını hazırlar: ürün adı, olası GTİP (HS) kodları ve teknik özellikler.",
+      "Alıcı soruları, satın alma talepleri, teklifler ve ihracat siparişleri tek ekrandan yönetilir; teklifler uygulama içinde imzalanır.",
+      "Ticari fatura ve çeki listesi otomatik oluşturulur; nakliyeciler ve gümrük müşavirleri sonuçlarını bir iş bağlantısı üzerinden girer."
+    ],
+    "note": "Üretici ekranı Korecedir. Sizinle tedarikçi arasındaki mesajlar çevrilir."
+  },
+  "screensH": "Yayındaki hizmet",
+  "screensSub": "Bu, app.leessilab.com’un ilk ekranıdır. Aynı hizmet üreticiler için Korece, alıcılar için tarayıcının dilinde açılır.",
+  "capKo": "Koreli üreticinin gördüğü ekran",
+  "capBuyer": "Alıcının gördüğü ekran",
+  "altKo": "app.leessilab.com’un Korece ilk ekranı",
+  "altBuyer": "app.leessilab.com’un alıcılar için ilk ekranı",
+  "featH": "Başlıca özellikler",
+  "features": [
+    ["Doğrulanmış tedarikçiler", "Her tedarikçinin faaliyet durumu Kore Ulusal Vergi Servisi’nden otomatik kontrol edilir; ardından fabrika kaydı, kamu alımları ve ihracat beyannamesi kayıtlarıyla ve tedarikçinin belgeleriyle karşılaştırılır. Her ürün listelenmeden önce bir operatör tarafından incelenir."],
+    ["Varış maliyeti", "Gümrük vergisi, ek vergiler, KDV, navlun ve döviz kurları resmî kaynaklardan alınır; her rakam tarihi ve kaynağıyla gösterilir."],
+    ["Satın alma talepleri", "Aradığınız ürünü yazın. Onu üretebilecek tedarikçilere bildirim gider; fiyat ve termin süresiyle yanıt verirler."],
+    ["Varış maliyetine göre teklif karşılaştırma", "Birkaç tedarikçinin teklifi varış maliyeti esasına göre yan yana dizilir; böylece mal ulaştığında gerçekten ödeyeceğiniz tutarı karşılaştırırsınız."],
+    ["İmzalı teklifler", "Teklif uygulama içinde iki tarafça imzalanır; sizin imzanız siparişi kesinleştirir."],
+    ["Doğrulanmış banka hesabı", "Ödemeyi doğrudan tedarikçiye yaparsınız. Hesabın tedarikçi şirket adına olduğunu kontrol eder, sipariş sırasında değişirse sizi uyarırız."],
+    ["Belgeler", "Ticari fatura ve çeki listesi, bir kez girilen işlem verilerinden oluşturulur; bunları sipariş ekranınızdan açabilirsiniz."],
+    ["Sipariş ve sevkiyat takibi", "Üretim aşamalarını, sevk belgelerini, çıkışı ve varışı sipariş ekranınızdan izleyin."],
+    ["İşlem kaydı", "İlk sorudan tekliflere, ihracat siparişine ve ödemeye kadar her şey kayıt altında kalır."]
+  ],
+  "stepsH": "Nasıl çalışır",
+  "steps": [
+    ["Uygulamayı açın", "app.leessilab.com adresine gidin, “Satın almak istiyorum” seçeneğini seçin ve ithalat ülkenizi belirleyin."],
+    ["Kaydolun", "Şirket adınızı, ülkenizi ve e-posta adresinizi girin. Telefon numaranız ve e-postanız tedarikçilere gösterilmez."],
+    ["Arayın veya talep yayınlayın", "Parça adı, model numarası veya GTİP (HS) koduyla arayın ya da teknik çiziminiz veya şartnamenizle bir satın alma talebi yayınlayın."],
+    ["Karşılaştırın ve sipariş verin", "Teklifleri varış maliyetine göre karşılaştırın, koşulları uygulamada kararlaştırın, belgeleri ve sevkiyatı teslimata kadar izleyin."]
+  ],
+  "focusH": "Neler tedarik edebilirsiniz",
+  "focusSub": "Kore’nin hâlihazırda yüksek hacimde ihraç ettiği 33 kategoride sanayi parçası ve makineyi kapsıyoruz.",
+  "groups": [
+    ["Kesici takımlar", "Parmak frezeler ve 5 kategori daha"],
+    ["Boru tesisatı ve tel", "Flanşlar ve 4 kategori daha"],
+    ["Kalıp ve hassas talaşlı imalat", "Enjeksiyon kalıpları ve 3 kategori daha"],
+    ["Otomotiv parçaları", "Motor parçaları ve 3 kategori daha"],
+    ["İş makineleri", "Hidrolik kırıcılar ve 3 kategori daha"],
+    ["Elektrik güç ekipmanları", "Transformatörler ve 2 kategori daha"],
+    ["Takım tezgâhları", "CNC torna tezgâhları ve 2 kategori daha"],
+    ["Kaynak", "Kaynak makineleri ve 1 kategori daha"],
+    ["Endüstriyel ekipman", "Vakum pompaları ve 1 kategori daha"]
+  ],
+  "focusNote": "33 kategori, 43 GTİP (HS) kodu. Her kategori için Kore gümrüğünün son 12 aylık ihracat istatistiklerini ve ülkelere göre örnek varış fiyatlarını yayınlıyoruz.",
+  "focusLink": "Kategorilere göz atın",
+  "priceH": "Alıcılar için ücretsiz. Tedarikçiler yalnızca işlem tamamlandığında öder",
+  "price": [
+    ["Yurt dışındaki alıcılar", "Ücretsiz", "Kayıt, varış maliyeti hesabı ve teklif talepleri tamamen ücretsizdir."],
+    ["Tedarikçi kaydı ve ürün listeleme", "Ücretsiz", "Üyelik ücreti, listeleme ücreti veya reklam ücreti yoktur."],
+    ["Tedarikçinin ilk işlemleri", "İlk {free} işlem ücretsiz", "Her tedarikçi, tamamlanan ilk {free} işleminde ücret ödemez."],
+    ["Sonraki tamamlanan işlemler", "{rate}", "Malın ticari faturadaki bedeli üzerinden tedarikçi tarafından ödenir. İşlem başına en az {min}, en çok {max}; şirket başına yıllık üst sınır {cap}."]
+  ],
+  "priceNote": "Ücret, tedarikçi ödemenizin tamamını aldıktan sonra ve yalnızca tedarikçiden tahsil edilir. LEESSI LAB fiyatınıza hiçbir şey eklemez.",
+  "whyH": "Neden kuruyoruz",
+  "why": "Küçük bir üreticide alıcılar, gümrük müşavirleri ve nakliyeciler arasındaki bütün işi bir iki kişi e-posta, hesap tablosu ve telefonla yürütür. Belgeler, vergiler ve lojistik birbirine dolanır; bu da yurt dışıyla ticarete başlamayı zorlaştırır. Yurt dışındaki alıcılar ise Koreli bir tedarikçiye güvenilip güvenilemeyeceğini ya da malın ulaştığında kaça mal olacağını kolayca öğrenemez. Biz bu iki sorunu birlikte çözen tek bir hizmet kuruyoruz.",
+  "faqH": "Sık sorulan sorular",
+  "faq": [
+    ["Hizmeti kim geliştiriyor ve işletiyor?", "Kore’nin Suwon şehrindeki stüdyo LEESSI LAB (이씨연구실) hizmeti tasarlar, geliştirir ve işletir. İşletme kayıt no. {bizNo}, Kore Uluslararası Ticaret Derneği (KITA) ticaret işletmesi no. {tradeNo}."],
+    ["Alıcılar bir ücret öder mi?", "Hayır. Kayıt, varış maliyeti hesabı ve teklif talepleri yurt dışındaki alıcılar için ücretsizdir."],
+    ["Varış maliyeti nasıl hesaplanır?", "{countries} ülkenin resmî kaynaklardan alınan gümrük vergisi oranları, KDV’si, navlun endeksi ve döviz kurlarıyla hesaplanır. Her sonuç tarihini ve kaynağını gösterir. Planlama amaçlı bir tahmindir; gümrük idaresinin bağlayıcı kararı değildir."],
+    ["Bir tedarikçinin gerçek olduğunu nasıl anlarım?", "Her tedarikçinin faaliyet durumu, ürünleri gösterilmeden önce Kore Ulusal Vergi Servisi’nden kontrol edilir; fabrika kaydı ve ihracat kayıtları da kamu sicillerinde bulunduğu ölçüde kontrol edilir."],
+    ["Ödemeyi nasıl yaparım?", "Ödemeyi doğrudan tedarikçiye yaparsınız; para LEESSI LAB üzerinden geçmez. Hesabın tedarikçi şirket adına olduğunu kontrol eder, teklifte yazan hesap değişirse sizi uyarırız."],
+    ["Tedarikçiler iletişim bilgilerimi görür mü?", "Hayır. Tedarikçilerle uygulama içindeki teklif talepleri ve mesajlar üzerinden görüşürsünüz; yeni mesajlar ayrıca e-postanıza gönderilir."],
+    ["Hangi diller destekleniyor?", "Alıcı ekranı tarayıcınızın dilinde açılır ve {langs} dil arasında değiştirilebilir. Tedarikçilerle mesajlar çevrilir. Üretici ekranı Korecedir."],
+    ["Hangi ürünler kapsanıyor?", "Kalıplar, kesici takımlar, boru bağlantı parçaları, flanşlar, çelik halat, otomotiv parçaları ve elektrik güç ekipmanları dahil 33 kategoride sanayi parçası ve makine. Tedarikçiler kategori kategori ekleniyor."]
+  ],
+  "faqFine": "Hizmetin kullanımı şu belgelere tabidir: {terms} ve {privacy}.",
+  "ctaH": "Ücretsiz başlayın",
+  "ctaP": "Alıcıların yalnızca kaydolması yeterlidir. Ülkenizdeki varış maliyetini görün ve doğrulanmış Koreli üreticilerden teklif isteyin.",
+  "guide": {
+    "title": "Alıcı rehberi",
+    "sub": "İlk ziyaretinizden sipariş takibine kadar, gerçek ekranlarla adım adım.",
+    "kicker": "LEESSI LAB Trade Service · Alıcı rehberi",
+    "desc": "LEESSI LAB Trade Service için adım adım alıcı rehberi: ülkenizi seçin, kaydolun, arayın, varış maliyetini kontrol edin, teklif isteyin ve siparişinizi izleyin.",
+    "tocH": "İçindekiler",
+    "pdf": "PDF olarak indirin",
+    "stepWord": "Adım"
+  },
+  "story": {
+    "title": "Neden kurduk",
+    "h1": "Küçük şirketler de ihracat yapabilsin diye",
+    "sub": "Her şey, kurucumuzun bir kahve makinesi üreticisinde yurt dışı satışa hazırlanırken yaşadıklarıyla başladı.",
+    "kicker": "LEESSI LAB Trade Service · Neden kurduk",
+    "desc": "LEESSI LAB ticaret hizmetini neden kurdu: her şey, kurucunun bir kahve makinesi üreticisinde Alibaba üzerinden yurt dışı satışa hazırlanırken yaşadıklarıyla başladı.",
+    "labelH": "Kurucudan mektup",
+    "labelP": "LEE JUNYEON, LEESSI LAB kurucusu",
+    "sigAlt": "LEE JUNYEON’un imzası",
+    "paras": [
+      "Merhaba. Ben LEESSI LAB’in kurucusu Lee Junyeon. 1998 doğumluyum; onlarca yılını imalata vermiş işletme sahiplerinin yanında benim deneyimim kısa kalır. Bu yüzden burada bir kariyerden değil, bizzat yaşadıklarımdan ve herkesin yeniden kontrol edebileceği kanıtlardan söz etmek istiyorum.",
+      "Kahve makinesi üreten bir şirkette çalışırken, ürünlerini Alibaba’da listeleyerek yurt dışına satmak için hazırlık yapmıştım. Daha tek bir ürün listelenmeden, yapılacak iş beklediğimden çok daha fazlaydı.",
+      "Önce Alibaba’nın eğitimlerine bizzat gittim; yıllık üyeliğin ne kadar tuttuğunu ve karşılığında ne sağladığını kalem kalem çıkardım. Sıra şirketin kararını almaya geldi. Her yıl ödenecek hatırı sayılır bir bedele değer miydi, işi kim üstlenecekti: bu soruların yanıtlarını rapora dökmek de sorumlu kişi olarak bana düşüyordu.",
+      "Karar çıktıktan sonra da iş bitmiyor. İngilizce gelen soruları yanıtlıyor, teklif verebilmek için navlunu ve gümrük vergisini hesaplıyor, anlaşma sağlanınca faturayı ve gümrük belgelerini hazırlıyorsunuz. Büyük bir şirkette bu işi yurt dışı satış ekibi paylaşır; küçük bir şirkette ise tek bir kişi asıl işinin üstüne bunu da sırtlanır.",
+      "Bu süreçte benim için bir şey netleşti. İyi ürünü olan bir şirket, yurt dışına satışı çoğu zaman ürün yüzünden değil, daha başlayamadan katlanması gereken prosedürler ve maliyetler yüzünden erteliyor.",
+      "LEESSI LAB Trade Service’i bu prosedürleri azaltmak için kurduk. Varış fiyatları her ülkenin resmî gümrük tarife cetvelinden ve merkez bankası kurlarından hesaplanır; tedarikçiler de Kore Ulusal Vergi Servisi ve Kore Gümrük İdaresi gibi kurumların kamu kayıtlarıyla kontrol edilir. Tahminlerle değil, yeniden kontrol edilebilen rakamlarla çalışmak, bu hizmeti yürütürken benimsediğimiz ilk ilkedir."
+    ],
+    "fixH": "Biz de böyle kurduk",
+    "fixSub": "Yurt dışı satışın elle yapılan işlerini birer birer hizmetin içine taşıdık.",
+    "fix": [
+      ["Yıllık ücret yok", "Kayıt ve ürün listeleme ücretsizdir; her şirket ilk {free} işleminde ücret ödemez. Kimse eğitime katılmak zorunda kalmasın diye bir kullanım kılavuzu yazdık; ürün listelemede de bizzat ben yardımcı oluyorum."],
+      ["Şirketi ikna etmek", "Ana ekrandaki “Onay raporu”, pazar verileri, vergiler ve maliyetlerle bir ihracat veya ithalat değerlendirme raporu üretir. Kimsenin yönetimine sunacağı dosyayı sıfırdan hazırlaması gerekmez."],
+      ["Teklifler", "Alıcılar ürünleri kendi dillerinde görür, gümrük vergisi ve navlun dahil varış fiyatını kontrol eder, sonra teklif ister. Böylece her teklif için navlun tablolarını ve tarife cetvellerini tek tek taramak gerekmez."],
+      ["Belgeler", "Üretici ekranı Korecedir. Ürün bir kez listelendiğinde verileri doğrudan ticari faturaya ve çeki listesine aktarılır."]
+    ],
+    "endH": "Bundan sonrası",
+    "end": [
+      "Henüz yolun başındayız ve eksik kalan yerler olacaktır. Ama fabrika işini ve yurt dışı işini birlikte yürüten kişinin ne kadar yoğun olduğunu deneyimimden biliyorum. Hedefim, böyle bir şirketin “elemanımız yok, ihracat yapamayız” diyerek baştan vazgeçmemesi.",
+      "Bir yerde takılırsanız veya sorunuz olursa lütfen çekinmeden şu adrese yazın: {email}. Mesajları bizzat okuyup yanıtlıyorum; kendi dilinizde yazabilirsiniz."
+    ],
+    "sign": "LEE JUNYEON, LEESSI LAB kurucusu"
+  }
+}

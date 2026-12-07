@@ -1,0 +1,143 @@
+{
+  "nav": ["O serwisie", "Przewodnik dla kupujących", "Dlaczego go stworzyliśmy", "Przewodnik dla kupujących (PDF)"],
+  "crumb": "Projekty",
+  "desc": "LEESSI LAB Trade Service łączy zweryfikowanych koreańskich producentów z kupującymi z zagranicy i pokazuje koszt dostawy do Twojego kraju jeszcze przed zamówieniem. Dla kupujących bezpłatnie.",
+  "intro": "Platforma eksportowo-importowa zaplanowana, zbudowana i prowadzona przez LEESSI LAB. Kupujący z zagranicy widzą formy, narzędzia, elementy rurociągów i części maszyn od zweryfikowanych koreańskich dostawców wraz z kosztem dostawy do własnego kraju, a producenci obsługują oferty, dokumenty i odprawę celną na tym samym ekranie.",
+  "open": "Otwórz serwis",
+  "stats": [
+    ["{countries} kraje", "Koszt dostawy z cłem, VAT i frachtem"],
+    ["{langs} języków", "Ekrany kupującego są przetłumaczone"],
+    ["Bezpłatnie", "Kupujący nie ponoszą żadnych opłat"],
+    ["Sprawdzeni", "Dostawcy są weryfikowani w koreańskich rejestrach podatkowych przed publikacją"]
+  ],
+  "whoH": "Kupujący i producenci widzą tę samą transakcję",
+  "buyers": {
+    "tag": "Dla kupujących z zagranicy",
+    "h": "Kupujący z zagranicy",
+    "lead": "Dostawcę wybierasz we własnym języku, od razu widząc cenę z kosztem dostawy.",
+    "list": [
+      "Koszt dostawy dla {countries} krajów: cło, VAT, fracht i kurs walut są już zsumowane.",
+      "Widoczni są wyłącznie dostawcy, którzy przeszli weryfikację firmy i kontrolę produktów.",
+      "Jeśli nic nie pasuje, możesz opublikować zapytanie zakupowe i porównać otrzymane oferty według kosztu dostawy.",
+      "Płacisz bezpośrednio dostawcy, na sprawdzony przez nas rachunek bankowy, a o każdej zmianie tego rachunku informujemy. Kupujący nie ponoszą żadnych opłat."
+    ],
+    "note": "Ekran otwiera się w języku przeglądarki i można go przełączać między {langs} językami."
+  },
+  "makers": {
+    "tag": "Dla koreańskich producentów",
+    "h": "Koreańscy producenci",
+    "lead": "Mogą handlować z kupującymi z zagranicy nawet bez działu eksportu.",
+    "list": [
+      "Numer rejestracji działalności jest od razu sprawdzany w rejestrach koreańskiej Krajowej Służby Podatkowej.",
+      "Po przesłaniu zdjęć produktu AI przygotowuje projekt opisu: nazwę produktu, propozycje kodów HS i specyfikację.",
+      "Zapytania kupujących, zapytania zakupowe, oferty i zamówienia eksportowe są obsługiwane na jednym ekranie, a oferty podpisuje się w aplikacji.",
+      "Faktury handlowe i listy pakowe powstają automatycznie, a spedytorzy i agenci celni wpisują wyniki swojej pracy przez link roboczy."
+    ],
+    "note": "Ekran producenta jest w języku koreańskim. Wiadomości między Tobą a dostawcą są tłumaczone."
+  },
+  "screensH": "Działający serwis",
+  "screensSub": "To pierwszy ekran app.leessilab.com. Ten sam serwis otwiera się po koreańsku dla producentów i w języku przeglądarki dla kupujących.",
+  "capKo": "Co widzi koreański producent",
+  "capBuyer": "Co widzi kupujący",
+  "altKo": "Pierwszy ekran app.leessilab.com w języku koreańskim",
+  "altBuyer": "Pierwszy ekran app.leessilab.com dla kupujących",
+  "featH": "Główne funkcje",
+  "features": [
+    ["Zweryfikowani dostawcy", "Status działalności każdego dostawcy jest automatycznie sprawdzany w koreańskiej Krajowej Służbie Podatkowej, a następnie porównywany z rejestracją zakładu, danymi o zamówieniach publicznych i zgłoszeniach eksportowych oraz z dokumentami firmy. Każdy produkt przed publikacją sprawdza operator."],
+    ["Koszt dostawy", "Cło, cła dodatkowe, VAT, fracht i kursy walut pochodzą z oficjalnych źródeł, a przy każdej kwocie podana jest data i źródło."],
+    ["Zapytania zakupowe", "Wystarczy opisać, czego szukasz. Dostawcy, którzy mogą to wykonać, otrzymują powiadomienie i odpowiadają, podając cenę i termin realizacji."],
+    ["Oferty porównywane według kosztu dostawy", "Oferty kilku dostawców są zestawiane według kosztu dostawy, dzięki czemu porównujesz kwoty, które faktycznie zapłacisz po dotarciu towaru."],
+    ["Podpisane oferty", "Ofertę podpisują w aplikacji obie strony, a Twój podpis potwierdza zamówienie."],
+    ["Zweryfikowany rachunek bankowy", "Płacisz bezpośrednio dostawcy. Sprawdzamy, czy rachunek jest prowadzony na firmę dostawcy, i informujemy, jeśli zmieni się on w trakcie zamówienia."],
+    ["Dokumenty", "Faktura handlowa i lista pakowa powstają z danych transakcji wprowadzonych tylko raz i można je otworzyć na ekranie zamówienia."],
+    ["Śledzenie zamówienia i wysyłki", "Na ekranie zamówienia można śledzić etapy produkcji, dokumenty przewozowe, wyjście i przybycie przesyłki."],
+    ["Historia transakcji", "Wszystko pozostaje w historii: od pierwszego zapytania, przez oferty i zamówienie eksportowe, po płatność."]
+  ],
+  "stepsH": "Jak to działa",
+  "steps": [
+    ["Otwórz aplikację", "Wejdź na app.leessilab.com, wybierz „Chcę kupić” i ustaw kraj importu."],
+    ["Zarejestruj się", "Podaj nazwę firmy, kraj i adres e-mail. Twój numer telefonu i e-mail nie są pokazywane dostawcom."],
+    ["Wyszukaj lub opublikuj zapytanie", "Można szukać po nazwie części, numerze modelu lub kodzie HS albo opublikować zapytanie zakupowe z rysunkiem lub specyfikacją."],
+    ["Porównaj i zamów", "Porównaj oferty według kosztu dostawy, uzgodnij warunki w aplikacji i śledź dokumenty oraz wysyłkę aż do dostawy."]
+  ],
+  "focusH": "Co można zamówić",
+  "focusSub": "Obejmujemy 33 kategorie części przemysłowych i maszyn, które Korea już eksportuje na dużą skalę.",
+  "groups": [
+    ["Narzędzia skrawające", "Frezy trzpieniowe i 5 innych kategorii"],
+    ["Rurociągi i liny", "Kołnierze i 4 inne kategorie"],
+    ["Formy i obróbka precyzyjna", "Formy wtryskowe i 3 inne kategorie"],
+    ["Części samochodowe", "Części silnika i 3 inne kategorie"],
+    ["Maszyny budowlane", "Młoty hydrauliczne i 3 inne kategorie"],
+    ["Urządzenia energetyczne", "Transformatory i 2 inne kategorie"],
+    ["Obrabiarki", "Tokarki CNC i 2 inne kategorie"],
+    ["Spawalnictwo", "Spawarki i 1 inna kategoria"],
+    ["Urządzenia przemysłowe", "Pompy próżniowe i 1 inna kategoria"]
+  ],
+  "focusNote": "33 kategorie, 43 kody HS. Dla każdej kategorii publikujemy statystyki eksportu koreańskiej służby celnej z ostatnich 12 miesięcy oraz przykładowe ceny z kosztem dostawy według kraju.",
+  "focusLink": "Przeglądaj kategorie",
+  "priceH": "Dla kupujących bezpłatnie. Dostawcy płacą dopiero po zakończonej transakcji",
+  "price": [
+    ["Kupujący z zagranicy", "Bezpłatnie", "Rejestracja, obliczenie kosztu dostawy i zapytania ofertowe są bezpłatne."],
+    ["Rejestracja dostawcy i publikacja produktów", "Bezpłatnie", "Bez opłaty wpisowej, opłaty za publikację i opłat reklamowych."],
+    ["Pierwsze transakcje dostawcy", "{free} bez prowizji", "Żaden dostawca nie płaci prowizji od pierwszych {free} zakończonych transakcji."],
+    ["Kolejne zakończone transakcje", "{rate}", "Płaci dostawca, od wartości towaru na fakturze handlowej. Minimum {min} i maksimum {max} za transakcję, nie więcej niż {cap} rocznie na firmę."]
+  ],
+  "priceNote": "Prowizję pobieramy od dostawcy dopiero wtedy, gdy otrzyma on od Ciebie pełną płatność. LEESSI LAB niczego nie dolicza do Twojej ceny.",
+  "whyH": "Dlaczego to budujemy",
+  "why": "U małego producenta jedna lub dwie osoby załatwiają wszystko między kupującymi, agentami celnymi i spedytorami: e-mailem, w arkuszu kalkulacyjnym i przez telefon. Dokumenty, cła i logistyka splatają się ze sobą, przez co trudno rozpocząć handel z zagranicą. Kupującym z zagranicy trudno z kolei ocenić, czy koreańskiemu dostawcy można zaufać i ile towar będzie kosztował po dotarciu na miejsce. Budujemy jeden serwis, który rozwiązuje oba te problemy.",
+  "faqH": "Często zadawane pytania",
+  "faq": [
+    ["Kto tworzy i prowadzi serwis?", "LEESSI LAB (이씨연구실), studio z Suwon w Korei, planuje go, rozwija i prowadzi. Numer rejestracji działalności: {bizNo}, numer przedsiębiorcy handlu zagranicznego w Koreańskim Stowarzyszeniu Handlu Międzynarodowego (KITA): {tradeNo}."],
+    ["Czy kupujący coś płacą?", "Nie. Rejestracja, obliczenie kosztu dostawy i zapytania ofertowe są dla kupujących z zagranicy bezpłatne."],
+    ["Jak obliczany jest koszt dostawy?", "Na podstawie stawek celnych, VAT, indeksu frachtowego i kursów walut dla {countries} krajów, pobieranych z oficjalnych źródeł. Przy każdym wyniku podana jest data i źródło. Jest to szacunek do celów planowania, a nie wiążąca decyzja organów celnych."],
+    ["Skąd wiadomo, że dostawca istnieje naprawdę?", "Status działalności każdego dostawcy jest sprawdzany w koreańskiej Krajowej Służbie Podatkowej, zanim jego produkty zostaną pokazane, a rejestracja zakładu i dane eksportowe są sprawdzane tam, gdzie udostępniają je rejestry publiczne."],
+    ["Jak się płaci?", "Płacisz bezpośrednio dostawcy; pieniądze nie przechodzą przez LEESSI LAB. Sprawdzamy, czy rachunek jest prowadzony na firmę dostawcy, i informujemy, jeśli rachunek podany w ofercie ulegnie zmianie."],
+    ["Czy dostawcy zobaczą moje dane kontaktowe?", "Nie. Z dostawcami kontaktujesz się przez zapytania ofertowe i wiadomości w aplikacji, a nowe wiadomości są dodatkowo wysyłane na Twój adres e-mail."],
+    ["Jakie języki są obsługiwane?", "Ekran kupującego otwiera się w języku przeglądarki i można go przełączać między {langs} językami. Wiadomości wymieniane z dostawcami są tłumaczone. Ekran producenta jest w języku koreańskim."],
+    ["Jakie produkty są dostępne?", "33 kategorie części przemysłowych i maszyn, w tym formy, narzędzia skrawające, kształtki rurowe, kołnierze, liny stalowe, części samochodowe i urządzenia energetyczne. Dostawców dodajemy kategoria po kategorii."]
+  ],
+  "faqFine": "Korzystanie z serwisu podlega następującym dokumentom: {terms} oraz {privacy}.",
+  "ctaH": "Zacznij bezpłatnie",
+  "ctaP": "Kupującym wystarczy rejestracja. Sprawdź koszt dostawy do swojego kraju i poproś o oferty zweryfikowanych koreańskich producentów.",
+  "guide": {
+    "title": "Przewodnik dla kupujących",
+    "sub": "Od pierwszej wizyty po śledzenie zamówienia, krok po kroku, na rzeczywistych ekranach.",
+    "kicker": "LEESSI LAB Trade Service · Przewodnik dla kupujących",
+    "desc": "Przewodnik krok po kroku dla kupujących w LEESSI LAB Trade Service: wybór kraju, rejestracja, wyszukiwanie, sprawdzenie kosztu dostawy, zapytania ofertowe i śledzenie zamówienia.",
+    "tocH": "Spis treści",
+    "pdf": "Pobierz jako PDF",
+    "stepWord": "Krok"
+  },
+  "story": {
+    "title": "Dlaczego go stworzyliśmy",
+    "h1": "Żeby małe firmy też mogły eksportować",
+    "sub": "Wszystko zaczęło się od tego, przez co nasz założyciel przeszedł, przygotowując sprzedaż zagraniczną u producenta ekspresów do kawy.",
+    "kicker": "LEESSI LAB Trade Service · Dlaczego go stworzyliśmy",
+    "desc": "Dlaczego LEESSI LAB stworzyło swój serwis handlowy: zaczęło się od doświadczeń założyciela, który u producenta ekspresów do kawy przygotowywał sprzedaż zagraniczną na Alibaba.",
+    "labelH": "List od założyciela",
+    "labelP": "LEE JUNYEON, założyciel LEESSI LAB",
+    "sigAlt": "Podpis: LEE JUNYEON",
+    "paras": [
+      "Dzień dobry. Nazywam się Lee Junyeon i jestem założycielem LEESSI LAB. Urodziłem się w 1998 roku i w porównaniu z właścicielami firm, którzy w produkcji spędzili dziesiątki lat, moje doświadczenie jest krótkie. Dlatego zamiast o karierze chciałbym tu mówić o tym, przez co sam przeszedłem, i o dowodach, które każdy może ponownie sprawdzić.",
+      "Pracując w firmie produkującej ekspresy do kawy, przygotowywałem kiedyś sprzedaż jej produktów za granicę przez wystawienie ich na Alibaba. Jeszcze zanim pojawił się tam pierwszy produkt, pracy było znacznie więcej, niż się spodziewałem.",
+      "Najpierw osobiście chodziłem na szkolenia Alibaba i punkt po punkcie ustalałem, ile kosztuje roczne członkostwo i co się za to otrzymuje. Potem trzeba było uzyskać decyzję firmy. Czy warto co roku ponosić znaczny koszt i kto będzie za to odpowiadał: ujęcie tych odpowiedzi w raporcie również należało do mnie jako osoby odpowiedzialnej.",
+      "Po decyzji praca wcale się nie kończy. Trzeba odpowiadać na zapytania przychodzące po angielsku, wyliczać fracht i cło, żeby przygotować ofertę, a po zawarciu transakcji sporządzać fakturę i dokumenty celne. W dużej firmie tę pracę dzieliłby między siebie dział sprzedaży zagranicznej; w małej dźwiga ją jedna osoba, obok swoich głównych obowiązków.",
+      "W trakcie tego wszystkiego jedno stało się dla mnie jasne. Firma z dobrym produktem często odkłada sprzedaż za granicę nie z powodu produktu, lecz z powodu procedur i kosztów, przez które musi przejść, zanim w ogóle zacznie.",
+      "LEESSI LAB Trade Service stworzyliśmy po to, żeby te procedury ograniczyć. Ceny z kosztem dostawy są obliczane na podstawie oficjalnych taryf celnych poszczególnych państw i kursów banków centralnych, a dostawcy są sprawdzani w rejestrach publicznych, między innymi koreańskiej Krajowej Służby Podatkowej i Koreańskiej Służby Celnej. Praca na liczbach, które można ponownie sprawdzić, a nie na domysłach, to pierwsza zasada, według której prowadzimy ten serwis."
+    ],
+    "fixH": "Dlatego zbudowaliśmy to właśnie tak",
+    "fixSub": "Krok po kroku przenieśliśmy do serwisu praktyczną pracę związaną ze sprzedażą zagraniczną.",
+    "fix": [
+      ["Bez opłaty rocznej", "Rejestracja i publikacja produktów są bezpłatne, a żadna firma nie płaci prowizji od pierwszych {free} transakcji. Napisaliśmy instrukcję obsługi, żeby nikt nie musiał chodzić na szkolenia, a przy publikacji produktów pomagam osobiście."],
+      ["Przekonanie firmy", "Funkcja „Raport do zatwierdzenia” na ekranie głównym tworzy raport oceny eksportu lub importu z danymi rynkowymi, cłami i kosztami. Nikt nie musi przygotowywać materiałów dla kierownictwa od zera."],
+      ["Oferty", "Kupujący oglądają produkty we własnym języku, sprawdzają cenę z kosztem dostawy, obejmującą cło i fracht, i dopiero wtedy proszą o ofertę. Odpada przeszukiwanie tabel frachtowych i taryf celnych przy każdej ofercie."],
+      ["Dokumenty", "Ekran producenta jest w języku koreańskim. Po opublikowaniu produktu jego dane trafiają bezpośrednio do faktury handlowej i listy pakowej."]
+    ],
+    "endH": "Co dalej",
+    "end": [
+      "Jesteśmy wciąż na wczesnym etapie i nie wszystko będzie jeszcze dopracowane. Wiem jednak z doświadczenia, jak zajęta jest osoba, która łączy pracę w zakładzie z obsługą zagranicy. Moim celem jest, żeby taka firma nigdy nie rezygnowała z góry, mówiąc „nie mamy ludzi, więc nie możemy eksportować”.",
+      "Jeśli coś sprawi Ci trudność albo pojawi się pytanie, śmiało napisz na adres {email}. Wiadomości czytam i odpowiadam na nie osobiście; możesz pisać we własnym języku."
+    ],
+    "sign": "LEE JUNYEON, założyciel LEESSI LAB"
+  }
+}

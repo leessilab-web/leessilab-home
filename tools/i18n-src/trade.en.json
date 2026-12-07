@@ -1,0 +1,143 @@
+{
+  "nav": ["About the service", "Buyer guide", "Why we built it", "Buyer guide PDF"],
+  "crumb": "Projects",
+  "desc": "LEESSI LAB Trade Service connects verified Korean manufacturers with overseas buyers and shows the landed cost in your country before you order. Free for buyers.",
+  "intro": "An export–import platform planned, built and run by LEESSI LAB. Overseas buyers see moulds, tools, piping parts and machinery parts from verified Korean suppliers at the landed cost in their own country, and manufacturers handle quotes, documents and customs on the same screen.",
+  "open": "Open the service",
+  "stats": [
+    ["{countries} countries", "Landed cost with duty, VAT and freight"],
+    ["{langs} languages", "Buyer screens translated"],
+    ["Free", "No fees for buyers"],
+    ["Checked", "Suppliers verified against Korean tax records before listing"]
+  ],
+  "whoH": "Buyers and manufacturers look at the same deal",
+  "buyers": {
+    "tag": "For overseas buyers",
+    "h": "Overseas buyers",
+    "lead": "Choose a supplier in your own language, with the landed price in front of you.",
+    "list": [
+      "See the landed cost for {countries} countries: duty, VAT, freight and exchange rate added up.",
+      "Only suppliers that passed a business check and a product review are shown.",
+      "If nothing fits, post a purchase request and compare the quotes you receive by landed cost.",
+      "You pay the supplier directly, to a bank account we have checked, and we alert you if that account changes. There is no fee for buyers."
+    ],
+    "note": "The screen opens in your browser's language, and you can switch between {langs} languages."
+  },
+  "makers": {
+    "tag": "For Korean manufacturers",
+    "h": "Korean manufacturers",
+    "lead": "They can trade with overseas buyers even without an export team.",
+    "list": [
+      "A business registration number is checked at once against Korean National Tax Service records.",
+      "When they upload product photos, AI drafts the listing: product name, HS code candidates and specifications.",
+      "Buyer enquiries, purchase requests, quotes and export orders are managed on one screen, and quotations are signed inside the app.",
+      "Commercial invoices and packing lists are generated automatically, and forwarders and customs brokers enter their results through a work link."
+    ],
+    "note": "The manufacturer's screen is in Korean. Messages between you and the supplier are translated."
+  },
+  "screensH": "The live service",
+  "screensSub": "This is the first screen of app.leessilab.com. The same service opens in Korean for manufacturers and in the browser's language for buyers.",
+  "capKo": "What a Korean manufacturer sees",
+  "capBuyer": "What a buyer sees",
+  "altKo": "app.leessilab.com first screen in Korean",
+  "altBuyer": "app.leessilab.com first screen for buyers",
+  "featH": "Main features",
+  "features": [
+    ["Verified suppliers", "Each supplier's business status is checked automatically with the Korean National Tax Service, then compared with factory registration, public procurement and export declaration records and its documents. An operator reviews every product before it is listed."],
+    ["Landed cost", "Duty, additional duties, VAT, freight and exchange rates are taken from official sources, and every figure is shown with its date and source."],
+    ["Purchase requests", "Post what you are looking for. Suppliers that can make it are notified and reply with a price and lead time."],
+    ["Quotes compared by landed cost", "Quotes from several suppliers are lined up on a landed-cost basis, so you compare what you will actually pay on arrival."],
+    ["Signed quotations", "The quotation is signed inside the app by both sides, and your signature confirms the order."],
+    ["Verified bank account", "You pay the supplier directly. We check that the account is in the supplier company's name and alert you if it changes during an order."],
+    ["Documents", "The commercial invoice and packing list are created from the deal data entered once, and you can open them from your order screen."],
+    ["Order and shipment tracking", "Follow production steps, shipping documents, departure and arrival from your order screen."],
+    ["Deal record", "Everything from the first enquiry to quotes, the export order and payment stays on record."]
+  ],
+  "stepsH": "How it works",
+  "steps": [
+    ["Open the app", "Go to app.leessilab.com, choose “I want to buy” and set your import country."],
+    ["Sign up", "Enter your company name, country and email. Your phone number and email are not shown to suppliers."],
+    ["Search or post a request", "Search by part name, model number or HS code, or post a purchase request with your drawing or specification."],
+    ["Compare and order", "Compare quotes by landed cost, agree the terms in the app and follow documents and shipment to delivery."]
+  ],
+  "focusH": "What you can source",
+  "focusSub": "We cover 33 categories of industrial parts and machinery that Korea already exports in volume.",
+  "groups": [
+    ["Cutting tools", "End mills and 5 more"],
+    ["Piping and wire", "Flanges and 4 more"],
+    ["Moulds and precision machining", "Injection moulds and 3 more"],
+    ["Automotive parts", "Engine parts and 3 more"],
+    ["Construction machinery", "Hydraulic breakers and 3 more"],
+    ["Power equipment", "Transformers and 2 more"],
+    ["Machine tools", "CNC lathes and 2 more"],
+    ["Welding", "Welding machines and 1 more"],
+    ["Industrial equipment", "Vacuum pumps and 1 more"]
+  ],
+  "focusNote": "33 categories, 43 HS codes. For each category we publish Korean customs export statistics for the last 12 months and example landed prices by country.",
+  "focusLink": "Browse the categories",
+  "priceH": "Free for buyers. Suppliers pay only when a deal is completed",
+  "price": [
+    ["Overseas buyers", "Free", "Sign-up, landed-cost calculation and quote requests are all free."],
+    ["Supplier sign-up and listing", "Free", "No joining fee, listing fee or advertising fee."],
+    ["A supplier's first deals", "{free} free", "Each supplier pays no fee on its first {free} completed deals."],
+    ["Completed deals after that", "{rate}", "Paid by the supplier on the commercial-invoice value of the goods. Minimum {min} and maximum {max} per deal, capped at {cap} a year per company."]
+  ],
+  "priceNote": "The fee is charged to the supplier only after it has received your full payment. Nothing is added to your price by LEESSI LAB.",
+  "whyH": "Why we are building it",
+  "why": "At a small manufacturer, one or two people handle everything between buyers, customs brokers and forwarders by email, spreadsheet and phone. Documents, duties and logistics are tangled together, which makes it hard to start trading overseas. Overseas buyers, for their part, cannot easily tell whether a Korean supplier can be trusted or what the goods will cost once they arrive. We are building one service that solves both problems.",
+  "faqH": "Frequently asked questions",
+  "faq": [
+    ["Who builds and runs the service?", "LEESSI LAB (이씨연구실), a studio in Suwon, Korea, plans, develops and operates it. Business registration no. {bizNo}, Korea International Trade Association trade business no. {tradeNo}."],
+    ["Do buyers pay anything?", "No. Sign-up, landed-cost calculation and quote requests are free for overseas buyers."],
+    ["How is the landed cost calculated?", "From the tariff rates, VAT, freight index and exchange rates of {countries} countries, taken from official sources. Each result shows its date and source. It is an estimate for planning and not a customs ruling."],
+    ["How do I know a supplier is real?", "Every supplier's business status is checked with the Korean National Tax Service before its products are shown, and factory registration and export records are checked where public registries hold them."],
+    ["How do I pay?", "You pay the supplier directly; the money does not pass through LEESSI LAB. We check that the account is in the supplier company's name and alert you if the account written on the quotation changes."],
+    ["Will suppliers see my contact details?", "No. You talk to suppliers through quote requests and messages inside the app, and new messages are also sent to you by email."],
+    ["Which languages are supported?", "The buyer screen opens in your browser's language and can be switched between {langs} languages. Messages with suppliers are translated. The manufacturer's screen is in Korean."],
+    ["Which products are covered?", "33 categories of industrial parts and machinery, including moulds, cutting tools, pipe fittings, flanges, wire rope, automotive parts and power equipment. Suppliers are being added category by category."]
+  ],
+  "faqFine": "Use of the service is subject to the {terms} and the {privacy}.",
+  "ctaH": "Start for free",
+  "ctaP": "Buyers only need to sign up. See the landed cost in your country and request quotes from verified Korean manufacturers.",
+  "guide": {
+    "title": "Buyer guide",
+    "sub": "From your first visit to following an order, step by step with the real screens.",
+    "kicker": "LEESSI LAB Trade Service · Buyer guide",
+    "desc": "Step-by-step buyer guide to the LEESSI LAB Trade Service: choose your country, sign up, search, check the landed cost, request quotes and follow your order.",
+    "tocH": "Contents",
+    "pdf": "Download as PDF",
+    "stepWord": "Step"
+  },
+  "story": {
+    "title": "Why we built it",
+    "h1": "So that small companies can export too",
+    "sub": "It began with what our founder went through preparing overseas sales at a coffee-machine manufacturer.",
+    "kicker": "LEESSI LAB Trade Service · Why we built it",
+    "desc": "Why LEESSI LAB built its trade service: it began with what the founder went through preparing overseas sales on Alibaba at a coffee-machine manufacturer.",
+    "labelH": "A letter from the founder",
+    "labelP": "LEE JUNYEON, founder of LEESSI LAB",
+    "sigAlt": "Signature of LEE JUNYEON",
+    "paras": [
+      "Hello. I am Lee Junyeon, the founder of LEESSI LAB. I was born in 1998, and next to the owners who have spent decades in manufacturing, my experience is short. So instead of a career, I would like to speak here from what I went through myself, and from evidence that anyone can check again.",
+      "While working at a company that makes coffee machines, I once prepared to sell its products overseas by listing them on Alibaba. Even before a single product was listed, there was far more to do than I had expected.",
+      "First I went to Alibaba's training sessions in person and worked out, item by item, how much the annual membership cost and what it bought. Next came getting the company's decision. Whether it was worth a considerable cost every year, and who would be in charge: turning those answers into a report was also my job as the person responsible.",
+      "Even after the decision, the work does not end. You answer enquiries that arrive in English, work out freight and duty to give a quote, and once a deal is made you prepare the invoice and customs documents. At a large company an overseas sales team would share this work; at a small one, a single person carries it on top of their main job.",
+      "In that process one thing became clear to me. A company with a good product often puts off selling overseas not because of the product, but because of the procedures and costs it has to go through before it can even start.",
+      "We built the LEESSI LAB Trade Service to cut those procedures down. Landed prices are calculated from each government's official tariff schedule and central-bank exchange rates, and suppliers are checked against public records such as those of the Korean National Tax Service and the Korea Customs Service. Working with numbers that can be checked again, and not with guesses, is the first principle on which we run this service."
+    ],
+    "fixH": "So this is how we built it",
+    "fixSub": "One by one, we moved the hands-on work of overseas sales into the service.",
+    "fix": [
+      ["No annual fee", "Sign-up and product listing are free, and each company pays no fee on its first {free} deals. We wrote a user guide so that nobody has to attend training, and I help with listing myself."],
+      ["Convincing the company", "The “Approval report” on the home screen produces an export or import review report with market data, duties and costs. Nobody has to build the material for their management from scratch."],
+      ["Quotes", "Buyers view products in their own language, check the landed price including duty and freight, and then request a quote. That cuts out digging through freight tables and tariff schedules for every quote."],
+      ["Documents", "The manufacturer's screen is in Korean. Once a product is listed, its data flows straight into the commercial invoice and packing list."]
+    ],
+    "endH": "From here",
+    "end": [
+      "We are still at an early stage, and some things will fall short. But I know from experience how busy the person is who carries factory work and overseas work together. My goal is that such a company never gives up in advance, saying “we don't have the people, so we can't export”.",
+      "If you get stuck or have a question, please feel free to write to {email}. I read and answer the messages myself, and you are welcome to write in your own language."
+    ],
+    "sign": "LEE JUNYEON, founder of LEESSI LAB"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "nav": ["Giới thiệu dịch vụ", "Hướng dẫn cho người mua", "Vì sao chúng tôi xây dựng", "Hướng dẫn cho người mua (PDF)"],
+  "crumb": "Dự án",
+  "desc": "LEESSI LAB Trade Service kết nối các nhà sản xuất Hàn Quốc đã xác minh với người mua nước ngoài và cho bạn thấy giá về đến nơi tại nước mình trước khi đặt hàng. Miễn phí cho người mua.",
+  "intro": "Nền tảng xuất nhập khẩu do LEESSI LAB lên kế hoạch, phát triển và vận hành. Người mua nước ngoài xem khuôn mẫu, dụng cụ, phụ kiện đường ống và chi tiết máy của các nhà cung cấp Hàn Quốc đã xác minh theo giá về đến nơi tại nước mình, còn nhà sản xuất xử lý báo giá, chứng từ và thủ tục hải quan trên cùng một màn hình.",
+  "open": "Mở dịch vụ",
+  "stats": [
+    ["{countries} quốc gia", "Giá về đến nơi gồm thuế nhập khẩu, thuế GTGT và cước vận chuyển"],
+    ["{langs} ngôn ngữ", "Màn hình người mua đã được dịch"],
+    ["Miễn phí", "Người mua không mất phí"],
+    ["Đã kiểm tra", "Nhà cung cấp được đối chiếu với hồ sơ thuế Hàn Quốc trước khi đăng"]
+  ],
+  "whoH": "Người mua và nhà sản xuất cùng nhìn một giao dịch",
+  "buyers": {
+    "tag": "Dành cho người mua nước ngoài",
+    "h": "Người mua nước ngoài",
+    "lead": "Chọn nhà cung cấp bằng ngôn ngữ của bạn, với giá về đến nơi ngay trước mắt.",
+    "list": [
+      "Xem giá về đến nơi cho {countries} quốc gia: đã cộng thuế nhập khẩu, thuế GTGT, cước vận chuyển và tỷ giá.",
+      "Chỉ hiển thị những nhà cung cấp đã qua kiểm tra doanh nghiệp và duyệt sản phẩm.",
+      "Nếu chưa có sản phẩm phù hợp, hãy đăng yêu cầu mua hàng và so sánh các báo giá nhận được theo giá về đến nơi.",
+      "Bạn thanh toán trực tiếp cho nhà cung cấp, vào tài khoản ngân hàng mà chúng tôi đã kiểm tra, và chúng tôi sẽ cảnh báo nếu tài khoản đó thay đổi. Người mua không mất phí."
+    ],
+    "note": "Màn hình mở theo ngôn ngữ trình duyệt của bạn, và bạn có thể chuyển đổi giữa {langs} ngôn ngữ."
+  },
+  "makers": {
+    "tag": "Dành cho nhà sản xuất Hàn Quốc",
+    "h": "Nhà sản xuất Hàn Quốc",
+    "lead": "Họ có thể giao dịch với người mua nước ngoài dù không có bộ phận xuất khẩu.",
+    "list": [
+      "Mã số đăng ký kinh doanh được đối chiếu ngay với hồ sơ của Cục Thuế Quốc gia Hàn Quốc.",
+      "Khi họ tải ảnh sản phẩm lên, AI soạn sẵn nội dung đăng: tên sản phẩm, các mã HS có thể áp dụng và thông số kỹ thuật.",
+      "Câu hỏi của người mua, yêu cầu mua hàng, báo giá và đơn hàng xuất khẩu được quản lý trên một màn hình, và báo giá được ký ngay trong ứng dụng.",
+      "Hóa đơn thương mại và phiếu đóng gói được tạo tự động, còn công ty giao nhận và đại lý hải quan nhập kết quả của mình qua một đường liên kết công việc."
+    ],
+    "note": "Màn hình của nhà sản xuất bằng tiếng Hàn. Tin nhắn giữa bạn và nhà cung cấp được dịch."
+  },
+  "screensH": "Dịch vụ đang hoạt động",
+  "screensSub": "Đây là màn hình đầu tiên của app.leessilab.com. Cùng một dịch vụ mở bằng tiếng Hàn cho nhà sản xuất và bằng ngôn ngữ trình duyệt cho người mua.",
+  "capKo": "Màn hình nhà sản xuất Hàn Quốc nhìn thấy",
+  "capBuyer": "Màn hình người mua nhìn thấy",
+  "altKo": "Màn hình đầu tiên của app.leessilab.com bằng tiếng Hàn",
+  "altBuyer": "Màn hình đầu tiên của app.leessilab.com dành cho người mua",
+  "featH": "Tính năng chính",
+  "features": [
+    ["Nhà cung cấp đã xác minh", "Tình trạng kinh doanh của từng nhà cung cấp được kiểm tra tự động với Cục Thuế Quốc gia Hàn Quốc, sau đó đối chiếu với hồ sơ đăng ký nhà máy, đấu thầu công, tờ khai xuất khẩu và giấy tờ của doanh nghiệp. Nhân viên vận hành duyệt từng sản phẩm trước khi đăng."],
+    ["Giá về đến nơi", "Thuế nhập khẩu, thuế bổ sung, thuế GTGT, cước vận chuyển và tỷ giá được lấy từ nguồn chính thức, và mỗi con số đều ghi rõ ngày và nguồn."],
+    ["Yêu cầu mua hàng", "Đăng thứ bạn đang tìm. Những nhà cung cấp có thể sản xuất sẽ nhận thông báo và trả lời kèm giá và thời gian giao hàng."],
+    ["So sánh báo giá theo giá về đến nơi", "Báo giá của nhiều nhà cung cấp được xếp cạnh nhau theo giá về đến nơi, để bạn so sánh số tiền thực sự phải trả khi hàng về."],
+    ["Báo giá có chữ ký", "Hai bên ký báo giá ngay trong ứng dụng, và chữ ký của bạn xác nhận đơn hàng."],
+    ["Tài khoản ngân hàng đã xác minh", "Bạn thanh toán trực tiếp cho nhà cung cấp. Chúng tôi kiểm tra tài khoản có đứng tên công ty cung cấp hay không và cảnh báo nếu tài khoản thay đổi trong lúc đơn hàng đang thực hiện."],
+    ["Chứng từ", "Hóa đơn thương mại và phiếu đóng gói được lập từ dữ liệu giao dịch chỉ nhập một lần, và bạn có thể mở chúng từ màn hình đơn hàng."],
+    ["Theo dõi đơn hàng và lô hàng", "Theo dõi các bước sản xuất, chứng từ vận chuyển, ngày khởi hành và ngày đến từ màn hình đơn hàng."],
+    ["Hồ sơ giao dịch", "Mọi thứ đều được lưu lại, từ câu hỏi đầu tiên đến báo giá, đơn hàng xuất khẩu và thanh toán."]
+  ],
+  "stepsH": "Cách hoạt động",
+  "steps": [
+    ["Mở ứng dụng", "Vào app.leessilab.com, chọn “Tôi muốn mua” và chọn quốc gia nhập khẩu của bạn."],
+    ["Đăng ký", "Nhập tên công ty, quốc gia và email. Số điện thoại và email của bạn không hiển thị cho nhà cung cấp."],
+    ["Tìm kiếm hoặc đăng yêu cầu", "Tìm theo tên linh kiện, mã model hoặc mã HS, hoặc đăng yêu cầu mua hàng kèm bản vẽ hay thông số kỹ thuật."],
+    ["So sánh và đặt hàng", "So sánh báo giá theo giá về đến nơi, thống nhất điều khoản trong ứng dụng và theo dõi chứng từ, lô hàng cho đến khi nhận hàng."]
+  ],
+  "focusH": "Bạn có thể tìm mua những gì",
+  "focusSub": "Chúng tôi bao quát 33 nhóm linh kiện công nghiệp và máy móc mà Hàn Quốc đang xuất khẩu với số lượng lớn.",
+  "groups": [
+    ["Dụng cụ cắt", "Dao phay ngón và 5 nhóm khác"],
+    ["Đường ống và dây cáp", "Mặt bích và 4 nhóm khác"],
+    ["Khuôn mẫu và gia công chính xác", "Khuôn ép nhựa và 3 nhóm khác"],
+    ["Phụ tùng ô tô", "Chi tiết động cơ và 3 nhóm khác"],
+    ["Máy xây dựng", "Búa phá đá thủy lực và 3 nhóm khác"],
+    ["Thiết bị điện lực", "Máy biến áp và 2 nhóm khác"],
+    ["Máy công cụ", "Máy tiện CNC và 2 nhóm khác"],
+    ["Hàn", "Máy hàn và 1 nhóm khác"],
+    ["Thiết bị công nghiệp", "Bơm chân không và 1 nhóm khác"]
+  ],
+  "focusNote": "33 nhóm hàng, 43 mã HS. Với mỗi nhóm, chúng tôi công bố số liệu thống kê xuất khẩu của hải quan Hàn Quốc trong 12 tháng gần nhất và ví dụ giá về đến nơi theo từng quốc gia.",
+  "focusLink": "Xem các nhóm hàng",
+  "priceH": "Miễn phí cho người mua. Nhà cung cấp chỉ trả phí khi giao dịch hoàn tất",
+  "price": [
+    ["Người mua nước ngoài", "Miễn phí", "Đăng ký, tính giá về đến nơi và yêu cầu báo giá đều miễn phí."],
+    ["Nhà cung cấp đăng ký và đăng sản phẩm", "Miễn phí", "Không có phí gia nhập, phí đăng sản phẩm hay phí quảng cáo."],
+    ["Các giao dịch đầu tiên của nhà cung cấp", "Miễn phí {free} giao dịch", "Mỗi nhà cung cấp không phải trả phí cho {free} giao dịch hoàn tất đầu tiên."],
+    ["Các giao dịch hoàn tất sau đó", "{rate}", "Do nhà cung cấp trả, tính trên trị giá hàng hóa ghi trên hóa đơn thương mại. Tối thiểu {min} và tối đa {max} mỗi giao dịch, không quá {cap} mỗi năm cho một công ty."]
+  ],
+  "priceNote": "Phí chỉ thu từ nhà cung cấp sau khi họ đã nhận đủ tiền thanh toán của bạn. LEESSI LAB không cộng thêm khoản nào vào giá của bạn.",
+  "whyH": "Vì sao chúng tôi xây dựng dịch vụ này",
+  "why": "Ở một nhà sản xuất nhỏ, một hai người phải lo mọi việc giữa người mua, đại lý hải quan và công ty giao nhận bằng email, bảng tính và điện thoại. Chứng từ, thuế và logistics chồng chéo lên nhau, khiến việc bắt đầu bán hàng ra nước ngoài trở nên khó khăn. Về phía người mua nước ngoài, họ khó biết một nhà cung cấp Hàn Quốc có đáng tin hay không và hàng sẽ tốn bao nhiêu khi về đến nơi. Chúng tôi đang xây dựng một dịch vụ giải quyết cả hai vấn đề đó.",
+  "faqH": "Câu hỏi thường gặp",
+  "faq": [
+    ["Ai xây dựng và vận hành dịch vụ?", "LEESSI LAB (이씨연구실), một studio tại Suwon, Hàn Quốc, lên kế hoạch, phát triển và vận hành dịch vụ. Mã số đăng ký kinh doanh {bizNo}; mã số doanh nghiệp thương mại của Hiệp hội Thương mại Quốc tế Hàn Quốc {tradeNo}."],
+    ["Người mua có phải trả khoản nào không?", "Không. Đăng ký, tính giá về đến nơi và yêu cầu báo giá đều miễn phí cho người mua nước ngoài."],
+    ["Giá về đến nơi được tính như thế nào?", "Dựa trên thuế suất nhập khẩu, thuế GTGT, chỉ số cước vận chuyển và tỷ giá của {countries} quốc gia, lấy từ nguồn chính thức. Mỗi kết quả đều ghi ngày và nguồn. Đây là con số ước tính để lập kế hoạch, không phải quyết định của cơ quan hải quan."],
+    ["Làm sao biết nhà cung cấp là có thật?", "Tình trạng kinh doanh của mọi nhà cung cấp được kiểm tra với Cục Thuế Quốc gia Hàn Quốc trước khi sản phẩm của họ được hiển thị, còn đăng ký nhà máy và hồ sơ xuất khẩu được kiểm tra khi cơ sở dữ liệu công khai có lưu."],
+    ["Tôi thanh toán bằng cách nào?", "Bạn thanh toán trực tiếp cho nhà cung cấp; tiền không đi qua LEESSI LAB. Chúng tôi kiểm tra tài khoản có đứng tên công ty cung cấp hay không và cảnh báo nếu tài khoản ghi trên báo giá thay đổi."],
+    ["Nhà cung cấp có thấy thông tin liên hệ của tôi không?", "Không. Bạn trao đổi với nhà cung cấp qua yêu cầu báo giá và tin nhắn trong ứng dụng, và tin nhắn mới cũng được gửi cho bạn qua email."],
+    ["Dịch vụ hỗ trợ những ngôn ngữ nào?", "Màn hình người mua mở theo ngôn ngữ trình duyệt của bạn và có thể chuyển đổi giữa {langs} ngôn ngữ. Tin nhắn với nhà cung cấp được dịch. Màn hình của nhà sản xuất bằng tiếng Hàn."],
+    ["Dịch vụ có những sản phẩm nào?", "33 nhóm linh kiện công nghiệp và máy móc, gồm khuôn mẫu, dụng cụ cắt, phụ kiện ống, mặt bích, cáp thép, phụ tùng ô tô và thiết bị điện lực. Nhà cung cấp đang được bổ sung theo từng nhóm hàng."]
+  ],
+  "faqFine": "Việc sử dụng dịch vụ tuân theo {terms} và {privacy}.",
+  "ctaH": "Bắt đầu miễn phí",
+  "ctaP": "Người mua chỉ cần đăng ký. Xem giá về đến nơi tại nước bạn và yêu cầu báo giá từ các nhà sản xuất Hàn Quốc đã xác minh.",
+  "guide": {
+    "title": "Hướng dẫn cho người mua",
+    "sub": "Từ lần truy cập đầu tiên đến khi theo dõi đơn hàng, từng bước với màn hình thật.",
+    "kicker": "LEESSI LAB Trade Service · Hướng dẫn cho người mua",
+    "desc": "Hướng dẫn từng bước cho người mua trên LEESSI LAB Trade Service: chọn quốc gia, đăng ký, tìm kiếm, xem giá về đến nơi, yêu cầu báo giá và theo dõi đơn hàng.",
+    "tocH": "Mục lục",
+    "pdf": "Tải bản PDF",
+    "stepWord": "Bước"
+  },
+  "story": {
+    "title": "Vì sao chúng tôi xây dựng",
+    "h1": "Để doanh nghiệp nhỏ cũng xuất khẩu được",
+    "sub": "Mọi chuyện bắt đầu từ những gì nhà sáng lập của chúng tôi đã trải qua khi chuẩn bị bán hàng ra nước ngoài tại một công ty sản xuất máy pha cà phê.",
+    "kicker": "LEESSI LAB Trade Service · Vì sao chúng tôi xây dựng",
+    "desc": "Vì sao LEESSI LAB xây dựng dịch vụ thương mại này: bắt đầu từ những gì nhà sáng lập đã trải qua khi chuẩn bị bán hàng ra nước ngoài trên Alibaba tại một công ty sản xuất máy pha cà phê.",
+    "labelH": "Thư của nhà sáng lập",
+    "labelP": "LEE JUNYEON, nhà sáng lập LEESSI LAB",
+    "sigAlt": "Chữ ký của LEE JUNYEON",
+    "paras": [
+      "Xin chào. Tôi là Lee Junyeon, nhà sáng lập LEESSI LAB. Tôi sinh năm 1998, và so với những chủ doanh nghiệp đã gắn bó hàng chục năm với ngành sản xuất, kinh nghiệm của tôi còn ngắn. Vì vậy, thay vì nói về bề dày sự nghiệp, ở đây tôi muốn nói từ những gì chính mình đã trải qua và từ những căn cứ mà ai cũng có thể kiểm tra lại.",
+      "Khi làm việc tại một công ty sản xuất máy pha cà phê, tôi từng chuẩn bị bán sản phẩm của công ty ra nước ngoài bằng cách đăng lên Alibaba. Ngay cả trước khi đăng được một sản phẩm nào, việc phải làm đã nhiều hơn tôi tưởng rất nhiều.",
+      "Trước hết, tôi trực tiếp đến các buổi đào tạo của Alibaba và tính từng khoản xem phí thành viên hằng năm là bao nhiêu và gồm những gì. Tiếp theo là xin quyết định của công ty. Một khoản chi đáng kể mỗi năm có đáng hay không, ai sẽ phụ trách: biến những câu trả lời đó thành một bản báo cáo cũng là việc của tôi, người chịu trách nhiệm.",
+      "Có quyết định rồi, công việc vẫn chưa hết. Phải trả lời các câu hỏi gửi đến bằng tiếng Anh, tính cước vận chuyển và thuế để báo giá, và khi đã chốt giao dịch thì chuẩn bị hóa đơn và chứng từ hải quan. Ở công ty lớn, một bộ phận kinh doanh quốc tế sẽ chia nhau việc này; ở công ty nhỏ, một người phải gánh hết bên cạnh công việc chính của mình.",
+      "Qua quá trình đó, tôi nhận ra một điều. Một công ty có sản phẩm tốt thường hoãn việc bán hàng ra nước ngoài không phải vì sản phẩm, mà vì những thủ tục và chi phí phải vượt qua trước khi có thể bắt đầu.",
+      "Chúng tôi xây dựng LEESSI LAB Trade Service để giảm bớt những thủ tục đó. Giá về đến nơi được tính từ biểu thuế chính thức của từng chính phủ và tỷ giá của ngân hàng trung ương, còn nhà cung cấp được đối chiếu với hồ sơ công khai như của Cục Thuế Quốc gia Hàn Quốc và Tổng cục Hải quan Hàn Quốc. Làm việc bằng những con số có thể kiểm tra lại, chứ không bằng phỏng đoán, là nguyên tắc đầu tiên khi chúng tôi vận hành dịch vụ này."
+    ],
+    "fixH": "Vì vậy chúng tôi đã làm như sau",
+    "fixSub": "Từng việc một, chúng tôi đưa các công việc thực tế của bán hàng ra nước ngoài vào trong dịch vụ.",
+    "fix": [
+      ["Không có phí thường niên", "Đăng ký và đăng sản phẩm đều miễn phí, và mỗi công ty không phải trả phí cho {free} giao dịch đầu tiên. Chúng tôi đã viết hướng dẫn sử dụng để không ai phải đi học đào tạo, và tôi trực tiếp hỗ trợ việc đăng sản phẩm."],
+      ["Thuyết phục công ty", "Mục “Báo cáo phê duyệt” trên màn hình chính tạo ra báo cáo đánh giá xuất khẩu hoặc nhập khẩu kèm dữ liệu thị trường, thuế và chi phí. Không ai phải tự soạn tài liệu trình ban lãnh đạo từ đầu."],
+      ["Báo giá", "Người mua xem sản phẩm bằng ngôn ngữ của mình, kiểm tra giá về đến nơi đã gồm thuế và cước vận chuyển, rồi mới yêu cầu báo giá. Nhờ đó không còn phải tra bảng cước và biểu thuế cho từng lần báo giá."],
+      ["Chứng từ", "Màn hình của nhà sản xuất bằng tiếng Hàn. Khi sản phẩm đã được đăng, dữ liệu của nó được đưa thẳng vào hóa đơn thương mại và phiếu đóng gói."]
+    ],
+    "endH": "Từ đây trở đi",
+    "end": [
+      "Chúng tôi vẫn đang ở giai đoạn đầu và sẽ còn những điểm thiếu sót. Nhưng từ kinh nghiệm của mình, tôi hiểu người vừa lo việc nhà máy vừa lo việc nước ngoài bận đến mức nào. Mục tiêu của tôi là không công ty nào như vậy phải bỏ cuộc từ trước với lý do “chúng tôi không có người nên không xuất khẩu được”.",
+      "Nếu bạn gặp vướng mắc hoặc có câu hỏi, xin cứ viết thư đến {email}. Tôi trực tiếp đọc và trả lời thư, và bạn có thể viết bằng ngôn ngữ của mình."
+    ],
+    "sign": "LEE JUNYEON, nhà sáng lập LEESSI LAB"
+  }
+}

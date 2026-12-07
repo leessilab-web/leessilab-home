@@ -587,3 +587,12 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 .bp-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0 !important; }
 .bp-list .btn { background: #fff; }
 .prose .acts { margin-top: 18px; }
+
+/* 일본어 · 중국어: 한자를 그 언어 글꼴로 (2026-12-07) */
+:lang(ja) { --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", sans-serif; }
+:lang(zh-Hans) { --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+:lang(zh-Hant) { --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei UI", "Microsoft JhengHei", "Noto Sans TC", sans-serif; }
+:lang(ja) body, :lang(zh-Hans) body, :lang(zh-Hant) body { letter-spacing: 0; word-break: normal; line-break: strict; }
+/* 번역본 품목 칩: 글이 길어서 두 줄로 쌓음 */
+html:not(:lang(ko)) .item-chips li { flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
+html:not(:lang(ko)) .item-chips span { white-space: normal; }

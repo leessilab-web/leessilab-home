@@ -1,0 +1,143 @@
+{
+  "nav": ["Sobre o serviço", "Guia do comprador", "Por que criamos", "Guia do comprador (PDF)"],
+  "crumb": "Projetos",
+  "desc": "O LEESSI LAB Trade Service conecta fabricantes coreanos verificados a compradores do exterior e mostra o custo posto no seu país antes de você fazer o pedido. Grátis para compradores.",
+  "intro": "Uma plataforma de exportação e importação planejada, desenvolvida e operada pela LEESSI LAB. Compradores do exterior veem moldes, ferramentas, peças de tubulação e peças de máquinas de fornecedores coreanos verificados pelo custo posto no seu próprio país, e os fabricantes cuidam de cotações, documentos e alfândega na mesma tela.",
+  "open": "Abrir o serviço",
+  "stats": [
+    ["{countries} países", "Custo posto com imposto de importação, IVA de importação e frete"],
+    ["{langs} idiomas", "Telas do comprador traduzidas"],
+    ["Grátis", "Sem taxas para compradores"],
+    ["Verificados", "Fornecedores conferidos nos registros fiscais da Coreia antes da publicação"]
+  ],
+  "whoH": "Compradores e fabricantes veem o mesmo negócio",
+  "buyers": {
+    "tag": "Para compradores do exterior",
+    "h": "Compradores do exterior",
+    "lead": "Escolha um fornecedor no seu idioma, com o custo posto à sua frente.",
+    "list": [
+      "Veja o custo posto para {countries} países: imposto de importação, IVA de importação, frete e câmbio já somados.",
+      "Só aparecem fornecedores que passaram por uma verificação da empresa e por uma revisão do produto.",
+      "Se nada atender, publique uma solicitação de compra e compare pelo custo posto as cotações que receber.",
+      "Você paga diretamente ao fornecedor, em uma conta bancária que verificamos, e avisamos se essa conta mudar. Não há taxa para compradores."
+    ],
+    "note": "A tela abre no idioma do seu navegador, e você pode alternar entre {langs} idiomas."
+  },
+  "makers": {
+    "tag": "Para fabricantes coreanos",
+    "h": "Fabricantes coreanos",
+    "lead": "Eles conseguem vender a compradores do exterior mesmo sem uma equipe de exportação.",
+    "list": [
+      "O número de registro da empresa é conferido na hora nos registros do Serviço Nacional de Impostos da Coreia.",
+      "Quando enviam fotos do produto, a IA redige o rascunho do anúncio: nome do produto, possíveis códigos HS e especificações.",
+      "Consultas de compradores, solicitações de compra, cotações e pedidos de exportação são gerenciados em uma só tela, e as cotações são assinadas dentro do aplicativo.",
+      "Faturas comerciais e romaneios (packing lists) são gerados automaticamente, e agentes de cargas e despachantes aduaneiros registram seus resultados por um link de trabalho."
+    ],
+    "note": "A tela do fabricante é em coreano. As mensagens entre você e o fornecedor são traduzidas."
+  },
+  "screensH": "O serviço em funcionamento",
+  "screensSub": "Esta é a primeira tela de app.leessilab.com. O mesmo serviço abre em coreano para os fabricantes e no idioma do navegador para os compradores.",
+  "capKo": "O que um fabricante coreano vê",
+  "capBuyer": "O que um comprador vê",
+  "altKo": "Primeira tela de app.leessilab.com em coreano",
+  "altBuyer": "Primeira tela de app.leessilab.com para compradores",
+  "featH": "Principais recursos",
+  "features": [
+    ["Fornecedores verificados", "A situação cadastral de cada fornecedor é conferida automaticamente no Serviço Nacional de Impostos da Coreia e depois comparada com os registros de fábrica, de compras públicas e de declarações de exportação, além dos seus documentos. Um operador revisa cada produto antes da publicação."],
+    ["Custo posto", "Imposto de importação, direitos adicionais, IVA de importação, frete e câmbio vêm de fontes oficiais, e cada valor aparece com sua data e sua fonte."],
+    ["Solicitações de compra", "Publique o que você procura. Os fornecedores capazes de fabricar são avisados e respondem com preço e prazo de entrega."],
+    ["Cotações comparadas pelo custo posto", "As cotações de vários fornecedores são alinhadas com base no custo posto, para você comparar o que realmente vai pagar na chegada."],
+    ["Cotações assinadas", "A cotação é assinada dentro do aplicativo pelas duas partes, e a sua assinatura confirma o pedido."],
+    ["Conta bancária verificada", "Você paga diretamente ao fornecedor. Conferimos se a conta está em nome da empresa fornecedora e avisamos se ela mudar durante um pedido."],
+    ["Documentos", "A fatura comercial e o romaneio (packing list) são criados a partir dos dados do negócio, informados uma única vez, e você pode abri-los na tela do seu pedido."],
+    ["Acompanhamento de pedido e embarque", "Acompanhe as etapas de produção, os documentos de embarque, a saída e a chegada na tela do seu pedido."],
+    ["Histórico do negócio", "Tudo fica registrado: da primeira consulta às cotações, ao pedido de exportação e ao pagamento."]
+  ],
+  "stepsH": "Como funciona",
+  "steps": [
+    ["Abra o aplicativo", "Acesse app.leessilab.com, escolha “Quero comprar” e defina o seu país de importação."],
+    ["Cadastre-se", "Informe o nome da empresa, o país e o e-mail. Seu telefone e seu e-mail não são mostrados aos fornecedores."],
+    ["Pesquise ou publique uma solicitação", "Pesquise por nome da peça, número do modelo ou código HS, ou publique uma solicitação de compra com o seu desenho ou especificação."],
+    ["Compare e faça o pedido", "Compare as cotações pelo custo posto, acerte as condições no aplicativo e acompanhe os documentos e o embarque até a entrega."]
+  ],
+  "focusH": "O que você pode comprar",
+  "focusSub": "Cobrimos 33 categorias de peças industriais e máquinas que a Coreia já exporta em volume.",
+  "groups": [
+    ["Ferramentas de corte", "Fresas de topo e mais 5"],
+    ["Tubulação e cabos", "Flanges e mais 4"],
+    ["Moldes e usinagem de precisão", "Moldes de injeção e mais 3"],
+    ["Autopeças", "Peças de motor e mais 3"],
+    ["Máquinas de construção", "Rompedores hidráulicos e mais 3"],
+    ["Equipamentos de energia", "Transformadores e mais 2"],
+    ["Máquinas-ferramenta", "Tornos CNC e mais 2"],
+    ["Soldagem", "Máquinas de solda e mais 1"],
+    ["Equipamentos industriais", "Bombas de vácuo e mais 1"]
+  ],
+  "focusNote": "33 categorias, 43 códigos HS. Para cada categoria publicamos as estatísticas de exportação da alfândega coreana dos últimos 12 meses e exemplos de custo posto por país.",
+  "focusLink": "Ver as categorias",
+  "priceH": "Grátis para compradores. Os fornecedores pagam só quando um negócio é concluído",
+  "price": [
+    ["Compradores do exterior", "Grátis", "Cadastro, cálculo do custo posto e pedidos de cotação são todos grátis."],
+    ["Cadastro e publicação do fornecedor", "Grátis", "Sem taxa de adesão, de publicação ou de publicidade."],
+    ["Primeiros negócios de um fornecedor", "{free} grátis", "Cada fornecedor não paga taxa nos seus primeiros {free} negócios concluídos."],
+    ["Negócios concluídos depois disso", "{rate}", "Paga pelo fornecedor sobre o valor da mercadoria na fatura comercial. Mínimo de {min} e máximo de {max} por negócio, com teto de {cap} por ano por empresa."]
+  ],
+  "priceNote": "A taxa é cobrada do fornecedor somente depois que ele recebe o seu pagamento integral. A LEESSI LAB não acrescenta nada ao seu preço.",
+  "whyH": "Por que estamos criando",
+  "why": "Em um fabricante pequeno, uma ou duas pessoas cuidam de tudo entre compradores, despachantes aduaneiros e agentes de cargas, por e-mail, planilha e telefone. Documentos, impostos e logística ficam emaranhados, o que dificulta começar a vender para o exterior. Os compradores do exterior, por sua vez, não conseguem saber com facilidade se um fornecedor coreano é confiável nem quanto a mercadoria vai custar depois de chegar. Estamos criando um único serviço que resolve os dois problemas.",
+  "faqH": "Perguntas frequentes",
+  "faq": [
+    ["Quem desenvolve e opera o serviço?", "A LEESSI LAB (이씨연구실), um estúdio em Suwon, Coreia, planeja, desenvolve e opera o serviço. Registro de empresa nº {bizNo}; registro de empresa de comércio exterior na Associação de Comércio Internacional da Coreia nº {tradeNo}."],
+    ["Os compradores pagam alguma coisa?", "Não. Cadastro, cálculo do custo posto e pedidos de cotação são grátis para compradores do exterior."],
+    ["Como o custo posto é calculado?", "A partir das alíquotas do imposto de importação, do IVA de importação, do índice de fretes e das taxas de câmbio de {countries} países, obtidos de fontes oficiais. Cada resultado mostra sua data e sua fonte. É uma estimativa para planejamento, não uma decisão aduaneira."],
+    ["Como sei que um fornecedor é real?", "A situação cadastral de cada fornecedor é conferida no Serviço Nacional de Impostos da Coreia antes de seus produtos aparecerem, e o registro de fábrica e os registros de exportação são conferidos quando constam em cadastros públicos."],
+    ["Como eu pago?", "Você paga diretamente ao fornecedor; o dinheiro não passa pela LEESSI LAB. Conferimos se a conta está em nome da empresa fornecedora e avisamos se a conta informada na cotação mudar."],
+    ["Os fornecedores verão meus dados de contato?", "Não. Você fala com os fornecedores por pedidos de cotação e mensagens dentro do aplicativo, e as novas mensagens também chegam a você por e-mail."],
+    ["Quais idiomas estão disponíveis?", "A tela do comprador abre no idioma do seu navegador e pode ser alternada entre {langs} idiomas. As mensagens com os fornecedores são traduzidas. A tela do fabricante é em coreano."],
+    ["Quais produtos são cobertos?", "33 categorias de peças industriais e máquinas, incluindo moldes, ferramentas de corte, conexões de tubulação, flanges, cabo de aço, autopeças e equipamentos de energia. Os fornecedores estão sendo incluídos categoria por categoria."]
+  ],
+  "faqFine": "O uso do serviço está sujeito aos {terms} e à {privacy}.",
+  "ctaH": "Comece grátis",
+  "ctaP": "Compradores só precisam se cadastrar. Veja o custo posto no seu país e peça cotações a fabricantes coreanos verificados.",
+  "guide": {
+    "title": "Guia do comprador",
+    "sub": "Da primeira visita ao acompanhamento de um pedido, passo a passo com as telas reais.",
+    "kicker": "LEESSI LAB Trade Service · Guia do comprador",
+    "desc": "Guia passo a passo para compradores do LEESSI LAB Trade Service: escolha o seu país, cadastre-se, pesquise, confira o custo posto, peça cotações e acompanhe o seu pedido.",
+    "tocH": "Conteúdo",
+    "pdf": "Baixar em PDF",
+    "stepWord": "Passo"
+  },
+  "story": {
+    "title": "Por que criamos",
+    "h1": "Para que empresas pequenas também possam exportar",
+    "sub": "Tudo começou com o que o nosso fundador viveu ao preparar as vendas ao exterior de um fabricante de máquinas de café.",
+    "kicker": "LEESSI LAB Trade Service · Por que criamos",
+    "desc": "Por que a LEESSI LAB criou seu serviço de comércio exterior: tudo começou com o que o fundador viveu ao preparar vendas ao exterior no Alibaba para um fabricante de máquinas de café.",
+    "labelH": "Carta do fundador",
+    "labelP": "LEE JUNYEON, fundador da LEESSI LAB",
+    "sigAlt": "Assinatura de LEE JUNYEON",
+    "paras": [
+      "Olá. Sou Lee Junyeon, fundador da LEESSI LAB. Nasci em 1998 e, ao lado dos empresários que passaram décadas na indústria, minha experiência é curta. Por isso, em vez de falar de carreira, prefiro falar aqui do que eu mesmo vivi e de dados que qualquer pessoa pode conferir de novo.",
+      "Quando trabalhava em uma empresa que fabrica máquinas de café, fiquei encarregado de preparar a venda dos produtos no exterior, anunciando-os no Alibaba. Antes mesmo de anunciar um único produto, havia muito mais a fazer do que eu esperava.",
+      "Primeiro fui pessoalmente aos treinamentos do Alibaba e levantei, item por item, quanto custava a assinatura anual e o que ela incluía. Depois era preciso obter a decisão da empresa. Se valia um custo considerável todo ano e quem ficaria responsável: transformar essas respostas em um relatório também era trabalho meu, como responsável pelo assunto.",
+      "Mesmo depois da decisão, o trabalho não acaba. É preciso responder a consultas que chegam em inglês, calcular frete e impostos para dar uma cotação e, fechado o negócio, preparar a fatura e os documentos aduaneiros. Em uma empresa grande, uma equipe de vendas internacionais dividiria esse trabalho; em uma pequena, uma única pessoa carrega tudo além da sua função principal.",
+      "Nesse processo, uma coisa ficou clara para mim. Uma empresa com um bom produto muitas vezes adia a venda ao exterior não por causa do produto, mas por causa dos procedimentos e custos que precisa enfrentar antes mesmo de começar.",
+      "Criamos o LEESSI LAB Trade Service para reduzir esses procedimentos. O custo posto é calculado com a tarifa oficial de cada governo e as taxas de câmbio dos bancos centrais, e os fornecedores são conferidos em registros públicos, como os do Serviço Nacional de Impostos da Coreia e do Serviço Aduaneiro da Coreia. Trabalhar com números que podem ser conferidos de novo, e não com suposições, é o primeiro princípio com que operamos este serviço."
+    ],
+    "fixH": "Por isso fizemos assim",
+    "fixSub": "Uma a uma, passamos para o serviço as tarefas práticas da venda ao exterior.",
+    "fix": [
+      ["Sem anuidade", "O cadastro e a publicação de produtos são grátis, e cada empresa não paga taxa nos seus primeiros {free} negócios. Escrevemos um guia de uso para que ninguém precise fazer treinamento, e eu mesmo ajudo na publicação."],
+      ["Convencer a empresa", "O “Relatório de aprovação” na tela inicial gera um relatório de análise de exportação ou importação com dados de mercado, impostos e custos. Ninguém precisa montar do zero o material para a diretoria."],
+      ["Cotações", "Os compradores veem os produtos no seu próprio idioma, conferem o custo posto com impostos e frete incluídos e então pedem uma cotação. Isso elimina a busca em tabelas de frete e tarifas a cada cotação."],
+      ["Documentos", "A tela do fabricante é em coreano. Depois que um produto é publicado, seus dados vão direto para a fatura comercial e o romaneio (packing list)."]
+    ],
+    "endH": "Daqui em diante",
+    "end": [
+      "Ainda estamos em fase inicial, e algumas coisas vão deixar a desejar. Mas sei por experiência como é ocupada a pessoa que cuida ao mesmo tempo do trabalho da fábrica e do exterior. Meu objetivo é que uma empresa assim nunca desista de antemão dizendo “não temos gente, então não dá para exportar”.",
+      "Se tiver alguma dificuldade ou dúvida, fique à vontade para escrever para {email}. Eu mesmo leio e respondo as mensagens, e você pode escrever no seu próprio idioma."
+    ],
+    "sign": "LEE JUNYEON, fundador da LEESSI LAB"
+  }
+}

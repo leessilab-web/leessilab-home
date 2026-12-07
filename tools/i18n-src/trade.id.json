@@ -1,0 +1,143 @@
+{
+  "nav": ["Tentang layanan", "Panduan pembeli", "Alasan kami membuatnya", "Panduan pembeli (PDF)"],
+  "crumb": "Proyek",
+  "desc": "LEESSI LAB Trade Service menghubungkan produsen Korea yang terverifikasi dengan pembeli luar negeri dan menampilkan biaya sampai tujuan di negara Anda sebelum Anda memesan. Gratis untuk pembeli.",
+  "intro": "Platform ekspor-impor yang dirancang, dibangun, dan dioperasikan oleh LEESSI LAB. Pembeli luar negeri melihat cetakan, perkakas, komponen perpipaan, dan komponen mesin dari pemasok Korea yang terverifikasi dengan biaya sampai tujuan di negaranya sendiri, sedangkan produsen mengurus penawaran, dokumen, dan kepabeanan di layar yang sama.",
+  "open": "Buka layanan",
+  "stats": [
+    ["{countries} negara", "Biaya sampai tujuan termasuk bea masuk, PPN, dan ongkos angkut"],
+    ["{langs} bahasa", "Layar pembeli sudah diterjemahkan"],
+    ["Gratis", "Tanpa biaya untuk pembeli"],
+    ["Diperiksa", "Pemasok dicocokkan dengan catatan pajak Korea sebelum ditampilkan"]
+  ],
+  "whoH": "Pembeli dan produsen melihat transaksi yang sama",
+  "buyers": {
+    "tag": "Untuk pembeli luar negeri",
+    "h": "Pembeli luar negeri",
+    "lead": "Pilih pemasok dalam bahasa Anda sendiri, dengan harga sampai tujuan di depan mata.",
+    "list": [
+      "Lihat biaya sampai tujuan untuk {countries} negara: bea masuk, PPN, ongkos angkut, dan kurs sudah dijumlahkan.",
+      "Hanya pemasok yang lolos pemeriksaan usaha dan peninjauan produk yang ditampilkan.",
+      "Jika tidak ada yang cocok, buat permintaan pembelian dan bandingkan penawaran yang masuk berdasarkan biaya sampai tujuan.",
+      "Anda membayar pemasok secara langsung ke rekening bank yang sudah kami periksa, dan kami memberi tahu Anda jika rekening itu berubah. Tidak ada biaya untuk pembeli."
+    ],
+    "note": "Layar terbuka dalam bahasa browser Anda, dan Anda bisa beralih di antara {langs} bahasa."
+  },
+  "makers": {
+    "tag": "Untuk produsen Korea",
+    "h": "Produsen Korea",
+    "lead": "Mereka bisa berdagang dengan pembeli luar negeri meski tidak punya tim ekspor.",
+    "list": [
+      "Nomor registrasi usaha langsung dicocokkan dengan catatan Layanan Pajak Nasional Korea.",
+      "Saat produsen mengunggah foto produk, AI menyusun draf informasi produk: nama produk, kandidat kode HS, dan spesifikasi.",
+      "Pertanyaan pembeli, permintaan pembelian, penawaran, dan pesanan ekspor dikelola di satu layar, dan surat penawaran ditandatangani di dalam aplikasi.",
+      "Commercial invoice dan packing list dibuat otomatis, sedangkan forwarder dan agen kepabeanan memasukkan hasil pekerjaannya melalui tautan kerja."
+    ],
+    "note": "Layar produsen berbahasa Korea. Pesan antara Anda dan pemasok diterjemahkan."
+  },
+  "screensH": "Layanan yang sudah berjalan",
+  "screensSub": "Ini layar pertama app.leessilab.com. Layanan yang sama terbuka dalam bahasa Korea untuk produsen dan dalam bahasa browser untuk pembeli.",
+  "capKo": "Tampilan untuk produsen Korea",
+  "capBuyer": "Tampilan untuk pembeli",
+  "altKo": "Layar pertama app.leessilab.com dalam bahasa Korea",
+  "altBuyer": "Layar pertama app.leessilab.com untuk pembeli",
+  "featH": "Fitur utama",
+  "features": [
+    ["Pemasok terverifikasi", "Status usaha setiap pemasok diperiksa otomatis di Layanan Pajak Nasional Korea, lalu dibandingkan dengan catatan registrasi pabrik, pengadaan pemerintah, dan pemberitahuan ekspor serta dokumen pemasok itu. Operator meninjau setiap produk sebelum ditampilkan."],
+    ["Biaya sampai tujuan", "Bea masuk, bea tambahan, PPN, ongkos angkut, dan kurs diambil dari sumber resmi, dan setiap angka ditampilkan beserta tanggal dan sumbernya."],
+    ["Permintaan pembelian", "Tuliskan barang yang Anda cari. Pemasok yang bisa membuatnya diberi tahu dan membalas dengan harga serta waktu pengerjaan."],
+    ["Penawaran dibandingkan menurut biaya sampai tujuan", "Penawaran dari beberapa pemasok dijajarkan atas dasar biaya sampai tujuan, sehingga yang Anda bandingkan adalah jumlah yang benar-benar Anda bayar saat barang tiba."],
+    ["Surat penawaran bertanda tangan", "Surat penawaran ditandatangani kedua pihak di dalam aplikasi, dan tanda tangan Anda mengonfirmasi pesanan."],
+    ["Rekening bank terverifikasi", "Anda membayar pemasok secara langsung. Kami memeriksa bahwa rekening itu atas nama perusahaan pemasok dan memberi tahu Anda jika rekening berubah selama pesanan berjalan."],
+    ["Dokumen", "Commercial invoice dan packing list dibuat dari data transaksi yang cukup diisi sekali, dan Anda bisa membukanya dari layar pesanan."],
+    ["Pelacakan pesanan dan pengiriman", "Ikuti tahap produksi, dokumen pengiriman, keberangkatan, dan kedatangan dari layar pesanan Anda."],
+    ["Catatan transaksi", "Semuanya tercatat, mulai dari pertanyaan pertama, penawaran, pesanan ekspor, hingga pembayaran."]
+  ],
+  "stepsH": "Cara kerjanya",
+  "steps": [
+    ["Buka aplikasi", "Buka app.leessilab.com, pilih “Saya ingin membeli”, lalu tentukan negara impor Anda."],
+    ["Daftar", "Isi nama perusahaan, negara, dan email Anda. Nomor telepon dan email Anda tidak ditampilkan kepada pemasok."],
+    ["Cari atau buat permintaan", "Cari berdasarkan nama komponen, nomor model, atau kode HS, atau buat permintaan pembelian dengan gambar teknik atau spesifikasi Anda."],
+    ["Bandingkan dan pesan", "Bandingkan penawaran menurut biaya sampai tujuan, sepakati syaratnya di aplikasi, lalu ikuti dokumen dan pengiriman sampai barang diterima."]
+  ],
+  "focusH": "Barang yang bisa Anda beli",
+  "focusSub": "Kami mencakup 33 kategori komponen industri dan mesin yang sudah diekspor Korea dalam jumlah besar.",
+  "groups": [
+    ["Alat potong", "End mill dan 5 lainnya"],
+    ["Perpipaan dan kawat", "Flensa dan 4 lainnya"],
+    ["Cetakan dan permesinan presisi", "Cetakan injeksi dan 3 lainnya"],
+    ["Komponen otomotif", "Komponen mesin kendaraan dan 3 lainnya"],
+    ["Alat berat konstruksi", "Hydraulic breaker dan 3 lainnya"],
+    ["Peralatan kelistrikan", "Transformator dan 2 lainnya"],
+    ["Mesin perkakas", "Mesin bubut CNC dan 2 lainnya"],
+    ["Pengelasan", "Mesin las dan 1 lainnya"],
+    ["Peralatan industri", "Pompa vakum dan 1 lainnya"]
+  ],
+  "focusNote": "33 kategori, 43 kode HS. Untuk setiap kategori kami menerbitkan statistik ekspor bea cukai Korea selama 12 bulan terakhir dan contoh harga sampai tujuan per negara.",
+  "focusLink": "Lihat kategori",
+  "priceH": "Gratis untuk pembeli. Pemasok membayar hanya setelah transaksi selesai",
+  "price": [
+    ["Pembeli luar negeri", "Gratis", "Pendaftaran, perhitungan biaya sampai tujuan, dan permintaan penawaran semuanya gratis."],
+    ["Pendaftaran pemasok dan pemasangan produk", "Gratis", "Tanpa biaya bergabung, biaya pemasangan produk, atau biaya iklan."],
+    ["Transaksi pertama pemasok", "{free} transaksi gratis", "Setiap pemasok tidak dikenai biaya untuk {free} transaksi pertamanya yang selesai."],
+    ["Transaksi selesai setelah itu", "{rate}", "Dibayar pemasok atas nilai barang pada commercial invoice. Minimum {min} dan maksimum {max} per transaksi, dengan batas {cap} per tahun untuk tiap perusahaan."]
+  ],
+  "priceNote": "Biaya ini baru dikenakan kepada pemasok setelah pemasok menerima pembayaran Anda secara penuh. LEESSI LAB tidak menambahkan apa pun ke harga Anda.",
+  "whyH": "Alasan kami membangunnya",
+  "why": "Di produsen kecil, satu atau dua orang menangani semua urusan dengan pembeli, agen kepabeanan, dan forwarder lewat email, spreadsheet, dan telepon. Dokumen, bea, dan logistik saling bertumpuk, sehingga sulit untuk mulai berdagang ke luar negeri. Di sisi lain, pembeli luar negeri tidak mudah mengetahui apakah pemasok Korea bisa dipercaya dan berapa biaya barangnya setelah tiba. Kami membangun satu layanan yang menyelesaikan kedua masalah itu.",
+  "faqH": "Pertanyaan yang sering diajukan",
+  "faq": [
+    ["Siapa yang membuat dan mengoperasikan layanan ini?", "LEESSI LAB (이씨연구실), studio di Suwon, Korea, yang merancang, mengembangkan, dan mengoperasikannya. Nomor registrasi usaha {bizNo}, nomor usaha perdagangan pada Korea International Trade Association {tradeNo}."],
+    ["Apakah pembeli membayar sesuatu?", "Tidak. Pendaftaran, perhitungan biaya sampai tujuan, dan permintaan penawaran gratis untuk pembeli luar negeri."],
+    ["Bagaimana biaya sampai tujuan dihitung?", "Dari tarif bea masuk, PPN, indeks ongkos angkut, dan kurs {countries} negara, yang diambil dari sumber resmi. Setiap hasil menampilkan tanggal dan sumbernya. Angka ini adalah perkiraan untuk perencanaan, bukan penetapan pabean."],
+    ["Bagaimana saya tahu pemasoknya benar-benar ada?", "Status usaha setiap pemasok diperiksa di Layanan Pajak Nasional Korea sebelum produknya ditampilkan, dan registrasi pabrik serta catatan ekspor diperiksa bila tersedia di registri publik."],
+    ["Bagaimana cara membayar?", "Anda membayar pemasok secara langsung; uangnya tidak melewati LEESSI LAB. Kami memeriksa bahwa rekening itu atas nama perusahaan pemasok dan memberi tahu Anda jika rekening yang tertulis di surat penawaran berubah."],
+    ["Apakah pemasok melihat data kontak saya?", "Tidak. Anda berkomunikasi dengan pemasok melalui permintaan penawaran dan pesan di dalam aplikasi, dan pesan baru juga dikirim ke email Anda."],
+    ["Bahasa apa saja yang didukung?", "Layar pembeli terbuka dalam bahasa browser Anda dan bisa diganti di antara {langs} bahasa. Pesan dengan pemasok diterjemahkan. Layar produsen berbahasa Korea."],
+    ["Produk apa saja yang dicakup?", "33 kategori komponen industri dan mesin, termasuk cetakan, alat potong, fitting pipa, flensa, tali kawat baja, komponen otomotif, dan peralatan kelistrikan. Pemasok ditambahkan kategori demi kategori."]
+  ],
+  "faqFine": "Penggunaan layanan tunduk pada {terms} dan {privacy}.",
+  "ctaH": "Mulai secara gratis",
+  "ctaP": "Pembeli cukup mendaftar. Lihat biaya sampai tujuan di negara Anda dan minta penawaran dari produsen Korea yang terverifikasi.",
+  "guide": {
+    "title": "Panduan pembeli",
+    "sub": "Dari kunjungan pertama sampai memantau pesanan, langkah demi langkah dengan layar asli.",
+    "kicker": "LEESSI LAB Trade Service · Panduan pembeli",
+    "desc": "Panduan pembeli langkah demi langkah untuk LEESSI LAB Trade Service: pilih negara, daftar, cari, periksa biaya sampai tujuan, minta penawaran, dan pantau pesanan Anda.",
+    "tocH": "Daftar isi",
+    "pdf": "Unduh sebagai PDF",
+    "stepWord": "Langkah"
+  },
+  "story": {
+    "title": "Alasan kami membuatnya",
+    "h1": "Agar perusahaan kecil pun bisa mengekspor",
+    "sub": "Semuanya berawal dari pengalaman pendiri kami saat menyiapkan penjualan luar negeri di sebuah produsen mesin kopi.",
+    "kicker": "LEESSI LAB Trade Service · Alasan kami membuatnya",
+    "desc": "Alasan LEESSI LAB membuat layanan perdagangannya: berawal dari pengalaman pendirinya saat menyiapkan penjualan luar negeri melalui Alibaba di sebuah produsen mesin kopi.",
+    "labelH": "Surat dari pendiri",
+    "labelP": "LEE JUNYEON, pendiri LEESSI LAB",
+    "sigAlt": "Tanda tangan LEE JUNYEON",
+    "paras": [
+      "Halo. Saya Lee Junyeon, pendiri LEESSI LAB. Saya lahir pada tahun 1998, dan dibandingkan para pemilik usaha yang sudah puluhan tahun berkecimpung di manufaktur, pengalaman saya masih pendek. Karena itu, alih-alih berbicara tentang karier, di sini saya ingin berbicara dari apa yang saya alami sendiri dan dari bukti yang bisa diperiksa kembali oleh siapa pun.",
+      "Ketika bekerja di perusahaan pembuat mesin kopi, saya pernah menyiapkan penjualan produknya ke luar negeri dengan memasangnya di Alibaba. Bahkan sebelum satu produk pun terpasang, pekerjaannya jauh lebih banyak daripada yang saya perkirakan.",
+      "Pertama, saya datang sendiri ke sesi pelatihan Alibaba dan merinci satu per satu berapa biaya keanggotaan tahunannya dan apa saja yang didapat. Berikutnya, meminta keputusan perusahaan. Apakah sepadan dengan biaya yang tidak kecil setiap tahun, dan siapa yang akan menanganinya: menyusun jawaban itu menjadi laporan juga menjadi tugas saya sebagai penanggung jawab.",
+      "Setelah keputusan keluar pun, pekerjaan belum selesai. Pertanyaan yang masuk dalam bahasa Inggris harus dijawab, ongkos angkut dan bea dihitung untuk membuat penawaran, dan begitu transaksi terjadi, invoice serta dokumen kepabeanan harus disiapkan. Di perusahaan besar, pekerjaan ini dibagi oleh tim penjualan luar negeri; di perusahaan kecil, satu orang menanggungnya di samping pekerjaan utamanya.",
+      "Dari proses itu, satu hal menjadi jelas bagi saya. Perusahaan dengan produk yang bagus sering menunda penjualan ke luar negeri bukan karena produknya, melainkan karena prosedur dan biaya yang harus dilalui bahkan sebelum bisa memulai.",
+      "Kami membuat LEESSI LAB Trade Service untuk memangkas prosedur itu. Harga sampai tujuan dihitung dari daftar tarif resmi tiap pemerintah dan kurs bank sentral, dan pemasok dicocokkan dengan catatan publik seperti milik Layanan Pajak Nasional Korea dan Korea Customs Service. Bekerja dengan angka yang bisa diperiksa kembali, bukan dengan perkiraan, adalah prinsip pertama kami dalam menjalankan layanan ini."
+    ],
+    "fixH": "Maka beginilah kami membuatnya",
+    "fixSub": "Satu per satu, pekerjaan tangan dalam penjualan luar negeri kami pindahkan ke dalam layanan.",
+    "fix": [
+      ["Tanpa biaya tahunan", "Pendaftaran dan pemasangan produk gratis, dan setiap perusahaan tidak dikenai biaya untuk {free} transaksi pertamanya. Kami menulis panduan pengguna agar tidak ada yang perlu mengikuti pelatihan, dan saya sendiri membantu pemasangan produk."],
+      ["Meyakinkan perusahaan", "“Laporan persetujuan” di layar beranda menghasilkan laporan kajian ekspor atau impor berisi data pasar, bea, dan biaya. Tidak ada yang perlu menyusun bahan untuk manajemen dari nol."],
+      ["Penawaran", "Pembeli melihat produk dalam bahasanya sendiri, memeriksa harga sampai tujuan termasuk bea dan ongkos angkut, lalu meminta penawaran. Dengan begitu, tabel ongkos angkut dan daftar tarif tidak perlu dibongkar lagi untuk setiap penawaran."],
+      ["Dokumen", "Layar produsen berbahasa Korea. Begitu produk terpasang, datanya langsung mengalir ke commercial invoice dan packing list."]
+    ],
+    "endH": "Mulai dari sini",
+    "end": [
+      "Kami masih berada di tahap awal, dan pasti ada yang belum sempurna. Namun saya tahu dari pengalaman betapa sibuknya orang yang memikul pekerjaan pabrik dan pekerjaan luar negeri sekaligus. Tujuan saya, perusahaan seperti itu tidak lagi menyerah lebih dulu dengan berkata “kami tidak punya orangnya, jadi kami tidak bisa mengekspor”.",
+      "Jika Anda menemui kendala atau punya pertanyaan, silakan menulis ke {email}. Saya sendiri yang membaca dan menjawab pesannya, dan Anda boleh menulis dalam bahasa Anda."
+    ],
+    "sign": "LEE JUNYEON, pendiri LEESSI LAB"
+  }
+}

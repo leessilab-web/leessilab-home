@@ -1,0 +1,272 @@
+{
+ "buyer": {
+  "name": "Deutsch",
+  "short": "DE",
+  "locale": "de_DE",
+  "skip": "Zum Inhalt springen",
+  "langLabel": "Sprache",
+  "company": "Unternehmen",
+  "rep": "Vertreten durch",
+  "bizNo": "Geschäftsregistrierungsnr.",
+  "terms": "Nutzungsbedingungen",
+  "privacy": "Datenschutzerklärung"
+ },
+ "home": {
+  "desc": "LEESSI LAB (이씨연구실) ist ein kleines Studio in Suwon, Korea, das Apps und Webdienste plant und entwickelt. Wir bauen einen Handelsdienst für kleine Hersteller und Einkäufer im Ausland auf.",
+  "nav": [
+   "Studio",
+   "Projekte",
+   "Unterlagen",
+   "Kontakt"
+  ],
+  "h1": "Wir bauen, was<br><em>wir selbst nutzen wollen.</em>",
+  "lead": "LEESSI LAB ist ein kleines Studio, das Apps und Webdienste entwickelt. Was uns bei der Arbeit aufgehalten hat, machen wir zu Diensten. Derzeit betreiben wir zwei Projekte für kleine Hersteller.",
+  "btnNow": "Woran wir arbeiten",
+  "btnLab": "Über das Studio",
+  "stats": [
+   [
+    "2",
+    "laufende Projekte"
+   ],
+   [
+    "Intern",
+    "Planung, Entwicklung, Betrieb und Support"
+   ],
+   [
+    "Offen",
+    "wir zeigen den Stand jedes Projekts so, wie er ist"
+   ],
+   [
+    "UG · 83 m²",
+    "unser Studio in Homaesil-dong, Suwon"
+   ]
+  ],
+  "projH": "Woran LEESSI LAB arbeitet",
+  "projSub": "Beide Projekte sollen kleinen Herstellern ohne eigenes Fachpersonal ermöglichen, es selbst zu erledigen. Der Handelsdienst unten steht Einkäufern weltweit offen.",
+  "trade": {
+   "name": "LEESSI LAB Trade Service",
+   "kind": "Export-Import-Plattform",
+   "tagline": "Verbindet koreanische Hersteller mit Einkäufern im Ausland: vom Einstandspreis bis zu Dokumenten und Zoll auf einem Bildschirm.",
+   "alt": "Bildschirm des LEESSI LAB Trade Service"
+  },
+  "stageLabel": "Stand",
+  "stages": [
+   "Planung",
+   "Entwicklung",
+   "Test",
+   "Gestartet"
+  ],
+  "aboutH": "Das Studio",
+  "about": "Wenn wir eine Idee haben, bauen wir zuerst eine Version, die man benutzen kann. Ob wir weitermachen, entscheiden wir danach, wie echte Nutzer darauf reagieren. Von der Planung und Entwicklung bis zu Betrieb und Kundensupport erledigen wir alles selbst.",
+  "guide": "Leitfaden für Einkäufer (PDF)",
+  "start": "Handelsdienst öffnen",
+  "guideNote": "",
+  "contactK": "Zusammenarbeit",
+  "contactH": "Partnerschaften und Anfragen",
+  "contact": "Wir freuen uns über Vorschläge zur Zusammenarbeit, Partnerschaften und Anfragen von Investoren. Nach vorheriger Absprache können Sie uns gern im Studio besuchen.",
+  "contactBtn": "Kontakt aufnehmen",
+  "family": "LEESSI LAB Trade Service (app.leessilab.com) wird von 이씨연구실 entwickelt und betrieben."
+ },
+ "pages": {
+  "labSub": "Ein kleines Studio für Apps und Webdienste in Suwon, Korea.",
+  "whoK": "LEESSI LAB ist",
+  "who": "ein kleines Studio, das Apps und Webdienste selbst <em>plant und entwickelt</em>.",
+  "p1": "Wenn wir eine Idee haben, bauen wir zuerst eine Version, die man benutzen kann. Ob wir weitermachen, entscheiden wir danach, wie echte Nutzer darauf reagieren.",
+  "p2": "Derzeit betreiben wir zwei Projekte für kleine Hersteller: den LEESSI LAB Trade Service und ein Hilfswerkzeug für staatliche Förderprogramme in Korea.",
+  "prH": "Wie wir arbeiten",
+  "pr": [
+   [
+    "Schnell bauen",
+    "Statt von Anfang an alles perfekt zu machen, veröffentlichen wir zuerst eine Version, die man ausprobieren kann."
+   ],
+   [
+    "Fortschritt zeigen",
+    "Auf dieser Website steht, in welcher Phase sich jedes Projekt befindet, so wie es ist."
+   ],
+   [
+    "Nach Zahlen entscheiden",
+    "Den nächsten Schritt wählen wir anhand von Nutzerreaktionen und Zahlen, nicht nach Gefühl."
+   ]
+  ],
+  "docsT": "Broschüren und Leitfäden",
+  "docsSub": "Unternehmensprofil, Broschüre zum Handelsdienst und Leitfaden für Einkäufer.",
+  "profile": "Unternehmensprofil",
+  "profileD": "Über LEESSI LAB und eine Übersicht unserer Projekte. Für Partner, Kooperationspartner und Investoren.",
+  "brochure": "Broschüre zum Handelsdienst",
+  "brochureD": "Funktionsweise, echte Bildschirme zu jeder Funktion, Vertrauen und Sicherheit, Datenquellen und Preise.",
+  "guide": "Leitfaden für Einkäufer",
+  "guideD": "Registrierung, Teilesuche, Einstandspreis, Angebotsanfragen und Auftragsverlauf, Schritt für Schritt.",
+  "ko": "auf Koreanisch",
+  "pages": "Seiten",
+  "linkLab": "Über das Studio",
+  "linkDocs": "Unternehmensprofil und Unterlagen",
+  "openApp": "Handelsdienst öffnen"
+ },
+ "side": {
+  "k": "Warum LEESSI LAB",
+  "h": "Was Sie für Ihre Entscheidung brauchen, auf einem Bildschirm",
+  "list": [
+   [
+    "Einstandspreis zuerst",
+    "Zoll, Zusatzzölle, Einfuhrumsatzsteuer, Fracht und Wechselkurse aus amtlichen Quellen, in jeder Zeile mit Quelle und Datum."
+   ],
+   [
+    "Geprüfte Lieferanten",
+    "Jeder Lieferant wird mit öffentlichen koreanischen Registern abgeglichen: Geschäftsstatus bei der koreanischen Steuerbehörde, Fabrikregistrierung und Exportnachweise. Produkte werden geprüft, bevor sie gelistet werden."
+   ],
+   [
+    "In Ihrer Sprache",
+    "Der Dienst öffnet sich in der Sprache Ihres Browsers. Nachrichten mit Lieferanten werden automatisch übersetzt, und der Originaltext bleibt jederzeit einsehbar."
+   ],
+   [
+    "Einfache Angebotsanfragen",
+    "Menge und Bestimmungshafen sind bereits ausgefüllt. Zeichnungen und Spezifikationen können Sie anhängen; Antworten erhalten Sie unter „Nachrichten“ und per E-Mail."
+   ]
+  ],
+  "itemsK": "Produkte",
+  "items": [
+   "Formen und präzisionsbearbeitete Teile",
+   "Schaftfräser und Fräswerkzeuge",
+   "Stumpfschweiß-Rohrformstücke",
+   "Flansche",
+   "Diamantschleifwerkzeuge",
+   "Drahtseile"
+  ],
+  "free": "Für Einkäufer kostenlos"
+ },
+ "labels": {
+  "proj": "Projekte",
+  "about": "Über uns",
+  "p01": "Projekt 01",
+  "stat": [
+   "1",
+   "Dienst, der Einkäufern weltweit offensteht"
+  ],
+  "sub": "Damit erreichen kleine Hersteller ohne eigenes Exportpersonal Einkäufer im Ausland aus eigener Kraft. Der Dienst steht Einkäufern weltweit offen.",
+  "tz": "Wir sitzen in Korea (UTC+9). Schreiben Sie uns gern in Ihrer eigenen Sprache."
+ },
+ "guide": {
+  "title": "LEESSI LAB Leitfaden für Einkäufer",
+  "ft": "LEESSI LAB · Leitfaden für Einkäufer · betrieben von {op}, Korea",
+  "step": "Schritt",
+  "cont": "Fortsetzung",
+  "help": "Hilfe",
+  "live": "Live-Bildschirm · app.leessilab.com",
+  "demo": "Beispielbildschirm · Demodaten (Firmen- und Produktnamen sind Beispiele)",
+  "cover": {
+   "tag": "Leitfaden für Einkäufer",
+   "h1": "Koreanische Teile<br>über LEESSI LAB<br>beschaffen",
+   "sub": "Von der Registrierung bis zur ersten Bestellung, Schritt für Schritt mit echten Bildschirmen.<br>Firmen- und Produktnamen auf Beispielbildschirmen dienen nur der Veranschaulichung."
+  },
+  "steps": [
+   [
+    "LEESSI LAB öffnen",
+    "Rufen Sie app.leessilab.com auf. Die Seite öffnet sich in der Sprache Ihres Browsers. Oben rechts können Sie zwischen 30 Sprachen wechseln.",
+    [
+     "Wählen Sie <b>{iwantbuy}</b> (Importeur im Ausland) und klicken Sie auf <b>{next}</b>.",
+     "Der Einkauf über LEESSI LAB ist kostenlos. Für Einkäufer fallen keine Mitglieds-, Listungs- oder Angebotsgebühren an."
+    ]
+   ],
+   [
+    "Importland wählen",
+    "Wählen Sie das Land, in das Sie importieren. Preise und erforderliche Dokumente werden dann für dieses Land angezeigt.",
+    [
+     "Abgedeckt sind {countries} Länder: die Vereinigten Staaten, Kanada, Mexiko, alle 27 EU-Mitgliedstaaten, das Vereinigte Königreich, die Türkei, China, Japan, Taiwan, Indien, Vietnam, Thailand, Indonesien, Saudi-Arabien, die Vereinigten Arabischen Emirate und Singapur.",
+     "Sie können es jederzeit über <b>{importCountry}</b> in der oberen Leiste ändern."
+    ]
+   ],
+   [
+    "Mit Ihrem Unternehmen registrieren",
+    "Geben Sie Firmennamen und Land ein und legen Sie dann Ihr Konto mit Ihrer E-Mail-Adresse an. Zum Abschluss der Registrierung senden wir Ihnen eine Bestätigungs-E-Mail.",
+    [
+     "Unternehmenswebsite und LEI (Legal Entity Identifier) sind freiwillige Angaben. Wenn Sie einen LEI eingeben, gleichen wir ihn mit dem GLEIF-Register ab.",
+     "Ihre Telefonnummer und Ihre E-Mail-Adresse werden Lieferanten nicht angezeigt."
+    ]
+   ],
+   [
+    "Teile suchen",
+    "Suchen Sie nach Teilebezeichnung, Modellnummer, Lieferant oder HS-Code. Jedes Ergebnis zeigt den Einstandspreis pro Stück für Ihr Land.",
+    [
+     "Die Leiste oben zeigt, was wir bei jedem Lieferanten prüfen: Geschäftsstatus bei der koreanischen Steuerbehörde, Fabrikregistrierung im öffentlichen Register, Exportnachweis aus Ausfuhranmeldungen und einen Einstandspreis aus amtlichen Quellen.",
+     "Zertifizierungs-Tags (zum Beispiel ISO 9001, IATF 16949) und ein FTA-Tag erscheinen auf der jeweiligen Karte, wenn sie zutreffen.",
+     "Gelistet werden nur Produkte, die LEESSI LAB geprüft hat."
+    ]
+   ],
+   [
+    "Viele Teile auf einmal suchen",
+    "Wählen Sie <b>{manyAtOnce}</b> und fügen Sie eine Liste ein, eine Position pro Zeile, mit der Menge. Die Spalten für Bezeichnung und Menge können Sie direkt aus Excel einfügen.",
+    [
+     "Bis zu 40 Zeilen pro Suche. Jede Sprache ist möglich.",
+     "Sie finden das Teil nicht? Wählen Sie <b>{cantFind}</b> und beschreiben Sie es. Die KI sucht passende Lieferanten für Sie heraus."
+    ]
+   ],
+   [
+    "Die Produktseite lesen",
+    "Die große Zahl ist der Gesamtpreis pro Stück bis zu Ihrem Hafen. Ändern Sie die Menge oder wechseln Sie zwischen See- und Luftfracht, und der Preis wird neu berechnet.",
+    [
+     "Der Balken teilt den Preis in Ware, Transport, Zoll und Gebühren auf.",
+     "Die Karte unter dem Preis zeigt, das Wievielfache des Lieferantenpreises Sie am Ende zahlen, sowie etwaige Zusatzzölle wie US Section 232. Klicken Sie auf <b>{seeWhy}</b>, um die Gründe zu sehen. Einsparungen durch ein Freihandelsabkommen (zum Beispiel KORUS) werden ebenfalls angezeigt.",
+     "<b>{atAGlance}</b>: Mindestbestellmenge, Produktionszeit, Transportzeit, Gesamtzeit bis zum Erhalt und wie schnell der Lieferant üblicherweise antwortet.",
+     "Darunter: Vergleich mit Ihrem derzeitigen Preis, die Versandroute, Ihre Aufgaben beim Import und die Dokumente, die der Lieferant bereitstellt."
+    ]
+   ],
+   [
+    "Einstandspreis im Detail prüfen",
+    "Klicken Sie auf <b>{seeWhy}</b> und öffnen Sie <b>{amountsByItem}</b>, um jede Position zu sehen: Ware, Fracht, Versicherung, Einfuhrzoll, Zusatzzölle, Zollgebühren, Gebühr des Zollagenten und Hafengebühren.",
+    [
+     "Zu jedem Satz werden die amtliche Quelle und das Datum angegeben, etwa der Zolltarif der USITC oder der Wechselkurs einer Zentralbank.",
+     "Mit <b>{estimate}</b> gekennzeichnete Werte sind Marktschätzungen. Maßgeblich ist das Angebot Ihres Spediteurs.",
+     "Einfuhrumsatzsteuer, die Sie als Vorsteuer abziehen können, wird getrennt ausgewiesen und nicht zur Gesamtsumme addiert."
+    ]
+   ],
+   [
+    "Angebot anfragen",
+    "Klicken Sie auf <b>{requestQuote}</b>. Menge und Bestimmungshafen sind bereits ausgefüllt. Fügen Sie bei Bedarf eine Nachricht hinzu und klicken Sie dann auf <b>{send}</b>.",
+    [
+     "Der Lieferant wird in der App und per E-Mail benachrichtigt. Antworten gehen unter <b>{messages}</b> ein.",
+     "Nachrichten werden automatisch übersetzt. Sie schreiben und lesen in Ihrer eigenen Sprache und können den Originaltext jederzeit einsehen.",
+     "Zeichnungen und Spezifikationen lassen sich an Nachrichten anhängen."
+    ]
+   ],
+   [
+    "Ihre Geschäfte verfolgen",
+    "Unter <b>{deals}</b> finden Sie die von Ihnen gesendeten Angebotsanfragen und die laufenden Aufträge.",
+    [
+     "Eine Angebotsanfrage zeigt den Status <b>{awaitingReply}</b>, bis der Lieferant antwortet.",
+     "Sobald der Lieferant Ihre Anfrage in einen Auftrag umwandelt, erscheint sie mit dem aktuellen Schritt unter <b>{ordersInProgress}</b>."
+    ]
+   ],
+   [
+    "Einen Auftrag bis zur Lieferung verfolgen",
+    "Öffnen Sie einen Auftrag, um zu sehen, wo er steht: <b>{production} → {exportPrep} → {transport} → {customsClearance} → {receive}</b>.",
+    [
+     "<b>{nextStep}</b> nennt Ihnen, was Sie auf Ihrer Seite vorbereiten müssen, mit einem Link zur amtlichen Regelung (zum Beispiel Zollbürgschaften der US-Zollbehörde CBP).",
+     "<b>{yourTasks}</b> ist eine Checkliste für Ihren Import. <b>{documents}</b> zeigt, welche Versanddokumente bereits vorliegen.",
+     "Sie zahlen direkt an den Lieferanten. LEESSI LAB verwahrt Ihre Zahlung nicht."
+    ]
+   ],
+   [
+    "Freigabebericht und Marktdaten",
+    "Unter <b>{more}</b> erstellt <b>{approvalReport}</b> einen Importprüfbericht für Ihre Vorgesetzten oder Ihr Einkaufsteam, ausgefüllt mit Marktstatistiken, Zöllen, Fracht, Wechselkursen und Einstandspreis aus amtlichen Quellen.",
+    [
+     "Wählen Sie ein Produkt aus, und der Bericht kann gedruckt oder als PDF gespeichert werden.",
+     "<b>{marketData}</b> zeigt anhand der amtlichen Handelsstatistik der Vereinten Nationen (UN Comtrade), in welchem Umfang Korea Formen, Werkzeuge, Rohrleitungsteile und Präzisionsteile in Ihr Land exportiert."
+    ]
+   ]
+  ],
+  "end": {
+   "h": "Fragen?<br>Schreiben Sie uns.",
+   "p": "Nennen Sie uns Teil, Menge und Importland, und wir helfen Ihnen, einen koreanischen Lieferanten zu finden. Sie können in Ihrer eigenen Sprache schreiben.",
+   "rows": [
+    "E-Mail",
+    "Dienst",
+    "Gebühren für Einkäufer",
+    "Zahlung",
+    "Betreiber"
+   ],
+   "fees": "Keine. Suche, Einstandspreis und Angebotsanfragen sind kostenlos.",
+   "pay": "Direkt an den Lieferanten, zu den vereinbarten Bedingungen.",
+   "reg": "Republik Korea · Geschäftsregistrierung"
+  }
+ }
+}

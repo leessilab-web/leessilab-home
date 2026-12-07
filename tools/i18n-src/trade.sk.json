@@ -1,0 +1,143 @@
+{
+  "nav": ["O službe", "Sprievodca pre kupujúcich", "Prečo sme ju vytvorili", "Sprievodca pre kupujúcich (PDF)"],
+  "crumb": "Projekty",
+  "desc": "LEESSI LAB Trade Service spája overených kórejských výrobcov so zahraničnými kupujúcimi a ešte pred objednávkou ukáže náklady na dovoz do vašej krajiny. Pre kupujúcich bezplatne.",
+  "intro": "Exportno-importná platforma, ktorú navrhlo, vyvinulo a prevádzkuje LEESSI LAB. Zahraniční kupujúci vidia formy, nástroje, potrubné diely a strojné súčiastky od overených kórejských dodávateľov s nákladmi na dovoz do vlastnej krajiny a výrobcovia vybavujú cenové ponuky, doklady a colné konanie na tej istej obrazovke.",
+  "open": "Otvoriť službu",
+  "stats": [
+    ["{countries} krajín", "Náklady na dovoz vrátane cla, DPH a prepravného"],
+    ["{langs} jazykov", "Obrazovky kupujúceho sú preložené"],
+    ["Bezplatne", "Kupujúci neplatia žiadne poplatky"],
+    ["Overení", "Dodávateľov pred zverejnením overujeme v kórejských daňových registroch"]
+  ],
+  "whoH": "Kupujúci aj výrobca vidia ten istý obchod",
+  "buyers": {
+    "tag": "Pre zahraničných kupujúcich",
+    "h": "Zahraniční kupujúci",
+    "lead": "Dodávateľa si vyberiete vo vlastnom jazyku a cenu vrátane nákladov na dovoz máte pritom pred sebou.",
+    "list": [
+      "Náklady na dovoz pre {countries} krajín: clo, DPH, prepravné a výmenný kurz sú už spočítané.",
+      "Zobrazujú sa len dodávatelia, ktorí prešli overením firmy a kontrolou produktov.",
+      "Ak vám nič nevyhovuje, zverejnite dopyt a porovnajte prijaté ponuky podľa nákladov na dovoz.",
+      "Platíte priamo dodávateľovi na bankový účet, ktorý sme overili, a ak sa tento účet zmení, upozorníme vás. Kupujúci neplatia žiadne poplatky."
+    ],
+    "note": "Obrazovka sa otvorí v jazyku vášho prehliadača a môžete prepínať medzi {langs} jazykmi."
+  },
+  "makers": {
+    "tag": "Pre kórejských výrobcov",
+    "h": "Kórejskí výrobcovia",
+    "lead": "So zahraničnými kupujúcimi môžu obchodovať aj bez exportného oddelenia.",
+    "list": [
+      "Registračné číslo podniku sa okamžite overí v záznamoch kórejskej Národnej daňovej služby.",
+      "Po nahraní fotografií produktu pripraví AI návrh ponuky: názov produktu, možné kódy HS a špecifikácie.",
+      "Otázky kupujúcich, dopyty, cenové ponuky a exportné objednávky sa spravujú na jednej obrazovke a cenové ponuky sa podpisujú priamo v aplikácii.",
+      "Obchodné faktúry a baliace listy sa vytvárajú automaticky a špeditéri a colní deklaranti zapisujú svoje výsledky cez pracovný odkaz."
+    ],
+    "note": "Obrazovka výrobcu je v kórejčine. Správy medzi vami a dodávateľom sa prekladajú."
+  },
+  "screensH": "Služba v prevádzke",
+  "screensSub": "Toto je úvodná obrazovka app.leessilab.com. Tá istá služba sa výrobcom otvorí v kórejčine a kupujúcim v jazyku prehliadača.",
+  "capKo": "Čo vidí kórejský výrobca",
+  "capBuyer": "Čo vidí kupujúci",
+  "altKo": "Úvodná obrazovka app.leessilab.com v kórejčine",
+  "altBuyer": "Úvodná obrazovka app.leessilab.com pre kupujúcich",
+  "featH": "Hlavné funkcie",
+  "features": [
+    ["Overení dodávatelia", "Stav podnikania každého dodávateľa sa automaticky overuje na kórejskej Národnej daňovej službe a potom sa porovnáva s registráciou výrobného závodu, so záznamami o verejnom obstarávaní a vývozných colných vyhláseniach a s dokladmi firmy. Každý produkt pred zverejnením skontroluje operátor."],
+    ["Náklady na dovoz", "Clo, dodatočné clá, DPH, prepravné a výmenné kurzy pochádzajú z oficiálnych zdrojov a pri každej sume je uvedený dátum a zdroj."],
+    ["Dopyty", "Zverejnite, čo hľadáte. Dodávatelia, ktorí to dokážu vyrobiť, dostanú upozornenie a odpovedia s cenou a dodacou lehotou."],
+    ["Ponuky porovnané podľa nákladov na dovoz", "Ponuky viacerých dodávateľov sa zoradia podľa nákladov na dovoz, takže porovnávate to, čo po doručení skutočne zaplatíte."],
+    ["Podpísané cenové ponuky", "Cenovú ponuku podpisujú v aplikácii obe strany a váš podpis potvrdzuje objednávku."],
+    ["Overený bankový účet", "Platíte priamo dodávateľovi. Overujeme, či je účet vedený na meno firmy dodávateľa, a upozorníme vás, ak sa počas objednávky zmení."],
+    ["Doklady", "Obchodná faktúra a baliaci list sa vytvoria z údajov o obchode zadaných iba raz a môžete ich otvoriť na obrazovke objednávky."],
+    ["Sledovanie objednávky a zásielky", "Na obrazovke objednávky sledujete kroky výroby, prepravné doklady, odoslanie aj príchod."],
+    ["Záznam o obchode", "Všetko zostáva zaznamenané: od prvej otázky cez cenové ponuky a exportnú objednávku až po platbu."]
+  ],
+  "stepsH": "Ako to funguje",
+  "steps": [
+    ["Otvorte aplikáciu", "Prejdite na app.leessilab.com, vyberte „Chcem nakupovať“ a nastavte krajinu dovozu."],
+    ["Zaregistrujte sa", "Zadajte názov firmy, krajinu a e-mail. Vaše telefónne číslo a e-mail sa dodávateľom nezobrazujú."],
+    ["Hľadajte alebo zverejnite dopyt", "Hľadajte podľa názvu dielu, čísla modelu alebo kódu HS, alebo zverejnite dopyt s výkresom či špecifikáciou."],
+    ["Porovnajte a objednajte", "Porovnajte ponuky podľa nákladov na dovoz, dohodnite podmienky v aplikácii a sledujte doklady a zásielku až po doručenie."]
+  ],
+  "focusH": "Čo môžete nakúpiť",
+  "focusSub": "Pokrývame 33 kategórií priemyselných dielov a strojov, ktoré Kórea už vyváža vo veľkom objeme.",
+  "groups": [
+    ["Rezné nástroje", "Stopkové frézy a 5 ďalších kategórií"],
+    ["Potrubné diely a laná", "Príruby a 4 ďalšie kategórie"],
+    ["Formy a presné obrábanie", "Vstrekovacie formy a 3 ďalšie kategórie"],
+    ["Automobilové diely", "Diely motora a 3 ďalšie kategórie"],
+    ["Stavebné stroje", "Hydraulické kladivá a 3 ďalšie kategórie"],
+    ["Energetické zariadenia", "Transformátory a 2 ďalšie kategórie"],
+    ["Obrábacie stroje", "CNC sústruhy a 2 ďalšie kategórie"],
+    ["Zváranie", "Zváračky a 1 ďalšia kategória"],
+    ["Priemyselné zariadenia", "Vývevy a 1 ďalšia kategória"]
+  ],
+  "focusNote": "33 kategórií, 43 kódov HS. Pre každú kategóriu zverejňujeme štatistiky vývozu kórejskej colnej správy za posledných 12 mesiacov a príklady cien vrátane nákladov na dovoz podľa krajín.",
+  "focusLink": "Prezrieť kategórie",
+  "priceH": "Pre kupujúcich bezplatne. Dodávatelia platia až po dokončenom obchode",
+  "price": [
+    ["Zahraniční kupujúci", "Bezplatne", "Registrácia, výpočet nákladov na dovoz aj žiadosti o ponuku sú bezplatné."],
+    ["Registrácia dodávateľa a zverejnenie produktov", "Bezplatne", "Žiadny vstupný poplatok, poplatok za zverejnenie ani za reklamu."],
+    ["Prvé obchody dodávateľa", "{free} bez poplatku", "Žiadny dodávateľ neplatí poplatok zo svojich prvých {free} dokončených obchodov."],
+    ["Ďalšie dokončené obchody", "{rate}", "Platí dodávateľ z hodnoty tovaru uvedenej na obchodnej faktúre. Najmenej {min} a najviac {max} za obchod, spolu najviac {cap} ročne na firmu."]
+  ],
+  "priceNote": "Poplatok účtujeme dodávateľovi až po tom, čo od vás dostal celú platbu. LEESSI LAB k vašej cene nič nepripočítava.",
+  "whyH": "Prečo ju budujeme",
+  "why": "V malom výrobnom podniku vybavuje všetko medzi kupujúcimi, colnými deklarantmi a špeditérmi jeden alebo dvaja ľudia, e-mailom, v tabuľkách a telefonicky. Doklady, clá a logistika sú navzájom prepletené, a preto je ťažké začať obchodovať so zahraničím. Zahraniční kupujúci zasa nevedia ľahko posúdiť, či sa dá kórejskému dodávateľovi dôverovať a koľko bude tovar stáť po doručení. Budujeme jednu službu, ktorá rieši oba problémy.",
+  "faqH": "Časté otázky",
+  "faq": [
+    ["Kto službu vyvíja a prevádzkuje?", "Plánuje, vyvíja a prevádzkuje ju LEESSI LAB (이씨연구실), štúdio so sídlom v kórejskom meste Suwon. Registračné číslo podniku: {bizNo}, číslo obchodného podniku v Kórejskej asociácii medzinárodného obchodu (KITA): {tradeNo}."],
+    ["Platia kupujúci niečo?", "Nie. Registrácia, výpočet nákladov na dovoz aj žiadosti o ponuku sú pre zahraničných kupujúcich bezplatné."],
+    ["Ako sa počítajú náklady na dovoz?", "Z colných sadzieb, DPH, indexu prepravného a výmenných kurzov pre {countries} krajín, prevzatých z oficiálnych zdrojov. Pri každom výsledku je uvedený dátum a zdroj. Ide o odhad na účely plánovania, nie o rozhodnutie colných orgánov."],
+    ["Ako zistím, že dodávateľ skutočne existuje?", "Stav podnikania každého dodávateľa overujeme na kórejskej Národnej daňovej službe ešte pred zobrazením jeho produktov a registráciu výrobného závodu a údaje o vývoze overujeme tam, kde ich vedú verejné registre."],
+    ["Ako sa platí?", "Platíte priamo dodávateľovi; peniaze neprechádzajú cez LEESSI LAB. Overujeme, či je účet vedený na meno firmy dodávateľa, a upozorníme vás, ak sa účet uvedený v cenovej ponuke zmení."],
+    ["Uvidia dodávatelia moje kontaktné údaje?", "Nie. S dodávateľmi komunikujete prostredníctvom žiadostí o ponuku a správ v aplikácii a nové správy vám posielame aj e-mailom."],
+    ["Ktoré jazyky sú podporované?", "Obrazovka kupujúceho sa otvorí v jazyku vášho prehliadača a môžete prepínať medzi {langs} jazykmi. Správy s dodávateľmi sa prekladajú. Obrazovka výrobcu je v kórejčine."],
+    ["Aké produkty sú v ponuke?", "33 kategórií priemyselných dielov a strojov vrátane foriem, rezných nástrojov, potrubných tvaroviek, prírub, oceľových lán, automobilových dielov a energetických zariadení. Dodávateľov pridávame postupne po kategóriách."]
+  ],
+  "faqFine": "Používanie služby sa riadi týmito dokumentmi: {terms} a {privacy}.",
+  "ctaH": "Začnite bezplatne",
+  "ctaP": "Kupujúcim stačí registrácia. Pozrite si náklady na dovoz do svojej krajiny a požiadajte o cenové ponuky overených kórejských výrobcov.",
+  "guide": {
+    "title": "Sprievodca pre kupujúcich",
+    "sub": "Od prvej návštevy až po sledovanie objednávky, krok za krokom so skutočnými obrazovkami.",
+    "kicker": "LEESSI LAB Trade Service · Sprievodca pre kupujúcich",
+    "desc": "Sprievodca pre kupujúcich službou LEESSI LAB Trade Service krok za krokom: výber krajiny, registrácia, vyhľadávanie, kontrola nákladov na dovoz, žiadosti o ponuku a sledovanie objednávky.",
+    "tocH": "Obsah",
+    "pdf": "Stiahnuť ako PDF",
+    "stepWord": "Krok"
+  },
+  "story": {
+    "title": "Prečo sme ju vytvorili",
+    "h1": "Aby mohli vyvážať aj malé firmy",
+    "sub": "Začalo sa to tým, čo náš zakladateľ zažil pri príprave zahraničného predaja u výrobcu kávovarov.",
+    "kicker": "LEESSI LAB Trade Service · Prečo sme ju vytvorili",
+    "desc": "Prečo LEESSI LAB vytvorilo svoju obchodnú službu: začalo sa to tým, čo zakladateľ zažil pri príprave zahraničného predaja na Alibaba u výrobcu kávovarov.",
+    "labelH": "List od zakladateľa",
+    "labelP": "LEE JUNYEON, zakladateľ LEESSI LAB",
+    "sigAlt": "Podpis: LEE JUNYEON",
+    "paras": [
+      "Dobrý deň. Volám sa Lee Junyeon a som zakladateľ LEESSI LAB. Narodil som sa v roku 1998 a v porovnaní s majiteľmi, ktorí vo výrobe strávili desaťročia, sú moje skúsenosti krátke. Preto tu namiesto kariéry chcem hovoriť o tom, čo som sám zažil, a o dôkazoch, ktoré si každý môže znova overiť.",
+      "Keď som pracoval vo firme, ktorá vyrába kávovary, pripravoval som raz predaj jej výrobkov do zahraničia prostredníctvom Alibaba. Ešte predtým, ako bol zverejnený prvý výrobok, bolo treba urobiť oveľa viac, než som čakal.",
+      "Najprv som osobne chodil na školenia Alibaba a položku po položke som zisťoval, koľko stojí ročné členstvo a čo sa zaň dostane. Potom bolo treba získať rozhodnutie firmy. Či sa oplatí každý rok vynaložiť značné náklady a kto to bude mať na starosti: spracovať tieto odpovede do správy bola tiež moja úloha ako zodpovednej osoby.",
+      "Ani po rozhodnutí sa práca nekončí. Odpovedáte na otázky, ktoré prichádzajú v angličtine, počítate prepravné a clo, aby ste mohli dať cenovú ponuku, a po uzavretí obchodu pripravujete faktúru a colné doklady. Vo veľkej firme by si túto prácu rozdelil tím zahraničného predaja; v malej ju popri svojej hlavnej práci nesie jeden človek.",
+      "Počas toho mi bola jasná jedna vec. Firma s dobrým výrobkom často odkladá predaj do zahraničia nie pre výrobok, ale pre postupy a náklady, ktorými musí prejsť, kým vôbec môže začať.",
+      "LEESSI LAB Trade Service sme vytvorili, aby sme tieto postupy skrátili. Ceny vrátane nákladov na dovoz sa počítajú z oficiálnych colných sadzobníkov jednotlivých štátov a z kurzov centrálnych bánk a dodávatelia sa overujú vo verejných záznamoch, napríklad kórejskej Národnej daňovej služby a Kórejskej colnej správy. Pracovať s číslami, ktoré sa dajú znova overiť, a nie s odhadmi, je prvá zásada, podľa ktorej túto službu prevádzkujeme."
+    ],
+    "fixH": "Preto sme ju postavili takto",
+    "fixSub": "Praktickú prácu zahraničného predaja sme krok za krokom preniesli do služby.",
+    "fix": [
+      ["Žiadny ročný poplatok", "Registrácia a zverejnenie produktov sú bezplatné a žiadna firma neplatí poplatok zo svojich prvých {free} obchodov. Napísali sme používateľskú príručku, aby nikto nemusel chodiť na školenia, a so zverejnením produktov pomáham osobne."],
+      ["Presvedčiť firmu", "Funkcia „Schvaľovacia správa“ na domovskej obrazovke vytvorí správu na posúdenie vývozu alebo dovozu s trhovými údajmi, clami a nákladmi. Nikto nemusí pripravovať podklady pre vedenie od nuly."],
+      ["Cenové ponuky", "Kupujúci si prezerajú produkty vo vlastnom jazyku, skontrolujú cenu vrátane nákladov na dovoz, teda aj s clom a prepravným, a až potom požiadajú o ponuku. Odpadá tak prehľadávanie tabuliek prepravného a colných sadzobníkov pri každej ponuke."],
+      ["Doklady", "Obrazovka výrobcu je v kórejčine. Po zverejnení produktu sa jeho údaje prenesú priamo do obchodnej faktúry a baliaceho listu."]
+    ],
+    "endH": "Čo ďalej",
+    "end": [
+      "Sme ešte len na začiatku a niektoré veci nebudú dokonalé. Zo skúsenosti však viem, aký zaneprázdnený je človek, ktorý má na starosti prácu vo výrobe aj zahraničný obchod zároveň. Mojím cieľom je, aby sa takáto firma nikdy vopred nevzdala so slovami „nemáme ľudí, takže nemôžeme vyvážať“.",
+      "Ak si nebudete vedieť rady alebo budete mať otázku, pokojne napíšte na adresu {email}. Správy čítam a odpovedám na ne osobne a môžete písať vo svojom jazyku."
+    ],
+    "sign": "LEE JUNYEON, zakladateľ LEESSI LAB"
+  }
+}
