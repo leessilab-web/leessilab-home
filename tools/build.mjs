@@ -40,7 +40,7 @@ const INFO = {
   ceo: "이준연",
   ceoEn: "LEE JUNYEON",   // 여권 영문 표기 (대표 확인 2026-12-06)
   privacyOfficer: "이준연", // 개인정보 보호책임자
-  mailOrderNo: "", // 통신판매업 신고번호. 신고증을 받으면 입력하세요 (예: 제2026-수원권선-0000호)
+  mailOrderNo: "제2026-수원권선-1289호", // 통신판매업 신고번호 (수원시 권선구청, 2026-12-07 신고증)
   lawEffective: "2026년 12월 4일", // 약관·방침 시행일 (/terms/ /privacy/ /refund/)
   email: "leessilab@gmail.com", // 비워 두면 표시하지 않습니다.
   bizNo: "776-49-01255",
@@ -1379,7 +1379,7 @@ const yymm = "2026년 12월";
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;margin-top:40px">
         <div style="font-size:13.5px;line-height:1.9;color:#374151"><p style="margin:0">아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다. 기획, 개발, 운영, 고객 응대까지 이씨연구실이 직접 맡습니다.</p><p style="margin:14px 0 0">우리가 만드는 서비스에는 공통된 질문이 있습니다. 사람과 시간이 부족한 작은 회사도 큰 회사처럼 일할 수 있게 하려면 무엇을 대신해 줘야 할까.</p>
           <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:28px">${[["빨리 만든다", "써 볼 수 있는 버전을 먼저 내놓습니다."], ["진행을 공개한다", "프로젝트 단계를 사이트에 그대로 적습니다."], ["숫자로 판단한다", "사용자 반응과 수치로 다음 단계를 정합니다."]].map(([t, d]) => `<div class="line"><b style="font-size:14px">${t}</b><span>${d}</span></div>`).join("")}</div></div>
-        <dl class="dl"><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd><dt>대표</dt><dd>${INFO.ceo}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd><dt>무역업고유번호</dt><dd>${INFO.tradeNo}</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>프로젝트</dt><dd>01 LEESSI LAB 무역 서비스 (${STAGES[T.stage - 1]})<br>02 ${P2.name} (기획 중)</dd></dl>
+        <dl class="dl"><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd><dt>대표</dt><dd>${INFO.ceo}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd><dt>무역업고유번호</dt><dd>${INFO.tradeNo}</dd><dt>통신판매업신고</dt><dd>${INFO.mailOrderNo}</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>프로젝트</dt><dd>01 LEESSI LAB 무역 서비스 (${STAGES[T.stage - 1]})<br>02 ${P2.name} (기획 중)</dd></dl>
       </div>`),
     P(`${head("Projects", "이씨연구실이 만드는 것", "두 프로젝트 모두 담당자가 따로 없는 작은 제조사가 혼자서도 할 수 있게 만드는 것이 목표입니다.")}
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px;margin-top:34px">

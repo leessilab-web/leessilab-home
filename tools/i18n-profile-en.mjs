@@ -22,7 +22,7 @@ export const PROFILE_EN = {
   "진행을 공개한다": "Show progress", "프로젝트 단계를 사이트에 그대로 적습니다.": "We publish each project’s stage on our site as it is.",
   "숫자로 판단한다": "Decide by numbers", "사용자 반응과 수치로 다음 단계를 정합니다.": "User response and figures decide the next step.",
   "상호": "Company", "이씨연구실 (LEESSI LAB)": "LEESSI LAB (이씨연구실)", "대표": "CEO", "이준연": "Lee Junyeon",
-  "사업자등록번호": "Business reg. no.", "무역업고유번호": "KITA trade no.", "주소": "Address",
+  "사업자등록번호": "Business reg. no.", "무역업고유번호": "KITA trade no.", "통신판매업신고": "Mail-order sales reg.", "제2026-수원권선-1289호": "No. 2026-Suwon Gwonseon-1289", "주소": "Address",
   "경기도 수원시 권선구 칠보로129번길 7, 지하1층 (호매실동)": "B1, 7 Chilbo-ro 129beon-gil, Gwonseon-gu, Suwon-si, Gyeonggi-do, Republic of Korea",
   "대표번호": "Phone", "메일": "Email", "홈페이지": "Website", "프로젝트": "Projects", "서비스": "Service",
   "01 LEESSI LAB 무역 서비스 (시험 중)": "01 LEESSI LAB Trade Service (testing)",
