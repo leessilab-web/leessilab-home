@@ -94,8 +94,8 @@ const SVC = {
   countries: 42, // 도착 원가를 계산하는 나라
   langs: 30, // 바이어 화면 언어 (한국어 제외)
   freeDeals: 3, // 회사당 수수료 없는 처음 거래 수
-  rate: "0.5%", // 이후 성사 수수료 (상업송장 물품 금액 기준)
-  min: "20달러", max: "500달러", cap: "3,000달러", // 건당 최소 · 최대, 회사당 연간 상한
+  rateNew: "1%", rate: "0.5%", // 이곳에서 만난 바이어: 첫 거래 · 같은 바이어 재거래 (상업송장 물품 금액 기준, 직접 데려온 바이어는 무료)
+  min: "20달러", max: "2,000달러", cap: "3,000달러", // 건당 최소 · 최대, 회사당 연간 상한
 };
 
 const STAGES = ["기획", "만드는 중", "시험 중", "사업화"];
@@ -551,7 +551,7 @@ const pricing = `
   <li><p class="k">가입 · 상품 등록</p><p class="v">무료</p><p>입점비, 등록비, 광고비가 없습니다.</p></li>
   <li><p class="k">해외 바이어</p><p class="v">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></li>
   <li><p class="k">처음 거래</p><p class="v">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></li>
-  <li class="hi"><p class="k">이후 성사된 거래</p><p class="v">${SVC.rate}</p><p>상업송장 물품 금액 기준. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한.</p></li>
+  <li class="hi"><p class="k">이곳에서 만난 바이어</p><p class="v">${SVC.rateNew} → ${SVC.rate}</p><p>새 바이어와 첫 거래 ${SVC.rateNew}, 같은 바이어와 재거래 ${SVC.rate} (상업송장 물품 금액 기준). 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한. 직접 데려온 바이어와의 거래는 무료입니다.</p></li>
 </ul>
 <p class="fine reveal">수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다.</p>`;
 
@@ -739,7 +739,7 @@ ${contactBox}`,
 const FAQ = [
   ["누가 만들고 운영하나요?", `수원에 있는 ${INFO.name}(${INFO.en})이 직접 기획하고 개발해 운영합니다. 사업자등록번호는 ${INFO.bizNo}, 무역업고유번호는 ${INFO.tradeNo}입니다.`],
   ["바이어도 비용을 내나요?", "아니요. 해외 바이어는 가입, 도착 원가 확인, 견적 요청 모두 무료입니다."],
-  ["수수료는 언제, 어떻게 내나요?", `회사마다 처음 ${SVC.freeDeals}건은 무료이고, 이후 성사된 거래마다 상업송장 물품 금액의 ${SVC.rate}입니다. 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하며, 계좌이체로 냅니다.`],
+  ["수수료는 언제, 어떻게 내나요?", `회사마다 처음 ${SVC.freeDeals}건은 무료이고, 그 뒤 이곳에서 만난 바이어와의 거래에만 받습니다. 첫 거래는 상업송장 물품 금액의 ${SVC.rateNew}, 같은 바이어와의 재거래는 ${SVC.rate}이고, 직접 데려온 바이어와의 거래는 무료입니다. 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하며, 계좌이체로 냅니다.`],
   ["제조사 연락처가 바이어에게 공개되나요?", "아니요. 바이어와는 앱 안의 견적 요청과 메시지로 연락하고, 새 문의는 이메일로도 알려 드립니다."],
   ["어떤 회사가 입점할 수 있나요?", "국세청 기록상 계속사업자인 한국 제조사입니다. 휴업이나 폐업 상태인 사업자는 가입할 수 없습니다."],
   ["도착 원가는 어떤 기준으로 계산하나요?", `${SVC.countries}개국의 관세율, 부가세, 운임 지수, 환율을 공식 출처에서 받아 계산합니다. 계산 결과에는 기준일과 출처가 함께 표시됩니다.`],
@@ -1151,7 +1151,7 @@ const GUIDE = [
   {
     id: "fees", t: "수수료", shot: "13-fees", alt: "수수료·청구서 화면",
     lead: `가입, 상품 등록, 바이어 이용은 무료입니다. 회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.`,
-    list: [`이후 성사된 거래는 상업송장 물품 금액의 ${SVC.rate}입니다. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한이 있습니다.`, "바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하고, 계좌이체로 냅니다.", `${INFO.name}은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.`],
+    list: [`그 뒤 이곳에서 만난 바이어와 첫 거래는 상업송장 물품 금액의 ${SVC.rateNew}, 같은 바이어와의 재거래는 ${SVC.rate}입니다. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한이 있습니다.`, "직접 데려온 바이어와의 거래는 수수료가 없습니다.", "바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하고, 계좌이체로 냅니다.", `${INFO.name}은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.`],
   },
 ];
 const gShot = (n, alt, lazy = true) =>
@@ -1284,11 +1284,12 @@ for (const code of BUYER_ORDER) {
   const nloc = L.locale.replace("_", "-") + (code === "ar" ? "-u-nu-latn" : "");
   const usd = (n) => new Intl.NumberFormat(nloc, { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(n).replace(/ /g, " ");
   const pct = new Intl.NumberFormat(nloc, { style: "percent", maximumFractionDigits: 1 }).format(0.005).replace(/ /g, " ");
+  const pctNew = new Intl.NumberFormat(nloc, { style: "percent", maximumFractionDigits: 1 }).format(0.01);
   const ccy = FX_CCY[code], fxr = ccy && FX[ccy];
   const local = (n) => new Intl.NumberFormat(nloc, { style: "currency", currency: ccy, currencyDisplay: ccy === "MXN" || ccy === "TWD" ? "code" : "symbol", maximumFractionDigits: 0 }).format(Math.round(Number((n * fxr.v).toPrecision(3)))).replace(/ /g, " ");
   const both = (n) => fxr ? `${usd(n)} (≈ <span class="fx" data-usd="${n}" data-ccy="${ccy}" data-loc="${nloc}">${local(n)}</span>)` : usd(n);
   const fxSrc = fxr ? ` <span class="fx-src" data-ccy="${ccy}" data-loc="${nloc}">1 USD = ${new Intl.NumberFormat(nloc, { maximumSignificantDigits: 5 }).format(fxr.v)} ${ccy} · ${fxr.src} ${fxr.date}</span>` : "";
-  const vals = { countries: SVC.countries, langs: SVC.langs, free: SVC.freeDeals, rate: pct, min: both(20), max: both(500), cap: both(3000),
+  const vals = { countries: SVC.countries, langs: SVC.langs, free: SVC.freeDeals, rate: pct, rateNew: pctNew, min: both(20), max: both(2000), cap: both(3000),
     email: `<a class="u" href="mailto:${INFO.email}">${INFO.email}</a>`, bizNo: INFO.bizNo, tradeNo: INFO.tradeNo,
     terms: `<a class="u" href="/trade/${code}/terms/">${L.terms}</a>`, privacy: `<a class="u" href="/trade/${code}/privacy/">${L.privacy}</a>` };
   const fillT = (v) => typeof v === "string" ? v.replace(/\{(\w+)\}/g, (m, k) => (vals[k] != null ? vals[k] : m)) : Array.isArray(v) ? v.map(fillT) : Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fillT(x)]));
@@ -1608,7 +1609,7 @@ const yymm = "2026년 12월";
     ["검증된 입금 계좌", "대금은 바이어가 공급사 계좌로 직접 보냅니다. 회사 명의인지 확인한 계좌만 견적서에 들어가고, 바뀌면 바이어에게 알립니다."],
   ];
   const CMP = [
-    ["비용", "무료", "유료 회원 연회비", `가입 · 등록 무료, 처음 ${SVC.freeDeals}건 무료, 이후 성사 거래만 ${SVC.rate}`],
+    ["비용", "무료", "유료 회원 연회비", `가입 · 등록 무료, 처음 ${SVC.freeDeals}건 무료, 이곳에서 만난 바이어만 ${SVC.rateNew}(재거래 ${SVC.rate})`],
     ["공급사 검증", "등록 상품 별도 검증 없음 (2018 국정감사)", "업체 인증은 유료 등급", "국세청 사업자 확인 + 서류 · 상품 운영자 검토 후 공개"],
     ["품목", "전 품목 종합", "전 세계 공급사가 같은 품목으로 경쟁", "한국 금형 · 정밀가공 · 공구 · 배관 부품 특화"],
     ["바이어가 보는 가격", "도착 원가 계산 확인 안 됨 (공개 안내 기준)", "출고가 · FOB 중심", `관세 · 부가세 · 운임 · 환율을 더한 ${SVC.countries}개국 도착 원가`],
@@ -1775,7 +1776,7 @@ const yymm = "2026년 12월";
         <div class="card"><p class="tag" style="margin-bottom:18px">가입 · 상품 등록</p><p class="big">무료</p><p>입점비, 등록비, 광고비, 연회비가 없습니다.</p></div>
         <div class="card"><p class="tag" style="margin-bottom:18px">해외 바이어</p><p class="big">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></div>
         <div class="card"><p class="tag" style="margin-bottom:18px">처음 거래</p><p class="big">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></div>
-        <div class="card hi"><p class="tag" style="margin-bottom:18px;color:#9aa4b8">이후 성사된 거래</p><p class="big">${SVC.rate}</p><p>상업송장 물품 금액 기준. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한.</p></div>
+        <div class="card hi"><p class="tag" style="margin-bottom:18px;color:#9aa4b8">이곳에서 만난 바이어</p><p class="big">${SVC.rateNew} → ${SVC.rate}</p><p>새 바이어와 첫 거래 ${SVC.rateNew}, 같은 바이어와 재거래 ${SVC.rate} (상업송장 물품 금액 기준). 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한. 직접 데려온 바이어와의 거래는 무료입니다.</p></div>
       </div>
       <p style="margin:12px 0 0;font-size:10px;color:#6b7280">수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다. ${INFO.name}은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.</p>`),
     P(`${head("Project 01 · Getting started", "시작하는 방법")}

@@ -80,7 +80,7 @@
     ["Compradores do exterior", "Grátis", "Cadastro, cálculo do custo posto e pedidos de cotação são todos grátis."],
     ["Cadastro e publicação do fornecedor", "Grátis", "Sem taxa de adesão, de publicação ou de publicidade."],
     ["Primeiros negócios de um fornecedor", "{free} grátis", "Cada fornecedor não paga taxa nos seus primeiros {free} negócios concluídos."],
-    ["Negócios concluídos depois disso", "{rate}", "Paga pelo fornecedor sobre o valor da mercadoria na fatura comercial. Mínimo de {min} e máximo de {max} por negócio, com teto de {cap} por ano por empresa."]
+    ["Negócios com compradores conhecidos aqui", "{rateNew} → {rate}", "O fornecedor paga {rateNew} no primeiro negócio com um comprador novo e {rate} nos negócios seguintes com o mesmo comprador, sobre o valor da mercadoria na fatura comercial. Mínimo de {min} e máximo de {max} por negócio, com teto de {cap} por ano por empresa. Negócios com compradores trazidos pelo próprio fornecedor são grátis."]
   ],
   "priceNote": "A taxa é cobrada do fornecedor somente depois que ele recebe o seu pagamento integral. A LEESSI LAB não acrescenta nada ao seu preço.",
   "whyH": "Por que estamos criando",

@@ -80,7 +80,7 @@
     ["Yurt dışındaki alıcılar", "Ücretsiz", "Kayıt, varış maliyeti hesabı ve teklif talepleri tamamen ücretsizdir."],
     ["Tedarikçi kaydı ve ürün listeleme", "Ücretsiz", "Üyelik ücreti, listeleme ücreti veya reklam ücreti yoktur."],
     ["Tedarikçinin ilk işlemleri", "İlk {free} işlem ücretsiz", "Her tedarikçi, tamamlanan ilk {free} işleminde ücret ödemez."],
-    ["Sonraki tamamlanan işlemler", "{rate}", "Malın ticari faturadaki bedeli üzerinden tedarikçi tarafından ödenir. İşlem başına en az {min}, en çok {max}; şirket başına yıllık üst sınır {cap}."]
+    ["Burada tanışılan alıcılarla işlemler", "{rateNew} → {rate}", "Tedarikçi, yeni bir alıcıyla ilk işlemde {rateNew}, aynı alıcıyla tekrar eden işlemlerde {rate} öder; hesaplama ticari faturadaki mal bedeli üzerinden yapılır. İşlem başına en az {min}, en çok {max}; şirket başına yıllık üst sınır {cap}. Tedarikçinin kendi getirdiği alıcılarla yapılan işlemler ücretsizdir."]
   ],
   "priceNote": "Ücret, tedarikçi ödemenizin tamamını aldıktan sonra ve yalnızca tedarikçiden tahsil edilir. LEESSI LAB fiyatınıza hiçbir şey eklemez.",
   "whyH": "Neden kuruyoruz",

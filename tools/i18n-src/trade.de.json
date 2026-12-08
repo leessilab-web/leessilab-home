@@ -80,7 +80,7 @@
     ["Einkäufer im Ausland", "Kostenlos", "Registrierung, Berechnung des Einstandspreises und Angebotsanfragen sind kostenlos."],
     ["Registrierung und Listung für Lieferanten", "Kostenlos", "Keine Aufnahme-, Listungs- oder Werbegebühr."],
     ["Die ersten Geschäfte eines Lieferanten", "{free} gebührenfrei", "Jeder Lieferant zahlt für seine ersten {free} abgeschlossenen Geschäfte keine Gebühr."],
-    ["Abgeschlossene Geschäfte danach", "{rate}", "Vom Lieferanten zu zahlen, berechnet auf den Warenwert laut Handelsrechnung. Mindestens {min} und höchstens {max} pro Geschäft, begrenzt auf {cap} pro Jahr und Unternehmen."]
+    ["Geschäfte mit hier gewonnenen Einkäufern", "{rateNew} → {rate}", "Der Lieferant zahlt {rateNew} beim ersten Geschäft mit einem neuen Einkäufer und {rate} bei Folgegeschäften mit demselben Einkäufer, berechnet auf den Warenwert laut Handelsrechnung. Mindestens {min} und höchstens {max} pro Geschäft, begrenzt auf {cap} pro Jahr und Unternehmen. Geschäfte mit Einkäufern, die der Lieferant selbst mitbringt, sind kostenlos."]
   ],
   "priceNote": "Die Gebühr wird dem Lieferanten erst berechnet, nachdem er Ihre vollständige Zahlung erhalten hat. LEESSI LAB schlägt nichts auf Ihren Preis auf.",
   "whyH": "Warum wir ihn bauen",

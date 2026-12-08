@@ -97,7 +97,7 @@ export const PROFILE_EN = {
   "다른 곳은 상품을 올려 두는 곳이고, 우리는 거래가 되기까지의 일을 대신합니다.":
     "Others are places to list products. We take over the work until the deal is done.",
   "알리바바": "Alibaba", "비용": "Cost", "무료": "Free", "유료 회원 연회비": "Annual fee for paid membership",
-  "가입 · 등록 무료, 처음 3건 무료, 이후 성사 거래만 0.5%": "Free to join and list, first 3 deals free, then 0.5% on completed deals only",
+  "가입 · 등록 무료, 처음 3건 무료, 이곳에서 만난 바이어만 1%(재거래 0.5%)": "Free to join and list, first 3 deals free, then 1% (repeat 0.5%) only for buyers met here",
   "공급사 검증": "Supplier verification",
   "등록 상품 별도 검증 없음 (2018 국정감사)": "No separate check of listed products (2018 National Assembly audit)",
   "업체 인증은 유료 등급": "Verification is a paid tier",
@@ -131,9 +131,9 @@ export const PROFILE_EN = {
   "가입 · 상품 등록": "Sign-up · listing", "입점비, 등록비, 광고비, 연회비가 없습니다.": "No joining, listing, advertising or annual fees.",
   "도착 원가 확인과 견적 요청 모두 무료입니다.": "Checking landed cost and requesting quotes are both free.",
   "처음 거래": "First deals", "3건 무료": "3 free", "회사마다 처음 3건은 수수료가 없습니다.": "No fee on each company’s first 3 deals.",
-  "이후 성사된 거래": "Completed deals after that",
-  "상업송장 물품 금액 기준. 건당 최소 20달러, 최대 500달러, 회사당 연 3,000달러 상한.":
-    "Based on the goods value on the commercial invoice. Minimum USD 20 and maximum USD 500 per deal, capped at USD 3,000 per company per year.",
+  "이곳에서 만난 바이어": "Buyers met here",
+  "새 바이어와 첫 거래 1%, 같은 바이어와 재거래 0.5% (상업송장 물품 금액 기준). 건당 최소 20달러, 최대 2,000달러, 회사당 연 3,000달러 상한. 직접 데려온 바이어와의 거래는 무료입니다.":
+    "1% on the first deal with a new buyer and 0.5% on repeat deals with the same buyer (goods value on the commercial invoice). Minimum USD 20 and maximum USD 2,000 per deal, capped at USD 3,000 per company per year. Deals with buyers you bring yourself are free.",
   "수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다. 이씨연구실은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.":
     "The fee is charged to the supplier in KRW, VAT included, only after the buyer’s payment has been received in full. As a simplified-VAT business, LEESSI LAB issues receipts instead of tax invoices.",
   // 9 Project 02
