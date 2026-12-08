@@ -1221,7 +1221,7 @@ ${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서,
   <div class="wrap">
     <div class="c-cards docs4">
       <a class="c-card black reveal" href="${PDF_PROFILE}" download><p class="tag"><i></i>PDF · A4 가로 · 11쪽</p><span class="c-big">회사 소개서</span><p>이씨연구실 소개와 프로젝트 요약. 협업 · 제휴 · 투자 상대에게 보내는 자료입니다.</p></a>
-      <a class="c-card reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · A4 가로 · 17쪽</p><span class="c-big">무역 웹앱 소개서</span><p>작동 방식, 기능별 실제 화면, 신뢰 · 보안, 데이터 출처, 다른 플랫폼과 비교, 요금, 시작하는 방법.</p></a>
+      <a class="c-card reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · A4 가로 · 18쪽</p><span class="c-big">무역 웹앱 소개서</span><p>작동 방식, 기능별 실제 화면, 신뢰 · 보안, 데이터 출처, 다른 플랫폼과 비교, 요금, 시작하는 방법.</p></a>
       <a class="c-card reveal" href="${PDF_GUIDE}" download><p class="tag"><i></i>PDF · A4 세로 · 한국어</p><span class="c-big">사용자 가이드 · 제조사용</span><p>가입부터 상품 등록, 바이어 문의, 수수료까지 실제 화면으로 따라 합니다.</p></a>
       <a class="c-card reveal" href="${PDF_BUYER}" download><p class="tag"><i></i>PDF · A4 세로 · 14개 언어</p><span class="c-big">사용자 가이드 · 바이어용</span><p>해외 바이어용 가이드. 가입, 부품 검색, 도착 원가, 견적 요청, 주문 진행. 여기서는 영어판, 다른 13개 언어(독일어 · 일본어 · 중국어 포함)는 각 언어 홈페이지의 자료 메뉴에서 받습니다.</p></a>
       <a class="c-card wide reveal" href="${PDF_PROPOSAL}" download><p class="tag"><i></i>PDF · A4 세로 · 40쪽 · 한국어</p><span class="c-big">입점 제안서 · 제조사용</span><p>33개 분야마다 한 장씩, 지난 12개월 한국 수출액(관세청)과 많이 사 간 나라, 바이어가 보는 나라별 도착 가격. 앞쪽에는 바이어를 설득하는 방법, 대신 해 드리는 일, 수수료, 등록 방법.</p></a>
@@ -1265,7 +1265,7 @@ ${pageHead(X.docsT, X.docsSub, "Downloads")}
     <div class="c-cards docs4">
       <a class="c-card black reveal" href="${PDF_PROFILE_EN}" download><p class="tag"><i></i>PDF · 11 ${X.pages} · ${BUYER.en.name}</p><span class="c-big">${X.profile}</span><p>${X.profileD}</p></a>
       <a class="c-card reveal" href="${pdfBuyer(code)}" download><p class="tag"><i></i>PDF · ${L.name}</p><span class="c-big">${X.guide}</span><p>${X.guideD}</p></a>
-      <a class="c-card wide reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · 17 ${X.pages}${koTag}</p><span class="c-big">${X.brochure}</span><p>${X.brochureD}</p></a>
+      <a class="c-card wide reveal" href="${PDF_TRADE}" download><p class="tag"><i></i>PDF · 18 ${X.pages}${koTag}</p><span class="c-big">${X.brochure}</span><p>${X.brochureD}</p></a>
       ${bpCard(BP_STR(code).cardT, BP_STR(code).cardD, `PDF · 5 ${X.pages}`, code)}
     </div>
     <p class="acts" style="margin-top:28px"><a class="h-link" href="/${code}/lab/">${X.linkLab}</a><a class="h-link" href="${APP}" target="_blank" rel="noopener">${X.openApp}</a></p>
@@ -1662,7 +1662,7 @@ const yymm = "2026년 12월";
       </div>`),
     P(`${head("Projects", "이씨연구실이 만드는 것", "두 프로젝트 모두 담당자가 따로 없는 작은 제조사가 혼자서도 할 수 있게 만드는 것이 목표입니다.")}
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px;margin-top:34px">
-        <div class="card" style="padding:30px;background:#111;color:#fff"><p class="tag" style="color:#9aa4b8"><i></i>Project 01 · 시험 운영 중</p><h3 style="font-size:24px;margin:18px 0 10px;color:#fff">LEESSI LAB 무역 서비스</h3><p style="color:#c7cad1;font-size:13px">${T.tagline}</p>${stageMini(T.stage, true)}<p style="margin-top:18px;font-size:11.5px;color:#9aa4b8">app.leessilab.com</p></div>
+        <div class="card" style="padding:30px;background:#111;color:#fff"><p class="tag" style="color:#9aa4b8"><i></i>Project 01 · 테스트 마무리 단계</p><h3 style="font-size:24px;margin:18px 0 10px;color:#fff">LEESSI LAB 무역 서비스</h3><p style="color:#c7cad1;font-size:13px">${T.tagline}</p>${stageMini(T.stage, true)}<p style="margin-top:18px;font-size:11.5px;color:#9aa4b8">app.leessilab.com</p></div>
         <div class="card" style="padding:30px"><p class="tag"><i></i>${P2.tag}</p><h3 style="font-size:24px;margin:18px 0 10px">${P2.name}</h3><p style="font-size:13px">${P2.lead}</p>${stageMini(1)}<p style="margin-top:18px;font-size:11.5px;color:#6b7280">무역 서비스와 같은 고객, 같은 회사 정보로 이어집니다.</p></div>
       </div>`),
     P(`${head("Project 01 · Why", "무역 서비스를 만드는 이유")}
@@ -1719,11 +1719,12 @@ const yymm = "2026년 12월";
       ["전략물자", "전략물자 해당 여부는 Yes Trade(전략물자관리원) 판정으로 확인하도록 단계 안에서 안내합니다."],
     ], ["s-case", "수출 건 7단계 화면"], ["s-invoice", "상업송장 자동 작성과 미국 수출 서류 목록"]),
     featPage("Feature 05 · 운임 견적과 통관", "운임 견적과 통관 진행을 한곳에서", "포워더 여러 곳에서 견적을 받아 비교하고, 선적한 뒤에는 관세청 진행 상황을 앱에서 확인합니다.", [
-      ["견적 요청 한 번에", "포워더 여러 곳에 같은 내용의 견적 요청 메일을 한 번에 보냅니다. 받는 곳끼리는 서로 보이지 않습니다(숨은 참조)."],
+      ["앱에서 견적 요청", "해상 · 항공 운임 견적을 포워더 여러 곳에 요청하면, 포워더가 작업 화면에서 항목별 금액을 적어 보냅니다."],
       ["같은 통화로 비교", "받은 견적을 달러로 맞춰 비교하고, KCCI 주간 운임 지수와 견줘 높은지 낮은지 보여 줍니다."],
       ["바이어 가격에 반영", "고른 견적은 바이어 도착 원가에 ‘확정’ 운임으로 들어갑니다."],
       ["선적 정보 기록", "포워더, 부킹 번호, 출항 · 도착 예정일, 선박명, B/L 번호를 수출 건에 남깁니다."],
       ["작업 링크", "포워더와 관세사는 로그인 없이 작업 링크로 부킹 결과, 수출신고번호, 수리일을 적고 서류를 올립니다. 결과가 수출 건에 바로 들어옵니다."],
+      ["운송 추적", "출항 뒤에는 선박 · 항공편 위치와 도착 예정을 지도에서 확인합니다."],
       ["통관 조회", "수출신고번호로 관세청 UNI-PASS 공식 Open API를 조회해 수리, 선적, 출항 여부를 보여 줍니다."],
     ], ["s-freight", "포워더 운임 견적"], ["s-customs", "관세사 작업 링크와 관세청 통관 조회"]),
     featPage("Feature 06 · 보고서와 숫자", "회사에 올릴 보고서까지 만들어 줍니다", "수출을 할지 말지 회사에서 정하려면 근거가 필요합니다. 공식 통계로 채운 결재 보고서와, 진행 결과를 숫자로 보여 주는 화면을 함께 드립니다.", [
@@ -1790,9 +1791,9 @@ const yymm = "2026년 12월";
           <p style="margin:14px 0 0;font-size:11px;color:#4b5563;line-height:1.7">도움 자료: 제조사 사용 가이드(PDF · www.leessilab.com/guide/), 전화 · 메일 지원, 연구실 방문 상담.</p></div>
         <div><p class="tag"><i></i>준비하고 있는 것</p><ul class="chk">${[
           ["수수료 온라인 결제", "성사 수수료를 온라인으로 바로 낼 수 있게 결제 연동을 준비하고 있습니다."],
-          ["포워더 앱 안 답장", "지금은 메일로 받은 견적을 입력합니다. 포워더가 앱에서 바로 답하게 할 계획입니다."],
+          ["통관 · 포워딩 시스템 연동", "협력사가 같은 내용을 두 번 입력하지 않도록 API 연동을 검토합니다. 방식은 상대와 협의해 정합니다."],
           ["공공 API 추가 연동", "키 발급을 기다리는 기관 API를 차례로 연결합니다."],
-          ["거래방 기능", "설계 변경(ECN) 기록처럼 금형 거래에 필요한 기능을 늘립니다."],
+
         ].map(([t, d]) => `<li><b>${t}</b> · ${d}</li>`).join("")}</ul>
           <p style="margin:14px 0 0;font-size:10px;color:#6b7280;line-height:1.6">입점 제조사의 의견을 듣고 순서를 정합니다. 일정은 홈페이지 프로젝트 페이지에 그대로 적습니다.</p></div>
       </div>`),
@@ -1817,7 +1818,14 @@ const yymm = "2026년 12월";
   const tCover = P(`<div class="cv">${lock}<div><p class="tag"><i></i>Service brochure · ${yymm}</p><h1 style="margin-top:22px">LEESSI LAB<br><em>무역 웹앱 소개서</em></h1><p style="margin:20px 0 0;font-size:14px;color:#b8b0a5;line-height:1.8;max-width:600px">한국 금형 · 정밀가공 · 공구 · 배관 부품 제조사와 해외 바이어를 잇는 무역 서비스입니다. 바이어는 자기 나라 도착 원가를 보고 견적을 요청하고, 제조사는 한국어 화면에서 견적, 서류, 운임, 통관까지 처리합니다.</p></div><p style="margin:0;font-size:11px;color:#8b847b">app.leessilab.com · 운영 ${INFO.name} · ${INFO.tel} · ${INFO.email}</p></div>`, true);
   const tEnd = P(`<div class="cv">${lock}<div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;align-items:end"><div><p class="tag"><i></i>Start</p><h2 style="margin-top:16px;font-size:34px;line-height:1.3">가입하면 바로<br>입점이 시작됩니다.</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">app.leessilab.com에서 ‘팔고 싶어요’를 눌러 가입하세요. 따로 신청서를 내거나 기다릴 필요가 없습니다. 등록하다 막히는 부분이 있으면 연락 주세요. 화면을 같이 보며 도와 드립니다.</p></div>
       <dl class="dl"><dt>서비스</dt><dd>app.leessilab.com</dd><dt>사용자 가이드</dt><dd>www.leessilab.com/guide/ (제조사용 · 바이어용)</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>운영</dt><dd>${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo} · 무역업고유번호 ${INFO.tradeNo}</dd></dl></div><span></span></div>`, true);
-  const trade = [tCover, ...[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17].map((i) => all[i]), tEnd];
+  const partnerPage = featPage("Partner · 관세사와 협력사 작업 화면", "협력사는 로그인 없이, 맡은 건만", "제조사가 보낸 작업 링크를 열면 의뢰 내용이 정리되어 있습니다. 관세사 · 포워더 · 포장 · 내륙 운송 업체가 같은 방식으로 씁니다.", [
+      ["의뢰 내용 정리", "사업자번호, 통관고유부호, 품명과 HS, 수량 · 중량 · 금액, 인도 조건, 적재항, 물품 소재지, 환급 여부를 한 화면에서 봅니다."],
+      ["금액 견적과 기록", "협력사가 금액과 포함 범위를 적고 제조사가 수락합니다. 수락한 금액은 잠기고 이력이 남습니다."],
+      ["결과 입력", "관세사는 수출신고번호와 수리일을 적고 신고필증을 올립니다. 제조사의 수출 건에 바로 들어갑니다."],
+      ["대화와 파일", "빠진 자료나 확인할 것을 그 화면에서 묻고 답합니다. 양쪽에 기록이 남습니다."],
+      ["비용 없음", "협력사 이용료와 소개료가 없습니다. 계약과 대금은 제조사와 협력사가 직접 정합니다."],
+    ], ["s-partner-customs", "관세사 작업 화면: 수출신고 의뢰 내용"], ["s-partner-fee", "협력사 금액 견적"]);
+  const trade = [tCover, ...[3, 4, 5, 6, 7, 8, 9].map((i) => all[i]), partnerPage, ...[10, 11, 12, 13, 14, 15, 16, 17].map((i) => all[i]), tEnd];
   mkdirSync(join(ROOT, "_print"), { recursive: true });
   writeFileSync(join(ROOT, "_print", "profile.html"), printDoc("이씨연구실 회사 소개서", "297mm 210mm", "16mm", `<style>${css}${css2}</style>${doc(prof)}`));
   // 회사 소개서 영문판: 한국어판의 글자를 tools/i18n-profile-en.mjs 표로 바꿈 (2026-12-07). 표에 없는 한글이 남으면 경고.

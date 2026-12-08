@@ -31,7 +31,7 @@ export const PROFILE_EN = {
   "이씨연구실이 만드는 것": "What LEESSI LAB is building",
   "두 프로젝트 모두 담당자가 따로 없는 작은 제조사가 혼자서도 할 수 있게 만드는 것이 목표입니다.":
     "Both projects aim to let small manufacturers without dedicated staff do the work on their own.",
-  "Project 01 · 시험 운영 중": "Project 01 · In testing",
+  "Project 01 · 테스트 마무리 단계": "Project 01 · In testing",
   "LEESSI LAB 무역 서비스": "LEESSI LAB Trade Service",
   "한국 제조사와 해외 바이어를 잇고, 도착 원가부터 서류와 통관까지 한 화면에서.":
     "Connecting Korean makers and overseas buyers, from landed cost to documents and customs on one screen.",
