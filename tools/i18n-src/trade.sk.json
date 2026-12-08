@@ -28,8 +28,8 @@
     "h": "Kórejskí výrobcovia",
     "lead": "So zahraničnými kupujúcimi môžu obchodovať aj bez exportného oddelenia.",
     "list": [
-      "Registračné číslo podniku sa okamžite overí v záznamoch kórejskej Národnej daňovej služby.",
-      "Po nahraní fotografií produktu pripraví AI návrh ponuky: názov produktu, možné kódy HS a špecifikácie.",
+      "Po overení na daňovom úrade a kontrole výpisu o registrácii firmy môžu zverejňovať produkty a posielať ponuky.",
+      "Nahrajú fotky alebo katalóg, prípadne produkt len opíšu, a AI vyplní ponuku: názov, možné HS kódy a špecifikácie.",
       "Otázky kupujúcich, dopyty, cenové ponuky a exportné objednávky sa spravujú na jednej obrazovke a cenové ponuky sa podpisujú priamo v aplikácii.",
       "Obchodné faktúry a baliace listy sa vytvárajú automaticky a špeditéri a colní deklaranti zapisujú svoje výsledky cez pracovný odkaz."
     ],
@@ -50,8 +50,8 @@
     ["Podpísané cenové ponuky", "Cenovú ponuku podpisujú v aplikácii obe strany a váš podpis potvrdzuje objednávku."],
     ["Overený bankový účet", "Platíte priamo dodávateľovi. Overujeme, či je účet vedený na meno firmy dodávateľa, a upozorníme vás, ak sa počas objednávky zmení."],
     ["Doklady", "Obchodná faktúra a baliaci list sa vytvoria z údajov o obchode zadaných iba raz a môžete ich otvoriť na obrazovke objednávky."],
-    ["Sledovanie objednávky a zásielky", "Na obrazovke objednávky sledujete kroky výroby, prepravné doklady, odoslanie aj príchod."],
-    ["Záznam o obchode", "Všetko zostáva zaznamenané: od prvej otázky cez cenové ponuky a exportnú objednávku až po platbu."]
+    ["Sledovanie zásielky", "Na obrazovke objednávky sledujte výrobu, doklady a odoslanie vrátane sledovania námornej a leteckej prepravy. Priame sledovanie u rejdárov je v pláne."],
+    ["AI asistent", "Z ktorejkoľvek obrazovky sa pýtajte na clá, prepravu, kurzy a produkty. Čísla majú uvedený zdroj a dátum."]
   ],
   "stepsH": "Ako to funguje",
   "steps": [
@@ -89,9 +89,9 @@
   "faq": [
     ["Kto službu vyvíja a prevádzkuje?", "Plánuje, vyvíja a prevádzkuje ju LEESSI LAB (이씨연구실), štúdio so sídlom v kórejskom meste Suwon. Registračné číslo podniku: {bizNo}, číslo obchodného podniku v Kórejskej asociácii medzinárodného obchodu (KITA): {tradeNo}."],
     ["Platia kupujúci niečo?", "Nie. Registrácia, výpočet nákladov na dovoz aj žiadosti o ponuku sú pre zahraničných kupujúcich bezplatné."],
-    ["Ako sa počítajú náklady na dovoz?", "Z colných sadzieb, DPH, indexu prepravného a výmenných kurzov pre {countries} krajín, prevzatých z oficiálnych zdrojov. Pri každom výsledku je uvedený dátum a zdroj. Ide o odhad na účely plánovania, nie o rozhodnutie colných orgánov."],
+    ["Ako sa počítajú náklady na dovoz?", "Z colných sadzieb, DPH, indexu prepravného a výmenných kurzov pre {countries} krajín, prevzatých z oficiálnych zdrojov. Pri každom výsledku je uvedený dátum a zdroj. Ide o odhad na účely plánovania, nie o rozhodnutie colných orgánov. Kupujúci z iných krajín sa tiež môžu zaregistrovať, žiadať ponuky a objednávať, no náklady s dovozom sa pre nich zatiaľ nepočítajú."],
     ["Ako zistím, že dodávateľ skutočne existuje?", "Stav podnikania každého dodávateľa overujeme na kórejskej Národnej daňovej službe ešte pred zobrazením jeho produktov a registráciu výrobného závodu a údaje o vývoze overujeme tam, kde ich vedú verejné registre."],
-    ["Ako sa platí?", "Platíte priamo dodávateľovi; peniaze neprechádzajú cez LEESSI LAB. Overujeme, či je účet vedený na meno firmy dodávateľa, a upozorníme vás, ak sa účet uvedený v cenovej ponuke zmení."],
+    ["Ako sa platí?", "Platíte priamo dodávateľovi. Overujeme, či je účet vedený na meno firmy dodávateľa, a upozorníme vás, ak sa účet uvedený v cenovej ponuke zmení."],
     ["Uvidia dodávatelia moje kontaktné údaje?", "Nie. S dodávateľmi komunikujete prostredníctvom žiadostí o ponuku a správ v aplikácii a nové správy vám posielame aj e-mailom."],
     ["Ktoré jazyky sú podporované?", "Obrazovka kupujúceho sa otvorí v jazyku vášho prehliadača a môžete prepínať medzi {langs} jazykmi. Správy s dodávateľmi sa prekladajú. Obrazovka výrobcu je v kórejčine."],
     ["Aké produkty sú v ponuke?", "33 kategórií priemyselných dielov a strojov vrátane foriem, rezných nástrojov, potrubných tvaroviek, prírub, oceľových lán, automobilových dielov a energetických zariadení. Dodávateľov pridávame postupne po kategóriách."]
@@ -129,7 +129,7 @@
     "fixSub": "Praktickú prácu zahraničného predaja sme krok za krokom preniesli do služby.",
     "fix": [
       ["Žiadny ročný poplatok", "Registrácia a zverejnenie produktov sú bezplatné a žiadna firma neplatí poplatok zo svojich prvých {free} obchodov. Napísali sme používateľskú príručku, aby nikto nemusel chodiť na školenia, a so zverejnením produktov pomáham osobne."],
-      ["Presvedčiť firmu", "Funkcia „Schvaľovacia správa“ na domovskej obrazovke vytvorí správu na posúdenie vývozu alebo dovozu s trhovými údajmi, clami a nákladmi. Nikto nemusí pripravovať podklady pre vedenie od nuly."],
+      ["Presvedčiť firmu", "Tlačidlo „Schvaľovacia správa“ pri produkte alebo vývoznej objednávke vytvorí správu s údajmi o trhu, clách a nákladoch. Nikto nemusí podklady pre vedenie pripravovať od nuly."],
       ["Cenové ponuky", "Kupujúci si prezerajú produkty vo vlastnom jazyku, skontrolujú cenu vrátane nákladov na dovoz, teda aj s clom a prepravným, a až potom požiadajú o ponuku. Odpadá tak prehľadávanie tabuliek prepravného a colných sadzobníkov pri každej ponuke."],
       ["Doklady", "Obrazovka výrobcu je v kórejčine. Po zverejnení produktu sa jeho údaje prenesú priamo do obchodnej faktúry a baliaceho listu."]
     ],

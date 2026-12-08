@@ -28,8 +28,8 @@
     "h": "Fabricantes coreanos",
     "lead": "Eles conseguem vender a compradores do exterior mesmo sem uma equipe de exportação.",
     "list": [
-      "O número de registro da empresa é conferido na hora nos registros do Serviço Nacional de Impostos da Coreia.",
-      "Quando enviam fotos do produto, a IA redige o rascunho do anúncio: nome do produto, possíveis códigos HS e especificações.",
+      "Depois de concluídas a verificação na autoridade fiscal e a do certificado de registo empresarial, podem publicar produtos e enviar cotações.",
+      "Enviam fotos ou um catálogo, ou apenas descrevem o produto, e a AI preenche o anúncio: nome, possíveis códigos HS e especificações.",
       "Consultas de compradores, solicitações de compra, cotações e pedidos de exportação são gerenciados em uma só tela, e as cotações são assinadas dentro do aplicativo.",
       "Faturas comerciais e romaneios (packing lists) são gerados automaticamente, e agentes de cargas e despachantes aduaneiros registram seus resultados por um link de trabalho."
     ],
@@ -50,8 +50,8 @@
     ["Cotações assinadas", "A cotação é assinada dentro do aplicativo pelas duas partes, e a sua assinatura confirma o pedido."],
     ["Conta bancária verificada", "Você paga diretamente ao fornecedor. Conferimos se a conta está em nome da empresa fornecedora e avisamos se ela mudar durante um pedido."],
     ["Documentos", "A fatura comercial e o romaneio (packing list) são criados a partir dos dados do negócio, informados uma única vez, e você pode abri-los na tela do seu pedido."],
-    ["Acompanhamento de pedido e embarque", "Acompanhe as etapas de produção, os documentos de embarque, a saída e a chegada na tela do seu pedido."],
-    ["Histórico do negócio", "Tudo fica registrado: da primeira consulta às cotações, ao pedido de exportação e ao pagamento."]
+    ["Rastreamento do embarque", "Acompanhe na tela do pedido a produção, os documentos e a partida, com rastreamento de carga marítima e aérea. O rastreamento direto com os armadores está previsto."],
+    ["Assistente de AI", "Pergunte em qualquer tela sobre impostos de importação, frete, câmbio e produtos. Os números vêm com fonte e data."]
   ],
   "stepsH": "Como funciona",
   "steps": [
@@ -89,9 +89,9 @@
   "faq": [
     ["Quem desenvolve e opera o serviço?", "A LEESSI LAB (이씨연구실), um estúdio em Suwon, Coreia, planeja, desenvolve e opera o serviço. Registro de empresa nº {bizNo}; registro de empresa de comércio exterior na Associação de Comércio Internacional da Coreia nº {tradeNo}."],
     ["Os compradores pagam alguma coisa?", "Não. Cadastro, cálculo do custo posto e pedidos de cotação são grátis para compradores do exterior."],
-    ["Como o custo posto é calculado?", "A partir das alíquotas do imposto de importação, do IVA de importação, do índice de fretes e das taxas de câmbio de {countries} países, obtidos de fontes oficiais. Cada resultado mostra sua data e sua fonte. É uma estimativa para planejamento, não uma decisão aduaneira."],
+    ["Como o custo posto é calculado?", "A partir das alíquotas do imposto de importação, do IVA de importação, do índice de fretes e das taxas de câmbio de {countries} países, obtidos de fontes oficiais. Cada resultado mostra sua data e sua fonte. É uma estimativa para planejamento, não uma decisão aduaneira. Compradores de outros países também podem se cadastrar, pedir cotações e fazer pedidos, mas o custo no destino ainda não é calculado para eles."],
     ["Como sei que um fornecedor é real?", "A situação cadastral de cada fornecedor é conferida no Serviço Nacional de Impostos da Coreia antes de seus produtos aparecerem, e o registro de fábrica e os registros de exportação são conferidos quando constam em cadastros públicos."],
-    ["Como eu pago?", "Você paga diretamente ao fornecedor; o dinheiro não passa pela LEESSI LAB. Conferimos se a conta está em nome da empresa fornecedora e avisamos se a conta informada na cotação mudar."],
+    ["Como eu pago?", "Você paga diretamente ao fornecedor. Conferimos se a conta está em nome da empresa fornecedora e avisamos se a conta informada na cotação mudar."],
     ["Os fornecedores verão meus dados de contato?", "Não. Você fala com os fornecedores por pedidos de cotação e mensagens dentro do aplicativo, e as novas mensagens também chegam a você por e-mail."],
     ["Quais idiomas estão disponíveis?", "A tela do comprador abre no idioma do seu navegador e pode ser alternada entre {langs} idiomas. As mensagens com os fornecedores são traduzidas. A tela do fabricante é em coreano."],
     ["Quais produtos são cobertos?", "33 categorias de peças industriais e máquinas, incluindo moldes, ferramentas de corte, conexões de tubulação, flanges, cabo de aço, autopeças e equipamentos de energia. Os fornecedores estão sendo incluídos categoria por categoria."]
@@ -129,7 +129,7 @@
     "fixSub": "Uma a uma, passamos para o serviço as tarefas práticas da venda ao exterior.",
     "fix": [
       ["Sem anuidade", "O cadastro e a publicação de produtos são grátis, e cada empresa não paga taxa nos seus primeiros {free} negócios. Escrevemos um guia de uso para que ninguém precise fazer treinamento, e eu mesmo ajudo na publicação."],
-      ["Convencer a empresa", "O “Relatório de aprovação” na tela inicial gera um relatório de análise de exportação ou importação com dados de mercado, impostos e custos. Ninguém precisa montar do zero o material para a diretoria."],
+      ["Convencer a empresa", "O botão “Relatório de aprovação” em um produto ou pedido de exportação gera um relatório com dados de mercado, impostos e custos. Ninguém precisa montar do zero o material para a diretoria."],
       ["Cotações", "Os compradores veem os produtos no seu próprio idioma, conferem o custo posto com impostos e frete incluídos e então pedem uma cotação. Isso elimina a busca em tabelas de frete e tarifas a cada cotação."],
       ["Documentos", "A tela do fabricante é em coreano. Depois que um produto é publicado, seus dados vão direto para a fatura comercial e o romaneio (packing list)."]
     ],

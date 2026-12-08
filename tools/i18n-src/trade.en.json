@@ -28,8 +28,8 @@
     "h": "Korean manufacturers",
     "lead": "They can trade with overseas buyers even without an export team.",
     "list": [
-      "A business registration number is checked at once against Korean National Tax Service records.",
-      "When they upload product photos, AI drafts the listing: product name, HS code candidates and specifications.",
+      "Once the National Tax Service check and the business registration certificate check are done, they can list products and send quotations.",
+      "They upload photos or a catalogue, or simply describe the product, and AI fills in the listing: product name, HS code candidates and specifications.",
       "Buyer enquiries, purchase requests, quotes and export orders are managed on one screen, and quotations are signed inside the app.",
       "Commercial invoices and packing lists are generated automatically, and forwarders and customs brokers enter their results through a work link."
     ],
@@ -50,8 +50,8 @@
     ["Signed quotations", "The quotation is signed inside the app by both sides, and your signature confirms the order."],
     ["Verified bank account", "You pay the supplier directly. We check that the account is in the supplier company's name and alert you if it changes during an order."],
     ["Documents", "The commercial invoice and packing list are created from the deal data entered once, and you can open them from your order screen."],
-    ["Order and shipment tracking", "Follow production steps, shipping documents, departure and arrival from your order screen."],
-    ["Deal record", "Everything from the first enquiry to quotes, the export order and payment stays on record."]
+    ["Shipment tracking", "Follow production, shipping documents and departure on your order screen, with sea and air cargo tracking. Direct tracking from shipping lines is planned."],
+    ["AI assistant", "Ask from any screen about duties, freight, exchange rates and products. Figures come with their source and date."]
   ],
   "stepsH": "How it works",
   "steps": [
@@ -89,9 +89,9 @@
   "faq": [
     ["Who builds and runs the service?", "LEESSI LAB (이씨연구실), a studio in Suwon, Korea, plans, develops and operates it. Business registration no. {bizNo}, Korea International Trade Association trade business no. {tradeNo}."],
     ["Do buyers pay anything?", "No. Sign-up, landed-cost calculation and quote requests are free for overseas buyers."],
-    ["How is the landed cost calculated?", "From the tariff rates, VAT, freight index and exchange rates of {countries} countries, taken from official sources. Each result shows its date and source. It is an estimate for planning and not a customs ruling."],
+    ["How is the landed cost calculated?", "From the tariff rates, VAT, freight index and exchange rates of {countries} countries, taken from official sources. Each result shows its date and source. It is an estimate for planning and not a customs ruling. Buyers in other countries can also sign up, request quotes and order, but the landed cost is not calculated for them yet."],
     ["How do I know a supplier is real?", "Every supplier's business status is checked with the Korean National Tax Service before its products are shown, and factory registration and export records are checked where public registries hold them."],
-    ["How do I pay?", "You pay the supplier directly; the money does not pass through LEESSI LAB. We check that the account is in the supplier company's name and alert you if the account written on the quotation changes."],
+    ["How do I pay?", "You pay the supplier directly. We check that the account is in the supplier company's name and alert you if the account written on the quotation changes."],
     ["Will suppliers see my contact details?", "No. You talk to suppliers through quote requests and messages inside the app, and new messages are also sent to you by email."],
     ["Which languages are supported?", "The buyer screen opens in your browser's language and can be switched between {langs} languages. Messages with suppliers are translated. The manufacturer's screen is in Korean."],
     ["Which products are covered?", "33 categories of industrial parts and machinery, including moulds, cutting tools, pipe fittings, flanges, wire rope, automotive parts and power equipment. Suppliers are being added category by category."]
@@ -129,7 +129,7 @@
     "fixSub": "One by one, we moved the hands-on work of overseas sales into the service.",
     "fix": [
       ["No annual fee", "Sign-up and product listing are free, and each company pays no fee on its first {free} deals. We wrote a user guide so that nobody has to attend training, and I help with listing myself."],
-      ["Convincing the company", "The “Approval report” on the home screen produces an export or import review report with market data, duties and costs. Nobody has to build the material for their management from scratch."],
+      ["Convincing the company", "The “Approval report” button on a product or export order produces a review report with market data, duties and costs. Nobody has to build the material for their management from scratch."],
       ["Quotes", "Buyers view products in their own language, check the landed price including duty and freight, and then request a quote. That cuts out digging through freight tables and tariff schedules for every quote."],
       ["Documents", "The manufacturer's screen is in Korean. Once a product is listed, its data flows straight into the commercial invoice and packing list."]
     ],

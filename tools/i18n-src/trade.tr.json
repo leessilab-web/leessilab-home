@@ -28,8 +28,8 @@
     "h": "Koreli üreticiler",
     "lead": "İhracat ekipleri olmasa da yurt dışındaki alıcılarla ticaret yapabilirler.",
     "list": [
-      "İşletme kayıt numarası, Kore Ulusal Vergi Servisi kayıtlarından anında kontrol edilir.",
-      "Ürün fotoğraflarını yüklediklerinde yapay zekâ ürün kaydının taslağını hazırlar: ürün adı, olası GTİP (HS) kodları ve teknik özellikler.",
+      "Vergi dairesi doğrulaması ve ticaret sicil belgesi kontrolü tamamlandıktan sonra ürün yayımlayıp teklif gönderebilirler.",
+      "Fotoğraf veya katalog yükler ya da ürünü anlatırlar; AI ürün adını, olası HS kodlarını ve özellikleri doldurur.",
       "Alıcı soruları, satın alma talepleri, teklifler ve ihracat siparişleri tek ekrandan yönetilir; teklifler uygulama içinde imzalanır.",
       "Ticari fatura ve çeki listesi otomatik oluşturulur; nakliyeciler ve gümrük müşavirleri sonuçlarını bir iş bağlantısı üzerinden girer."
     ],
@@ -50,8 +50,8 @@
     ["İmzalı teklifler", "Teklif uygulama içinde iki tarafça imzalanır; sizin imzanız siparişi kesinleştirir."],
     ["Doğrulanmış banka hesabı", "Ödemeyi doğrudan tedarikçiye yaparsınız. Hesabın tedarikçi şirket adına olduğunu kontrol eder, sipariş sırasında değişirse sizi uyarırız."],
     ["Belgeler", "Ticari fatura ve çeki listesi, bir kez girilen işlem verilerinden oluşturulur; bunları sipariş ekranınızdan açabilirsiniz."],
-    ["Sipariş ve sevkiyat takibi", "Üretim aşamalarını, sevk belgelerini, çıkışı ve varışı sipariş ekranınızdan izleyin."],
-    ["İşlem kaydı", "İlk sorudan tekliflere, ihracat siparişine ve ödemeye kadar her şey kayıt altında kalır."]
+    ["Sevkiyat takibi", "Sipariş ekranınızdan üretimi, belgeleri ve çıkışı, deniz ve hava kargo takibiyle birlikte izleyin. Armatörlerden doğrudan takip planlanıyor."],
+    ["AI asistanı", "Gümrük vergisi, navlun, kur ve ürünler hakkında her ekrandan soru sorun. Rakamlar kaynağı ve tarihiyle gelir."]
   ],
   "stepsH": "Nasıl çalışır",
   "steps": [
@@ -89,9 +89,9 @@
   "faq": [
     ["Hizmeti kim geliştiriyor ve işletiyor?", "Kore’nin Suwon şehrindeki stüdyo LEESSI LAB (이씨연구실) hizmeti tasarlar, geliştirir ve işletir. İşletme kayıt no. {bizNo}, Kore Uluslararası Ticaret Derneği (KITA) ticaret işletmesi no. {tradeNo}."],
     ["Alıcılar bir ücret öder mi?", "Hayır. Kayıt, varış maliyeti hesabı ve teklif talepleri yurt dışındaki alıcılar için ücretsizdir."],
-    ["Varış maliyeti nasıl hesaplanır?", "{countries} ülkenin resmî kaynaklardan alınan gümrük vergisi oranları, KDV’si, navlun endeksi ve döviz kurlarıyla hesaplanır. Her sonuç tarihini ve kaynağını gösterir. Planlama amaçlı bir tahmindir; gümrük idaresinin bağlayıcı kararı değildir."],
+    ["Varış maliyeti nasıl hesaplanır?", "{countries} ülkenin resmî kaynaklardan alınan gümrük vergisi oranları, KDV’si, navlun endeksi ve döviz kurlarıyla hesaplanır. Her sonuç tarihini ve kaynağını gösterir. Planlama amaçlı bir tahmindir; gümrük idaresinin bağlayıcı kararı değildir. Diğer ülkelerden alıcılar da kayıt olabilir, teklif isteyebilir ve sipariş verebilir; ancak onlar için varış maliyeti henüz hesaplanmıyor."],
     ["Bir tedarikçinin gerçek olduğunu nasıl anlarım?", "Her tedarikçinin faaliyet durumu, ürünleri gösterilmeden önce Kore Ulusal Vergi Servisi’nden kontrol edilir; fabrika kaydı ve ihracat kayıtları da kamu sicillerinde bulunduğu ölçüde kontrol edilir."],
-    ["Ödemeyi nasıl yaparım?", "Ödemeyi doğrudan tedarikçiye yaparsınız; para LEESSI LAB üzerinden geçmez. Hesabın tedarikçi şirket adına olduğunu kontrol eder, teklifte yazan hesap değişirse sizi uyarırız."],
+    ["Ödemeyi nasıl yaparım?", "Ödemeyi doğrudan tedarikçiye yaparsınız. Hesabın tedarikçi şirket adına olduğunu kontrol eder, teklifte yazan hesap değişirse sizi uyarırız."],
     ["Tedarikçiler iletişim bilgilerimi görür mü?", "Hayır. Tedarikçilerle uygulama içindeki teklif talepleri ve mesajlar üzerinden görüşürsünüz; yeni mesajlar ayrıca e-postanıza gönderilir."],
     ["Hangi diller destekleniyor?", "Alıcı ekranı tarayıcınızın dilinde açılır ve {langs} dil arasında değiştirilebilir. Tedarikçilerle mesajlar çevrilir. Üretici ekranı Korecedir."],
     ["Hangi ürünler kapsanıyor?", "Kalıplar, kesici takımlar, boru bağlantı parçaları, flanşlar, çelik halat, otomotiv parçaları ve elektrik güç ekipmanları dahil 33 kategoride sanayi parçası ve makine. Tedarikçiler kategori kategori ekleniyor."]
@@ -129,7 +129,7 @@
     "fixSub": "Yurt dışı satışın elle yapılan işlerini birer birer hizmetin içine taşıdık.",
     "fix": [
       ["Yıllık ücret yok", "Kayıt ve ürün listeleme ücretsizdir; her şirket ilk {free} işleminde ücret ödemez. Kimse eğitime katılmak zorunda kalmasın diye bir kullanım kılavuzu yazdık; ürün listelemede de bizzat ben yardımcı oluyorum."],
-      ["Şirketi ikna etmek", "Ana ekrandaki “Onay raporu”, pazar verileri, vergiler ve maliyetlerle bir ihracat veya ithalat değerlendirme raporu üretir. Kimsenin yönetimine sunacağı dosyayı sıfırdan hazırlaması gerekmez."],
+      ["Şirketi ikna etmek", "Ürün veya ihracat siparişindeki “Onay raporu” düğmesi pazar verileri, vergiler ve maliyetlerle bir inceleme raporu üretir. Kimsenin yönetim için dosyayı sıfırdan hazırlaması gerekmez."],
       ["Teklifler", "Alıcılar ürünleri kendi dillerinde görür, gümrük vergisi ve navlun dahil varış fiyatını kontrol eder, sonra teklif ister. Böylece her teklif için navlun tablolarını ve tarife cetvellerini tek tek taramak gerekmez."],
       ["Belgeler", "Üretici ekranı Korecedir. Ürün bir kez listelendiğinde verileri doğrudan ticari faturaya ve çeki listesine aktarılır."]
     ],

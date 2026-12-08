@@ -28,8 +28,8 @@
     "h": "Fabricantes coreanos",
     "lead": "Pueden vender a compradores del extranjero aunque no tengan un equipo de exportación.",
     "list": [
-      "El número de registro de empresa se verifica al instante en los registros del Servicio Nacional de Impuestos de Corea.",
-      "Cuando suben fotos del producto, la IA redacta el borrador de la ficha: nombre del producto, códigos HS posibles y especificaciones.",
+      "Cuando terminan la verificación en la agencia tributaria y la del certificado de registro mercantil, pueden publicar productos y enviar cotizaciones.",
+      "Suben fotos o un catálogo, o simplemente describen el producto, y la AI rellena la ficha: nombre, posibles códigos HS y especificaciones.",
       "Las consultas de compradores, las solicitudes de compra, las cotizaciones y los pedidos de exportación se gestionan en una sola pantalla, y las cotizaciones se firman dentro de la aplicación.",
       "Las facturas comerciales y las listas de empaque se generan automáticamente, y los transitarios y agentes aduanales registran sus resultados mediante un enlace de trabajo."
     ],
@@ -50,8 +50,8 @@
     ["Cotizaciones firmadas", "Ambas partes firman la cotización dentro de la aplicación, y su firma confirma el pedido."],
     ["Cuenta bancaria verificada", "Usted paga directamente al proveedor. Verificamos que la cuenta esté a nombre de la empresa proveedora y le avisamos si cambia durante un pedido."],
     ["Documentos", "La factura comercial y la lista de empaque se crean a partir de los datos de la operación, que se capturan una sola vez, y puede abrirlas desde la pantalla de su pedido."],
-    ["Seguimiento de pedidos y embarques", "Siga las etapas de producción, los documentos de embarque, la salida y la llegada desde la pantalla de su pedido."],
-    ["Historial de la operación", "Todo queda registrado: desde la primera consulta hasta las cotizaciones, el pedido de exportación y el pago."]
+    ["Seguimiento del envío", "Siga en su pantalla de pedidos la producción, los documentos y la salida, con seguimiento de carga marítima y aérea. El seguimiento directo con las navieras está previsto."],
+    ["Asistente de AI", "Pregunte desde cualquier pantalla sobre aranceles, flete, tipos de cambio y productos. Las cifras llevan su fuente y fecha."]
   ],
   "stepsH": "Cómo funciona",
   "steps": [
@@ -89,9 +89,9 @@
   "faq": [
     ["¿Quién desarrolla y opera el servicio?", "LEESSI LAB (이씨연구실), un estudio de Suwon, Corea, lo planea, desarrolla y opera. Número de registro de empresa {bizNo}; número de empresa de comercio exterior de la Asociación de Comercio Internacional de Corea {tradeNo}."],
     ["¿Los compradores pagan algo?", "No. El registro, el cálculo del costo puesto y las solicitudes de cotización son gratis para los compradores del extranjero."],
-    ["¿Cómo se calcula el costo puesto?", "A partir de las tasas arancelarias, el IVA, el índice de fletes y los tipos de cambio de {countries} países, tomados de fuentes oficiales. Cada resultado muestra su fecha y su fuente. Es una estimación para planear y no una resolución aduanera."],
+    ["¿Cómo se calcula el costo puesto?", "A partir de las tasas arancelarias, el IVA, el índice de fletes y los tipos de cambio de {countries} países, tomados de fuentes oficiales. Cada resultado muestra su fecha y su fuente. Es una estimación para planear y no una resolución aduanera. Los compradores de otros países también pueden registrarse, pedir cotizaciones y hacer pedidos, aunque todavía no se calcula el coste puesto en destino para ellos."],
     ["¿Cómo sé que un proveedor es real?", "La situación fiscal de cada proveedor se verifica con el Servicio Nacional de Impuestos de Corea antes de mostrar sus productos, y el registro de fábrica y los registros de exportación se verifican cuando constan en registros públicos."],
-    ["¿Cómo pago?", "Usted paga directamente al proveedor; el dinero no pasa por LEESSI LAB. Verificamos que la cuenta esté a nombre de la empresa proveedora y le avisamos si cambia la cuenta indicada en la cotización."],
+    ["¿Cómo pago?", "Usted paga directamente al proveedor. Verificamos que la cuenta esté a nombre de la empresa proveedora y le avisamos si cambia la cuenta indicada en la cotización."],
     ["¿Los proveedores verán mis datos de contacto?", "No. Usted se comunica con los proveedores mediante solicitudes de cotización y mensajes dentro de la aplicación, y los mensajes nuevos también le llegan por correo electrónico."],
     ["¿Qué idiomas están disponibles?", "La pantalla del comprador se abre en el idioma de su navegador y puede cambiarse entre {langs} idiomas. Los mensajes con los proveedores se traducen. La pantalla del fabricante está en coreano."],
     ["¿Qué productos se cubren?", "33 categorías de piezas industriales y maquinaria, entre ellas moldes, herramientas de corte, accesorios de tubería, bridas, cable de acero, autopartes y equipo eléctrico de potencia. Los proveedores se van incorporando categoría por categoría."]
@@ -129,7 +129,7 @@
     "fixSub": "Una por una, fuimos pasando al servicio las tareas prácticas de la venta al extranjero.",
     "fix": [
       ["Sin cuota anual", "El registro y la publicación de productos son gratis, y cada empresa no paga comisión en sus primeras {free} operaciones. Escribimos una guía de uso para que nadie tenga que asistir a una capacitación, y yo mismo ayudo con la publicación."],
-      ["Convencer a la empresa", "El “Informe de aprobación” de la pantalla de inicio genera un informe de evaluación de exportación o importación con datos de mercado, aranceles y costos. Nadie tiene que preparar desde cero el material para su dirección."],
+      ["Convencer a la empresa", "El botón «Informe de aprobación» de un producto o pedido de exportación genera un informe con datos de mercado, aranceles y costes. Nadie tiene que preparar desde cero el material para la dirección."],
       ["Cotizaciones", "Los compradores ven los productos en su propio idioma, revisan el costo puesto con aranceles y flete incluidos, y luego solicitan una cotización. Así se evita buscar en tablas de fletes y aranceles para cada cotización."],
       ["Documentos", "La pantalla del fabricante está en coreano. Una vez publicado un producto, sus datos pasan directamente a la factura comercial y a la lista de empaque."]
     ],

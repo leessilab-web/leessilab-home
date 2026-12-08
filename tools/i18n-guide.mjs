@@ -30,7 +30,7 @@ export const GUIDE = {
         "Choose your import country",
         "Pick the country you import into. Prices and required documents are then shown for that country.",
         [
-          "{countries} countries are covered: the United States, Canada, Mexico, all 27 EU member states, the United Kingdom, Türkiye, China, Japan, Taiwan, India, Vietnam, Thailand, Indonesia, Saudi Arabia, the United Arab Emirates and Singapore.",
+          "{countries} countries are covered: the United States, Canada, Mexico, all 27 EU member states, the United Kingdom, Türkiye, China, Japan, Taiwan, India, Vietnam, Thailand, Indonesia, Saudi Arabia, the United Arab Emirates and Singapore. Buyers in other countries can also sign up, request quotes and order, but the landed cost is not calculated for them yet.",
           "You can change it any time from <b>{importCountry}</b> in the top bar."
         ]
       ],
@@ -46,6 +46,7 @@ export const GUIDE = {
         "Search for parts",
         "Search by part name, model number, supplier or HS code. Each result shows the landed cost per unit for your country.",
         [
+          "After sign-in the <b>AI assistant</b> asks what you are looking for. You can open it again from any screen.",
           "The strip at the top shows what we check on every supplier: business status with the Korean tax office, factory registration in the public registry, export record from export declarations, and an official-source landed cost.",
           "Certification tags (for example ISO 9001, IATF 16949) and an FTA tag appear on each card when they apply.",
           "Only products reviewed by LEESSI LAB are listed."
@@ -101,14 +102,16 @@ export const GUIDE = {
         [
           "<b>{nextStep}</b> tells you what to prepare on your side, with a link to the official rule (for example US CBP customs bonds).",
           "<b>{yourTasks}</b> is a checklist for your import. <b>{documents}</b> shows which shipping documents are ready.",
-          "You pay the supplier directly. LEESSI LAB does not hold your payment."
+          "After departure you can track sea and air shipments here. Direct tracking from shipping lines is planned.",
+          "When you report a payment, attach the transfer slip and the AI reads the date and amount. When the goods arrive, press <b>Goods received</b>.",
+          "You send payment directly to the supplier’s verified bank account."
         ]
       ],
       [
         "Approval report and market data",
-        "Under <b>{more}</b>, <b>{approvalReport}</b> creates an import review report for your manager or purchasing team, filled in with market statistics, duties, freight, exchange rates and landed cost from official sources.",
+        "Press <b>Create approval report</b> on a product page to create an import review report for your manager or purchasing team, filled in with market statistics, duties, freight, exchange rates and landed cost from official sources.",
         [
-          "Pick a product and the report is ready to print or save as PDF.",
+          "The report is ready to print or save as PDF.",
           "<b>{marketData}</b> shows how much Korea exports of molds, tools, piping and precision parts to your country, from official UN trade statistics (UN Comtrade)."
         ]
       ]
@@ -154,7 +157,7 @@ export const GUIDE = {
         "Elija su país de importación",
         "Elija el país al que importa. Los precios y los documentos requeridos se muestran para ese país.",
         [
-          "Hay {countries} países disponibles: Estados Unidos, Canadá, México, los 27 Estados miembros de la UE, el Reino Unido, Turquía, China, Japón, Taiwán, India, Vietnam, Tailandia, Indonesia, Arabia Saudita, Emiratos Árabes Unidos y Singapur.",
+          "Hay {countries} países disponibles: Estados Unidos, Canadá, México, los 27 Estados miembros de la UE, el Reino Unido, Turquía, China, Japón, Taiwán, India, Vietnam, Tailandia, Indonesia, Arabia Saudita, Emiratos Árabes Unidos y Singapur. Los compradores de otros países también pueden registrarse, pedir cotizaciones y hacer pedidos, aunque todavía no se calcula el coste puesto en destino para ellos.",
           "Puede cambiarlo en cualquier momento desde <b>{importCountry}</b> en la barra superior."
         ]
       ],
@@ -170,6 +173,7 @@ export const GUIDE = {
         "Busque piezas",
         "Busque por nombre de pieza, modelo, proveedor o código SA. Cada resultado muestra el costo puesto en destino por unidad para su país.",
         [
+          "Al iniciar sesión, el <b>Asistente de AI</b> le pregunta qué busca. Puede volver a abrirlo desde cualquier pantalla.",
           "La franja superior muestra lo que verificamos de cada proveedor: situación fiscal ante la oficina de impuestos de Corea, registro de fábrica en el registro público, historial de exportación según las declaraciones de exportación y un costo puesto en destino con fuentes oficiales.",
           "Las etiquetas de certificación (por ejemplo ISO 9001, IATF 16949) y la etiqueta FTA aparecen en cada tarjeta cuando corresponden.",
           "Solo se publican productos revisados por LEESSI LAB."
@@ -225,14 +229,16 @@ export const GUIDE = {
         [
           "<b>{nextStep}</b> le dice qué preparar de su lado, con un enlace a la norma oficial (por ejemplo, las fianzas aduaneras de la CBP de EE. UU.).",
           "<b>{yourTasks}</b> es una lista de control para su importación. <b>{documents}</b> muestra qué documentos de embarque están listos.",
-          "Usted paga directamente al proveedor. LEESSI LAB no retiene su pago."
+          "Tras la salida puede seguir aquí los envíos marítimos y aéreos. El seguimiento directo con las navieras está previsto.",
+          "Al avisar de un pago, adjunte el comprobante y la AI lee la fecha y el importe. Cuando llegue la mercancía, pulse <b>He recibido la mercancía</b>.",
+          "Usted paga directamente a la cuenta bancaria verificada del proveedor."
         ]
       ],
       [
         "Informe de aprobación y datos de mercado",
-        "En <b>{more}</b>, <b>{approvalReport}</b> crea un informe de evaluación de importación para su gerente o equipo de compras, con estadísticas de mercado, aranceles, flete, tipos de cambio y costo puesto de fuentes oficiales.",
+        "Pulse <b>Crear informe de aprobación</b> en la página de un producto para crear un informe de importación para su responsable o el equipo de compras, con estadísticas de mercado, aranceles, flete, tipos de cambio y coste puesto en destino de fuentes oficiales.",
         [
-          "Elija un producto y el informe queda listo para imprimir o guardar en PDF.",
+          "El informe queda listo para imprimir o guardar en PDF.",
           "<b>{marketData}</b> muestra cuánto exporta Corea a su país en moldes, herramientas, tubería y piezas de precisión, según las estadísticas comerciales oficiales de la ONU (UN Comtrade)."
         ]
       ]
@@ -278,7 +284,7 @@ export const GUIDE = {
         "Escolha o país de importação",
         "Escolha o país para onde você importa. Preços e documentos exigidos passam a ser mostrados para esse país.",
         [
-          "São {countries} países: Estados Unidos, Canadá, México, os 27 Estados-membros da UE, Reino Unido, Turquia, China, Japão, Taiwan, Índia, Vietnã, Tailândia, Indonésia, Arábia Saudita, Emirados Árabes Unidos e Singapura.",
+          "São {countries} países: Estados Unidos, Canadá, México, os 27 Estados-membros da UE, Reino Unido, Turquia, China, Japão, Taiwan, Índia, Vietnã, Tailândia, Indonésia, Arábia Saudita, Emirados Árabes Unidos e Singapura. Compradores de outros países também podem se cadastrar, pedir cotações e fazer pedidos, mas o custo no destino ainda não é calculado para eles.",
           "Você pode mudá-lo a qualquer momento em <b>{importCountry}</b>, na barra superior."
         ]
       ],
@@ -294,6 +300,7 @@ export const GUIDE = {
         "Busque peças",
         "Busque por nome da peça, modelo, fornecedor ou código SH. Cada resultado mostra o custo posto no destino por unidade para o seu país.",
         [
+          "Depois do login, o <b>Assistente de AI</b> pergunta o que você procura. Você pode abri-lo de novo em qualquer tela.",
           "A faixa no topo mostra o que verificamos em cada fornecedor: situação fiscal na Receita da Coreia, registro de fábrica no cadastro público, histórico de exportação pelas declarações de exportação e um custo posto no destino com fontes oficiais.",
           "Selos de certificação (por exemplo ISO 9001, IATF 16949) e o selo FTA aparecem em cada cartão quando se aplicam.",
           "Só são listados produtos revisados pela LEESSI LAB."
@@ -349,14 +356,16 @@ export const GUIDE = {
         [
           "<b>{nextStep}</b> diz o que preparar do seu lado, com link para a regra oficial (por exemplo, as garantias aduaneiras da CBP dos EUA).",
           "<b>{yourTasks}</b> é uma lista de verificação da sua importação. <b>{documents}</b> mostra quais documentos de embarque estão prontos.",
-          "Você paga o fornecedor diretamente. A LEESSI LAB não retém o seu pagamento."
+          "Após a partida, você pode rastrear aqui embarques marítimos e aéreos. O rastreamento direto com os armadores está previsto.",
+          "Ao avisar um pagamento, anexe o comprovante e a AI lê a data e o valor. Quando a mercadoria chegar, toque em <b>Recebi a mercadoria</b>.",
+          "Você paga diretamente na conta bancária verificada do fornecedor."
         ]
       ],
       [
         "Relatório de aprovação e dados de mercado",
-        "Em <b>{more}</b>, <b>{approvalReport}</b> cria um relatório de análise de importação para o seu gestor ou equipe de compras, com estatísticas de mercado, impostos, frete, câmbio e custo posto de fontes oficiais.",
+        "Toque em <b>Criar relatório de aprovação</b> na página de um produto para criar um relatório de importação para o seu gestor ou a equipe de compras, com estatísticas de mercado, impostos, frete, câmbio e custo no destino de fontes oficiais.",
         [
-          "Escolha um produto e o relatório fica pronto para imprimir ou salvar em PDF.",
+          "O relatório fica pronto para imprimir ou salvar em PDF.",
           "<b>{marketData}</b> mostra quanto a Coreia exporta para o seu país em moldes, ferramentas, tubulação e peças de precisão, com estatísticas oficiais de comércio da ONU (UN Comtrade)."
         ]
       ]
@@ -402,7 +411,7 @@ export const GUIDE = {
         "Chọn nước nhập khẩu",
         "Chọn nước bạn nhập hàng vào. Giá và chứng từ cần có sẽ được hiển thị theo nước đó.",
         [
-          "Có {countries} nước: Hoa Kỳ, Canada, Mexico, 27 nước thành viên EU, Vương quốc Anh, Thổ Nhĩ Kỳ, Trung Quốc, Nhật Bản, Đài Loan, Ấn Độ, Việt Nam, Thái Lan, Indonesia, Ả Rập Xê Út, Các Tiểu vương quốc Ả Rập Thống nhất và Singapore.",
+          "Có {countries} nước: Hoa Kỳ, Canada, Mexico, 27 nước thành viên EU, Vương quốc Anh, Thổ Nhĩ Kỳ, Trung Quốc, Nhật Bản, Đài Loan, Ấn Độ, Việt Nam, Thái Lan, Indonesia, Ả Rập Xê Út, Các Tiểu vương quốc Ả Rập Thống nhất và Singapore. Người mua ở quốc gia khác vẫn đăng ký, yêu cầu báo giá và đặt hàng được, nhưng chưa tính được giá về đến nơi.",
           "Bạn có thể đổi bất cứ lúc nào ở <b>{importCountry}</b> trên thanh trên cùng."
         ]
       ],
@@ -418,6 +427,7 @@ export const GUIDE = {
         "Tìm linh kiện",
         "Tìm theo tên linh kiện, mã model, nhà cung cấp hoặc mã HS. Mỗi kết quả hiển thị giá về đến nơi trên mỗi đơn vị cho nước của bạn.",
         [
+          "Sau khi đăng nhập, <b>Trợ lý AI</b> sẽ hỏi bạn đang tìm gì. Bạn có thể mở lại từ bất kỳ màn hình nào.",
           "Dải trên cùng cho biết những gì chúng tôi kiểm tra ở mỗi nhà cung cấp: tình trạng kinh doanh tại cơ quan thuế Hàn Quốc, đăng ký nhà máy trong sổ đăng ký công, lịch sử xuất khẩu từ tờ khai xuất khẩu và giá về đến nơi theo nguồn chính thức.",
           "Nhãn chứng nhận (ví dụ ISO 9001, IATF 16949) và nhãn FTA hiện trên từng thẻ khi áp dụng.",
           "Chỉ những sản phẩm đã được LEESSI LAB xem xét mới được đăng."
@@ -473,14 +483,16 @@ export const GUIDE = {
         [
           "<b>{nextStep}</b> cho biết bạn cần chuẩn bị gì, kèm liên kết đến quy định chính thức (ví dụ bảo lãnh hải quan của CBP Hoa Kỳ).",
           "<b>{yourTasks}</b> là danh sách việc cần làm cho lô nhập khẩu. <b>{documents}</b> cho biết chứng từ vận chuyển nào đã sẵn sàng.",
-          "Bạn thanh toán trực tiếp cho nhà cung cấp. LEESSI LAB không giữ tiền của bạn."
+          "Sau khi hàng khởi hành, bạn theo dõi được lô hàng đường biển và đường hàng không tại đây. Theo dõi trực tiếp từ hãng tàu dự kiến sẽ được kết nối.",
+          "Khi báo đã chuyển tiền, hãy đính kèm chứng từ, AI sẽ đọc ngày và số tiền. Khi hàng đến, bấm <b>Tôi đã nhận hàng</b>.",
+          "Bạn chuyển tiền thẳng vào tài khoản ngân hàng đã được xác minh của nhà cung cấp."
         ]
       ],
       [
         "Báo cáo trình duyệt và dữ liệu thị trường",
-        "Trong <b>{more}</b>, <b>{approvalReport}</b> tạo báo cáo đánh giá nhập khẩu cho quản lý hoặc bộ phận mua hàng, gồm thống kê thị trường, thuế, cước, tỷ giá và giá về đến nơi từ nguồn chính thức.",
+        "Bấm <b>Tạo báo cáo phê duyệt</b> ở trang sản phẩm để tạo báo cáo nhập khẩu cho cấp trên hoặc bộ phận mua hàng, gồm số liệu thị trường, thuế, cước, tỷ giá và giá về đến nơi từ nguồn chính thức.",
         [
-          "Chọn một sản phẩm là báo cáo sẵn sàng để in hoặc lưu PDF.",
+          "Báo cáo có thể in hoặc lưu PDF ngay.",
           "<b>{marketData}</b> cho biết Hàn Quốc xuất khẩu bao nhiêu khuôn mẫu, dụng cụ, phụ kiện đường ống và linh kiện chính xác sang nước bạn, theo thống kê thương mại chính thức của Liên Hợp Quốc (UN Comtrade)."
         ]
       ]
@@ -526,7 +538,7 @@ export const GUIDE = {
         "Pilih negara impor",
         "Pilih negara tujuan impor Anda. Harga dan dokumen yang diperlukan lalu ditampilkan untuk negara itu.",
         [
-          "Tersedia {countries} negara: Amerika Serikat, Kanada, Meksiko, 27 negara anggota UE, Inggris, Turki, Tiongkok, Jepang, Taiwan, India, Vietnam, Thailand, Indonesia, Arab Saudi, Uni Emirat Arab, dan Singapura.",
+          "Tersedia {countries} negara: Amerika Serikat, Kanada, Meksiko, 27 negara anggota UE, Inggris, Turki, Tiongkok, Jepang, Taiwan, India, Vietnam, Thailand, Indonesia, Arab Saudi, Uni Emirat Arab, dan Singapura. Pembeli dari negara lain juga bisa mendaftar, meminta penawaran, dan memesan, tetapi biaya sampai tujuan belum dihitung untuk negara tersebut.",
           "Anda bisa mengubahnya kapan saja di <b>{importCountry}</b> pada bilah atas."
         ]
       ],
@@ -542,6 +554,7 @@ export const GUIDE = {
         "Cari komponen",
         "Cari berdasarkan nama komponen, nomor model, pemasok, atau kode HS. Setiap hasil menampilkan biaya sampai tujuan per unit untuk negara Anda.",
         [
+          "Setelah masuk, <b>Asisten AI</b> menanyakan apa yang Anda cari. Anda bisa membukanya lagi dari layar mana pun.",
           "Strip di bagian atas menunjukkan apa yang kami periksa pada setiap pemasok: status usaha di kantor pajak Korea, registrasi pabrik di registri publik, riwayat ekspor dari dokumen pemberitahuan ekspor, dan biaya sampai tujuan dari sumber resmi.",
           "Label sertifikasi (misalnya ISO 9001, IATF 16949) dan label FTA muncul di setiap kartu bila berlaku.",
           "Hanya produk yang sudah ditinjau LEESSI LAB yang ditampilkan."
@@ -597,14 +610,16 @@ export const GUIDE = {
         [
           "<b>{nextStep}</b> memberi tahu apa yang perlu Anda siapkan, dengan tautan ke aturan resmi (misalnya jaminan kepabeanan CBP AS).",
           "<b>{yourTasks}</b> adalah daftar periksa impor Anda. <b>{documents}</b> menunjukkan dokumen pengiriman mana yang sudah siap.",
-          "Anda membayar pemasok secara langsung. LEESSI LAB tidak menahan pembayaran Anda."
+          "Setelah berangkat, kiriman laut dan udara bisa dilacak di sini. Pelacakan langsung dari perusahaan pelayaran direncanakan.",
+          "Saat melaporkan pembayaran, lampirkan bukti transfer dan AI membaca tanggal serta jumlahnya. Saat barang tiba, tekan <b>Barang sudah diterima</b>.",
+          "Anda membayar langsung ke rekening bank pemasok yang sudah diverifikasi."
         ]
       ],
       [
         "Laporan persetujuan dan data pasar",
-        "Di <b>{more}</b>, <b>{approvalReport}</b> membuat laporan kajian impor untuk atasan atau tim pembelian Anda, berisi statistik pasar, bea, ongkos angkut, kurs, dan biaya sampai tujuan dari sumber resmi.",
+        "Tekan <b>Buat laporan persetujuan</b> di halaman produk untuk membuat laporan impor bagi atasan atau tim pembelian, berisi statistik pasar, bea, ongkos angkut, kurs, dan biaya sampai tujuan dari sumber resmi.",
         [
-          "Pilih produk dan laporan siap dicetak atau disimpan sebagai PDF.",
+          "Laporan siap dicetak atau disimpan sebagai PDF.",
           "<b>{marketData}</b> menunjukkan berapa banyak Korea mengekspor cetakan, perkakas, perpipaan, dan komponen presisi ke negara Anda, dari statistik perdagangan resmi PBB (UN Comtrade)."
         ]
       ]
@@ -650,7 +665,7 @@ export const GUIDE = {
         "اختر بلد الاستيراد",
         "اختر البلد الذي تستورد إليه، فتظهر الأسعار والمستندات المطلوبة لذلك البلد.",
         [
-          "تشمل الخدمة {countries} بلدًا: الولايات المتحدة وكندا والمكسيك ودول الاتحاد الأوروبي الـ27 والمملكة المتحدة وتركيا والصين واليابان وتايوان والهند وفيتنام وتايلاند وإندونيسيا والمملكة العربية السعودية والإمارات العربية المتحدة وسنغافورة.",
+          "تشمل الخدمة {countries} بلدًا: الولايات المتحدة وكندا والمكسيك ودول الاتحاد الأوروبي الـ27 والمملكة المتحدة وتركيا والصين واليابان وتايوان والهند وفيتنام وتايلاند وإندونيسيا والمملكة العربية السعودية والإمارات العربية المتحدة وسنغافورة. يستطيع المشترون من بلدان أخرى التسجيل وطلب عروض الأسعار والشراء أيضاً، لكن التكلفة حتى الوصول لا تُحسب لبلدانهم بعد.",
           "يمكنك تغييره في أي وقت من <b>{importCountry}</b> في الشريط العلوي."
         ]
       ],
@@ -666,6 +681,7 @@ export const GUIDE = {
         "ابحث عن القطع",
         "ابحث باسم القطعة أو رقم الطراز أو المورد أو رمز النظام المنسق (HS). تعرض كل نتيجة تكلفة الوصول للوحدة إلى بلدك.",
         [
+          "بعد تسجيل الدخول يسألك <b>مساعد AI</b> عما تبحث عنه، ويمكنك فتحه من جديد من أي شاشة.",
           "يعرض الشريط العلوي ما نتحقق منه لدى كل مورد: الوضع التجاري لدى مصلحة الضرائب الكورية، وتسجيل المصنع في السجل العام، وسجل التصدير من بيانات التصدير، وتكلفة وصول من مصادر رسمية.",
           "تظهر شارات الشهادات (مثل ISO 9001 وIATF 16949) وشارة FTA على كل بطاقة عند انطباقها.",
           "لا تُعرض إلا المنتجات التي راجعتها LEESSI LAB."
@@ -721,14 +737,16 @@ export const GUIDE = {
         [
           "تخبرك <b>{nextStep}</b> بما تجهّزه من جهتك، مع رابط إلى القاعدة الرسمية (مثل الضمانات الجمركية لدى CBP الأمريكية).",
           "<b>{yourTasks}</b> قائمة تحقق لاستيرادك، و<b>{documents}</b> تُظهر مستندات الشحن الجاهزة.",
-          "تدفع للمورد مباشرة، ولا تحتفظ LEESSI LAB بأموالك."
+          "بعد المغادرة يمكنك هنا تتبع الشحنات البحرية والجوية. ومن المقرر ربط التتبع المباشر مع خطوط الملاحة.",
+          "عند الإبلاغ عن دفعة أرفق إشعار التحويل فيقرأ الذكاء الاصطناعي التاريخ والمبلغ. وعند وصول البضاعة اضغط <b>استلمت البضاعة</b>.",
+          "ترسل الدفعة مباشرة إلى الحساب المصرفي الموثّق للمورّد."
         ]
       ],
       [
         "تقرير الموافقة وبيانات السوق",
-        "من <b>{more}</b>، ينشئ <b>{approvalReport}</b> تقرير مراجعة استيراد لمديرك أو فريق المشتريات، يتضمن إحصاءات السوق والرسوم والشحن وأسعار الصرف وتكلفة الوصول من مصادر رسمية.",
+        "اضغط <b>إنشاء تقرير الاعتماد</b> في صفحة المنتج لإنشاء تقرير استيراد لمديرك أو لفريق المشتريات، يتضمن إحصاءات السوق والرسوم والشحن وأسعار الصرف والتكلفة حتى الوصول من مصادر رسمية.",
         [
-          "اختر منتجًا ليصبح التقرير جاهزًا للطباعة أو الحفظ بصيغة PDF.",
+          "التقرير جاهز للطباعة أو الحفظ بصيغة PDF.",
           "تُظهر <b>{marketData}</b> حجم صادرات كوريا إلى بلدك من القوالب والأدوات والأنابيب والقطع الدقيقة، وفق إحصاءات التجارة الرسمية للأمم المتحدة (UN Comtrade)."
         ]
       ]
@@ -774,7 +792,7 @@ export const GUIDE = {
         "İthalat ülkenizi seçin",
         "İthalat yaptığınız ülkeyi seçin. Fiyatlar ve gerekli belgeler o ülkeye göre gösterilir.",
         [
-          "{countries} ülke kapsanıyor: ABD, Kanada, Meksika, 27 AB üyesi ülke, Birleşik Krallık, Türkiye, Çin, Japonya, Tayvan, Hindistan, Vietnam, Tayland, Endonezya, Suudi Arabistan, Birleşik Arap Emirlikleri ve Singapur.",
+          "{countries} ülke kapsanıyor: ABD, Kanada, Meksika, 27 AB üyesi ülke, Birleşik Krallık, Türkiye, Çin, Japonya, Tayvan, Hindistan, Vietnam, Tayland, Endonezya, Suudi Arabistan, Birleşik Arap Emirlikleri ve Singapur. Diğer ülkelerden alıcılar da kayıt olabilir, teklif isteyebilir ve sipariş verebilir; ancak onlar için varış maliyeti henüz hesaplanmıyor.",
           "Üst çubuktaki <b>{importCountry}</b> alanından istediğiniz zaman değiştirebilirsiniz."
         ]
       ],
@@ -790,6 +808,7 @@ export const GUIDE = {
         "Parça arayın",
         "Parça adı, model numarası, tedarikçi veya GTİP (HS) koduyla arayın. Her sonuç, ülkeniz için birim başına varış maliyetini gösterir.",
         [
+          "Giriş yaptıktan sonra <b>AI asistanı</b> ne aradığınızı sorar. Her ekrandan yeniden açabilirsiniz.",
           "Üstteki şerit her tedarikçide neyi kontrol ettiğimizi gösterir: Kore vergi idaresindeki faaliyet durumu, kamu sicilindeki fabrika kaydı, ihracat beyannamelerinden ihracat geçmişi ve resmi kaynaklı varış maliyeti.",
           "Sertifika etiketleri (ör. ISO 9001, IATF 16949) ve FTA etiketi, geçerli olduğunda her kartta görünür.",
           "Yalnızca LEESSI LAB’in incelediği ürünler listelenir."
@@ -845,14 +864,16 @@ export const GUIDE = {
         [
           "<b>{nextStep}</b>, sizin tarafınızda neyi hazırlamanız gerektiğini resmi kurala bağlantıyla söyler (ör. ABD CBP gümrük teminatları).",
           "<b>{yourTasks}</b>, ithalatınız için bir kontrol listesidir. <b>{documents}</b>, hangi sevkiyat belgelerinin hazır olduğunu gösterir.",
-          "Ödemeyi doğrudan tedarikçiye yaparsınız. LEESSI LAB ödemenizi tutmaz."
+          "Çıkıştan sonra deniz ve hava sevkiyatlarını buradan takip edebilirsiniz. Armatörlerden doğrudan takip planlanıyor.",
+          "Ödeme bildirirken dekontu ekleyin; AI tarihi ve tutarı okur. Mal geldiğinde <b>Malı teslim aldım</b> düğmesine basın.",
+          "Ödemeyi doğrudan tedarikçinin doğrulanmış banka hesabına gönderirsiniz."
         ]
       ],
       [
         "Onay raporu ve pazar verileri",
-        "<b>{more}</b> altında <b>{approvalReport}</b>, yöneticiniz veya satın alma ekibiniz için resmi kaynaklı pazar istatistikleri, vergiler, navlun, döviz kurları ve varış maliyetiyle doldurulmuş bir ithalat değerlendirme raporu oluşturur.",
+        "Yöneticiniz veya satın alma ekibi için bir ithalat raporu oluşturmak üzere ürün sayfasında <b>Onay raporu oluştur</b> düğmesine basın. Rapor; pazar istatistikleri, vergiler, navlun, kur ve varış maliyetiyle resmi kaynaklardan doldurulur.",
         [
-          "Bir ürün seçin; rapor yazdırmaya veya PDF olarak kaydetmeye hazırdır.",
+          "Rapor yazdırılmaya veya PDF olarak kaydedilmeye hazırdır.",
           "<b>{marketData}</b>, Kore’nin ülkenize ne kadar kalıp, takım, boru bağlantı parçası ve hassas parça ihraç ettiğini BM resmi ticaret istatistiklerinden (UN Comtrade) gösterir."
         ]
       ]
@@ -898,7 +919,7 @@ export const GUIDE = {
         "Wybierz kraj importu",
         "Wybierz kraj, do którego importujesz. Ceny i wymagane dokumenty są wtedy pokazywane dla tego kraju.",
         [
-          "Obsługujemy {countries} kraje: Stany Zjednoczone, Kanadę, Meksyk, wszystkie 27 państw UE, Wielką Brytanię, Turcję, Chiny, Japonię, Tajwan, Indie, Wietnam, Tajlandię, Indonezję, Arabię Saudyjską, Zjednoczone Emiraty Arabskie i Singapur.",
+          "Obsługujemy {countries} kraje: Stany Zjednoczone, Kanadę, Meksyk, wszystkie 27 państw UE, Wielką Brytanię, Turcję, Chiny, Japonię, Tajwan, Indie, Wietnam, Tajlandię, Indonezję, Arabię Saudyjską, Zjednoczone Emiraty Arabskie i Singapur. Kupujący z innych krajów też mogą się zarejestrować, prosić o oferty i zamawiać, ale koszt z dostawą nie jest dla nich jeszcze liczony.",
           "Możesz go zmienić w każdej chwili w polu <b>{importCountry}</b> na górnym pasku."
         ]
       ],
@@ -914,6 +935,7 @@ export const GUIDE = {
         "Szukaj części",
         "Szukaj po nazwie części, numerze modelu, dostawcy lub kodzie HS. Każdy wynik pokazuje koszt dostawy za sztukę do Twojego kraju.",
         [
+          "Po zalogowaniu <b>Asystent AI</b> pyta, czego szukasz. Możesz go otworzyć ponownie z każdego ekranu.",
           "Pasek u góry pokazuje, co sprawdzamy u każdego dostawcy: status działalności w koreańskim urzędzie skarbowym, rejestrację zakładu w rejestrze publicznym, historię eksportu z deklaracji eksportowych oraz koszt dostawy z oficjalnych źródeł.",
           "Oznaczenia certyfikatów (np. ISO 9001, IATF 16949) i oznaczenie FTA pojawiają się na karcie, gdy mają zastosowanie.",
           "Wyświetlamy tylko produkty sprawdzone przez LEESSI LAB."
@@ -969,14 +991,16 @@ export const GUIDE = {
         [
           "<b>{nextStep}</b> mówi, co przygotować po Twojej stronie, z linkiem do oficjalnych przepisów (np. zabezpieczeń celnych CBP w USA).",
           "<b>{yourTasks}</b> to lista kontrolna Twojego importu. <b>{documents}</b> pokazuje, które dokumenty przewozowe są gotowe.",
-          "Płacisz dostawcy bezpośrednio. LEESSI LAB nie przechowuje Twoich płatności."
+          "Po wyjściu ładunku możesz tu śledzić przesyłki morskie i lotnicze. Bezpośrednie śledzenie u armatorów jest planowane.",
+          "Zgłaszając płatność, dołącz potwierdzenie przelewu, a AI odczyta datę i kwotę. Gdy towar dotrze, naciśnij <b>Towar odebrany</b>.",
+          "Płacisz bezpośrednio na zweryfikowane konto bankowe dostawcy."
         ]
       ],
       [
         "Raport do akceptacji i dane rynkowe",
-        "W menu <b>{more}</b> opcja <b>{approvalReport}</b> tworzy raport oceny importu dla przełożonego lub działu zakupów, z danymi rynkowymi, cłami, frachtem, kursami walut i kosztem dostawy z oficjalnych źródeł.",
+        "Na stronie produktu naciśnij <b>Utwórz raport do akceptacji</b>, aby utworzyć raport importowy dla przełożonego lub działu zakupów ze statystykami rynku, cłami, frachtem, kursami i kosztem z dostawą z oficjalnych źródeł.",
         [
-          "Wybierz produkt, a raport będzie gotowy do druku lub zapisu jako PDF.",
+          "Raport można od razu wydrukować lub zapisać jako PDF.",
           "<b>{marketData}</b> pokazuje, ile form, narzędzi, elementów rurociągów i części precyzyjnych Korea eksportuje do Twojego kraju, według oficjalnych statystyk handlowych ONZ (UN Comtrade)."
         ]
       ]
@@ -1022,7 +1046,7 @@ export const GUIDE = {
         "Válassza ki az importáló országot",
         "Válassza ki, melyik országba importál. Az árak és a szükséges okmányok ezután erre az országra jelennek meg.",
         [
-          "{countries} ország érhető el: az Egyesült Államok, Kanada, Mexikó, az EU mind a 27 tagállama, az Egyesült Királyság, Törökország, Kína, Japán, Tajvan, India, Vietnám, Thaiföld, Indonézia, Szaúd-Arábia, az Egyesült Arab Emírségek és Szingapúr.",
+          "{countries} ország érhető el: az Egyesült Államok, Kanada, Mexikó, az EU mind a 27 tagállama, az Egyesült Királyság, Törökország, Kína, Japán, Tajvan, India, Vietnám, Thaiföld, Indonézia, Szaúd-Arábia, az Egyesült Arab Emírségek és Szingapúr. Más országok vásárlói is regisztrálhatnak, kérhetnek ajánlatot és rendelhetnek, de számukra a teljes beszerzési költséget még nem számítjuk ki.",
           "Bármikor módosíthatja a felső sáv <b>{importCountry}</b> mezőjében."
         ]
       ],
@@ -1038,6 +1062,7 @@ export const GUIDE = {
         "Keressen alkatrészeket",
         "Keressen alkatrésznév, típusszám, beszállító vagy HS-kód alapján. Minden találat mutatja az országába számított egységenkénti beérkezési költséget.",
         [
+          "Bejelentkezés után az <b>AI-asszisztens</b> megkérdezi, mit keres. Bármelyik képernyőről újra megnyithatja.",
           "A felső sáv mutatja, mit ellenőrzünk minden beszállítónál: a működési státuszt a koreai adóhatóságnál, az üzem bejegyzését a nyilvános nyilvántartásban, az exporttörténetet a kiviteli nyilatkozatok alapján, valamint a hivatalos forrásokra épülő beérkezési költséget.",
           "A tanúsítványcímkék (pl. ISO 9001, IATF 16949) és az FTA-címke megjelenik a kártyán, ha vonatkozik rá.",
           "Csak a LEESSI LAB által ellenőrzött termékek jelennek meg."
@@ -1093,14 +1118,16 @@ export const GUIDE = {
         [
           "A(z) <b>{nextStep}</b> megmondja, mit kell előkészítenie, a hivatalos szabályra mutató hivatkozással (pl. az amerikai CBP vámbiztosítékai).",
           "A(z) <b>{yourTasks}</b> az importja ellenőrzőlistája. A(z) <b>{documents}</b> mutatja, mely szállítási okmányok készültek el.",
-          "Közvetlenül a beszállítónak fizet. A LEESSI LAB nem tartja magánál a fizetését."
+          "Indulás után itt követheti a tengeri és légi szállítmányokat. A hajózási társaságok közvetlen követése tervben van.",
+          "A fizetés bejelentésekor csatolja az átutalási bizonylatot, az AI kiolvassa a dátumot és az összeget. Az áru megérkezésekor nyomja meg ezt: <b>Megkaptam az árut</b>.",
+          "Közvetlenül a beszállító ellenőrzött bankszámlájára fizet."
         ]
       ],
       [
         "Jóváhagyási jelentés és piaci adatok",
-        "A(z) <b>{more}</b> menüben a(z) <b>{approvalReport}</b> importértékelő jelentést készít vezetőjének vagy a beszerzési csapatnak, hivatalos forrásból származó piaci statisztikákkal, vámokkal, fuvardíjjal, árfolyamokkal és beérkezési költséggel.",
+        "A termékoldalon nyomja meg a <b>Jóváhagyási jelentés készítése</b> gombot, és importjelentést kap vezetője vagy a beszerzés számára piaci statisztikákkal, vámokkal, fuvardíjjal, árfolyammal és teljes beszerzési költséggel, hivatalos forrásokból.",
         [
-          "Válasszon terméket, és a jelentés nyomtatható vagy PDF-ként menthető.",
+          "A jelentés azonnal nyomtatható vagy PDF-be menthető.",
           "A(z) <b>{marketData}</b> megmutatja, mennyi szerszámot, forgácsolószerszámot, csőidomot és precíziós alkatrészt exportál Korea az Ön országába, az ENSZ hivatalos kereskedelmi statisztikái (UN Comtrade) alapján."
         ]
       ]
@@ -1146,7 +1173,7 @@ export const GUIDE = {
         "Vyberte krajinu dovozu",
         "Vyberte krajinu, do ktorej dovážate. Ceny a potrebné doklady sa potom zobrazia pre túto krajinu.",
         [
-          "Pokrývame {countries} krajín: USA, Kanadu, Mexiko, všetkých 27 členských štátov EÚ, Spojené kráľovstvo, Turecko, Čínu, Japonsko, Taiwan, Indiu, Vietnam, Thajsko, Indonéziu, Saudskú Arábiu, Spojené arabské emiráty a Singapur.",
+          "Pokrývame {countries} krajín: USA, Kanadu, Mexiko, všetkých 27 členských štátov EÚ, Spojené kráľovstvo, Turecko, Čínu, Japonsko, Taiwan, Indiu, Vietnam, Thajsko, Indonéziu, Saudskú Arábiu, Spojené arabské emiráty a Singapur. Kupujúci z iných krajín sa tiež môžu zaregistrovať, žiadať ponuky a objednávať, no náklady s dovozom sa pre nich zatiaľ nepočítajú.",
           "Kedykoľvek ju zmeníte v poli <b>{importCountry}</b> na hornej lište."
         ]
       ],
@@ -1162,6 +1189,7 @@ export const GUIDE = {
         "Vyhľadajte diely",
         "Hľadajte podľa názvu dielu, čísla modelu, dodávateľa alebo kódu HS. Každý výsledok ukazuje náklady na dovoz za kus do vašej krajiny.",
         [
+          "Po prihlásení sa vás <b>AI asistent</b> opýta, čo hľadáte. Otvoriť ho môžete znova z ktorejkoľvek obrazovky.",
           "Pás hore ukazuje, čo overujeme pri každom dodávateľovi: stav podnikania na kórejskom daňovom úrade, registráciu závodu vo verejnom registri, históriu vývozu z vývozných colných vyhlásení a náklady na dovoz z oficiálnych zdrojov.",
           "Značky certifikátov (napr. ISO 9001, IATF 16949) a značka FTA sa na karte zobrazia, keď platia.",
           "Zobrazujeme len produkty, ktoré LEESSI LAB skontroloval."
@@ -1217,14 +1245,16 @@ export const GUIDE = {
         [
           "<b>{nextStep}</b> vám povie, čo pripraviť na vašej strane, s odkazom na oficiálne pravidlo (napr. colné záruky CBP v USA).",
           "<b>{yourTasks}</b> je kontrolný zoznam pre váš dovoz. <b>{documents}</b> ukazuje, ktoré prepravné doklady sú pripravené.",
-          "Dodávateľovi platíte priamo. LEESSI LAB vašu platbu nedrží."
+          "Po odoslaní tu môžete sledovať námorné a letecké zásielky. Priame sledovanie u rejdárov je v pláne.",
+          "Pri nahlásení platby priložte potvrdenie o prevode a AI z neho prečíta dátum a sumu. Keď tovar príde, stlačte <b>Tovar prevzatý</b>.",
+          "Platíte priamo na overený bankový účet dodávateľa."
         ]
       ],
       [
         "Schvaľovacia správa a údaje o trhu",
-        "V ponuke <b>{more}</b> vytvorí <b>{approvalReport}</b> správu na posúdenie dovozu pre vášho nadriadeného alebo nákupný tím, s trhovými štatistikami, clami, prepravným, kurzami a nákladmi na dovoz z oficiálnych zdrojov.",
+        "Na stránke produktu stlačte <b>Vytvoriť schvaľovaciu správu</b> a vytvorte dovoznú správu pre nadriadeného alebo nákup so štatistikami trhu, clami, prepravou, kurzami a nákladmi s dovozom z oficiálnych zdrojov.",
         [
-          "Vyberte produkt a správa je pripravená na tlač alebo uloženie do PDF.",
+          "Správu môžete hneď vytlačiť alebo uložiť ako PDF.",
           "<b>{marketData}</b> ukazuje, koľko foriem, nástrojov, potrubných dielov a presných dielov Kórea vyváža do vašej krajiny, podľa oficiálnych obchodných štatistík OSN (UN Comtrade)."
         ]
       ]

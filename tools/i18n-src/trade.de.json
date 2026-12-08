@@ -28,8 +28,8 @@
     "h": "Koreanische Hersteller",
     "lead": "Sie können auch ohne Exportabteilung mit Einkäufern im Ausland handeln.",
     "list": [
-      "Die Geschäftsregistrierungsnummer wird sofort mit den Daten der koreanischen Steuerbehörde abgeglichen.",
-      "Wenn sie Produktfotos hochladen, entwirft die KI den Eintrag: Produktname, mögliche HS-Codes und Spezifikationen.",
+      "Erst nach der Prüfung beim Finanzamt und der Prüfung der Gewerbeanmeldung können sie Produkte einstellen und Angebote senden.",
+      "Sie laden Fotos oder einen Katalog hoch oder beschreiben das Produkt, und die AI füllt den Eintrag aus: Bezeichnung, mögliche HS-Codes und Spezifikationen.",
       "Anfragen von Einkäufern, Einkaufsanfragen, Angebote und Exportaufträge werden auf einem Bildschirm verwaltet, und Angebote werden in der App unterzeichnet.",
       "Handelsrechnungen und Packlisten werden automatisch erstellt, und Spediteure und Zollagenten tragen ihre Ergebnisse über einen Arbeitslink ein."
     ],
@@ -50,8 +50,8 @@
     ["Unterzeichnete Angebote", "Das Angebot wird in der App von beiden Seiten unterzeichnet, und Ihre Unterschrift bestätigt den Auftrag."],
     ["Geprüftes Bankkonto", "Sie zahlen direkt an den Lieferanten. Wir prüfen, ob das Konto auf den Namen des Lieferunternehmens lautet, und warnen Sie, wenn es sich während eines Auftrags ändert."],
     ["Dokumente", "Handelsrechnung und Packliste werden aus den einmal eingegebenen Geschäftsdaten erstellt, und Sie können sie in Ihrer Auftragsansicht öffnen."],
-    ["Auftrags- und Sendungsverfolgung", "Verfolgen Sie Produktionsschritte, Versanddokumente, Abfahrt und Ankunft in Ihrer Auftragsansicht."],
-    ["Geschäftsverlauf", "Von der ersten Anfrage über Angebote und Exportauftrag bis zur Zahlung bleibt alles dokumentiert."]
+    ["Sendungsverfolgung", "Auf Ihrer Bestellseite verfolgen Sie Produktion, Versanddokumente und Abfahrt, mit Verfolgung von See- und Luftfracht. Die direkte Verfolgung bei den Reedereien ist geplant."],
+    ["AI-Assistent", "Fragen Sie von jeder Seite aus nach Zöllen, Fracht, Wechselkursen und Produkten. Zahlen werden mit Quelle und Datum genannt."]
   ],
   "stepsH": "So funktioniert es",
   "steps": [
@@ -89,9 +89,9 @@
   "faq": [
     ["Wer entwickelt und betreibt den Dienst?", "LEESSI LAB (이씨연구실), ein Studio in Suwon, Korea, plant, entwickelt und betreibt ihn. Geschäftsregistrierungsnr. {bizNo}, Handelsunternehmensnr. bei der Korea International Trade Association (KITA) {tradeNo}."],
     ["Zahlen Einkäufer etwas?", "Nein. Registrierung, Berechnung des Einstandspreises und Angebotsanfragen sind für Einkäufer im Ausland kostenlos."],
-    ["Wie wird der Einstandspreis berechnet?", "Aus den Zollsätzen, der Einfuhrumsatzsteuer, dem Frachtindex und den Wechselkursen von {countries} Ländern, entnommen aus amtlichen Quellen. Jedes Ergebnis zeigt Datum und Quelle. Es handelt sich um eine Schätzung für Ihre Planung und nicht um eine verbindliche Zollauskunft."],
+    ["Wie wird der Einstandspreis berechnet?", "Aus den Zollsätzen, der Einfuhrumsatzsteuer, dem Frachtindex und den Wechselkursen von {countries} Ländern, entnommen aus amtlichen Quellen. Jedes Ergebnis zeigt Datum und Quelle. Es handelt sich um eine Schätzung für Ihre Planung und nicht um eine verbindliche Zollauskunft. Auch Einkäufer aus anderen Ländern können sich registrieren, Angebote anfragen und bestellen; die Einstandskosten werden für sie noch nicht berechnet."],
     ["Woher weiß ich, dass es einen Lieferanten wirklich gibt?", "Der Geschäftsstatus jedes Lieferanten wird bei der koreanischen Steuerbehörde geprüft, bevor seine Produkte angezeigt werden. Fabrikregistrierung und Exportnachweise werden geprüft, soweit öffentliche Register sie führen."],
-    ["Wie bezahle ich?", "Sie zahlen direkt an den Lieferanten; das Geld läuft nicht über LEESSI LAB. Wir prüfen, ob das Konto auf den Namen des Lieferunternehmens lautet, und warnen Sie, wenn sich das im Angebot genannte Konto ändert."],
+    ["Wie bezahle ich?", "Sie zahlen direkt an den Lieferanten. Wir prüfen, ob das Konto auf den Namen des Lieferunternehmens lautet, und warnen Sie, wenn sich das im Angebot genannte Konto ändert."],
     ["Sehen Lieferanten meine Kontaktdaten?", "Nein. Sie kommunizieren mit Lieferanten über Angebotsanfragen und Nachrichten in der App, und neue Nachrichten erhalten Sie zusätzlich per E-Mail."],
     ["Welche Sprachen werden unterstützt?", "Die Oberfläche für Einkäufer öffnet sich in der Sprache Ihres Browsers und lässt sich zwischen {langs} Sprachen umschalten. Nachrichten mit Lieferanten werden übersetzt. Die Oberfläche der Hersteller ist auf Koreanisch."],
     ["Welche Produkte werden abgedeckt?", "33 Kategorien von Industrieteilen und Maschinen, darunter Formen, Zerspanungswerkzeuge, Rohrformstücke, Flansche, Drahtseile, Kfz-Teile und Energietechnik. Lieferanten kommen Kategorie für Kategorie hinzu."]
@@ -129,7 +129,7 @@
     "fixSub": "Schritt für Schritt haben wir die Handarbeit des Auslandsvertriebs in den Dienst verlagert.",
     "fix": [
       ["Keine Jahresgebühr", "Registrierung und Produktlistung sind kostenlos, und jedes Unternehmen zahlt für seine ersten {free} Geschäfte keine Gebühr. Wir haben eine Anleitung geschrieben, damit niemand eine Schulung besuchen muss, und bei der Listung helfe ich selbst."],
-      ["Das Unternehmen überzeugen", "Der „Freigabebericht“ auf dem Startbildschirm erstellt einen Export- oder Importprüfbericht mit Marktdaten, Zöllen und Kosten. Niemand muss die Unterlagen für die Geschäftsleitung von Grund auf selbst erstellen."],
+      ["Das Unternehmen überzeugen", "Die Schaltfläche „Freigabebericht“ bei einem Produkt oder Exportauftrag erstellt einen Prüfbericht mit Marktdaten, Zöllen und Kosten. Niemand muss die Unterlagen für die Geschäftsleitung von Grund auf zusammenstellen."],
       ["Angebote", "Einkäufer sehen Produkte in ihrer eigenen Sprache, prüfen den Einstandspreis einschließlich Zoll und Fracht und fragen dann ein Angebot an. So entfällt es, für jedes Angebot Frachttabellen und Zolltarife durchzusehen."],
       ["Dokumente", "Die Oberfläche der Hersteller ist auf Koreanisch. Sobald ein Produkt gelistet ist, fließen seine Daten direkt in Handelsrechnung und Packliste."]
     ],

@@ -242,7 +242,7 @@
     [
      "<b>{nextStep}</b> tells you what to prepare on your side, with a link to the official rule (for example US CBP customs bonds).",
      "<b>{yourTasks}</b> is a checklist for your import. <b>{documents}</b> shows which shipping documents are ready.",
-     "You pay the supplier directly. LEESSI LAB does not hold your payment."
+     "You send payment directly to the supplier's verified account."
     ]
    ],
    [

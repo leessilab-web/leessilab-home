@@ -28,8 +28,8 @@
     "h": "Produsen Korea",
     "lead": "Mereka bisa berdagang dengan pembeli luar negeri meski tidak punya tim ekspor.",
     "list": [
-      "Nomor registrasi usaha langsung dicocokkan dengan catatan Layanan Pajak Nasional Korea.",
-      "Saat produsen mengunggah foto produk, AI menyusun draf informasi produk: nama produk, kandidat kode HS, dan spesifikasi.",
+      "Setelah verifikasi kantor pajak dan pemeriksaan surat registrasi usaha selesai, mereka bisa memasang produk dan mengirim penawaran.",
+      "Mereka mengunggah foto atau katalog, atau cukup menjelaskan produknya, lalu AI mengisi daftar produk: nama, kandidat kode HS, dan spesifikasi.",
       "Pertanyaan pembeli, permintaan pembelian, penawaran, dan pesanan ekspor dikelola di satu layar, dan surat penawaran ditandatangani di dalam aplikasi.",
       "Commercial invoice dan packing list dibuat otomatis, sedangkan forwarder dan agen kepabeanan memasukkan hasil pekerjaannya melalui tautan kerja."
     ],
@@ -50,8 +50,8 @@
     ["Surat penawaran bertanda tangan", "Surat penawaran ditandatangani kedua pihak di dalam aplikasi, dan tanda tangan Anda mengonfirmasi pesanan."],
     ["Rekening bank terverifikasi", "Anda membayar pemasok secara langsung. Kami memeriksa bahwa rekening itu atas nama perusahaan pemasok dan memberi tahu Anda jika rekening berubah selama pesanan berjalan."],
     ["Dokumen", "Commercial invoice dan packing list dibuat dari data transaksi yang cukup diisi sekali, dan Anda bisa membukanya dari layar pesanan."],
-    ["Pelacakan pesanan dan pengiriman", "Ikuti tahap produksi, dokumen pengiriman, keberangkatan, dan kedatangan dari layar pesanan Anda."],
-    ["Catatan transaksi", "Semuanya tercatat, mulai dari pertanyaan pertama, penawaran, pesanan ekspor, hingga pembayaran."]
+    ["Pelacakan kiriman", "Ikuti produksi, dokumen, dan keberangkatan di layar pesanan, dengan pelacakan kargo laut dan udara. Pelacakan langsung dari perusahaan pelayaran direncanakan."],
+    ["Asisten AI", "Tanyakan dari layar mana pun soal bea, ongkos angkut, kurs, dan produk. Angka disertai sumber dan tanggal."]
   ],
   "stepsH": "Cara kerjanya",
   "steps": [
@@ -89,9 +89,9 @@
   "faq": [
     ["Siapa yang membuat dan mengoperasikan layanan ini?", "LEESSI LAB (이씨연구실), studio di Suwon, Korea, yang merancang, mengembangkan, dan mengoperasikannya. Nomor registrasi usaha {bizNo}, nomor usaha perdagangan pada Korea International Trade Association {tradeNo}."],
     ["Apakah pembeli membayar sesuatu?", "Tidak. Pendaftaran, perhitungan biaya sampai tujuan, dan permintaan penawaran gratis untuk pembeli luar negeri."],
-    ["Bagaimana biaya sampai tujuan dihitung?", "Dari tarif bea masuk, PPN, indeks ongkos angkut, dan kurs {countries} negara, yang diambil dari sumber resmi. Setiap hasil menampilkan tanggal dan sumbernya. Angka ini adalah perkiraan untuk perencanaan, bukan penetapan pabean."],
+    ["Bagaimana biaya sampai tujuan dihitung?", "Dari tarif bea masuk, PPN, indeks ongkos angkut, dan kurs {countries} negara, yang diambil dari sumber resmi. Setiap hasil menampilkan tanggal dan sumbernya. Angka ini adalah perkiraan untuk perencanaan, bukan penetapan pabean. Pembeli dari negara lain juga bisa mendaftar, meminta penawaran, dan memesan, tetapi biaya sampai tujuan belum dihitung untuk negara tersebut."],
     ["Bagaimana saya tahu pemasoknya benar-benar ada?", "Status usaha setiap pemasok diperiksa di Layanan Pajak Nasional Korea sebelum produknya ditampilkan, dan registrasi pabrik serta catatan ekspor diperiksa bila tersedia di registri publik."],
-    ["Bagaimana cara membayar?", "Anda membayar pemasok secara langsung; uangnya tidak melewati LEESSI LAB. Kami memeriksa bahwa rekening itu atas nama perusahaan pemasok dan memberi tahu Anda jika rekening yang tertulis di surat penawaran berubah."],
+    ["Bagaimana cara membayar?", "Anda membayar pemasok secara langsung. Kami memeriksa bahwa rekening itu atas nama perusahaan pemasok dan memberi tahu Anda jika rekening yang tertulis di surat penawaran berubah."],
     ["Apakah pemasok melihat data kontak saya?", "Tidak. Anda berkomunikasi dengan pemasok melalui permintaan penawaran dan pesan di dalam aplikasi, dan pesan baru juga dikirim ke email Anda."],
     ["Bahasa apa saja yang didukung?", "Layar pembeli terbuka dalam bahasa browser Anda dan bisa diganti di antara {langs} bahasa. Pesan dengan pemasok diterjemahkan. Layar produsen berbahasa Korea."],
     ["Produk apa saja yang dicakup?", "33 kategori komponen industri dan mesin, termasuk cetakan, alat potong, fitting pipa, flensa, tali kawat baja, komponen otomotif, dan peralatan kelistrikan. Pemasok ditambahkan kategori demi kategori."]
@@ -129,7 +129,7 @@
     "fixSub": "Satu per satu, pekerjaan tangan dalam penjualan luar negeri kami pindahkan ke dalam layanan.",
     "fix": [
       ["Tanpa biaya tahunan", "Pendaftaran dan pemasangan produk gratis, dan setiap perusahaan tidak dikenai biaya untuk {free} transaksi pertamanya. Kami menulis panduan pengguna agar tidak ada yang perlu mengikuti pelatihan, dan saya sendiri membantu pemasangan produk."],
-      ["Meyakinkan perusahaan", "“Laporan persetujuan” di layar beranda menghasilkan laporan kajian ekspor atau impor berisi data pasar, bea, dan biaya. Tidak ada yang perlu menyusun bahan untuk manajemen dari nol."],
+      ["Meyakinkan perusahaan", "Tombol “Laporan persetujuan” pada produk atau pesanan ekspor membuat laporan berisi data pasar, bea, dan biaya. Tidak ada yang perlu menyusun bahan untuk pimpinan dari nol."],
       ["Penawaran", "Pembeli melihat produk dalam bahasanya sendiri, memeriksa harga sampai tujuan termasuk bea dan ongkos angkut, lalu meminta penawaran. Dengan begitu, tabel ongkos angkut dan daftar tarif tidak perlu dibongkar lagi untuk setiap penawaran."],
       ["Dokumen", "Layar produsen berbahasa Korea. Begitu produk terpasang, datanya langsung mengalir ke commercial invoice dan packing list."]
     ],

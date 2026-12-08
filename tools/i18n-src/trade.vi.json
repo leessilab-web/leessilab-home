@@ -28,8 +28,8 @@
     "h": "Nhà sản xuất Hàn Quốc",
     "lead": "Họ có thể giao dịch với người mua nước ngoài dù không có bộ phận xuất khẩu.",
     "list": [
-      "Mã số đăng ký kinh doanh được đối chiếu ngay với hồ sơ của Cục Thuế Quốc gia Hàn Quốc.",
-      "Khi họ tải ảnh sản phẩm lên, AI soạn sẵn nội dung đăng: tên sản phẩm, các mã HS có thể áp dụng và thông số kỹ thuật.",
+      "Sau khi xong phần xác minh với cơ quan thuế và kiểm tra giấy đăng ký kinh doanh, họ mới đăng sản phẩm và gửi báo giá.",
+      "Họ tải ảnh hoặc catalogue lên, hoặc chỉ cần mô tả sản phẩm, AI sẽ điền tin đăng: tên hàng, mã HS gợi ý và thông số.",
       "Câu hỏi của người mua, yêu cầu mua hàng, báo giá và đơn hàng xuất khẩu được quản lý trên một màn hình, và báo giá được ký ngay trong ứng dụng.",
       "Hóa đơn thương mại và phiếu đóng gói được tạo tự động, còn công ty giao nhận và đại lý hải quan nhập kết quả của mình qua một đường liên kết công việc."
     ],
@@ -50,8 +50,8 @@
     ["Báo giá có chữ ký", "Hai bên ký báo giá ngay trong ứng dụng, và chữ ký của bạn xác nhận đơn hàng."],
     ["Tài khoản ngân hàng đã xác minh", "Bạn thanh toán trực tiếp cho nhà cung cấp. Chúng tôi kiểm tra tài khoản có đứng tên công ty cung cấp hay không và cảnh báo nếu tài khoản thay đổi trong lúc đơn hàng đang thực hiện."],
     ["Chứng từ", "Hóa đơn thương mại và phiếu đóng gói được lập từ dữ liệu giao dịch chỉ nhập một lần, và bạn có thể mở chúng từ màn hình đơn hàng."],
-    ["Theo dõi đơn hàng và lô hàng", "Theo dõi các bước sản xuất, chứng từ vận chuyển, ngày khởi hành và ngày đến từ màn hình đơn hàng."],
-    ["Hồ sơ giao dịch", "Mọi thứ đều được lưu lại, từ câu hỏi đầu tiên đến báo giá, đơn hàng xuất khẩu và thanh toán."]
+    ["Theo dõi lô hàng", "Theo dõi sản xuất, chứng từ và ngày khởi hành trên màn hình đơn hàng, kèm theo dõi hàng đường biển và đường hàng không. Theo dõi trực tiếp từ hãng tàu dự kiến sẽ được kết nối."],
+    ["Trợ lý AI", "Hỏi từ bất kỳ màn hình nào về thuế, cước, tỷ giá và sản phẩm. Số liệu có kèm nguồn và ngày."]
   ],
   "stepsH": "Cách hoạt động",
   "steps": [
@@ -89,9 +89,9 @@
   "faq": [
     ["Ai xây dựng và vận hành dịch vụ?", "LEESSI LAB (이씨연구실), một studio tại Suwon, Hàn Quốc, lên kế hoạch, phát triển và vận hành dịch vụ. Mã số đăng ký kinh doanh {bizNo}; mã số doanh nghiệp thương mại của Hiệp hội Thương mại Quốc tế Hàn Quốc {tradeNo}."],
     ["Người mua có phải trả khoản nào không?", "Không. Đăng ký, tính giá về đến nơi và yêu cầu báo giá đều miễn phí cho người mua nước ngoài."],
-    ["Giá về đến nơi được tính như thế nào?", "Dựa trên thuế suất nhập khẩu, thuế GTGT, chỉ số cước vận chuyển và tỷ giá của {countries} quốc gia, lấy từ nguồn chính thức. Mỗi kết quả đều ghi ngày và nguồn. Đây là con số ước tính để lập kế hoạch, không phải quyết định của cơ quan hải quan."],
+    ["Giá về đến nơi được tính như thế nào?", "Dựa trên thuế suất nhập khẩu, thuế GTGT, chỉ số cước vận chuyển và tỷ giá của {countries} quốc gia, lấy từ nguồn chính thức. Mỗi kết quả đều ghi ngày và nguồn. Đây là con số ước tính để lập kế hoạch, không phải quyết định của cơ quan hải quan. Người mua ở quốc gia khác vẫn đăng ký, yêu cầu báo giá và đặt hàng được, nhưng chưa tính được giá về đến nơi."],
     ["Làm sao biết nhà cung cấp là có thật?", "Tình trạng kinh doanh của mọi nhà cung cấp được kiểm tra với Cục Thuế Quốc gia Hàn Quốc trước khi sản phẩm của họ được hiển thị, còn đăng ký nhà máy và hồ sơ xuất khẩu được kiểm tra khi cơ sở dữ liệu công khai có lưu."],
-    ["Tôi thanh toán bằng cách nào?", "Bạn thanh toán trực tiếp cho nhà cung cấp; tiền không đi qua LEESSI LAB. Chúng tôi kiểm tra tài khoản có đứng tên công ty cung cấp hay không và cảnh báo nếu tài khoản ghi trên báo giá thay đổi."],
+    ["Tôi thanh toán bằng cách nào?", "Bạn thanh toán trực tiếp cho nhà cung cấp. Chúng tôi kiểm tra tài khoản có đứng tên công ty cung cấp hay không và cảnh báo nếu tài khoản ghi trên báo giá thay đổi."],
     ["Nhà cung cấp có thấy thông tin liên hệ của tôi không?", "Không. Bạn trao đổi với nhà cung cấp qua yêu cầu báo giá và tin nhắn trong ứng dụng, và tin nhắn mới cũng được gửi cho bạn qua email."],
     ["Dịch vụ hỗ trợ những ngôn ngữ nào?", "Màn hình người mua mở theo ngôn ngữ trình duyệt của bạn và có thể chuyển đổi giữa {langs} ngôn ngữ. Tin nhắn với nhà cung cấp được dịch. Màn hình của nhà sản xuất bằng tiếng Hàn."],
     ["Dịch vụ có những sản phẩm nào?", "33 nhóm linh kiện công nghiệp và máy móc, gồm khuôn mẫu, dụng cụ cắt, phụ kiện ống, mặt bích, cáp thép, phụ tùng ô tô và thiết bị điện lực. Nhà cung cấp đang được bổ sung theo từng nhóm hàng."]
@@ -129,7 +129,7 @@
     "fixSub": "Từng việc một, chúng tôi đưa các công việc thực tế của bán hàng ra nước ngoài vào trong dịch vụ.",
     "fix": [
       ["Không có phí thường niên", "Đăng ký và đăng sản phẩm đều miễn phí, và mỗi công ty không phải trả phí cho {free} giao dịch đầu tiên. Chúng tôi đã viết hướng dẫn sử dụng để không ai phải đi học đào tạo, và tôi trực tiếp hỗ trợ việc đăng sản phẩm."],
-      ["Thuyết phục công ty", "Mục “Báo cáo phê duyệt” trên màn hình chính tạo ra báo cáo đánh giá xuất khẩu hoặc nhập khẩu kèm dữ liệu thị trường, thuế và chi phí. Không ai phải tự soạn tài liệu trình ban lãnh đạo từ đầu."],
+      ["Thuyết phục công ty", "Nút “Báo cáo phê duyệt” ở sản phẩm hoặc đơn xuất khẩu tạo báo cáo gồm số liệu thị trường, thuế và chi phí. Không ai phải làm tài liệu trình cấp trên từ đầu."],
       ["Báo giá", "Người mua xem sản phẩm bằng ngôn ngữ của mình, kiểm tra giá về đến nơi đã gồm thuế và cước vận chuyển, rồi mới yêu cầu báo giá. Nhờ đó không còn phải tra bảng cước và biểu thuế cho từng lần báo giá."],
       ["Chứng từ", "Màn hình của nhà sản xuất bằng tiếng Hàn. Khi sản phẩm đã được đăng, dữ liệu của nó được đưa thẳng vào hóa đơn thương mại và phiếu đóng gói."]
     ],

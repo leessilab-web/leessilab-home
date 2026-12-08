@@ -69,20 +69,17 @@ export const PROFILE_EN = {
   "도착 원가": "Landed cost",
   "42개국 관세, 부가세, 운임, 환율을 공식 출처에서 받아 바이어 나라 도착 가격으로 보여 줍니다. 세율이 바뀌면 알려 줍니다.":
     "Duties, VAT, freight and exchange rates for 42 countries come from official sources and are shown as the price landed in the buyer’s country. We notify when a rate changes.",
-  "사진 등록 · 구매 요청": "Photo listing · Buying requests",
-  "제품 사진을 올리면 AI가 등록 초안을 채우고, 바이어가 올린 구매 요청에는 공급사가 값과 납기를 제안합니다.":
-    "Upload product photos and AI drafts the listing. Suppliers answer buyers’ requests with price and lead time.",
+  "AI 상품 등록 · 구매 요청": "AI listing · Buying requests",
+  "사진이나 설명을 넣으면 AI가 등록 칸을 채우고, 바이어가 올린 구매 요청에는 공급사가 값과 납기를 제안합니다.": "Add photos or a description and AI fills in the listing. Suppliers answer buyers’ requests with price and lead time.",
   "제조사 화면은 한국어, 바이어 화면은 브라우저 언어로 열립니다. 상품과 회사 소개도 번역해 보여 줍니다.":
     "Manufacturers work in Korean; buyers see their browser language. Product and company descriptions are translated too.",
   "수출 서류 · 요건": "Export documents · Requirements",
-  "한 번 입력한 정보로 상업송장과 포장명세서를 만들고, 나라별 수출 요건과 전략물자 여부를 확인합니다.":
-    "Commercial invoices and packing lists are created from data entered once, with country requirements and strategic-goods checks.",
+  "한 번 입력한 정보로 상업송장과 포장명세서를 만들고, 올린 서류는 AI가 읽어 칸을 채웁니다. 나라별 수출 요건도 확인합니다.": "Invoices and packing lists are created from data entered once, AI reads uploaded documents into the fields, and country requirements are shown.",
   "운임 견적 · 작업 링크": "Freight quotes · Work links",
   "여러 포워더의 견적을 같은 통화로 비교해 도착 원가에 반영하고, 포워더 · 관세사는 작업 링크로 결과를 바로 적습니다.":
     "Quotes from several forwarders are compared in one currency and fed into the landed cost. Forwarders and customs brokers enter results through a work link.",
-  "통관 진행 조회": "Customs progress",
-  "수출신고번호나 B/L 번호로 관세청 UNI-PASS의 수리, 선적, 입항 진행을 확인합니다.":
-    "Clearance, loading and arrival are tracked through Korea Customs UNI-PASS by declaration or B/L number.",
+  "운송 추적 · 통관 조회": "Shipment tracking · Customs",
+  "출항 뒤 해상 · 항공 화물 추적과 관세청 UNI-PASS 통관 진행을 확인합니다. 선사 직접 추적은 연동 예정입니다.": "Sea and air cargo tracking after departure, plus Korea Customs UNI-PASS clearance progress. Direct tracking from shipping lines is planned.",
   "결재 보고서 · 시장 정보": "Approval report · Market data",
   "시장, 관세, 원가를 담은 수출 검토 보고서를 만들고, 관세청 월별 수출 통계와 해상 운임, 환율을 보여 줍니다.":
     "A review report with market, duty and cost data is generated, alongside monthly customs export statistics, ocean freight and exchange rates.",
@@ -112,7 +109,7 @@ export const PROFILE_EN = {
   "셀러가 직접 영어로 응대": "Seller replies in English directly",
   "AI가 즉시 정리 · 매칭, 앱 메시지와 이메일 알림": "AI sorts and matches at once; in-app and email alerts",
   "수출 서류 · 통관": "Documents · Customs", "공개 안내에서 확인 안 됨": "Not found in public guide", "셀러가 따로 준비": "Prepared separately by seller",
-  "상업송장 · 포장명세서 자동, UNI-PASS 통관 조회, 운임 견적 비교": "Automatic invoice and packing list, UNI-PASS tracking, freight quote comparison",
+  "상업송장 · 포장명세서 자동, 운송 추적, 통관 조회, 운임 견적 비교": "Automatic invoice and packing list, shipment tracking, customs progress, freight quote comparison",
   "성과 확인": "Results", "방문자 · 등록 수 집계 (2020 국정감사)": "Visitor and listing counts (2020 National Assembly audit)",
   "노출 · 문의 통계": "Impression and inquiry stats",
   "문의 → 견적 → 거래 → 대금, 실제 성사율과 금액": "Inquiry → quote → deal → payment, with real conversion and amounts",
