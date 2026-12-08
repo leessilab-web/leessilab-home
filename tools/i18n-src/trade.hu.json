@@ -50,7 +50,7 @@
     ["Aláírt ajánlatok", "Az ajánlatot mindkét fél az alkalmazáson belül írja alá, és az Ön aláírása megerősíti a rendelést."],
     ["Ellenőrzött bankszámla", "Közvetlenül a beszállítónak fizet. Ellenőrizzük, hogy a számla a beszállító cég nevén van-e, és értesítjük, ha a rendelés során megváltozik."],
     ["Dokumentumok", "A kereskedelmi számla és a csomagolási jegyzék az egyszer megadott ügyleti adatokból készül, és a rendelés képernyőjéről megnyitható."],
-    ["Szállítmánykövetés", "A rendelés képernyőjén követheti a gyártást, az okmányokat és az indulást, tengeri és légi árukövetéssel. A hajózási társaságok közvetlen követése tervben van."],
+    ["Szállítmánykövetés", "A rendelés képernyőjén követheti a gyártást, az okmányokat és az indulást, tengeri és légi árukövetéssel. Tervezzük a hajózási társaságoktól közvetlenül érkező nyomkövetést is."],
     ["AI-asszisztens", "Bármelyik képernyőről kérdezhet vámról, fuvardíjról, árfolyamról és termékekről. A számok mellett forrás és dátum áll."]
   ],
   "stepsH": "Hogyan működik",
@@ -89,7 +89,7 @@
   "faq": [
     ["Ki fejleszti és üzemelteti a szolgáltatást?", "A LEESSI LAB (이씨연구실), egy a koreai Szuvonban működő stúdió tervezi, fejleszti és üzemelteti. Cégjegyzékszám: {bizNo}; külkereskedelmi vállalkozási szám a Koreai Nemzetközi Kereskedelmi Szövetségnél (KITA): {tradeNo}."],
     ["Fizetnek valamit a vevők?", "Nem. A regisztráció, a beérkezési költség kiszámítása és az ajánlatkérés a külföldi vevők számára ingyenes."],
-    ["Hogyan számítják ki a beérkezési költséget?", "{countries} ország vámtételei, áfája, fuvardíjindexe és árfolyamai alapján, amelyek hivatalos forrásból származnak. Minden eredmény mellett szerepel a dátum és a forrás. Ez tervezési célú becslés, nem vámhatósági határozat. Más országok vásárlói is regisztrálhatnak, kérhetnek ajánlatot és rendelhetnek, de számukra a teljes beszerzési költséget még nem számítjuk ki."],
+    ["Hogyan számítják ki a beérkezési költséget?", "{countries} ország vámtételei, áfája, fuvardíjindexe és árfolyamai alapján, amelyek hivatalos forrásból származnak. Minden eredmény mellett szerepel a dátum és a forrás. Ez tervezési célú becslés, nem vámhatósági határozat. Más országok vásárlói is regisztrálhatnak, kérhetnek ajánlatot és rendelhetnek, de számukra a beérkezési költséget még nem számítjuk ki."],
     ["Honnan tudhatom, hogy a beszállító valódi?", "Minden beszállító működési státuszát ellenőrizzük a koreai Nemzeti Adóhivatalnál, mielőtt a termékei megjelennek, az üzemnyilvántartást és az exportadatokat pedig ott ellenőrizzük, ahol nyilvános nyilvántartás áll rendelkezésre."],
     ["Hogyan fizethetek?", "Közvetlenül a beszállítónak fizet. Ellenőrizzük, hogy a számla a beszállító cég nevén van-e, és értesítjük, ha az ajánlatban feltüntetett számla megváltozik."],
     ["Látják a beszállítók az elérhetőségeimet?", "Nem. A beszállítókkal az alkalmazáson belüli ajánlatkéréseken és üzeneteken keresztül kommunikál, az új üzeneteket pedig e-mailben is megkapja."],

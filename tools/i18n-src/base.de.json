@@ -171,7 +171,7 @@
     "Importland wählen",
     "Wählen Sie das Land, in das Sie importieren. Preise und erforderliche Dokumente werden dann für dieses Land angezeigt.",
     [
-     "Abgedeckt sind {countries} Länder: die Vereinigten Staaten, Kanada, Mexiko, alle 27 EU-Mitgliedstaaten, das Vereinigte Königreich, die Türkei, China, Japan, Taiwan, Indien, Vietnam, Thailand, Indonesien, Saudi-Arabien, die Vereinigten Arabischen Emirate und Singapur. Auch Einkäufer aus anderen Ländern können sich registrieren, Angebote anfragen und bestellen; die Einstandskosten werden für sie noch nicht berechnet.",
+     "Abgedeckt sind {countries} Länder: die Vereinigten Staaten, Kanada, Mexiko, alle 27 EU-Mitgliedstaaten, das Vereinigte Königreich, die Türkei, China, Japan, Taiwan, Indien, Vietnam, Thailand, Indonesien, Saudi-Arabien, die Vereinigten Arabischen Emirate und Singapur. Auch Einkäufer aus anderen Ländern können sich registrieren, Angebote anfragen und bestellen; der Einstandspreis wird für sie noch nicht berechnet.",
      "Sie können es jederzeit über <b>{importCountry}</b> in der oberen Leiste ändern."
     ]
    ],
@@ -250,7 +250,7 @@
    ],
    [
     "Freigabebericht und Marktdaten",
-    "Tippen Sie auf einer Produktseite auf <b>Freigabebericht erstellen</b>, um einen Importbericht für Vorgesetzte oder den Einkauf zu erstellen, mit Marktstatistik, Zöllen, Fracht, Wechselkursen und Einstandskosten aus amtlichen Quellen.",
+    "Tippen Sie auf einer Produktseite auf <b>Freigabebericht erstellen</b>, um einen Importbericht für Vorgesetzte oder den Einkauf zu erstellen, mit Marktstatistik, Zöllen, Fracht, Wechselkursen und Einstandspreis aus amtlichen Quellen.",
     [
      "Der Bericht kann sofort gedruckt oder als PDF gespeichert werden.",
      "<b>{marketData}</b> zeigt anhand der amtlichen Handelsstatistik der Vereinten Nationen (UN Comtrade), in welchem Umfang Korea Formen, Werkzeuge, Rohrleitungsteile und Präzisionsteile in Ihr Land exportiert."

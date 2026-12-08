@@ -18,10 +18,10 @@ const JOBS = [
   // 나라별 바이어 제안서 (tools/buyer-proposal/build.mjs 가 _print/ 에 만든 것)
   ...readdirSync(join(ROOT, "_print")).filter((f) => /^buyer-proposal-[a-z-]+.html$/.test(f)).map((f) => [f, `leessilab-${f.replace(".html", ".pdf")}`, 8.27, 11.69]),
 ];
-const ONLY = process.env.ONLY; if (ONLY) JOBS.splice(0, JOBS.length, ...JOBS.filter((j) => j[0] === ONLY)); // ONLY=profile-en.html node tools/pdf.mjs → 그 문서만
+const ONLY = process.env.ONLY; if (ONLY) JOBS.splice(0, JOBS.length, ...JOBS.filter((j) => ONLY.split(",").includes(j[0]))); // ONLY=profile-en.html node tools/pdf.mjs → 그 문서만
 const PORT = 9361;
 // 임시 브라우저 프로필 (1회 약 0.4GB) — 끝나면 지웁니다. 예전엔 남아서 C: Temp 를 채웠음 (2026-12-06)
-const PROFILE = join("D:/이씨연구실/작업임시", "leessi-pdf-" + Date.now()); // C: 가 아니라 D: 에 둡니다
+const PROFILE = join(process.env.PDF_TMP || "D:/이씨연구실/작업임시", "leessi-pdf-" + Date.now()); // 임시 프로필 위치 (PDF_TMP 로 바꿀 수 있음)
 const proc = spawn(EDGE, ["--headless=new", `--remote-debugging-port=${PORT}`, `--user-data-dir=${PROFILE}`, "--allow-file-access-from-files", "about:blank"], { stdio: "ignore" });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let targets;

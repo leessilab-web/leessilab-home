@@ -31,7 +31,7 @@ h2{font-size:25px;margin-top:12px;line-height:1.25}.lead{margin-top:12px;font-si
 .lcc dl{margin:8px 0 0;display:grid;grid-template-columns:1fr auto;gap:3px 10px;font-size:10.5px;line-height:1.45}.lcc dt{color:#4b5563}.lcc dd{margin:0;text-align:end;font-variant-numeric:tabular-nums}
 .lcc .tot{margin-top:8px;background:#fff;border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:11.5px;font-weight:700}.lcc .tot b{font-size:16px}.lcc .sub{margin-top:6px;font-size:9.5px;color:#6b7280;line-height:1.5}
 .mh{margin-top:18px;font-size:13.5px}.bars.mini{margin-top:8px;gap:5px}.bars.mini .bar{grid-template-columns:1fr 26mm 26mm 34mm;padding:8px 14px;font-size:11px}.bars.mini .bar.hd{padding:0 14px 2px;font-size:9.5px}.bars.mini .bar b{font-size:11.5px}.bars.mini .v{font-weight:600}.bars.mini .hd .v{font-weight:400}
-.shot{margin:14px 0 0}.shot img{display:block;width:100%;height:82mm;object-fit:cover;object-position:center 35%;border-radius:14px;box-shadow:0 18px 40px -26px rgba(17,24,39,.45)}.shot figcaption{margin-top:8px;font-size:9.5px;color:#6b7280}
+.shot{margin:14px 0 0}.shot img{display:block;width:100%;height:82mm;object-fit:cover;object-position:center top;border-radius:14px;box-shadow:0 18px 40px -26px rgba(17,24,39,.45)}.shot figcaption{margin-top:8px;font-size:9.5px;color:#6b7280}
 .pts{margin-top:14px;display:grid;gap:7px}.pts p{background:#eef2ff;border-radius:12px;padding:9px 14px;font-size:11px;line-height:1.6;color:#1f2a44}
 .why{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.why div{background:#f6f7f9;border-radius:14px;padding:18px 18px 20px}.why span{font-size:10.5px;font-weight:700;color:#1450ff}.why h3{margin-top:10px;font-size:14.5px}.why p{margin-top:7px;font-size:11px;line-height:1.7;color:#4b5563}
 .steps{margin-top:22px;display:grid;gap:10px}.steps>div{display:grid;grid-template-columns:40px 1fr;gap:16px;background:#f6f7f9;border-radius:16px;padding:22px 22px;align-items:start}.steps span{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#111;color:#fff;font-size:13px;font-weight:700}.steps h3{font-size:16px;margin-top:2px}.steps p{margin-top:6px;font-size:12.5px;line-height:1.7;color:#4b5563}
@@ -48,17 +48,17 @@ function page(cc, lang) {
   const nf = (v, o = {}) => new Intl.NumberFormat(loc, o).format(v);
   const usd = v => ltr(usd0(v));
   const usd0 = v => v >= 1e9 ? `US$${nf(v / 1e9, { maximumFractionDigits: 2, minimumFractionDigits: 2 })}B` : v >= 1e6 ? `US$${nf(v / 1e6, { maximumFractionDigits: 1 })}M` : `US$${nf(Math.round(v / 1e3))}K`;
-  const ltr = t => lang === "ar" ? `<span dir="ltr">${t}</span>` : t;
+  const ltr = t => lang === "ar" ? `<bdi dir="ltr">${t}</bdi>` : t;
   const cur = c => v => ltr(new Intl.NumberFormat(lang === "ar" ? "en-US" : loc, { style: "currency", currency: c, maximumFractionDigits: 0 }).format(v).replace(/^$/, "US$"));
   const name = x => (lang !== "en" && CATS[lang]?.cats?.[x.slug]?.name) || x.name;
-  const T = (k, o = {}) => esc(fill(S[k], { country: ["tag", "footer", "docTitle", "p2colRank"].includes(k) ? Country : country, month, fetched, ...o }));
+  const T = (k, o = {}) => { const t = esc(fill(S[k], { country: ["tag", "footer", "docTitle", "p2colRank"].includes(k) ? Country : country, month, fetched, ...o })); return lang === "ar" && k !== "docTitle" ? t.replace(/[0-9]+–[0-9]+/g, '<bdi dir="ltr">$&</bdi>') : t; };
   const withL = C.list.filter(x => x.L), zero = withL.filter(x => x.L.r === 0 && !x.L.x).length, extra = withL.filter(x => x.L.x > 0).length;
   const top = C.list.slice(0, 12), mx = top[0].now, days = withL[0].L.days;
   const ex = C.list.filter(x => x.L).slice(0, 4), more = C.list.filter(x => x.L).slice(4, 7);
   const pct = v => nf(v, { maximumFractionDigits: 1 }) + "%";
   const img = `../assets/guide-buyer/${lang === "en" ? "" : lang + "/"}g08-landed.jpg`;
   const ft = n => `<div class="ft"><span>${T("footer")}</span><span>app.leessilab.com · ${String(n).padStart(2, "0")}</span></div>`;
-  const chg = x => { if (!x.prev) return "–"; const p = (x.now / x.prev - 1) * 100; if (p > 500) return "–"; return `<span class="${p >= 0 ? "up" : "dn"}">${p >= 0 ? "+" : "−"}${nf(Math.abs(p), { maximumFractionDigits: 0 })}%</span>`; };
+  const chg = x => { if (!x.prev) return "–"; const p = (x.now / x.prev - 1) * 100; if (p > 500) return "–"; return `<span class="${p >= 0 ? "up" : "dn"}">${ltr(`${p >= 0 ? "+" : "−"}${nf(Math.abs(p), { maximumFractionDigits: 0 })}%`)}</span>`; };
   const lcc = x => { const L = x.L, m = cur(L.c);
     return `<div class="lcc"><h3>${esc(name(x))}</h3><small>HS ${x.hs.map(h => h.slice(0, 4) + "." + h.slice(4)).join(", ")}</small><dl>
 <dt>${T("goods")}</dt><dd>${m(L.g)}</dd><dt>${T("freight")}</dt><dd>${m(L.f)}</dd>
@@ -67,7 +67,7 @@ ${L.x ? `<dt>${T("extra")}</dt><dd>${m(L.x)}</dd>` : ""}<dt>${T("fees")}</dt><dd
 <div class="tot"><span>${T("landed")}</span><b>${m(L.t)}</b></div>
 <p class="sub">${L.c !== "USD" ? T("approx", { u: nf(L.u) }) + " · " : ""}${L.v ? `${T("vat")}: ${m(L.v)} · ` : ""}${T("days", { a: L.days[0], b: L.days[1] })}</p></div>`; };
   const pts = [zero ? T("p3noteZero", { n: zero, m: withL.length }) : "", extra ? T("p3noteExtra", { n: extra, m: withL.length }) : "", !extra && zero < withL.length ? T("p3noteDuty") : ""].filter(Boolean);
-  const stat3 = zero >= withL.length / 2 ? [`${zero} / ${withL.length}`, T("stat3Zero", { n: zero, m: withL.length })] : [`${days[0]}–${days[1]}`, T("stat3Days", { a: days[0], b: days[1] })];
+  const stat3 = zero >= withL.length / 2 ? [`${zero} / ${withL.length}`, T("stat3Zero", { n: zero, m: withL.length })] : [ltr(`${days[0]}–${days[1]}`), T("stat3Days", { a: days[0], b: days[1] })];
   return `<!doctype html><html lang="${lang}"${lang === "ar" ? ' dir="rtl"' : ""}><head><meta charset="utf-8"><title>LEESSI LAB · ${T("docTitle")}</title><style>${CSS}</style></head><body>
 <section class="pg dk cover"><span class="lock">${logo}<span><b>LEESSI LAB</b><br><em>KOREA SOURCING</em></span></span>
 <h1>${T("h1")}</h1><p class="lead">${T("coverLead")}</p>

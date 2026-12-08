@@ -157,7 +157,7 @@ export const GUIDE = {
         "Elija su país de importación",
         "Elija el país al que importa. Los precios y los documentos requeridos se muestran para ese país.",
         [
-          "Hay {countries} países disponibles: Estados Unidos, Canadá, México, los 27 Estados miembros de la UE, el Reino Unido, Turquía, China, Japón, Taiwán, India, Vietnam, Tailandia, Indonesia, Arabia Saudita, Emiratos Árabes Unidos y Singapur. Los compradores de otros países también pueden registrarse, pedir cotizaciones y hacer pedidos, aunque todavía no se calcula el coste puesto en destino para ellos.",
+          "Hay {countries} países disponibles: Estados Unidos, Canadá, México, los 27 Estados miembros de la UE, el Reino Unido, Turquía, China, Japón, Taiwán, India, Vietnam, Tailandia, Indonesia, Arabia Saudita, Emiratos Árabes Unidos y Singapur. Los compradores de otros países también pueden registrarse, pedir cotizaciones y hacer pedidos, aunque todavía no se calcula el costo puesto en destino para ellos.",
           "Puede cambiarlo en cualquier momento desde <b>{importCountry}</b> en la barra superior."
         ]
       ],
@@ -236,7 +236,7 @@ export const GUIDE = {
       ],
       [
         "Informe de aprobación y datos de mercado",
-        "Pulse <b>Crear informe de aprobación</b> en la página de un producto para crear un informe de importación para su responsable o el equipo de compras, con estadísticas de mercado, aranceles, flete, tipos de cambio y coste puesto en destino de fuentes oficiales.",
+        "Pulse <b>Crear informe de aprobación</b> en la página de un producto para crear un informe de importación para su responsable o el equipo de compras, con estadísticas de mercado, aranceles, flete, tipos de cambio y costo puesto en destino de fuentes oficiales.",
         [
           "El informe queda listo para imprimir o guardar en PDF.",
           "<b>{marketData}</b> muestra cuánto exporta Corea a su país en moldes, herramientas, tubería y piezas de precisión, según las estadísticas comerciales oficiales de la ONU (UN Comtrade)."
@@ -284,7 +284,7 @@ export const GUIDE = {
         "Escolha o país de importação",
         "Escolha o país para onde você importa. Preços e documentos exigidos passam a ser mostrados para esse país.",
         [
-          "São {countries} países: Estados Unidos, Canadá, México, os 27 Estados-membros da UE, Reino Unido, Turquia, China, Japão, Taiwan, Índia, Vietnã, Tailândia, Indonésia, Arábia Saudita, Emirados Árabes Unidos e Singapura. Compradores de outros países também podem se cadastrar, pedir cotações e fazer pedidos, mas o custo no destino ainda não é calculado para eles.",
+          "São {countries} países: Estados Unidos, Canadá, México, os 27 Estados-membros da UE, Reino Unido, Turquia, China, Japão, Taiwan, Índia, Vietnã, Tailândia, Indonésia, Arábia Saudita, Emirados Árabes Unidos e Singapura. Compradores de outros países também podem se cadastrar, pedir cotações e fazer pedidos, mas o custo posto ainda não é calculado para eles.",
           "Você pode mudá-lo a qualquer momento em <b>{importCountry}</b>, na barra superior."
         ]
       ],
@@ -363,7 +363,7 @@ export const GUIDE = {
       ],
       [
         "Relatório de aprovação e dados de mercado",
-        "Toque em <b>Criar relatório de aprovação</b> na página de um produto para criar um relatório de importação para o seu gestor ou a equipe de compras, com estatísticas de mercado, impostos, frete, câmbio e custo no destino de fontes oficiais.",
+        "Toque em <b>Criar relatório de aprovação</b> na página de um produto para criar um relatório de importação para o seu gestor ou a equipe de compras, com estatísticas de mercado, impostos, frete, câmbio e custo posto de fontes oficiais.",
         [
           "O relatório fica pronto para imprimir ou salvar em PDF.",
           "<b>{marketData}</b> mostra quanto a Coreia exporta para o seu país em moldes, ferramentas, tubulação e peças de precisão, com estatísticas oficiais de comércio da ONU (UN Comtrade)."
@@ -919,7 +919,7 @@ export const GUIDE = {
         "Wybierz kraj importu",
         "Wybierz kraj, do którego importujesz. Ceny i wymagane dokumenty są wtedy pokazywane dla tego kraju.",
         [
-          "Obsługujemy {countries} kraje: Stany Zjednoczone, Kanadę, Meksyk, wszystkie 27 państw UE, Wielką Brytanię, Turcję, Chiny, Japonię, Tajwan, Indie, Wietnam, Tajlandię, Indonezję, Arabię Saudyjską, Zjednoczone Emiraty Arabskie i Singapur. Kupujący z innych krajów też mogą się zarejestrować, prosić o oferty i zamawiać, ale koszt z dostawą nie jest dla nich jeszcze liczony.",
+          "Obsługujemy {countries} kraje: Stany Zjednoczone, Kanadę, Meksyk, wszystkie 27 państw UE, Wielką Brytanię, Turcję, Chiny, Japonię, Tajwan, Indie, Wietnam, Tajlandię, Indonezję, Arabię Saudyjską, Zjednoczone Emiraty Arabskie i Singapur. Kupujący z innych krajów też mogą się zarejestrować, prosić o oferty i zamawiać, ale koszt dostawy nie jest dla nich jeszcze liczony.",
           "Możesz go zmienić w każdej chwili w polu <b>{importCountry}</b> na górnym pasku."
         ]
       ],
@@ -1046,7 +1046,7 @@ export const GUIDE = {
         "Válassza ki az importáló országot",
         "Válassza ki, melyik országba importál. Az árak és a szükséges okmányok ezután erre az országra jelennek meg.",
         [
-          "{countries} ország érhető el: az Egyesült Államok, Kanada, Mexikó, az EU mind a 27 tagállama, az Egyesült Királyság, Törökország, Kína, Japán, Tajvan, India, Vietnám, Thaiföld, Indonézia, Szaúd-Arábia, az Egyesült Arab Emírségek és Szingapúr. Más országok vásárlói is regisztrálhatnak, kérhetnek ajánlatot és rendelhetnek, de számukra a teljes beszerzési költséget még nem számítjuk ki.",
+          "{countries} ország érhető el: az Egyesült Államok, Kanada, Mexikó, az EU mind a 27 tagállama, az Egyesült Királyság, Törökország, Kína, Japán, Tajvan, India, Vietnám, Thaiföld, Indonézia, Szaúd-Arábia, az Egyesült Arab Emírségek és Szingapúr. Más országok vásárlói is regisztrálhatnak, kérhetnek ajánlatot és rendelhetnek, de számukra a beérkezési költséget még nem számítjuk ki.",
           "Bármikor módosíthatja a felső sáv <b>{importCountry}</b> mezőjében."
         ]
       ],
@@ -1118,7 +1118,7 @@ export const GUIDE = {
         [
           "A(z) <b>{nextStep}</b> megmondja, mit kell előkészítenie, a hivatalos szabályra mutató hivatkozással (pl. az amerikai CBP vámbiztosítékai).",
           "A(z) <b>{yourTasks}</b> az importja ellenőrzőlistája. A(z) <b>{documents}</b> mutatja, mely szállítási okmányok készültek el.",
-          "Indulás után itt követheti a tengeri és légi szállítmányokat. A hajózási társaságok közvetlen követése tervben van.",
+          "Indulás után itt követheti a tengeri és légi szállítmányokat. Tervezzük a hajózási társaságoktól közvetlenül érkező nyomkövetést is.",
           "A fizetés bejelentésekor csatolja az átutalási bizonylatot, az AI kiolvassa a dátumot és az összeget. Az áru megérkezésekor nyomja meg ezt: <b>Megkaptam az árut</b>.",
           "Közvetlenül a beszállító ellenőrzött bankszámlájára fizet."
         ]
@@ -1173,7 +1173,7 @@ export const GUIDE = {
         "Vyberte krajinu dovozu",
         "Vyberte krajinu, do ktorej dovážate. Ceny a potrebné doklady sa potom zobrazia pre túto krajinu.",
         [
-          "Pokrývame {countries} krajín: USA, Kanadu, Mexiko, všetkých 27 členských štátov EÚ, Spojené kráľovstvo, Turecko, Čínu, Japonsko, Taiwan, Indiu, Vietnam, Thajsko, Indonéziu, Saudskú Arábiu, Spojené arabské emiráty a Singapur. Kupujúci z iných krajín sa tiež môžu zaregistrovať, žiadať ponuky a objednávať, no náklady s dovozom sa pre nich zatiaľ nepočítajú.",
+          "Pokrývame {countries} krajín: USA, Kanadu, Mexiko, všetkých 27 členských štátov EÚ, Spojené kráľovstvo, Turecko, Čínu, Japonsko, Taiwan, Indiu, Vietnam, Thajsko, Indonéziu, Saudskú Arábiu, Spojené arabské emiráty a Singapur. Kupujúci z iných krajín sa tiež môžu zaregistrovať, žiadať ponuky a objednávať, no náklady na dovoz sa pre nich zatiaľ nepočítajú.",
           "Kedykoľvek ju zmeníte v poli <b>{importCountry}</b> na hornej lište."
         ]
       ],

@@ -28,7 +28,7 @@
     "h": "Koreanische Hersteller",
     "lead": "Sie können auch ohne Exportabteilung mit Einkäufern im Ausland handeln.",
     "list": [
-      "Erst nach der Prüfung beim Finanzamt und der Prüfung der Gewerbeanmeldung können sie Produkte einstellen und Angebote senden.",
+      "Erst nach der Prüfung bei der Steuerbehörde und der Prüfung der Gewerbeanmeldung können sie Produkte einstellen und Angebote senden.",
       "Sie laden Fotos oder einen Katalog hoch oder beschreiben das Produkt, und die AI füllt den Eintrag aus: Bezeichnung, mögliche HS-Codes und Spezifikationen.",
       "Anfragen von Einkäufern, Einkaufsanfragen, Angebote und Exportaufträge werden auf einem Bildschirm verwaltet, und Angebote werden in der App unterzeichnet.",
       "Handelsrechnungen und Packlisten werden automatisch erstellt, und Spediteure und Zollagenten tragen ihre Ergebnisse über einen Arbeitslink ein."
@@ -89,7 +89,7 @@
   "faq": [
     ["Wer entwickelt und betreibt den Dienst?", "LEESSI LAB (이씨연구실), ein Studio in Suwon, Korea, plant, entwickelt und betreibt ihn. Geschäftsregistrierungsnr. {bizNo}, Handelsunternehmensnr. bei der Korea International Trade Association (KITA) {tradeNo}."],
     ["Zahlen Einkäufer etwas?", "Nein. Registrierung, Berechnung des Einstandspreises und Angebotsanfragen sind für Einkäufer im Ausland kostenlos."],
-    ["Wie wird der Einstandspreis berechnet?", "Aus den Zollsätzen, der Einfuhrumsatzsteuer, dem Frachtindex und den Wechselkursen von {countries} Ländern, entnommen aus amtlichen Quellen. Jedes Ergebnis zeigt Datum und Quelle. Es handelt sich um eine Schätzung für Ihre Planung und nicht um eine verbindliche Zollauskunft. Auch Einkäufer aus anderen Ländern können sich registrieren, Angebote anfragen und bestellen; die Einstandskosten werden für sie noch nicht berechnet."],
+    ["Wie wird der Einstandspreis berechnet?", "Aus den Zollsätzen, der Einfuhrumsatzsteuer, dem Frachtindex und den Wechselkursen von {countries} Ländern, entnommen aus amtlichen Quellen. Jedes Ergebnis zeigt Datum und Quelle. Es handelt sich um eine Schätzung für Ihre Planung und nicht um eine verbindliche Zollauskunft. Auch Einkäufer aus anderen Ländern können sich registrieren, Angebote anfragen und bestellen; der Einstandspreis wird für sie noch nicht berechnet."],
     ["Woher weiß ich, dass es einen Lieferanten wirklich gibt?", "Der Geschäftsstatus jedes Lieferanten wird bei der koreanischen Steuerbehörde geprüft, bevor seine Produkte angezeigt werden. Fabrikregistrierung und Exportnachweise werden geprüft, soweit öffentliche Register sie führen."],
     ["Wie bezahle ich?", "Sie zahlen direkt an den Lieferanten. Wir prüfen, ob das Konto auf den Namen des Lieferunternehmens lautet, und warnen Sie, wenn sich das im Angebot genannte Konto ändert."],
     ["Sehen Lieferanten meine Kontaktdaten?", "Nein. Sie kommunizieren mit Lieferanten über Angebotsanfragen und Nachrichten in der App, und neue Nachrichten erhalten Sie zusätzlich per E-Mail."],

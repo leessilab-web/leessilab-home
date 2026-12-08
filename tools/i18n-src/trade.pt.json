@@ -28,7 +28,7 @@
     "h": "Fabricantes coreanos",
     "lead": "Eles conseguem vender a compradores do exterior mesmo sem uma equipe de exportação.",
     "list": [
-      "Depois de concluídas a verificação na autoridade fiscal e a do certificado de registo empresarial, podem publicar produtos e enviar cotações.",
+      "Depois de concluídas a verificação na autoridade fiscal e a do certificado de registro empresarial, podem publicar produtos e enviar cotações.",
       "Enviam fotos ou um catálogo, ou apenas descrevem o produto, e a AI preenche o anúncio: nome, possíveis códigos HS e especificações.",
       "Consultas de compradores, solicitações de compra, cotações e pedidos de exportação são gerenciados em uma só tela, e as cotações são assinadas dentro do aplicativo.",
       "Faturas comerciais e romaneios (packing lists) são gerados automaticamente, e agentes de cargas e despachantes aduaneiros registram seus resultados por um link de trabalho."
@@ -89,7 +89,7 @@
   "faq": [
     ["Quem desenvolve e opera o serviço?", "A LEESSI LAB (이씨연구실), um estúdio em Suwon, Coreia, planeja, desenvolve e opera o serviço. Registro de empresa nº {bizNo}; registro de empresa de comércio exterior na Associação de Comércio Internacional da Coreia nº {tradeNo}."],
     ["Os compradores pagam alguma coisa?", "Não. Cadastro, cálculo do custo posto e pedidos de cotação são grátis para compradores do exterior."],
-    ["Como o custo posto é calculado?", "A partir das alíquotas do imposto de importação, do IVA de importação, do índice de fretes e das taxas de câmbio de {countries} países, obtidos de fontes oficiais. Cada resultado mostra sua data e sua fonte. É uma estimativa para planejamento, não uma decisão aduaneira. Compradores de outros países também podem se cadastrar, pedir cotações e fazer pedidos, mas o custo no destino ainda não é calculado para eles."],
+    ["Como o custo posto é calculado?", "A partir das alíquotas do imposto de importação, do IVA de importação, do índice de fretes e das taxas de câmbio de {countries} países, obtidos de fontes oficiais. Cada resultado mostra sua data e sua fonte. É uma estimativa para planejamento, não uma decisão aduaneira. Compradores de outros países também podem se cadastrar, pedir cotações e fazer pedidos, mas o custo posto ainda não é calculado para eles."],
     ["Como sei que um fornecedor é real?", "A situação cadastral de cada fornecedor é conferida no Serviço Nacional de Impostos da Coreia antes de seus produtos aparecerem, e o registro de fábrica e os registros de exportação são conferidos quando constam em cadastros públicos."],
     ["Como eu pago?", "Você paga diretamente ao fornecedor. Conferimos se a conta está em nome da empresa fornecedora e avisamos se a conta informada na cotação mudar."],
     ["Os fornecedores verão meus dados de contato?", "Não. Você fala com os fornecedores por pedidos de cotação e mensagens dentro do aplicativo, e as novas mensagens também chegam a você por e-mail."],

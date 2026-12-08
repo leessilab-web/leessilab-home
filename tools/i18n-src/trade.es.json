@@ -89,7 +89,7 @@
   "faq": [
     ["¿Quién desarrolla y opera el servicio?", "LEESSI LAB (이씨연구실), un estudio de Suwon, Corea, lo planea, desarrolla y opera. Número de registro de empresa {bizNo}; número de empresa de comercio exterior de la Asociación de Comercio Internacional de Corea {tradeNo}."],
     ["¿Los compradores pagan algo?", "No. El registro, el cálculo del costo puesto y las solicitudes de cotización son gratis para los compradores del extranjero."],
-    ["¿Cómo se calcula el costo puesto?", "A partir de las tasas arancelarias, el IVA, el índice de fletes y los tipos de cambio de {countries} países, tomados de fuentes oficiales. Cada resultado muestra su fecha y su fuente. Es una estimación para planear y no una resolución aduanera. Los compradores de otros países también pueden registrarse, pedir cotizaciones y hacer pedidos, aunque todavía no se calcula el coste puesto en destino para ellos."],
+    ["¿Cómo se calcula el costo puesto?", "A partir de las tasas arancelarias, el IVA, el índice de fletes y los tipos de cambio de {countries} países, tomados de fuentes oficiales. Cada resultado muestra su fecha y su fuente. Es una estimación para planear y no una resolución aduanera. Los compradores de otros países también pueden registrarse, pedir cotizaciones y hacer pedidos, aunque todavía no se calcula el costo puesto en destino para ellos."],
     ["¿Cómo sé que un proveedor es real?", "La situación fiscal de cada proveedor se verifica con el Servicio Nacional de Impuestos de Corea antes de mostrar sus productos, y el registro de fábrica y los registros de exportación se verifican cuando constan en registros públicos."],
     ["¿Cómo pago?", "Usted paga directamente al proveedor. Verificamos que la cuenta esté a nombre de la empresa proveedora y le avisamos si cambia la cuenta indicada en la cotización."],
     ["¿Los proveedores verán mis datos de contacto?", "No. Usted se comunica con los proveedores mediante solicitudes de cotización y mensajes dentro de la aplicación, y los mensajes nuevos también le llegan por correo electrónico."],
@@ -129,7 +129,7 @@
     "fixSub": "Una por una, fuimos pasando al servicio las tareas prácticas de la venta al extranjero.",
     "fix": [
       ["Sin cuota anual", "El registro y la publicación de productos son gratis, y cada empresa no paga comisión en sus primeras {free} operaciones. Escribimos una guía de uso para que nadie tenga que asistir a una capacitación, y yo mismo ayudo con la publicación."],
-      ["Convencer a la empresa", "El botón «Informe de aprobación» de un producto o pedido de exportación genera un informe con datos de mercado, aranceles y costes. Nadie tiene que preparar desde cero el material para la dirección."],
+      ["Convencer a la empresa", "El botón «Informe de aprobación» de un producto o pedido de exportación genera un informe con datos de mercado, aranceles y costos. Nadie tiene que preparar desde cero el material para la dirección."],
       ["Cotizaciones", "Los compradores ven los productos en su propio idioma, revisan el costo puesto con aranceles y flete incluidos, y luego solicitan una cotización. Así se evita buscar en tablas de fletes y aranceles para cada cotización."],
       ["Documentos", "La pantalla del fabricante está en coreano. Una vez publicado un producto, sus datos pasan directamente a la factura comercial y a la lista de empaque."]
     ],
