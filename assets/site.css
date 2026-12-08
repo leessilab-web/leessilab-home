@@ -416,7 +416,7 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
   .line-art { display: none; }
   .page-head { padding: 160px 0 88px; }
   .stats { grid-template-columns: 1fr 1fr; row-gap: 36px; }
-  .cards3, .c-cards { grid-template-columns: 1fr; }
+  .cards3, .c-cards { grid-template-columns: minmax(0, 1fr); }
   .cols { grid-template-columns: 1fr 1fr; row-gap: 40px; }
   .who, .shot-pair, .cta2 { grid-template-columns: 1fr; }
   .item-chips { grid-template-columns: 1fr 1fr; }
@@ -472,7 +472,7 @@ html.has-cursor.cur-on, html.has-cursor.cur-on a, html.has-cursor.cur-on button,
 /* 소개서 · 가이드 페이지: 문서 네 개 */
 .c-cards.docs4 { grid-template-columns: repeat(2, 1fr); }
 .c-cards.docs4 > .wide { grid-column: 1 / -1; }
-@media (max-width: 760px) { .c-cards.docs4 { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .c-cards.docs4 { grid-template-columns: minmax(0, 1fr); } }
 
 /* 2026-12-05 구조 개편: 프로젝트 카드 · 무역 서비스 하위 메뉴 */
 .pcards { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
@@ -603,7 +603,7 @@ html:not(:lang(ko)) .item-chips span { white-space: normal; }
 .plan-key em { font-size: 13px; color: #a39c92; }
 .plan figcaption { font-size: 13px; color: #a39c92; }
 .item-chips span, .op-child small { font-size: 13px; }
-.statement em { color: #7d8594; }
+.statement em { color: #6b7280; }
 .c-card > p:not(.tag) { max-width: 46em; }
 .doc .meta { font-size: 14px; max-width: 46em; }
 @media (max-width: 560px) {
@@ -611,3 +611,6 @@ html:not(:lang(ko)) .item-chips span { white-space: normal; }
   .site-footer { font-size: 14px; }
   .doc .meta, .fine, .who-note { font-size: 14px; }
 }
+
+/* 긴 나라 이름 단추(베트남어 등)가 휴대폰 폭을 넘지 않게 (2026-12-08) */
+@media (max-width: 560px) { .c-card .btn.sm { white-space: normal; max-width: 100%; text-align: center; height: auto; min-height: 36px; padding-top: 6px; padding-bottom: 6px; } }
