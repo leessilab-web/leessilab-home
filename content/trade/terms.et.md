@@ -62,6 +62,11 @@ Ettevõte pakub platvormi, kus müüjad ja ostjad üksteist leiavad ja omavahel 
 2. Mitte anda oma kontot teistele kasutada ja hoida oma parool turvaliselt.
 3. Järgida impordi- ja ekspordiõigust (Korea väliskaubanduse seadus, tolliseadus, strateegiliste kaupade eeskirjad ning importiva riigi õigusaktid).
 4. Mitte kasutada Teenust rämpsposti saatmiseks, pettuseks ega teiste liikmete andmete kogumiseks. Kasutada tehingupartnerilt saadud isikuandmeid üksnes selle tehingu jaoks.
+5. Ilma Ettevõtte eelneva kirjaliku nõusolekuta ei tee liikmed ühtegi järgmistest toimingutest. Sama kehtib külastajate kohta, kes sirvivad Teenust registreerumata.
+- Teenusele juurdepääs automatiseeritud vahenditega (veebiroomikud, kaapijad, robotid, tehisintellekti agendid jms) või selle sisu (toote- ja tarnijateave, tollimaksu, veokulu ja sihtkoha kogukulu tulemused, turustatistika, ekraanipaigutused) kogumine või kopeerimine
+- Kogutud sisu kasutamine tehisintellekti treening- või hindamisandmetena või konkureeriva teenuse loomiseks või käitamiseks
+- Juurdepääsupiirangutest (robots.txt, blokeerimislehed, päringumahu piirangud jms) möödahiilimine
+See ei hõlma otsingumootoreid, mis loevad avalikke lehti nende kuvamiseks otsingutulemustes, ega liikmeid, kes laadivad alla omaenda tehinguandmeid. (Kehtib alates 2027-01-08)
 
 ## Artikkel 12 (Piirangud ja lõpetamine)
 1. Kui liige rikub käesolevaid tingimusi või seadust, võib Ettevõte teha hoiatuse, eemaldada tooted avaldamiselt, peatada kasutamise või lõpetada liikmesuse. Peatatud müüja tooted peidetakse ostjate eest.
@@ -81,3 +86,6 @@ Ettevõte pakub platvormi, kus müüjad ja ostjad üksteist leiavad ja omavahel 
 
 ## Lisa
 Käesolevad tingimused jõustuvad 2026-12-04.
+
+## Lisa (teatavaks tehtud 2026-12-08)
+Artikli 11 lõige 5 (automatiseeritud kogumise keeld; tehisintellekti treenimiseks või konkureerivate teenuste jaoks kasutamise keeld) jõustub 2027-01-08. Liikmete suhtes, kes registreeruvad 2026-12-08 või hiljem, kohaldatakse seda alates registreerumise kuupäevast.

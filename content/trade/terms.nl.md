@@ -62,6 +62,11 @@ De Onderneming biedt een platform waarop verkopers en kopers elkaar vinden en me
 2. Het account niet aan anderen uitlenen en het wachtwoord veilig bewaren.
 3. De in- en uitvoerwetgeving naleven (Koreaanse Wet op de buitenlandse handel (Foreign Trade Act), Douanewet (Customs Act), regels voor strategische goederen en de wetgeving van het land van invoer).
 4. De Dienst niet gebruiken voor spam, fraude of het verzamelen van gegevens van andere leden. Van een handelspartner ontvangen persoonsgegevens uitsluitend voor die transactie gebruiken.
+5. Zonder voorafgaande schriftelijke toestemming van de Onderneming verrichten leden geen van de volgende handelingen. Hetzelfde geldt voor bezoekers die de Dienst raadplegen zonder zich te registreren.
+- Zich met geautomatiseerde middelen (crawlers, scrapers, bots, AI-agenten en dergelijke) toegang verschaffen tot de Dienst, of de inhoud ervan verzamelen of kopiëren (product- en leveranciersinformatie, resultaten voor rechten, vracht en totale invoerkosten, marktstatistieken, schermindelingen)
+- Verzamelde inhoud gebruiken als trainings- of evaluatiegegevens voor kunstmatige intelligentie, of om een concurrerende dienst op te zetten of te exploiteren
+- Toegangsbeperkingen omzeilen (robots.txt, blokkeerpagina's, snelheidslimieten en dergelijke)
+Dit geldt niet voor zoekmachines die openbare pagina's lezen om deze in zoekresultaten te tonen, noch voor leden die hun eigen handelsgegevens downloaden. (Van kracht per 8 januari 2027)
 
 ## Artikel 12 (Beperkingen en beëindiging)
 1. Indien een lid deze Voorwaarden of de wet schendt, kan de Onderneming een waarschuwing geven, producten offline halen, het gebruik opschorten of het lidmaatschap beëindigen. Producten van een geschorste verkoper worden voor kopers verborgen.
@@ -81,3 +86,6 @@ De Onderneming biedt een platform waarop verkopers en kopers elkaar vinden en me
 
 ## Addendum
 Deze Voorwaarden treden in werking op 4 december 2026.
+
+## Addendum (bekendgemaakt op 8 december 2026)
+Artikel 11, lid 5 (geen geautomatiseerde verzameling; geen gebruik voor AI-training of concurrerende diensten) treedt in werking op 8 januari 2027. Voor leden die zich op of na 8 december 2026 registreren, geldt het vanaf de datum van registratie.

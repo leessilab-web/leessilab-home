@@ -62,6 +62,11 @@ Compania pune la dispoziție o platformă prin care vânzătorii și cumpărăto
 2. Să nu își împrumute contul altor persoane și să își păstreze parola în siguranță.
 3. Să respecte legislația privind importul și exportul (Legea coreeană privind comerțul exterior, Legea vamală, normele privind produsele strategice și legislația țării importatoare).
 4. Să nu utilizeze Serviciul pentru spam, fraudă sau colectarea informațiilor altor membri. Să utilizeze informațiile personale primite de la un partener comercial numai pentru tranzacția respectivă.
+5. Fără acordul prealabil scris al Companiei, membrii nu săvârșesc niciuna dintre următoarele fapte. Același lucru este valabil pentru vizitatorii care navighează în Serviciu fără a se înregistra.
+- Accesarea Serviciului prin mijloace automatizate (crawlere, scrapere, boți, agenți IA și altele asemenea) sau colectarea ori copierea conținutului acestuia (informații despre produse și furnizori, rezultate privind taxele vamale, transportul și costul la destinație, statistici de piață, structura ecranelor)
+- Utilizarea conținutului colectat ca date de antrenare sau de evaluare pentru inteligența artificială ori pentru crearea sau operarea unui serviciu concurent
+- Eludarea restricțiilor de acces (robots.txt, pagini de blocare, limite de frecvență a solicitărilor și altele asemenea)
+Cele de mai sus nu privesc motoarele de căutare care citesc pagini publice pentru a le afișa în rezultatele căutării și nici membrii care își descarcă propriile evidențe comerciale. (În vigoare de la 8 ianuarie 2027)
 
 ## Articolul 12 (Restricții și încetare)
 1. Dacă un membru încalcă prezenții Termeni sau legea, Compania poate emite un avertisment, poate retrage produsele de la publicare, poate suspenda utilizarea sau poate înceta calitatea de membru. Produsele unui vânzător suspendat sunt ascunse cumpărătorilor.
@@ -81,3 +86,6 @@ Compania pune la dispoziție o platformă prin care vânzătorii și cumpărăto
 
 ## Dispoziție suplimentară
 Prezenții Termeni intră în vigoare la 4 decembrie 2026.
+
+## Dispoziție suplimentară (anunțată la 8 decembrie 2026)
+Articolul 11 alineatul 5 (interzicerea colectării automatizate; interzicerea utilizării pentru antrenarea IA sau pentru servicii concurente) intră în vigoare la 8 ianuarie 2027. Pentru membrii care se înregistrează la 8 decembrie 2026 sau ulterior, acesta se aplică de la data înregistrării.

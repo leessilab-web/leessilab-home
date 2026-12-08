@@ -62,6 +62,11 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 2. Hesabını başkalarına kullandırmamak ve parolasını güvenli şekilde saklamak.
 3. İthalat/ihracat mevzuatına (Kore Dış Ticaret Kanunu, Gümrük Kanunu, stratejik mal kuralları ve ithalatçı ülkenin mevzuatı) uymak.
 4. Hizmet'i istenmeyen ileti (spam), dolandırıcılık veya diğer üyelerin bilgilerini toplamak için kullanmamak. Ticari karşı taraftan alınan kişisel verileri yalnızca ilgili işlem için kullanmak.
+5. Üyeler, Şirket'in önceden verilmiş yazılı izni olmaksızın aşağıdakilerden hiçbirini yapmaz. Aynı kural, üye olmadan Hizmet'e göz atan ziyaretçiler için de geçerlidir.
+- Hizmet'e otomatik araçlarla (tarayıcı botlar, veri kazıyıcılar, botlar, yapay zekâ ajanları ve benzerleri) erişmek veya Hizmet'in içeriğini (ürün ve tedarikçi bilgileri, gümrük vergisi, navlun ve varış maliyeti sonuçları, pazar istatistikleri, ekran düzenleri) toplamak ya da kopyalamak
+- Toplanan içeriği yapay zekâ için eğitim veya değerlendirme verisi olarak ya da rakip bir hizmet kurmak veya işletmek için kullanmak
+- Erişim kısıtlamalarını (robots.txt, engelleme sayfaları, istek hızı sınırları ve benzerleri) dolanmak
+Arama motorlarının kamuya açık sayfaları arama sonuçlarında göstermek amacıyla okuması ve üyelerin kendi ticaret kayıtlarını indirmesi bu kapsamda değildir. (2027-01-08 tarihinden itibaren geçerlidir)
 
 ## Madde 12 (Kısıtlamalar ve fesih)
 1. Bir üye bu Şartları veya mevzuatı ihlal ederse Şirket uyarı verebilir, ürünleri yayından kaldırabilir, kullanımı askıya alabilir veya üyeliği sona erdirebilir. Askıya alınan satıcının ürünleri alıcılardan gizlenir.
@@ -81,3 +86,6 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 
 ## Ek
 Bu Şartlar 2026-12-04 tarihinde yürürlüğe girer.
+
+## Ek (2026-12-08 tarihinde duyurulmuştur)
+Madde 11'in 5. fıkrası (otomatik toplama yasağı; yapay zekâ eğitimi veya rakip hizmetler için kullanım yasağı) 2027-01-08 tarihinde yürürlüğe girer. 2026-12-08 tarihinde veya sonrasında üye olanlar bakımından üyelik tarihinden itibaren uygulanır.

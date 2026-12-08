@@ -62,6 +62,11 @@ Das Unternehmen stellt eine Plattform bereit, auf der Verkäufer und Käufer ein
 2. Das eigene Konto nicht an Dritte überlassen und das Passwort sicher aufbewahren.
 3. Die Ein- und Ausfuhrvorschriften einhalten (koreanisches Außenhandelsgesetz (Foreign Trade Act), Zollgesetz (Customs Act), Vorschriften für strategische Güter sowie die Gesetze des Einfuhrlandes).
 4. Den Dienst nicht für Spam, Betrug oder das Sammeln von Informationen anderer Mitglieder nutzen. Von einem Handelspartner erhaltene personenbezogene Daten nur für die betreffende Transaktion verwenden.
+5. Ohne vorherige schriftliche Zustimmung des Unternehmens unterlassen Mitglieder die folgenden Handlungen. Dasselbe gilt für Besucher, die den Dienst ohne Registrierung aufrufen.
+- Zugriff auf den Dienst mit automatisierten Mitteln (Crawler, Scraper, Bots, KI-Agenten und dergleichen) oder Sammeln oder Kopieren seiner Inhalte (Produkt- und Lieferanteninformationen, Ergebnisse zu Zöllen, Fracht und Einstandskosten, Marktstatistiken, Bildschirmlayouts)
+- Verwendung gesammelter Inhalte als Trainings- oder Evaluierungsdaten für künstliche Intelligenz oder zum Aufbau oder Betrieb eines konkurrierenden Dienstes
+- Umgehung von Zugriffsbeschränkungen (robots.txt, Sperrseiten, Ratenbegrenzungen und dergleichen)
+Dies gilt nicht für Suchmaschinen, die öffentliche Seiten lesen, um sie in Suchergebnissen anzuzeigen, und nicht für Mitglieder, die ihre eigenen Handelsaufzeichnungen herunterladen. (Gültig ab 8. Januar 2027)
 
 ## Artikel 12 (Beschränkungen und Kündigung)
 1. Verstößt ein Mitglied gegen diese Bedingungen oder das Gesetz, kann das Unternehmen eine Verwarnung aussprechen, Produkte von der Veröffentlichung zurückziehen, die Nutzung sperren oder die Mitgliedschaft kündigen. Produkte eines gesperrten Verkäufers werden für Käufer ausgeblendet.
@@ -81,3 +86,6 @@ Das Unternehmen stellt eine Plattform bereit, auf der Verkäufer und Käufer ein
 
 ## Nachtrag
 Diese Bedingungen treten am 4. Dezember 2026 in Kraft.
+
+## Nachtrag (bekannt gegeben am 8. Dezember 2026)
+Artikel 11 Absatz 5 (keine automatisierte Erfassung; keine Verwendung für KI-Training oder konkurrierende Dienste) tritt am 8. Januar 2027 in Kraft. Für Mitglieder, die sich am oder nach dem 8. Dezember 2026 registrieren, gilt er ab dem Datum der Registrierung.

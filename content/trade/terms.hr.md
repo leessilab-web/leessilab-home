@@ -62,6 +62,11 @@ Društvo pruža platformu na kojoj se prodavatelji i kupci pronalaze i međusobn
 2. Ne ustupati svoj račun drugima i čuvati svoju lozinku.
 3. Poštovati propise o uvozu i izvozu (korejski Zakon o vanjskoj trgovini, Carinski zakon, propisi o robi strateške namjene te zakoni države uvoznice).
 4. Ne koristiti Uslugu za neželjene poruke, prijevaru ili prikupljanje podataka drugih članova. Osobne podatke primljene od trgovinskog partnera koristiti samo za tu transakciju.
+5. Bez prethodne pisane suglasnosti Društva članovi ne čine ništa od sljedećeg. Isto vrijedi i za posjetitelje koji pregledavaju Uslugu bez registracije.
+- Pristupati Usluzi automatiziranim sredstvima (alati za indeksiranje i struganje podataka, botovi, AI agenti i slično) ili prikupljati ili kopirati njezin sadržaj (informacije o proizvodima i dobavljačima, rezultati izračuna carine, troškova prijevoza i ukupnog troška uvoza, tržišne statistike, izgled zaslona)
+- Koristiti prikupljeni sadržaj kao podatke za treniranje ili evaluaciju umjetne inteligencije ili za izgradnju ili vođenje konkurentske usluge
+- Zaobilaziti ograničenja pristupa (robots.txt, stranice za blokiranje, ograničenja broja zahtjeva i slično)
+Navedeno se ne odnosi na tražilice koje čitaju javne stranice kako bi ih prikazale u rezultatima pretraživanja ni na članove koji preuzimaju vlastite trgovinske evidencije. (Na snazi od 8. siječnja 2027.)
 
 ## Članak 12. (Ograničenja i prestanak)
 1. Ako član prekrši ove Uvjete ili zakon, Društvo može izdati upozorenje, povući objavu proizvoda, suspendirati korištenje ili raskinuti članstvo. Proizvodi suspendiranog prodavatelja skrivaju se od kupaca.
@@ -81,3 +86,6 @@ Društvo pruža platformu na kojoj se prodavatelji i kupci pronalaze i međusobn
 
 ## Dodatak
 Ovi Uvjeti stupaju na snagu 4. prosinca 2026.
+
+## Dodatak (objavljen 8. prosinca 2026.)
+Članak 11. stavak 5. (zabrana automatiziranog prikupljanja; zabrana korištenja za treniranje umjetne inteligencije ili za konkurentske usluge) stupa na snagu 8. siječnja 2027. Na članove koji se registriraju 8. prosinca 2026. ili kasnije primjenjuje se od datuma registracije.

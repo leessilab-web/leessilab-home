@@ -62,6 +62,11 @@ Družba zagotavlja platformo, na kateri se prodajalci in kupci najdejo in se spo
 2. Svojega računa ne posojajte drugim in varno hranite svoje geslo.
 3. Spoštujte uvozno-izvozno zakonodajo (korejski zakon o zunanji trgovini (Foreign Trade Act), carinski zakon (Customs Act), pravila o strateškem blagu in zakonodajo države uvoza).
 4. Storitve ne uporabljajte za neželeno pošto, goljufije ali zbiranje podatkov drugih članov. Osebne podatke, prejete od poslovnega partnerja, uporabljajte le za ta posel.
+5. Brez predhodnega pisnega soglasja družbe člani ne počnejo ničesar od naslednjega. Enako velja za obiskovalce, ki storitev pregledujejo brez registracije.
+- Dostopanje do storitve z avtomatiziranimi sredstvi (spletni pajki, strgalniki, boti, agenti UI in podobno) ali zbiranje ali kopiranje njene vsebine (informacije o izdelkih in dobaviteljih, rezultati izračunov carin, prevoznin in skupnih stroškov uvoza, tržne statistike, postavitve zaslonov)
+- Uporaba zbrane vsebine kot podatkov za učenje ali vrednotenje umetne inteligence ali za vzpostavitev ali upravljanje konkurenčne storitve
+- Izogibanje omejitvam dostopa (robots.txt, strani z blokado, omejitve števila zahtev in podobno)
+To ne zajema iskalnikov, ki berejo javne strani, da jih prikažejo med rezultati iskanja, niti članov, ki prenašajo lastne trgovinske evidence. (Velja od 8. januarja 2027)
 
 ## Člen 12 (Omejitve in prenehanje)
 1. Če član krši te pogoje ali zakon, lahko družba izreče opozorilo, umakne objavo izdelkov, začasno ustavi uporabo ali prekine članstvo. Izdelki začasno izključenega prodajalca so kupcem skriti.
@@ -81,3 +86,6 @@ Družba zagotavlja platformo, na kateri se prodajalci in kupci najdejo in se spo
 
 ## Dodatek
 Ti pogoji začnejo veljati 4. decembra 2026.
+
+## Dodatek (objavljeno 8. decembra 2026)
+Člen 11, odstavek 5 (prepoved avtomatiziranega zbiranja; prepoved uporabe za učenje UI ali za konkurenčne storitve) začne veljati 8. januarja 2027. Za člane, ki se registrirajo 8. decembra 2026 ali pozneje, velja od datuma registracije.

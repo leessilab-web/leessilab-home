@@ -62,6 +62,11 @@ Spółka udostępnia platformę, na której sprzedawcy i kupujący mogą się od
 2. Nie udostępniać swojego konta innym osobom i chronić swoje hasło.
 3. Przestrzegać przepisów dotyczących importu i eksportu (koreańskiej ustawy o handlu zagranicznym (Foreign Trade Act), ustawy celnej (Customs Act), przepisów dotyczących towarów o znaczeniu strategicznym oraz prawa kraju importu).
 4. Nie wykorzystywać Usługi do wysyłania spamu, oszustw ani pozyskiwania informacji o innych członkach. Dane osobowe otrzymane od kontrahenta wykorzystywać wyłącznie na potrzeby danej transakcji.
+5. Bez uprzedniej pisemnej zgody Spółki członkowie nie podejmują żadnego z poniższych działań. To samo dotyczy odwiedzających, którzy przeglądają Usługę bez rejestracji.
+- Uzyskiwanie dostępu do Usługi za pomocą środków zautomatyzowanych (crawlery, scrapery, boty, agenci AI i tym podobne) albo gromadzenie lub kopiowanie jej treści (informacje o produktach i dostawcach, wyniki dotyczące ceł, frachtu i kosztów importu, statystyki rynkowe, układy ekranów)
+- Wykorzystywanie zgromadzonych treści jako danych treningowych lub ewaluacyjnych dla sztucznej inteligencji albo do tworzenia lub prowadzenia usługi konkurencyjnej
+- Obchodzenie ograniczeń dostępu (robots.txt, strony blokady, limity częstotliwości zapytań i tym podobne)
+Powyższe nie obejmuje wyszukiwarek odczytujących strony publiczne w celu wyświetlania ich w wynikach wyszukiwania ani członków pobierających własną dokumentację transakcji. (Obowiązuje od dnia 8 stycznia 2027 r.)
 
 ## Artykuł 12 (Ograniczenia i rozwiązanie)
 1. Jeżeli członek narusza niniejszy Regulamin lub przepisy prawa, Spółka może udzielić ostrzeżenia, wycofać publikację produktów, zawiesić korzystanie z Usługi lub rozwiązać członkostwo. Produkty zawieszonego sprzedawcy są ukrywane przed kupującymi.
@@ -81,3 +86,6 @@ Spółka udostępnia platformę, na której sprzedawcy i kupujący mogą się od
 
 ## Postanowienia końcowe
 Niniejszy Regulamin wchodzi w życie z dniem 4 grudnia 2026 r.
+
+## Postanowienia końcowe (ogłoszone dnia 8 grudnia 2026 r.)
+Artykuł 11 ust. 5 (zakaz zautomatyzowanego gromadzenia; zakaz wykorzystywania do trenowania AI lub na potrzeby usług konkurencyjnych) wchodzi w życie z dniem 8 stycznia 2027 r. W odniesieniu do członków, którzy zarejestrują się w dniu 8 grudnia 2026 r. lub później, stosuje się go od dnia rejestracji.

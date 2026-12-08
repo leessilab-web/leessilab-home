@@ -62,6 +62,11 @@ La Empresa proporciona una plataforma en la que vendedores y compradores se encu
 2. No ceder su cuenta a terceros y custodiar su contraseña de forma segura.
 3. Cumplir la legislación en materia de importación y exportación (Ley de Comercio Exterior de Corea, Ley de Aduanas, normativa sobre bienes estratégicos y legislación del país importador).
 4. No utilizar el Servicio para spam, fraude o la recopilación de información de otros miembros. Utilizar la información personal recibida de una contraparte comercial únicamente para la transacción correspondiente.
+5. Sin el consentimiento previo por escrito de la Empresa, los miembros no realizarán ninguna de las siguientes conductas. Lo mismo se aplica a los visitantes que naveguen por el Servicio sin registrarse.
+- Acceder al Servicio por medios automatizados (rastreadores, scrapers, bots, agentes de IA y similares), o recopilar o copiar su contenido (información de productos y proveedores, resultados de aranceles, fletes y coste en destino, estadísticas de mercado, diseños de pantalla)
+- Utilizar el contenido recopilado como datos de entrenamiento o evaluación de inteligencia artificial, o para crear u operar un servicio competidor
+- Eludir las restricciones de acceso (robots.txt, páginas de bloqueo, límites de frecuencia y similares)
+Lo anterior no comprende la lectura de páginas públicas por los motores de búsqueda para mostrarlas en los resultados de búsqueda, ni la descarga por los miembros de sus propios registros comerciales. (En vigor desde el 8 de enero de 2027)
 
 ## Artículo 12 (Restricciones y resolución)
 1. Si un miembro incumple los presentes Términos o la ley, la Empresa podrá emitir una advertencia, retirar la publicación de productos, suspender el uso o resolver la condición de miembro. Los productos de un vendedor suspendido se ocultan a los compradores.
@@ -81,3 +86,6 @@ La Empresa proporciona una plataforma en la que vendedores y compradores se encu
 
 ## Disposición adicional
 Los presentes Términos entran en vigor el 4 de diciembre de 2026.
+
+## Disposición adicional (anunciada el 8 de diciembre de 2026)
+El artículo 11, apartado 5 (prohibición de la recopilación automatizada; prohibición del uso para el entrenamiento de IA o para servicios competidores) entra en vigor el 8 de enero de 2027. Para los miembros que se registren a partir del 8 de diciembre de 2026, se aplica desde la fecha de registro.

@@ -62,6 +62,11 @@ Virksomheden stiller en platform til rådighed, hvor sælgere og købere finder 
 2. Ikke udlåne sin konto til andre og opbevare sin adgangskode sikkert.
 3. Overholde import- og eksportlovgivningen (den koreanske lov om udenrigshandel (Foreign Trade Act), toldloven (Customs Act), reglerne om strategiske varer samt importlandets love).
 4. Ikke bruge Tjenesten til spam, svig eller indsamling af andre medlemmers oplysninger. Personoplysninger modtaget fra en handelspartner må kun bruges til den pågældende transaktion.
+5. Uden Virksomhedens forudgående skriftlige samtykke foretager medlemmer ikke nogen af følgende handlinger. Det samme gælder for besøgende, der bruger Tjenesten uden at tilmelde sig.
+- Tilgå Tjenesten med automatiserede midler (crawlere, scrapere, bots, AI-agenter og lignende) eller indsamle eller kopiere dens indhold (produkt- og leverandøroplysninger, resultater for told, fragt og samlede importomkostninger, markedsstatistik, skærmlayout)
+- Bruge indsamlet indhold som trænings- eller evalueringsdata til kunstig intelligens eller til at opbygge eller drive en konkurrerende tjeneste
+- Omgå adgangsbegrænsninger (robots.txt, blokeringssider, hastighedsbegrænsninger og lignende)
+Dette omfatter ikke søgemaskiner, der læser offentlige sider for at vise dem i søgeresultater, eller medlemmer, der downloader deres egne handelsoptegnelser. (Gælder fra den 8. januar 2027)
 
 ## Artikel 12 (Begrænsninger og opsigelse)
 1. Hvis et medlem overtræder disse vilkår eller loven, kan Virksomheden give en advarsel, afpublicere produkter, suspendere brugen eller opsige medlemskabet. Produkter fra en suspenderet sælger skjules for købere.
@@ -81,3 +86,6 @@ Virksomheden stiller en platform til rådighed, hvor sælgere og købere finder 
 
 ## Tillæg
 Disse vilkår træder i kraft den 4. december 2026.
+
+## Tillæg (bekendtgjort den 8. december 2026)
+Artikel 11, stk. 5 (ingen automatiseret indsamling; ingen brug til AI-træning eller konkurrerende tjenester) træder i kraft den 8. januar 2027. For medlemmer, der tilmelder sig den 8. december 2026 eller senere, gælder det fra tilmeldingsdatoen.

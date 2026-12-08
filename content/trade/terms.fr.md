@@ -62,6 +62,11 @@ La Société fournit une plateforme sur laquelle vendeurs et acheteurs se trouve
 2. Ne pas prêter son compte à des tiers et conserver son mot de passe en sécurité.
 3. Respecter la législation en matière d'importation et d'exportation (loi coréenne sur le commerce extérieur, loi sur les douanes, règles relatives aux biens stratégiques et lois du pays importateur).
 4. Ne pas utiliser le Service à des fins de spam, de fraude ou de collecte d'informations d'autres membres. N'utiliser les informations personnelles reçues d'un partenaire commercial que pour la transaction concernée.
+5. Sauf accord écrit préalable de la Société, les membres s'abstiennent de tout acte suivant. Il en va de même pour les visiteurs qui consultent le Service sans s'inscrire.
+- Accéder au Service par des moyens automatisés (robots d'indexation, extracteurs de données, bots, agents d'IA et autres moyens similaires), ou collecter ou copier son contenu (informations sur les produits et les fournisseurs, résultats relatifs aux droits de douane, au fret et au coût rendu, statistiques de marché, mises en page des écrans)
+- Utiliser le contenu collecté comme données d'entraînement ou d'évaluation pour l'intelligence artificielle, ou pour créer ou exploiter un service concurrent
+- Contourner les restrictions d'accès (robots.txt, pages de blocage, limites de débit et autres mesures similaires)
+Ne sont pas visés la lecture de pages publiques par les moteurs de recherche en vue de les afficher dans les résultats de recherche, ni le téléchargement par les membres de leurs propres enregistrements de transactions. (En vigueur à compter du 8 janvier 2027)
 
 ## Article 12 (Restrictions et résiliation)
 1. Si un membre enfreint les présentes Conditions ou la loi, la Société peut émettre un avertissement, retirer des produits de la publication, suspendre l'utilisation ou résilier l'adhésion. Les produits d'un vendeur suspendu sont masqués aux acheteurs.
@@ -81,3 +86,6 @@ La Société fournit une plateforme sur laquelle vendeurs et acheteurs se trouve
 
 ## Disposition complémentaire
 Les présentes Conditions entrent en vigueur le 4 décembre 2026.
+
+## Disposition complémentaire (annoncée le 8 décembre 2026)
+L'article 11, paragraphe 5 (interdiction de la collecte automatisée ; interdiction de l'utilisation pour l'entraînement d'IA ou pour des services concurrents) entre en vigueur le 8 janvier 2027. Pour les membres qui s'inscrivent à compter du 8 décembre 2026, il s'applique dès la date d'inscription.

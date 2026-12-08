@@ -62,6 +62,11 @@ Bendrovė teikia platformą, kurioje pardavėjai ir pirkėjai susiranda vieni ki
 2. Neperleisti savo paskyros kitiems asmenims ir saugoti savo slaptažodį.
 3. Laikytis importo ir eksporto teisės aktų (Korėjos užsienio prekybos įstatymo, Muitinės įstatymo, strateginių prekių taisyklių ir importuojančios šalies teisės aktų).
 4. Nenaudoti Paslaugos šlamštui siųsti, sukčiauti ar kitų narių informacijai rinkti. Iš prekybos partnerio gautus asmens duomenis naudoti tik tam sandoriui.
+5. Be išankstinio rašytinio Bendrovės sutikimo nariai neatlieka nė vieno iš toliau nurodytų veiksmų. Tas pats taikoma lankytojams, kurie naršo Paslaugą neužsiregistravę.
+- Jungtis prie Paslaugos automatizuotomis priemonėmis (paieškos robotais, duomenų rinkimo programomis, botais, DI agentais ir pan.) arba rinkti ar kopijuoti jos turinį (produktų ir tiekėjų informaciją, muitų, frachto ir galutinių importo sąnaudų rezultatus, rinkos statistiką, ekranų išdėstymą)
+- Naudoti surinktą turinį kaip dirbtinio intelekto mokymo ar vertinimo duomenis arba konkuruojančiai paslaugai kurti ar valdyti
+- Apeiti prieigos apribojimus (robots.txt, blokavimo puslapius, užklausų dažnio apribojimus ir pan.)
+Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rodytų paieškos rezultatuose, ir nariams, atsisiunčiantiems savo pačių prekybos įrašus. (Galioja nuo 2027-01-08)
 
 ## 12 straipsnis (Apribojimai ir nutraukimas)
 1. Jei narys pažeidžia šias Sąlygas ar įstatymus, Bendrovė gali pareikšti įspėjimą, atšaukti produktų paskelbimą, sustabdyti naudojimąsi arba nutraukti narystę. Sustabdyto pardavėjo produktai slepiami nuo pirkėjų.
@@ -81,3 +86,6 @@ Bendrovė teikia platformą, kurioje pardavėjai ir pirkėjai susiranda vieni ki
 
 ## Priedas
 Šios Sąlygos įsigalioja 2026-12-04.
+
+## Priedas (paskelbta 2026-12-08)
+11 straipsnio 5 dalis (draudimas rinkti automatizuotai; draudimas naudoti DI mokymui ar konkuruojančioms paslaugoms) įsigalioja 2027-01-08. Nariams, kurie užsiregistruoja 2026-12-08 arba vėliau, ji taikoma nuo registracijos dienos.

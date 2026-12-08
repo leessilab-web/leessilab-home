@@ -62,6 +62,11 @@ Yhtiö tarjoaa alustan, jolla myyjät ja ostajat löytävät toisensa ja viestiv
 2. Olla luovuttamatta tiliään muiden käyttöön ja säilyttää salasanansa turvallisesti.
 3. Noudattaa tuonti- ja vientilainsäädäntöä (Korean ulkomaankauppalaki (Foreign Trade Act), tullilaki (Customs Act), strategisia tuotteita koskevat säännöt sekä tuontimaan lait).
 4. Olla käyttämättä Palvelua roskapostiin, petoksiin tai muiden jäsenten tietojen keräämiseen. Kauppakumppanilta saatuja henkilötietoja saa käyttää vain kyseiseen liiketoimeen.
+5. Jäsenet eivät ilman Yhtiön etukäteen antamaa kirjallista suostumusta tee mitään seuraavista. Sama koskee vierailijoita, jotka selaavat Palvelua rekisteröitymättä.
+- Käyttää Palvelua automatisoiduin keinoin (indeksointirobotit, tiedonharavointiohjelmat, botit, tekoälyagentit ja vastaavat) tai kerätä tai kopioida sen sisältöä (tuote- ja toimittajatiedot, tulleja, rahtia ja kokonaistuontikustannuksia koskevat tulokset, markkinatilastot, näyttöjen asettelut)
+- Käyttää kerättyä sisältöä tekoälyn koulutus- tai arviointiaineistona tai kilpailevan palvelun rakentamiseen tai ylläpitämiseen
+- Kiertää pääsyrajoituksia (robots.txt, estosivut, pyyntömäärärajoitukset ja vastaavat)
+Tämä ei koske hakukoneita, jotka lukevat julkisia sivuja näyttääkseen ne hakutuloksissa, eikä jäseniä, jotka lataavat omia kauppatietojaan. (Voimassa 8. tammikuuta 2027 alkaen)
 
 ## 12 artikla (Rajoitukset ja jäsenyyden päättäminen)
 1. Jos jäsen rikkoo näitä ehtoja tai lakia, Yhtiö voi antaa varoituksen, poistaa tuotteita julkaisusta, keskeyttää käytön tai päättää jäsenyyden. Keskeytetyn myyjän tuotteet piilotetaan ostajilta.
@@ -81,3 +86,6 @@ Yhtiö tarjoaa alustan, jolla myyjät ja ostajat löytävät toisensa ja viestiv
 
 ## Lisäys
 Nämä ehdot tulevat voimaan 4. joulukuuta 2026.
+
+## Lisäys (ilmoitettu 8. joulukuuta 2026)
+11 artiklan 5 kohta (automaattisen keräämisen kielto; kielto käyttää tekoälyn kouluttamiseen tai kilpaileviin palveluihin) tulee voimaan 8. tammikuuta 2027. Jäseniin, jotka rekisteröityvät 8. joulukuuta 2026 tai sen jälkeen, sitä sovelletaan rekisteröitymispäivästä alkaen.

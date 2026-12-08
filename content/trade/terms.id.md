@@ -62,6 +62,11 @@ Perusahaan menyediakan platform tempat penjual dan pembeli saling menemukan dan 
 2. Tidak meminjamkan akun kepada orang lain dan menjaga keamanan kata sandi.
 3. Mematuhi peraturan perundang-undangan impor/ekspor (Undang-Undang Perdagangan Luar Negeri Korea, Undang-Undang Kepabeanan, ketentuan barang strategis, dan peraturan perundang-undangan negara pengimpor).
 4. Tidak menggunakan Layanan untuk spam, penipuan, atau pengumpulan informasi anggota lain. Menggunakan informasi pribadi yang diterima dari mitra transaksi hanya untuk transaksi tersebut.
+5. Tanpa persetujuan tertulis terlebih dahulu dari Perusahaan, anggota tidak melakukan salah satu hal berikut. Hal yang sama berlaku bagi pengunjung yang menelusuri Layanan tanpa mendaftar.
+- Mengakses Layanan dengan cara otomatis (crawler, scraper, bot, agen AI, dan sejenisnya), atau mengumpulkan atau menyalin kontennya (informasi produk dan pemasok, hasil perhitungan bea, ongkos angkut, dan biaya sampai tujuan, statistik pasar, tata letak layar)
+- Menggunakan konten yang dikumpulkan sebagai data pelatihan atau evaluasi kecerdasan buatan, atau untuk membangun atau mengoperasikan layanan pesaing
+- Mengakali pembatasan akses (robots.txt, halaman pemblokiran, batas laju permintaan, dan sejenisnya)
+Ketentuan ini tidak mencakup mesin pencari yang membaca halaman publik untuk menampilkannya dalam hasil pencarian, atau anggota yang mengunduh catatan transaksi miliknya sendiri. (Berlaku mulai 2027-01-08)
 
 ## Pasal 12 (Pembatasan dan pengakhiran)
 1. Apabila anggota melanggar Ketentuan ini atau hukum, Perusahaan dapat memberikan peringatan, membatalkan publikasi produk, menangguhkan penggunaan, atau mengakhiri keanggotaan. Produk penjual yang ditangguhkan disembunyikan dari pembeli.
@@ -81,3 +86,6 @@ Perusahaan menyediakan platform tempat penjual dan pembeli saling menemukan dan 
 
 ## Adendum
 Ketentuan ini mulai berlaku pada 2026-12-04.
+
+## Adendum (diumumkan pada 2026-12-08)
+Pasal 11 angka 5 (larangan pengumpulan otomatis; larangan penggunaan untuk pelatihan AI atau layanan pesaing) mulai berlaku pada 2027-01-08. Bagi anggota yang mendaftar pada atau setelah 2026-12-08, ketentuan tersebut berlaku sejak tanggal pendaftaran.

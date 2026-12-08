@@ -62,6 +62,11 @@ Spoločnosť poskytuje platformu, na ktorej sa predávajúci a kupujúci navzáj
 2. Nepožičiavať svoj účet iným osobám a chrániť svoje heslo.
 3. Dodržiavať dovozné a vývozné predpisy (kórejský zákon o zahraničnom obchode (Foreign Trade Act), colný zákon (Customs Act), pravidlá pre strategický tovar a právne predpisy dovážajúcej krajiny).
 4. Nepoužívať Službu na spam, podvody ani na získavanie informácií o iných členoch. Osobné údaje získané od obchodného partnera používať len na účely danej transakcie.
+5. Bez predchádzajúceho písomného súhlasu Spoločnosti členovia nerobia nič z nasledujúceho. To isté platí pre návštevníkov, ktorí si Službu prezerajú bez registrácie.
+- Pristupovať k Službe automatizovanými prostriedkami (crawlery, scrapery, boty, agenty AI a podobne) alebo zhromažďovať či kopírovať jej obsah (informácie o výrobkoch a dodávateľoch, výsledky výpočtov cla, prepravného a nákladov na dodanie, trhové štatistiky, rozloženie obrazoviek)
+- Používať zhromaždený obsah ako trénovacie alebo evaluačné údaje pre umelú inteligenciu alebo na vytvorenie či prevádzkovanie konkurenčnej služby
+- Obchádzať obmedzenia prístupu (robots.txt, blokovacie stránky, limity počtu požiadaviek a podobne)
+Toto sa nevzťahuje na vyhľadávače, ktoré čítajú verejné stránky s cieľom zobraziť ich vo výsledkoch vyhľadávania, ani na členov, ktorí si sťahujú vlastné obchodné záznamy. (Účinné od 8. januára 2027)
 
 ## Článok 12 (Obmedzenia a ukončenie)
 1. Ak člen poruší tieto Podmienky alebo právne predpisy, Spoločnosť môže udeliť upozornenie, zrušiť zverejnenie výrobkov, pozastaviť používanie alebo ukončiť členstvo. Výrobky predávajúceho s pozastaveným používaním sú pred kupujúcimi skryté.
@@ -81,3 +86,6 @@ Spoločnosť poskytuje platformu, na ktorej sa predávajúci a kupujúci navzáj
 
 ## Dodatok
 Tieto Podmienky nadobúdajú účinnosť dňa 4. decembra 2026.
+
+## Dodatok (oznámené dňa 8. decembra 2026)
+Článok 11 ods. 5 (zákaz automatizovaného zberu; zákaz použitia na trénovanie AI alebo pre konkurenčné služby) nadobúda účinnosť dňa 8. januára 2027. Na členov, ktorí sa zaregistrujú dňa 8. decembra 2026 alebo neskôr, sa vzťahuje odo dňa registrácie.

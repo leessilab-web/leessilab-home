@@ -62,6 +62,11 @@ Společnost poskytuje platformu, na které se prodávající a kupující vzáje
 2. Nepřenechávat svůj účet jiným osobám a bezpečně chránit své heslo.
 3. Dodržovat dovozní a vývozní předpisy (korejský zákon o zahraničním obchodu, celní zákon, předpisy o strategickém zboží a právní předpisy dovozní země).
 4. Nepoužívat Službu k rozesílání spamu, podvodům ani ke shromažďování údajů jiných členů. Osobní údaje získané od obchodního partnera používat výhradně pro danou transakci.
+5. Bez předchozího písemného souhlasu Společnosti členové nečiní nic z následujícího. Totéž platí pro návštěvníky, kteří Službu prohlížejí bez registrace.
+- Přistupovat ke Službě automatizovanými prostředky (crawlery, scrapery, boty, AI agenty a podobně) nebo shromažďovat či kopírovat její obsah (informace o výrobcích a dodavatelích, výsledky výpočtů cla, přepravného a celkových nákladů dovozu, tržní statistiky, rozvržení obrazovek)
+- Používat shromážděný obsah jako trénovací nebo evaluační data pro umělou inteligenci nebo k vytvoření či provozování konkurenční služby
+- Obcházet omezení přístupu (robots.txt, blokovací stránky, limity počtu požadavků a podobně)
+Toto se nevztahuje na vyhledávače, které čtou veřejné stránky za účelem jejich zobrazení ve výsledcích vyhledávání, ani na členy, kteří si stahují vlastní obchodní záznamy. (Účinné od 8. ledna 2027)
 
 ## Článek 12 (Omezení a ukončení)
 1. Poruší-li člen tyto Podmínky nebo právní předpisy, může Společnost udělit varování, zrušit zveřejnění výrobků, pozastavit užívání nebo ukončit členství. Výrobky pozastaveného prodávajícího jsou před kupujícími skryty.
@@ -81,3 +86,6 @@ Společnost poskytuje platformu, na které se prodávající a kupující vzáje
 
 ## Dodatek
 Tyto Podmínky nabývají účinnosti dnem 4. prosince 2026.
+
+## Dodatek (oznámeno dne 8. prosince 2026)
+Článek 11 odst. 5 (zákaz automatizovaného sběru; zákaz použití k trénování AI nebo pro konkurenční služby) nabývá účinnosti dnem 8. ledna 2027. Pro členy, kteří se zaregistrují dne 8. prosince 2026 nebo později, platí ode dne registrace.

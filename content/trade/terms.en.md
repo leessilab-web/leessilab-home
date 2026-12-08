@@ -62,6 +62,11 @@ The Company provides a platform where sellers and buyers find and talk to each o
 2. Do not lend your account to others, and keep your password safe.
 3. Comply with import/export laws (Korean Foreign Trade Act, Customs Act, strategic-goods rules, and the laws of the importing country).
 4. Do not use the Service for spam, fraud or harvesting other members' information. Use personal information received from a trading partner only for that transaction.
+5. Without the Company's prior written consent, members do not do any of the following. The same applies to visitors who browse the Service without signing up.
+- Accessing the Service by automated means (crawlers, scrapers, bots, AI agents and the like), or collecting or copying its content (product and supplier information, duty, freight and landed-cost results, market statistics, screen layouts)
+- Using collected content as training or evaluation data for artificial intelligence, or to build or operate a competing service
+- Circumventing access restrictions (robots.txt, block pages, rate limits and the like)
+This does not cover search engines reading public pages in order to show them in search results, or members downloading their own trade records. (Effective 8 January 2027)
 
 ## Article 12 (Restrictions and termination)
 1. If a member breaches these Terms or the law, the Company may issue a warning, unpublish products, suspend use or terminate the membership. Products of a suspended seller are hidden from buyers.
@@ -81,3 +86,6 @@ The Company provides a platform where sellers and buyers find and talk to each o
 
 ## Addendum
 These Terms take effect on 4 December 2026.
+
+## Addendum (announced 8 December 2026)
+Article 11, paragraph 5 (no automated collection; no use for AI training or competing services) takes effect on 8 January 2027. For members who sign up on or after 8 December 2026 it applies from the date of sign-up.

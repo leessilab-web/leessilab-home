@@ -62,6 +62,11 @@ La Società fornisce una piattaforma in cui venditori e acquirenti si incontrano
 2. Non cedere il proprio account a terzi e custodire la propria password in modo sicuro.
 3. Rispettare la normativa in materia di importazione ed esportazione (Legge coreana sul commercio estero, Legge doganale, norme sui beni strategici e leggi del paese importatore).
 4. Non utilizzare il Servizio per spam, frodi o raccolta di informazioni di altri membri. Utilizzare le informazioni personali ricevute da una controparte commerciale esclusivamente per la relativa transazione.
+5. Senza il previo consenso scritto della Società, i membri non compiono alcuno degli atti seguenti. Lo stesso vale per i visitatori che consultano il Servizio senza registrarsi.
+- Accedere al Servizio con mezzi automatizzati (crawler, scraper, bot, agenti IA e simili), oppure raccogliere o copiare i suoi contenuti (informazioni su prodotti e fornitori, risultati relativi a dazi, noli e costo di sbarco, statistiche di mercato, layout delle schermate)
+- Utilizzare i contenuti raccolti come dati di addestramento o di valutazione per l'intelligenza artificiale, oppure per realizzare o gestire un servizio concorrente
+- Eludere le restrizioni di accesso (robots.txt, pagine di blocco, limiti di frequenza e simili)
+Quanto sopra non riguarda i motori di ricerca che leggono le pagine pubbliche per mostrarle nei risultati di ricerca, né i membri che scaricano i propri registri commerciali. (In vigore dall'8 gennaio 2027)
 
 ## Articolo 12 (Restrizioni e risoluzione)
 1. Se un membro viola i presenti Termini o la legge, la Società può emettere un avvertimento, ritirare la pubblicazione dei prodotti, sospendere l'utilizzo o risolvere l'iscrizione. I prodotti di un venditore sospeso sono nascosti agli acquirenti.
@@ -81,3 +86,6 @@ La Società fornisce una piattaforma in cui venditori e acquirenti si incontrano
 
 ## Disposizione aggiuntiva
 I presenti Termini entrano in vigore il 4 dicembre 2026.
+
+## Disposizione aggiuntiva (annunciata l'8 dicembre 2026)
+L'articolo 11, comma 5 (divieto di raccolta automatizzata; divieto di utilizzo per l'addestramento di IA o per servizi concorrenti) entra in vigore l'8 gennaio 2027. Per i membri che si registrano a partire dall'8 dicembre 2026, si applica dalla data di registrazione.

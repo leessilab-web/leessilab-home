@@ -62,6 +62,11 @@ Uzņēmums nodrošina platformu, kurā pārdevēji un pircēji atrod viens otru 
 2. Nenodot savu kontu citām personām un glabāt savu paroli drošībā.
 3. Ievērot importa un eksporta tiesību aktus (Korejas Ārējās tirdzniecības likumu, Muitas likumu, stratēģiskas nozīmes preču noteikumus un importētājvalsts tiesību aktus).
 4. Neizmantot Pakalpojumu surogātpasta sūtīšanai, krāpšanai vai citu dalībnieku informācijas vākšanai. No tirdzniecības partnera saņemtos personas datus izmantot tikai attiecīgajam darījumam.
+5. Bez Uzņēmuma iepriekšējas rakstiskas piekrišanas dalībnieki neveic nevienu no turpmāk minētajām darbībām. Tas pats attiecas uz apmeklētājiem, kuri pārlūko Pakalpojumu bez reģistrēšanās.
+- Piekļūt Pakalpojumam ar automatizētiem līdzekļiem (rāpuļprogrammām, datu rasmošanas rīkiem, botiem, MI aģentiem u. tml.) vai vākt vai kopēt tā saturu (informāciju par produktiem un piegādātājiem, muitas nodokļu, kravas pārvadājuma izmaksu un piegādes kopizmaksu rezultātus, tirgus statistiku, ekrānu izkārtojumus)
+- Izmantot savākto saturu kā mākslīgā intelekta apmācības vai novērtēšanas datus vai konkurējoša pakalpojuma izveidei vai darbībai
+- Apiet piekļuves ierobežojumus (robots.txt, bloķēšanas lapas, pieprasījumu biežuma ierobežojumus u. tml.)
+Tas neattiecas uz meklētājprogrammām, kas nolasa publiskas lapas, lai tās parādītu meklēšanas rezultātos, un uz dalībniekiem, kas lejupielādē paši savus tirdzniecības ierakstus. (Spēkā no 2027-01-08)
 
 ## 12. pants (Ierobežojumi un izbeigšana)
 1. Ja dalībnieks pārkāpj šos Noteikumus vai likumu, Uzņēmums var izteikt brīdinājumu, atcelt produktu publicēšanu, apturēt lietošanu vai izbeigt dalību. Apturēta pārdevēja produkti tiek paslēpti no pircējiem.
@@ -81,3 +86,6 @@ Uzņēmums nodrošina platformu, kurā pārdevēji un pircēji atrod viens otru 
 
 ## Papildinājums
 Šie Noteikumi stājas spēkā 2026-12-04.
+
+## Papildinājums (izziņots 2026-12-08)
+11. panta 5. punkts (automatizētas vākšanas aizliegums; aizliegums izmantot MI apmācībai vai konkurējošiem pakalpojumiem) stājas spēkā 2027-01-08. Dalībniekiem, kuri reģistrējas 2026-12-08 vai vēlāk, to piemēro no reģistrēšanās dienas.

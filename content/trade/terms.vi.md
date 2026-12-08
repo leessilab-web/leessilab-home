@@ -62,6 +62,11 @@ Công ty cung cấp nền tảng để người bán và người mua tìm thấ
 2. Không cho người khác mượn tài khoản và giữ an toàn mật khẩu.
 3. Tuân thủ pháp luật về xuất nhập khẩu (Luật Ngoại thương Hàn Quốc, Luật Hải quan, các quy định về hàng hóa chiến lược và pháp luật của nước nhập khẩu).
 4. Không sử dụng Dịch vụ để gửi thư rác, lừa đảo hoặc thu thập thông tin của thành viên khác. Chỉ sử dụng thông tin cá nhân nhận được từ đối tác giao dịch cho giao dịch đó.
+5. Khi chưa có sự đồng ý trước bằng văn bản của Công ty, thành viên không thực hiện bất kỳ hành vi nào sau đây. Quy định này cũng áp dụng đối với khách truy cập xem Dịch vụ mà không đăng ký.
+- Truy cập Dịch vụ bằng phương tiện tự động (trình thu thập dữ liệu, công cụ cào dữ liệu, bot, tác nhân AI và các phương tiện tương tự), hoặc thu thập hay sao chép nội dung của Dịch vụ (thông tin sản phẩm và nhà cung cấp, kết quả tính thuế quan, cước vận chuyển và chi phí đến nơi, số liệu thống kê thị trường, bố cục màn hình)
+- Sử dụng nội dung đã thu thập làm dữ liệu huấn luyện hoặc đánh giá trí tuệ nhân tạo, hoặc để xây dựng hay vận hành dịch vụ cạnh tranh
+- Vượt qua các biện pháp hạn chế truy cập (robots.txt, trang chặn, giới hạn tần suất yêu cầu và các biện pháp tương tự)
+Quy định này không bao gồm việc công cụ tìm kiếm đọc các trang công khai để hiển thị trong kết quả tìm kiếm, hoặc việc thành viên tải xuống hồ sơ giao dịch của chính mình. (Có hiệu lực từ ngày 2027-01-08)
 
 ## Điều 12 (Hạn chế và chấm dứt)
 1. Nếu thành viên vi phạm Điều khoản này hoặc pháp luật, Công ty có thể cảnh cáo, hủy công bố sản phẩm, tạm ngừng sử dụng hoặc chấm dứt tư cách thành viên. Sản phẩm của người bán bị tạm ngừng sẽ bị ẩn khỏi người mua.
@@ -81,3 +86,6 @@ Công ty cung cấp nền tảng để người bán và người mua tìm thấ
 
 ## Phụ lục
 Điều khoản này có hiệu lực từ ngày 2026-12-04.
+
+## Phụ lục (công bố ngày 2026-12-08)
+Khoản 5 Điều 11 (cấm thu thập tự động; cấm sử dụng để huấn luyện AI hoặc cho dịch vụ cạnh tranh) có hiệu lực từ ngày 2027-01-08. Đối với thành viên đăng ký từ ngày 2026-12-08 trở đi, quy định này được áp dụng kể từ ngày đăng ký.

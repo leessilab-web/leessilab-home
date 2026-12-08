@@ -62,6 +62,11 @@ Bolaget tillhandahåller en plattform där säljare och köpare hittar och kommu
 2. Inte låna ut sitt konto till andra och förvara sitt lösenord säkert.
 3. Följa import- och exportlagstiftningen (den koreanska utrikeshandelslagen (Foreign Trade Act), tullagen (Customs Act), reglerna för strategiska produkter och importlandets lagar).
 4. Inte använda Tjänsten för skräppost, bedrägeri eller insamling av andra medlemmars uppgifter. Personuppgifter som mottagits från en handelspartner får endast användas för den aktuella transaktionen.
+5. Utan Bolagets skriftliga förhandsgodkännande gör medlemmar inte något av följande. Detsamma gäller besökare som använder Tjänsten utan att registrera sig.
+- Få åtkomst till Tjänsten med automatiserade medel (sökrobotar, skrapverktyg, botar, AI-agenter och liknande) eller samla in eller kopiera dess innehåll (produkt- och leverantörsinformation, resultat för tull, frakt och totala importkostnader, marknadsstatistik, skärmlayouter)
+- Använda insamlat innehåll som tränings- eller utvärderingsdata för artificiell intelligens eller för att bygga upp eller driva en konkurrerande tjänst
+- Kringgå åtkomstbegränsningar (robots.txt, blockeringssidor, begränsningar av antalet förfrågningar och liknande)
+Detta omfattar inte sökmotorer som läser offentliga sidor för att visa dem i sökresultat, eller medlemmar som laddar ner sina egna handelsuppgifter. (Gäller från den 8 januari 2027)
 
 ## Artikel 12 (Begränsningar och uppsägning)
 1. Om en medlem bryter mot dessa villkor eller mot lag kan Bolaget utfärda en varning, avpublicera produkter, stänga av användningen eller säga upp medlemskapet. Produkter från en avstängd säljare döljs för köpare.
@@ -81,3 +86,6 @@ Bolaget tillhandahåller en plattform där säljare och köpare hittar och kommu
 
 ## Tillägg
 Dessa villkor träder i kraft den 4 december 2026.
+
+## Tillägg (kungjort den 8 december 2026)
+Artikel 11, punkt 5 (ingen automatiserad insamling; ingen användning för AI-träning eller konkurrerande tjänster) träder i kraft den 8 januari 2027. För medlemmar som registrerar sig den 8 december 2026 eller senare gäller den från registreringsdagen.

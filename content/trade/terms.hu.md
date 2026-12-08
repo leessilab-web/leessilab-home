@@ -62,6 +62,11 @@ A Társaság olyan platformot biztosít, amelyen az eladók és a vevők megtal�
 2. A fiókot nem szabad másnak átengedni, és a jelszót biztonságban kell tartani.
 3. Be kell tartani az import/export jogszabályokat (koreai Külkereskedelmi Törvény, Vámtörvény, a stratégiai termékekre vonatkozó szabályok, valamint az importáló ország jogszabályai).
 4. A Szolgáltatás nem használható kéretlen üzenetek küldésére, csalásra vagy más tagok adatainak gyűjtésére. A kereskedelmi partnertől kapott személyes adatok kizárólag az adott ügylethez használhatók fel.
+5. A Társaság előzetes írásbeli hozzájárulása nélkül a tagok az alábbiak egyikét sem teszik meg. Ugyanez vonatkozik azokra a látogatókra is, akik regisztráció nélkül böngészik a Szolgáltatást.
+- A Szolgáltatás automatizált eszközökkel (crawlerek, scraperek, botok, MI-ügynökök és hasonlók) történő elérése, illetve tartalmának (termék- és beszállítói információk, a vámra, a fuvardíjra és a beszerzési költségre vonatkozó eredmények, piaci statisztikák, képernyő-elrendezések) gyűjtése vagy másolása
+- Az összegyűjtött tartalom felhasználása mesterséges intelligencia tanító- vagy értékelési adataként, illetve versengő szolgáltatás létrehozására vagy üzemeltetésére
+- A hozzáférési korlátozások (robots.txt, blokkoló oldalak, lekérdezési korlátok és hasonlók) megkerülése
+Ez nem terjed ki arra, ha keresőmotorok a nyilvános oldalakat a keresési találatok között való megjelenítés céljából olvassák be, sem arra, ha a tagok saját kereskedelmi nyilvántartásaikat töltik le. (Hatályos: 2027-01-08-tól)
 
 ## 12. cikk (Korlátozások és megszüntetés)
 1. Ha egy tag megsérti jelen Feltételeket vagy a jogszabályokat, a Társaság figyelmeztetést adhat, visszavonhatja a termékek közzétételét, felfüggesztheti a használatot vagy megszüntetheti a tagságot. A felfüggesztett eladó termékei a vevők elől rejtve maradnak.
@@ -81,3 +86,6 @@ A Társaság olyan platformot biztosít, amelyen az eladók és a vevők megtal�
 
 ## Záradék
 Jelen Feltételek 2026-12-04-én lépnek hatályba.
+
+## Záradék (közzétéve: 2026-12-08)
+A 11. cikk 5. pontja (az automatizált gyűjtés tilalma; az MI tanítására vagy versengő szolgáltatásokhoz való felhasználás tilalma) 2027-01-08-án lép hatályba. Azokra a tagokra, akik 2026-12-08-án vagy azt követően regisztrálnak, a regisztráció napjától alkalmazandó.
