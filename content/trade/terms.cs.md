@@ -26,6 +26,7 @@ Tyto Podmínky stanoví podmínky a postupy pro využívání služby LEESSI LAB
 1. Členové se registrují pomocí e-mailové adresy a volí, zda budou prodávajícím, nebo kupujícím. Práva operátora nelze získat registrací.
 2. Prodávající musí předložit vstupní údaje, jako je jejich registrační číslo podniku. Společnost je ověřuje prostřednictvím služby korejské Národní daňové správy pro ověření stavu podniku, veřejných rejstříků a předložených dokumentů. Před tímto ověřením nelze výrobky zveřejnit. Pokud Národní daňová správa uvádí, že podnik má přerušenou nebo ukončenou činnost, je vstupní ověření automaticky zamítnuto a člen může e-mailem požádat o nové ověření.
 3. Společnost může odmítnout nebo zrušit členství, při kterém jsou použity nepravdivé údaje nebo údaje jiné osoby.
+4. Členové – prodávající i kupující – mohou pozvat zaměstnance téže společnosti jako členy týmu. Každý člen týmu se přihlašuje vlastním e-mailem a používá Službu jménem této společnosti v rámci role, kterou určí vlastník společnosti (prodávající: správce, zaměstnanec; kupující: správce, nákupčí, pouze prohlížení). Co člen týmu učiní, považuje se za jednání této společnosti. Vlastník společnosti může roli člena týmu změnit nebo jej odebrat a dokud členové týmu zůstávají, může vlastník účet zrušit až po předání vlastnictví nebo po jejich odebrání.
 
 ## Článek 5 (Služba)
 1. Nabídky výrobků od prodávajících (zveřejněné po ověření operátorem)
@@ -125,5 +126,5 @@ Tyto Podmínky nabývají účinnosti dnem 4. prosince 2026.
 ## Dodatek (oznámeno dne 10. prosince 2026)
 1. Článek 2 odst. 7 až 9, článek 6-2 (Provize za úspěšný obchod), článek 6-3 (Transakce mimo Službu), poslední věta článku 12 odst. 5 a článek 13 odst. 3 nabývají účinnosti dnem 9. ledna 2027. Pro členy, kteří se zaregistrují dne 10. prosince 2026 nebo později, platí ode dne registrace.
 2. U prodávajících, kteří se zaregistrovali před datem účinnosti podle odstavce 1, se provize za úspěšný obchod neúčtuje z transakcí, u nichž byla úplná platba od kupujícího přijata před tímto datem. U kupujících, se kterými došlo k prvnímu propojení před tímto datem, se lhůta 12 měsíců podle článku 6-3 počítá od tohoto data.
-3. Ostatní ustanovení změněná touto změnou (článek 3 odst. 4, článek 4 odst. 2, článek 5, článek 6, článek 9-2, článek 10 a článek 12 odst. 4) nabývají účinnosti dnem 17. prosince 2026.
+3. Ostatní ustanovení změněná touto změnou (článek 3 odst. 4, článek 4 odst. 2 a 4, článek 5, článek 6, článek 9-2, článek 10 a článek 12 odst. 4) nabývají účinnosti dnem 17. prosince 2026.
 4. Podmínky před touto změnou: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.cs.md

@@ -26,6 +26,7 @@ Käesolevad tingimused sätestavad LEESSI LAB-i (이씨연구실, edaspidi „Et
 1. Liikmed registreeruvad e-posti aadressiga ja valivad, kas nad on müüjad või ostjad. Halduri õigusi ei ole võimalik registreerumise teel saada.
 2. Müüjad peavad esitama liitumisteabe, näiteks oma ettevõtja registreerimisnumbri. Ettevõte kontrollib seda Korea Riikliku Maksuameti ettevõtja staatuse teenuse, avalike registrite ja esitatud dokumentide alusel. Enne seda kontrolli ei saa tooteid avaldada. Kui Riiklik Maksuamet näitab ettevõtja tegevuse peatatuks või lõpetatuks, lükatakse liitumine automaatselt tagasi ja liige võib e-kirjaga paluda uut kontrolli.
 3. Ettevõte võib keelduda liikmesusest või selle tühistada, kui kasutatakse valeteavet või teise isiku andmeid.
+4. Müüjatest ja ostjatest liikmed võivad kutsuda sama ettevõtte töötajaid meeskonnaliikmeteks. Iga meeskonnaliige logib sisse oma e-posti aadressiga ja kasutab Teenust selle ettevõtte nimel ettevõtte omaniku määratud rolli piires (müüjad: administraator, töötaja; ostjad: administraator, ostja, ainult vaatamine). Meeskonnaliikme tegevust loetakse selle ettevõtte tegevuseks. Ettevõtte omanik võib meeskonnaliikme rolli muuta või ta eemaldada ning kuni meeskonnaliikmed on alles, saab omanik konto sulgeda alles pärast omandiõiguse üleandmist või nende eemaldamist.
 
 ## Artikkel 5 (Teenus)
 1. Müüjate tootekirjeldused (avaldatakse pärast halduri kontrolli)
@@ -125,5 +126,5 @@ Artikli 11 lõige 5 (automatiseeritud kogumise keeld; tehisintellekti treenimise
 ## Lisa (teatavaks tehtud 10. detsembril 2026)
 1. Artikli 2 lõiked 7–9, artikkel 6-2 (Edutasu), artikkel 6-3 (Väljaspool Teenust tehtud tehingud), artikli 12 lõike 5 viimane lause ja artikli 13 lõige 3 jõustuvad 9. jaanuaril 2027. Liikmete suhtes, kes registreeruvad 10. detsembril 2026 või hiljem, kohaldatakse neid alates registreerumise kuupäevast.
 2. Müüjate puhul, kes registreerusid enne lõikes 1 nimetatud jõustumiskuupäeva, ei võeta edutasu tehingute eest, mille puhul ostja täielik makse saadi enne seda kuupäeva. Ostjate puhul, kes viidi kokku enne seda kuupäeva, arvestatakse artiklis 6-3 nimetatud 12 kuud sellest kuupäevast.
-3. Teised sel korral muudetud sätted (artikli 3 lõige 4, artikli 4 lõige 2, artikkel 5, artikkel 6, artikkel 9-2, artikkel 10 ja artikli 12 lõige 4) jõustuvad 17. detsembril 2026.
+3. Teised sel korral muudetud sätted (artikli 3 lõige 4, artikli 4 lõiked 2 ja 4, artikkel 5, artikkel 6, artikkel 9-2, artikkel 10 ja artikli 12 lõige 4) jõustuvad 17. detsembril 2026.
 4. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.et.md

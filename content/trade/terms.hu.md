@@ -26,6 +26,7 @@ Jelen Feltételek meghatározzák a LEESSI LAB (이씨연구실, a „Társaság
 1. A tagok e-mail-címmel regisztrálnak, és választanak, hogy eladóként vagy vevőként vesznek részt. Üzemeltetői jogosultság regisztrációval nem szerezhető.
 2. Az eladóknak be kell nyújtaniuk a belépéshez szükséges információkat, például üzleti regisztrációs számukat. A Társaság ezeket a Koreai Nemzeti Adóhivatal vállalkozási státusz szolgáltatásával, nyilvános nyilvántartásokkal és a benyújtott dokumentumokkal veti össze. Az ellenőrzés előtt termékek nem tehetők közzé. Ha a Nemzeti Adóhivatal szerint a vállalkozás felfüggesztett vagy megszűnt, a belépést automatikusan elutasítják, és a tag e-mailben kérheti az ismételt ellenőrzést.
 3. A Társaság megtagadhatja vagy visszavonhatja azt a tagságot, amely valótlan adatokat vagy más személy adatait használja.
+4. Az eladó és vevő tagok meghívhatják ugyanazon cég munkatársait csapattagként. Minden csapattag a saját e-mail-címével jelentkezik be, és a cég tulajdonosa által megadott szerepkörön belül, a cég nevében használja a Szolgáltatást (eladók: adminisztrátor, munkatárs; vevők: adminisztrátor, beszerző, csak megtekintés). Amit a csapattag tesz, azt a cég tettének kell tekinteni. A cég tulajdonosa módosíthatja a csapattag szerepkörét vagy eltávolíthatja őt, és amíg csapattagok maradnak, a tulajdonos csak a tulajdonjog átadása vagy a csapattagok eltávolítása után szüntetheti meg a fiókot.
 
 ## 5. cikk (A Szolgáltatás)
 1. Az eladók termékhirdetései (üzemeltetői ellenőrzést követően kerülnek közzétételre)
@@ -125,5 +126,5 @@ A 11. cikk 5. pontja (az automatizált gyűjtés tilalma; az MI tanítására va
 ## Záradék (közzétéve: 2026. december 10.)
 1. A 2. cikk 7–9. pontja, a 6-2. cikk (Sikerdíj), a 6-3. cikk (A Szolgáltatáson kívüli ügyletek), a 12. cikk 5. pontjának utolsó mondata és a 13. cikk 3. pontja 2027. január 9-én lép hatályba. Azokra a tagokra, akik 2026. december 10-én vagy azt követően regisztrálnak, a regisztráció napjától alkalmazandók.
 2. Azoknál az eladóknál, akik az 1. pont szerinti hatálybalépés előtt regisztráltak, nem számítanak fel sikerdíjat azokra az ügyletekre, amelyek teljes ellenértékét a vevőtől e dátum előtt megkapták. Azoknál a vevőknél, akikkel az első kapcsolatfelvétel e dátum előtt történt, a 6-3. cikkben szereplő 12 hónapot e dátumtól számítják.
-3. A jelen alkalommal módosított többi rendelkezés (a 3. cikk (4), a 4. cikk (2), az 5. cikk, a 6. cikk, a 9-2. cikk, a 10. cikk és a 12. cikk (4)) 2026. december 17-án lép hatályba.
+3. A jelen alkalommal módosított többi rendelkezés (a 3. cikk (4), a 4. cikk (2) és (4), az 5. cikk, a 6. cikk, a 9-2. cikk, a 10. cikk és a 12. cikk (4)) 2026. december 17-án lép hatályba.
 4. A jelen módosítás előtti Feltételek: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.hu.md

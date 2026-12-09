@@ -26,6 +26,7 @@ Ketentuan ini mengatur syarat dan prosedur penggunaan layanan LEESSI LAB ("Layan
 1. Anggota mendaftar dengan alamat email dan memilih menjadi penjual atau pembeli. Hak operator tidak dapat diperoleh melalui pendaftaran.
 2. Penjual wajib menyerahkan informasi pendaftaran seperti nomor registrasi usaha. Perusahaan memeriksanya dengan mencocokkan pada layanan status usaha Badan Pajak Nasional Korea, registri publik, dan dokumen yang diserahkan. Produk tidak dapat dipublikasikan sebelum pemeriksaan ini. Apabila Badan Pajak Nasional menunjukkan usaha tersebut dalam status ditangguhkan atau ditutup, pendaftaran ditolak secara otomatis, dan anggota dapat meminta pemeriksaan ulang melalui email.
 3. Perusahaan dapat menolak atau membatalkan keanggotaan yang menggunakan informasi palsu atau informasi milik orang lain.
+4. Anggota penjual dan pembeli dapat mengundang karyawan dari perusahaan yang sama sebagai anggota tim. Setiap anggota tim masuk dengan email-nya sendiri dan menggunakan Layanan atas nama perusahaan tersebut sesuai peran yang ditetapkan oleh pemilik perusahaan (penjual: admin, staf; pembeli: admin, pembeli, hanya lihat). Apa yang dilakukan anggota tim dianggap dilakukan oleh perusahaan tersebut. Pemilik perusahaan dapat mengubah peran anggota tim atau mengeluarkannya, dan selama masih ada anggota tim, pemilik hanya dapat menutup akun setelah menyerahkan kepemilikan atau mengeluarkan mereka.
 
 ## Pasal 5 (Layanan)
 1. Pencantuman produk oleh penjual (dipublikasikan setelah peninjauan operator)
@@ -125,5 +126,5 @@ Pasal 11 angka 5 (larangan pengumpulan otomatis; larangan penggunaan untuk pelat
 ## Adendum (diumumkan pada 2026-12-10)
 1. Pasal 2 angka 7 sampai 9, Pasal 6-2 (Biaya keberhasilan), Pasal 6-3 (Transaksi di luar Layanan), kalimat terakhir Pasal 12 angka 5, dan Pasal 13 angka 3 mulai berlaku pada 2027-01-09. Bagi anggota yang mendaftar pada atau setelah 2026-12-10, ketentuan tersebut berlaku sejak tanggal pendaftaran.
 2. Bagi penjual yang mendaftar sebelum tanggal berlaku dalam angka 1, biaya keberhasilan tidak dikenakan atas transaksi yang pembayaran penuhnya dari pembeli telah diterima sebelum tanggal tersebut. Bagi pembeli yang pertama kali terhubung sebelum tanggal tersebut, jangka waktu 12 bulan dalam Pasal 6-3 dihitung sejak tanggal tersebut.
-3. Ketentuan lain yang diubah kali ini (Pasal 3 angka 4, Pasal 4 angka 2, Pasal 5, Pasal 6, Pasal 9-2, Pasal 10, dan Pasal 12 angka 4) mulai berlaku pada 2026-12-17.
+3. Ketentuan lain yang diubah kali ini (Pasal 3 angka 4, Pasal 4 angka 2 dan 4, Pasal 5, Pasal 6, Pasal 9-2, Pasal 10, dan Pasal 12 angka 4) mulai berlaku pada 2026-12-17.
 4. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.id.md

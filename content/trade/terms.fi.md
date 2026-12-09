@@ -26,6 +26,7 @@ Näissä ehdoissa määrätään LEESSI LABin (이씨연구실, "Yhtiö") ylläp
 1. Jäsenet rekisteröityvät sähköpostiosoitteella ja valitsevat, ovatko he myyjiä vai ostajia. Ylläpitäjän oikeuksia ei voi saada rekisteröitymällä.
 2. Myyjien on toimitettava hyväksymistiedot, kuten yrityksen rekisteröintinumero. Yhtiö tarkistaa tiedot Korean kansallisen verohallinnon (National Tax Service) yritystilannepalvelusta, julkisista rekistereistä ja toimitetuista asiakirjoista. Tuotteita ei voi julkaista ennen tätä tarkistusta. Jos verohallinto ilmoittaa yrityksen toiminnan keskeytetyksi tai lopetetuksi, hyväksyminen hylätään automaattisesti, ja jäsen voi pyytää sähköpostitse uutta tarkistusta.
 3. Yhtiö voi evätä tai peruuttaa jäsenyyden, jossa käytetään vääriä tietoja tai toisen henkilön tietoja.
+4. Myyjä- ja ostajajäsenet voivat kutsua saman yrityksen työntekijöitä tiimin jäseniksi. Jokainen tiimin jäsen kirjautuu omalla sähköpostillaan ja käyttää Palvelua kyseisen yrityksen puolesta yrityksen omistajan määrittämän roolin puitteissa (myyjät: ylläpitäjä, työntekijä; ostajat: ylläpitäjä, ostaja, vain katselu). Tiimin jäsenen toimet katsotaan kyseisen yrityksen toimiksi. Yrityksen omistaja voi muuttaa tiimin jäsenen roolia tai poistaa hänet, ja niin kauan kuin tiimin jäseniä on jäljellä, omistaja voi sulkea tilin vasta siirrettyään omistajuuden tai poistettuaan heidät.
 
 ## 5 artikla (Palvelu)
 1. Myyjien tuoteilmoitukset (julkaistaan ylläpitäjän tarkastuksen jälkeen)
@@ -125,5 +126,5 @@ Nämä ehdot tulevat voimaan 4. joulukuuta 2026.
 ## Liite (julkistettu 10. joulukuuta 2026)
 1. Artiklan 2 kohdat 7-9, artikla 6-2 (Menestysmaksu), artikla 6-3 (Palvelun ulkopuolella tehdyt kaupat), artiklan 12 5 kohdan viimeinen virke ja artiklan 13 3 kohta tulevat voimaan 9. tammikuuta 2027. Jäseniin, jotka rekisteröityvät 10. joulukuuta 2026 tai sen jälkeen, niitä sovelletaan rekisteröitymispäivästä alkaen.
 2. Myyjiltä, jotka rekisteröityivät ennen 1 kohdan voimaantulopäivää, ei peritä menestysmaksua kaupoista, joissa ostajan täysi maksu saatiin ennen kyseistä päivää. Ostajien osalta, jotka saatettiin yhteyteen ennen kyseistä päivää, artiklan 6-3 12 kuukautta lasketaan kyseisestä päivästä.
-3. Muut tällä kertaa muutetut määräykset (artiklan 3 4 kohta, artiklan 4 2 kohta, artikla 5, artikla 6, artikla 9-2, artikla 10 ja artiklan 12 4 kohta) tulevat voimaan 17. joulukuuta 2026.
+3. Muut tällä kertaa muutetut määräykset (artiklan 3 4 kohta, artiklan 4 2 ja 4 kohta, artikla 5, artikla 6, artikla 9-2, artikla 10 ja artiklan 12 4 kohta) tulevat voimaan 17. joulukuuta 2026.
 4. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.fi.md

@@ -26,6 +26,7 @@
 1. Thành viên đăng ký bằng địa chỉ email và lựa chọn là người bán hoặc người mua. Không thể có được quyền người vận hành thông qua việc đăng ký.
 2. Người bán phải cung cấp thông tin gia nhập như số đăng ký kinh doanh. Công ty kiểm tra thông tin này bằng cách đối chiếu với dịch vụ tra cứu tình trạng kinh doanh của Cơ quan Thuế Quốc gia Hàn Quốc, các sổ đăng ký công và tài liệu đã nộp. Sản phẩm không thể được công bố trước khi hoàn tất việc kiểm tra này. Nếu Cơ quan Thuế Quốc gia cho thấy doanh nghiệp đang tạm ngừng kinh doanh hoặc đã đóng cửa, yêu cầu gia nhập sẽ tự động bị từ chối, và thành viên có thể yêu cầu kiểm tra lại qua email.
 3. Công ty có thể từ chối hoặc hủy tư cách thành viên sử dụng thông tin sai sự thật hoặc thông tin của người khác.
+4. Thành viên là người bán và người mua có thể mời nhân viên của cùng một công ty làm thành viên nhóm. Mỗi thành viên nhóm đăng nhập bằng email của riêng mình và sử dụng Dịch vụ thay mặt công ty đó trong phạm vi vai trò do chủ công ty quy định (người bán: quản trị viên, nhân viên; người mua: quản trị viên, người phụ trách mua hàng, chỉ xem). Những gì thành viên nhóm thực hiện được coi là do công ty đó thực hiện. Chủ công ty có thể đổi vai trò của thành viên nhóm hoặc xóa họ khỏi nhóm; khi vẫn còn thành viên nhóm, chủ công ty chỉ có thể đóng tài khoản sau khi chuyển giao quyền sở hữu hoặc xóa họ.
 
 ## Điều 5 (Dịch vụ)
 1. Đăng sản phẩm của người bán (được công bố sau khi người vận hành thẩm định)
@@ -125,5 +126,5 @@ Khoản 5 Điều 11 (cấm thu thập tự động; cấm sử dụng để hu�
 ## Phụ lục (công bố ngày 2026-12-10)
 1. Khoản 7 đến khoản 9 Điều 2, Điều 6-2 (Phí thành công), Điều 6-3 (Giao dịch bên ngoài Dịch vụ), câu cuối của khoản 5 Điều 12 và khoản 3 Điều 13 có hiệu lực từ ngày 2027-01-09. Đối với thành viên đăng ký từ ngày 2026-12-10 trở đi, các quy định này được áp dụng kể từ ngày đăng ký.
 2. Đối với người bán đã đăng ký trước ngày có hiệu lực nêu tại khoản 1, không thu phí thành công đối với các giao dịch mà khoản thanh toán đầy đủ từ người mua đã được nhận trước ngày đó. Đối với người mua được kết nối lần đầu trước ngày đó, thời hạn 12 tháng tại Điều 6-3 được tính từ ngày đó.
-3. Các quy định khác được thay đổi lần này (khoản 4 Điều 3, khoản 2 Điều 4, Điều 5, Điều 6, Điều 9-2, Điều 10 và khoản 4 Điều 12) có hiệu lực từ ngày 2026-12-17.
+3. Các quy định khác được thay đổi lần này (khoản 4 Điều 3, khoản 2 và khoản 4 Điều 4, Điều 5, Điều 6, Điều 9-2, Điều 10 và khoản 4 Điều 12) có hiệu lực từ ngày 2026-12-17.
 4. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

@@ -26,6 +26,7 @@ Dessa villkor anger förutsättningarna och förfarandena för användningen av 
 1. Medlemmar registrerar sig med en e-postadress och väljer att vara säljare eller köpare. Operatörsbehörighet kan inte erhållas genom registrering.
 2. Säljare ska lämna antagningsuppgifter såsom sitt företagsregistreringsnummer. Bolaget kontrollerar uppgifterna mot företagsstatustjänsten hos Koreas nationella skattemyndighet (National Tax Service), offentliga register och inlämnade dokument. Produkter kan inte publiceras före denna kontroll. Om den nationella skattemyndigheten anger att verksamheten är vilande eller nedlagd avslås antagningen automatiskt, och medlemmen kan via e-post begära att den kontrolleras på nytt.
 3. Bolaget kan vägra eller upphäva ett medlemskap som bygger på falska uppgifter eller någon annans uppgifter.
+4. Medlemmar som är säljare eller köpare kan bjuda in anställda i samma företag som teammedlemmar. Varje teammedlem loggar in med sin egen e-postadress och använder Tjänsten för det företagets räkning inom den roll som företagets ägare har bestämt (säljare: administratör, personal; köpare: administratör, inköpare, endast visning). Det en teammedlem gör anses vara gjort av det företaget. Företagets ägare kan ändra en teammedlems roll eller ta bort teammedlemmen, och så länge det finns teammedlemmar kvar kan ägaren avsluta kontot först efter att ha överlåtit ägarskapet eller tagit bort dem.
 
 ## Artikel 5 (Tjänsten)
 1. Produktannonser från säljare (publiceras efter granskning av en operatör)
@@ -125,5 +126,5 @@ Artikel 11, punkt 5 (ingen automatiserad insamling; ingen användning för AI-tr
 ## Tillägg (kungjort den 10 december 2026)
 1. Artikel 2 punkterna 7–9, artikel 6-2 (Framgångsavgift), artikel 6-3 (Transaktioner utanför Tjänsten), sista meningen i artikel 12 punkt 5 samt artikel 13 punkt 3 träder i kraft den 9 januari 2027. För medlemmar som registrerar sig den 10 december 2026 eller senare gäller de från registreringsdagen.
 2. För säljare som registrerade sig före ikraftträdandedagen enligt punkt 1 tas ingen framgångsavgift ut för transaktioner för vilka full betalning från köparen mottogs före den dagen. För köpare som säljaren först kom i kontakt med före den dagen räknas de 12 månaderna i artikel 6-3 från den dagen.
-3. Övriga bestämmelser som ändrats denna gång (artikel 3 punkt 4, artikel 4 punkt 2, artikel 5, artikel 6, artikel 9-2, artikel 10 och artikel 12 punkt 4) träder i kraft den 17 december 2026.
+3. Övriga bestämmelser som ändrats denna gång (artikel 3 punkt 4, artikel 4 punkt 2 och 4, artikel 5, artikel 6, artikel 9-2, artikel 10 och artikel 12 punkt 4) träder i kraft den 17 december 2026.
 4. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sv.md

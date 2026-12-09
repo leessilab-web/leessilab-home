@@ -26,6 +26,7 @@ Disse vilkår fastsætter betingelserne og procedurerne for brug af tjenesten LE
 1. Medlemmer tilmelder sig med en e-mailadresse og vælger at være sælger eller køber. Operatørrettigheder kan ikke opnås ved tilmelding.
 2. Sælgere skal indsende optagelsesoplysninger såsom deres virksomhedsregistreringsnummer. Virksomheden kontrollerer oplysningerne mod virksomhedsstatustjenesten hos Koreas nationale skattemyndighed (National Tax Service), offentlige registre og indsendte dokumenter. Produkter kan ikke offentliggøres før denne kontrol. Hvis skattemyndigheden viser, at virksomheden er suspenderet eller lukket, afvises optagelsen automatisk, og medlemmet kan pr. e-mail bede om en ny kontrol.
 3. Virksomheden kan afvise eller annullere et medlemskab, der anvender falske oplysninger eller en andens oplysninger.
+4. Sælger- og købermedlemmer kan invitere medarbejdere i samme virksomhed som teammedlemmer. Hvert teammedlem logger ind med sin egen e-mail og bruger Tjenesten på vegne af den virksomhed inden for den rolle, som virksomhedens ejer har fastsat (sælgere: administrator, medarbejder; købere: administrator, indkøber, kun visning). Det, et teammedlem gør, anses for gjort af den virksomhed. Virksomhedens ejer kan ændre et teammedlems rolle eller fjerne vedkommende, og så længe der er teammedlemmer tilbage, kan ejeren først lukke kontoen efter at have overdraget ejerskabet eller fjernet dem.
 
 ## Artikel 5 (Tjenesten)
 1. Produktopslag fra sælgere (offentliggøres efter gennemgang af en operatør)
@@ -125,5 +126,5 @@ Artikel 11, stk. 5 (ingen automatiseret indsamling; ingen brug til AI-træning e
 ## Tillæg (bekendtgjort den 10. december 2026)
 1. Artikel 2, stk. 7 til 9, artikel 6-2 (Succesgebyr), artikel 6-3 (Transaktioner uden for Tjenesten), sidste punktum i artikel 12, stk. 5, og artikel 13, stk. 3 træder i kraft den 9. januar 2027. For medlemmer, der tilmelder sig den 10. december 2026 eller senere, gælder de fra tilmeldingsdatoen.
 2. For sælgere, der tilmeldte sig før ikrafttrædelsesdatoen i stk. 1, opkræves intet succesgebyr for transaktioner, hvor den fulde betaling fra køberen blev modtaget før denne dato. For købere, der første gang blev sat i forbindelse før denne dato, regnes de 12 måneder i artikel 6-3 fra denne dato.
-3. De øvrige bestemmelser, der er ændret denne gang (artikel 3, stk. 4, artikel 4, stk. 2, artikel 5, artikel 6, artikel 9-2, artikel 10 og artikel 12, stk. 4), træder i kraft den 17. december 2026.
+3. De øvrige bestemmelser, der er ændret denne gang (artikel 3, stk. 4, artikel 4, stk. 2 og 4, artikel 5, artikel 6, artikel 9-2, artikel 10 og artikel 12, stk. 4), træder i kraft den 17. december 2026.
 4. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.da.md

@@ -26,6 +26,7 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 1. Üyeler bir e-posta adresi ile kaydolur ve satıcı ya da alıcı olmayı seçer. Yönetici yetkileri kayıt yoluyla elde edilemez.
 2. Satıcılar, işletme sicil numarası gibi katılım bilgilerini sunmak zorundadır. Şirket bu bilgileri Kore Ulusal Vergi İdaresi işletme durumu hizmeti, kamu sicilleri ve sunulan belgelerle karşılaştırarak kontrol eder. Bu kontrolden önce ürünler yayımlanamaz. Ulusal Vergi İdaresi işletmeyi faaliyetine ara vermiş veya kapanmış olarak gösterirse katılım otomatik olarak reddedilir ve üye, yeniden kontrol edilmesini e-posta ile talep edebilir.
 3. Şirket, yanlış bilgi veya başkasına ait bilgi kullanılan bir üyeliği reddedebilir veya iptal edebilir.
+4. Satıcı ve alıcı üyeler, aynı şirketin çalışanlarını ekip üyesi olarak davet edebilir. Her ekip üyesi kendi e-postasıyla giriş yapar ve Hizmeti, şirket sahibinin belirlediği rol (satıcılar: yönetici, personel; alıcılar: yönetici, satın alma sorumlusu, yalnızca görüntüleme) dahilinde o şirket adına kullanır. Bir ekip üyesinin yaptığı, o şirket tarafından yapılmış sayılır. Şirket sahibi bir ekip üyesinin rolünü değiştirebilir veya onu çıkarabilir; ekip üyeleri kaldığı sürece sahip, hesabı ancak sahipliği devrettikten veya onları çıkardıktan sonra kapatabilir.
 
 ## Madde 5 (Hizmet)
 1. Satıcıların ürün listelemeleri (yönetici incelemesinden sonra yayımlanır)
@@ -125,5 +126,5 @@ Madde 11'in 5. fıkrası (otomatik toplama yasağı; yapay zekâ eğitimi veya r
 ## Ek (2026-12-10 tarihinde duyurulmuştur)
 1. Madde 2'nin 7 ila 9. bentleri, Madde 6-2 (Başarı ücreti), Madde 6-3 (Hizmet dışındaki işlemler), Madde 12'nin 5. fıkrasının son cümlesi ve Madde 13'ün 3. fıkrası 2027-01-09 tarihinde yürürlüğe girer. 2026-12-10 tarihinde veya sonrasında üye olanlar bakımından üyelik tarihinden itibaren uygulanır.
 2. 1. fıkradaki yürürlük tarihinden önce kaydolan satıcılar için, alıcıdan tam ödemenin bu tarihten önce alındığı işlemlerden başarı ücreti alınmaz. Bu tarihten önce ilk bağlantı kurulan alıcılar için Madde 6-3'teki 12 ay bu tarihten itibaren hesaplanır.
-3. Bu kez değiştirilen diğer hükümler (Madde 3(4), Madde 4(2), Madde 5, Madde 6, Madde 9-2, Madde 10 ve Madde 12(4)) 2026-12-17 tarihinde yürürlüğe girer.
+3. Bu kez değiştirilen diğer hükümler (Madde 3(4), Madde 4(2) ve (4), Madde 5, Madde 6, Madde 9-2, Madde 10 ve Madde 12(4)) 2026-12-17 tarihinde yürürlüğe girer.
 4. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.tr.md

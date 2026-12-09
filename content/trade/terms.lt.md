@@ -26,6 +26,7 @@ Tai korėjiečių kalba parengtų Naudojimosi sąlygų vertimas į lietuvių kal
 1. Nariai registruojasi naudodami el. pašto adresą ir pasirenka, ar bus pardavėjai, ar pirkėjai. Operatoriaus teisių registruojantis įgyti negalima.
 2. Pardavėjai privalo pateikti prisijungimo informaciją, pavyzdžiui, įmonės registracijos numerį. Bendrovė ją patikrina naudodamasi Korėjos nacionalinės mokesčių tarnybos įmonių statuso paslauga, viešaisiais registrais ir pateiktais dokumentais. Iki šios patikros produktai negali būti paskelbti. Jei Nacionalinės mokesčių tarnybos duomenimis įmonės veikla sustabdyta arba nutraukta, prisijungimas automatiškai atmetamas, o narys gali el. paštu paprašyti patikrinti dar kartą.
 3. Bendrovė gali atsisakyti suteikti arba panaikinti narystę, kai naudojama melaginga informacija arba kito asmens informacija.
+4. Nariai pardavėjai ir pirkėjai gali pakviesti tos pačios bendrovės darbuotojus kaip komandos narius. Kiekvienas komandos narys prisijungia savo el. pašto adresu ir naudojasi Paslauga tos įmonės vardu pagal įmonės savininko nustatytą vaidmenį (pardavėjai: administratorius, darbuotojas; pirkėjai: administratorius, pirkimų specialistas, tik peržiūra). Tai, ką padaro komandos narys, laikoma padaryta tos įmonės. Įmonės savininkas gali pakeisti komandos nario vaidmenį arba jį pašalinti, o kol liko komandos narių, savininkas paskyrą gali uždaryti tik perdavęs nuosavybę arba juos pašalinęs.
 
 ## 5 straipsnis (Paslauga)
 1. Pardavėjų produktų skelbimai (skelbiami po operatoriaus patikros)
@@ -125,5 +126,5 @@ Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rod
 ## Priedas (paskelbta 2026-12-10)
 1. 2 straipsnio 7–9 dalys, 6-2 straipsnis (Sėkmės mokestis), 6-3 straipsnis (Sandoriai už Paslaugos ribų), 12 straipsnio 5 dalies paskutinis sakinys ir 13 straipsnio 3 dalis įsigalioja 2027-01-09. Nariams, kurie užsiregistruoja 2026-12-10 arba vėliau, jos taikomos nuo registracijos dienos.
 2. Pardavėjams, užsiregistravusiems iki 1 dalyje nurodytos įsigaliojimo dienos, sėkmės mokestis neimamas už sandorius, už kuriuos visas pirkėjo apmokėjimas gautas iki tos dienos. Pirkėjams, su kuriais pirmą kartą susisiekta iki tos dienos, 6-3 straipsnyje nurodyti 12 mėnesių skaičiuojami nuo tos dienos.
-3. Kitos šį kartą pakeistos nuostatos (3 straipsnio 4 dalis, 4 straipsnio 2 dalis, 5 straipsnis, 6 straipsnis, 9-2 straipsnis, 10 straipsnis ir 12 straipsnio 4 dalis) įsigalioja 2026-12-17.
+3. Kitos šį kartą pakeistos nuostatos (3 straipsnio 4 dalis, 4 straipsnio 2 ir 4 dalys, 5 straipsnis, 6 straipsnis, 9-2 straipsnis, 10 straipsnis ir 12 straipsnio 4 dalis) įsigalioja 2026-12-17.
 4. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

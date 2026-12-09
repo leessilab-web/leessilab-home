@@ -26,6 +26,7 @@
 1. Dalībnieki reģistrējas ar e-pasta adresi un izvēlas, vai būs pārdevēji vai pircēji. Operatora tiesības nevar iegūt, reģistrējoties.
 2. Pārdevējiem jāiesniedz pievienošanās informācija, piemēram, uzņēmuma reģistrācijas numurs. Uzņēmums to pārbauda, izmantojot Korejas Valsts ieņēmumu dienesta uzņēmumu statusa pakalpojumu, publiskos reģistrus un iesniegtos dokumentus. Pirms šīs pārbaudes produktus nevar publicēt. Ja saskaņā ar Valsts ieņēmumu dienesta datiem uzņēmuma darbība ir apturēta vai izbeigta, pievienošanās tiek automātiski noraidīta, un dalībnieks pa e-pastu var lūgt veikt atkārtotu pārbaudi.
 3. Uzņēmums var atteikt vai anulēt dalību, kurā izmantota nepatiesa informācija vai citas personas informācija.
+4. Dalībnieki pārdevēji un pircēji var uzaicināt tā paša uzņēmuma darbiniekus kā komandas dalībniekus. Katrs komandas dalībnieks pieslēdzas ar savu e-pasta adresi un izmanto Pakalpojumu šī uzņēmuma vārdā atbilstoši uzņēmuma īpašnieka noteiktajai lomai (pārdevēji: administrators, darbinieks; pircēji: administrators, iepircējs, tikai skatīšana). Ko dara komandas dalībnieks, tiek uzskatīts par šī uzņēmuma darbību. Uzņēmuma īpašnieks var mainīt komandas dalībnieka lomu vai viņu noņemt, un, kamēr komandas dalībnieki ir palikuši, īpašnieks kontu var slēgt tikai pēc īpašumtiesību nodošanas vai viņu noņemšanas.
 
 ## 5. pants (Pakalpojums)
 1. Pārdevēju produktu sludinājumi (tiek publicēti pēc operatora pārbaudes)
@@ -125,5 +126,5 @@ Tas neattiecas uz meklētājprogrammām, kas nolasa publiskas lapas, lai tās pa
 ## Papildinājums (izziņots 2026-12-10)
 1. 2. panta 7.–9. punkts, 6-2. pants (Komisijas maksa par darījumu), 6-3. pants (Darījumi ārpus Pakalpojuma), 12. panta 5. punkta pēdējais teikums un 13. panta 3. punkts stājas spēkā 2027-01-09. Dalībniekiem, kuri reģistrējas 2026-12-10 vai vēlāk, tos piemēro no reģistrēšanās dienas.
 2. Pārdevējiem, kuri reģistrējušies pirms 1. punktā minētās spēkā stāšanās dienas, komisijas maksa par darījumu netiek iekasēta par darījumiem, par kuriem pilna samaksa no pircēja saņemta pirms šīs dienas. Attiecībā uz pircējiem, ar kuriem pirmais kontakts notika pirms šīs dienas, 6-3. pantā minētos 12 mēnešus skaita no šīs dienas.
-3. Pārējie šoreiz grozītie noteikumi (3. panta 4. punkts, 4. panta 2. punkts, 5. pants, 6. pants, 9-2. pants, 10. pants un 12. panta 4. punkts) stājas spēkā 2026-12-17.
+3. Pārējie šoreiz grozītie noteikumi (3. panta 4. punkts, 4. panta 2. un 4. punkts, 5. pants, 6. pants, 9-2. pants, 10. pants un 12. panta 4. punkts) stājas spēkā 2026-12-17.
 4. Noteikumi pirms šiem grozījumiem: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

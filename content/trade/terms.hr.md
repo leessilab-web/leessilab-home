@@ -26,6 +26,7 @@ Ovim se Uvjetima utvrđuju uvjeti i postupci korištenja usluge LEESSI LAB („U
 1. Članovi se registriraju adresom e-pošte i biraju hoće li biti prodavatelj ili kupac. Operaterska prava ne mogu se steći registracijom.
 2. Prodavatelji moraju dostaviti podatke za uključivanje, kao što je registarski broj poslovnog subjekta. Društvo ih provjerava putem usluge provjere statusa poslovnog subjekta korejske Nacionalne porezne uprave, javnih registara i dostavljenih dokumenata. Proizvodi se ne mogu objaviti prije te provjere. Ako Nacionalna porezna uprava prikazuje da je poslovni subjekt privremeno obustavio ili prestao s radom, uključivanje se automatski odbija, a član može e-poštom zatražiti ponovnu provjeru.
 3. Društvo može odbiti ili poništiti članstvo za koje se koriste lažni podaci ili podaci druge osobe.
+4. Članovi prodavatelji i kupci mogu pozvati zaposlenike istog poduzeća kao članove tima. Svaki član tima prijavljuje se svojom adresom e-pošte i koristi Uslugu u ime tog poduzeća unutar uloge koju odredi vlasnik poduzeća (prodavatelji: administrator, zaposlenik; kupci: administrator, nabavljač, samo pregled). Ono što član tima učini smatra se učinjenim od strane tog poduzeća. Vlasnik poduzeća može promijeniti ulogu člana tima ili ga ukloniti, a dok članovi tima postoje, vlasnik može zatvoriti račun tek nakon što prenese vlasništvo ili ih ukloni.
 
 ## Članak 5. (Usluga)
 1. Popisi proizvoda prodavatelja (objavljuju se nakon provjere operatera)
@@ -125,5 +126,5 @@ Ovi Uvjeti stupaju na snagu 4. prosinca 2026.
 ## Dodatak (objavljen 10. prosinca 2026.)
 1. Članak 2. stavci 7. do 9., članak 6-2. (Naknada za uspjeh), članak 6-3. (Transakcije izvan Usluge), posljednja rečenica članka 12. stavka 5. i članak 13. stavak 3. stupaju na snagu 9. siječnja 2027. Na članove koji se registriraju 10. prosinca 2026. ili kasnije primjenjuju se od datuma registracije.
 2. Za prodavatelje koji su se registrirali prije datuma stupanja na snagu iz stavka 1. naknada za uspjeh ne naplaćuje se za transakcije za koje je puni iznos plaćanja od kupca primljen prije tog datuma. Za kupce s kojima je prvo povezivanje ostvareno prije tog datuma, razdoblje od 12 mjeseci iz članka 6-3. računa se od tog datuma.
-3. Ostale odredbe izmijenjene ovom prilikom (članak 3. stavak 4., članak 4. stavak 2., članak 5., članak 6., članak 9-2., članak 10. i članak 12. stavak 4.) stupaju na snagu 17. prosinca 2026.
+3. Ostale odredbe izmijenjene ovom prilikom (članak 3. stavak 4., članak 4. stavci 2. i 4., članak 5., članak 6., članak 9-2., članak 10. i članak 12. stavak 4.) stupaju na snagu 17. prosinca 2026.
 4. Uvjeti prije ove izmjene: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.hr.md

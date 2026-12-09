@@ -26,6 +26,7 @@ Deze Voorwaarden regelen de voorwaarden en procedures voor het gebruik van de di
 1. Leden registreren zich met een e-mailadres en kiezen of zij verkoper of koper zijn. Beheerdersrechten kunnen niet door registratie worden verkregen.
 2. Verkopers moeten toelatingsgegevens verstrekken, zoals hun ondernemingsregistratienummer. De Onderneming toetst deze aan de bedrijfsstatusdienst van de Koreaanse Nationale Belastingdienst (National Tax Service), openbare registers en ingediende documenten. Vóór deze controle kunnen geen producten worden gepubliceerd. Indien de Nationale Belastingdienst de onderneming als geschorst of opgeheven vermeldt, wordt de toelating automatisch afgewezen; het lid kan per e-mail om een nieuwe controle verzoeken.
 3. De Onderneming kan een lidmaatschap waarbij valse gegevens of gegevens van een ander worden gebruikt, weigeren of intrekken.
+4. Leden die verkoper of koper zijn, kunnen medewerkers van hetzelfde bedrijf uitnodigen als teamleden. Elk teamlid logt in met het eigen e-mailadres en gebruikt de Dienst namens dat bedrijf binnen de rol die de eigenaar van het bedrijf heeft bepaald (verkopers: beheerder, medewerker; kopers: beheerder, inkoper, alleen lezen). Wat een teamlid doet, wordt beschouwd als gedaan door dat bedrijf. De eigenaar van het bedrijf kan de rol van een teamlid wijzigen of het teamlid verwijderen, en zolang er teamleden zijn, kan de eigenaar het account pas sluiten nadat hij het eigendom heeft overgedragen of hen heeft verwijderd.
 
 ## Artikel 5 (De Dienst)
 1. Productaanbiedingen van verkopers (gepubliceerd na beoordeling door een beheerder)
@@ -125,5 +126,5 @@ Artikel 11, lid 5 (geen geautomatiseerde verzameling; geen gebruik voor AI-train
 ## Addendum (bekendgemaakt op 10 december 2026)
 1. Artikel 2, leden 7 tot en met 9, artikel 6-2 (Succesvergoeding), artikel 6-3 (Transacties buiten de Dienst), de laatste zin van artikel 12, lid 5, en artikel 13, lid 3, treden in werking op 9 januari 2027. Voor leden die zich op of na 10 december 2026 registreren, gelden zij vanaf de datum van registratie.
 2. Voor verkopers die zich vóór de in lid 1 genoemde ingangsdatum hebben geregistreerd, wordt geen succesvergoeding in rekening gebracht voor transacties waarvoor de volledige betaling van de koper vóór die datum is ontvangen. Voor kopers met wie vóór die datum voor het eerst contact is gelegd, worden de 12 maanden van artikel 6-3 vanaf die datum gerekend.
-3. De overige bij deze wijziging gewijzigde bepalingen (artikel 3, lid 4, artikel 4, lid 2, artikel 5, artikel 6, artikel 9-2, artikel 10 en artikel 12, lid 4) treden in werking op 17 december 2026.
+3. De overige bij deze wijziging gewijzigde bepalingen (artikel 3, lid 4, artikel 4, leden 2 en 4, artikel 5, artikel 6, artikel 9-2, artikel 10 en artikel 12, lid 4) treden in werking op 17 december 2026.
 4. Voorwaarden vóór deze wijziging: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.nl.md

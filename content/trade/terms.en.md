@@ -26,6 +26,7 @@ These Terms set out the conditions and procedures for using the LEESSI LAB servi
 1. Members sign up with an email address and choose to be a seller or a buyer. Operator rights cannot be obtained by signing up.
 2. Sellers must submit onboarding information such as their business registration number. The Company checks it against the Korean National Tax Service business status service, public registries and submitted documents. Products cannot be published before this check. If the National Tax Service shows the business as suspended or closed, onboarding is rejected automatically, and the member may ask by email for it to be checked again.
 3. The Company may refuse or cancel a membership that uses false information or someone else's information.
+4. Seller and buyer members may invite employees of the same company as team members. Each team member signs in with their own email and uses the Service on behalf of that company within the role set by the company owner (sellers: admin, staff; buyers: admin, purchaser, view only). What a team member does is treated as done by that company. The company owner may change a team member's role or remove them, and while team members remain, the owner can close the account only after handing over ownership or removing them.
 
 ## Article 5 (The Service)
 1. Product listings by sellers (published after operator review)
@@ -125,5 +126,5 @@ Article 11, paragraph 5 (no automated collection; no use for AI training or comp
 ## Addendum (announced 10 December 2026)
 1. Article 2, paragraphs 7 to 9, Article 6-2 (Success fee), Article 6-3 (Transactions outside the Service), the last sentence of Article 12, paragraph 5, and Article 13, paragraph 3 take effect on 9 January 2027. For members who sign up on or after 10 December 2026 they apply from the date of sign-up.
 2. For sellers who signed up before the effective date in paragraph 1, no success fee is charged on transactions for which full payment from the buyer was received before that date. For buyers first connected before that date, the 12 months in Article 6-3 are counted from that date.
-3. The other provisions changed this time (Article 3(4), Article 4(2), Article 5, Article 6, Article 9-2, Article 10 and Article 12(4)) take effect on 17 December 2026.
+3. The other provisions changed this time (Article 3(4), Article 4(2) and (4), Article 5, Article 6, Article 9-2, Article 10 and Article 12(4)) take effect on 17 December 2026.
 4. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

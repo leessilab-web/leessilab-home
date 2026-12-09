@@ -26,6 +26,7 @@ Ti pogoji določajo pogoje in postopke za uporabo storitve LEESSI LAB (»storite
 1. Člani se registrirajo z e-poštnim naslovom in izberejo, ali so prodajalec ali kupec. Pravic upravljavca ni mogoče pridobiti z registracijo.
 2. Prodajalci morajo predložiti podatke za vključitev, kot je registrska številka podjetja. Družba jih preveri v storitvi za preverjanje statusa podjetij korejske Državne davčne uprave (National Tax Service), v javnih registrih in v predloženih dokumentih. Pred tem preverjanjem izdelkov ni mogoče objaviti. Če Državna davčna uprava kaže, da je dejavnost podjetja začasno prekinjena ali prenehala, se vključitev samodejno zavrne, član pa lahko po e-pošti zahteva ponovno preverjanje.
 3. Družba lahko zavrne ali prekliče članstvo, pri katerem so uporabljeni lažni podatki ali podatki druge osebe.
+4. Člani, ki so prodajalci ali kupci, lahko povabijo zaposlene iste družbe kot člane ekipe. Vsak član ekipe se prijavi s svojim e-poštnim naslovom in uporablja Storitev v imenu te družbe v okviru vloge, ki jo določi lastnik družbe (prodajalci: skrbnik, zaposleni; kupci: skrbnik, nabavnik, samo ogled). Kar stori član ekipe, se šteje za dejanje te družbe. Lastnik družbe lahko vlogo člana ekipe spremeni ali ga odstrani, dokler pa člani ekipe ostajajo, lahko lastnik račun zapre šele, ko prenese lastništvo ali jih odstrani.
 
 ## Člen 5 (Storitev)
 1. Objave izdelkov prodajalcev (objavljene po pregledu upravljavca)
@@ -125,5 +126,5 @@ Ti pogoji začnejo veljati 4. decembra 2026.
 ## Dodatek (objavljeno 10. decembra 2026)
 1. Člen 2, odstavki 7 do 9, člen 6-2 (Provizija ob uspehu), člen 6-3 (Posli zunaj storitve), zadnji stavek člena 12, odstavek 5, in člen 13, odstavek 3 začnejo veljati 9. januarja 2027. Za člane, ki se registrirajo 10. decembra 2026 ali pozneje, veljajo od datuma registracije.
 2. Za prodajalce, ki so se registrirali pred datumom začetka veljavnosti iz odstavka 1, se provizija ob uspehu ne zaračuna za posle, pri katerih je bilo celotno plačilo kupca prejeto pred tem datumom. Za kupce, ki so bili prvič povezani pred tem datumom, se 12 mesecev iz člena 6-3 šteje od tega datuma.
-3. Druge določbe, spremenjene tokrat (člen 3(4), člen 4(2), člen 5, člen 6, člen 9-2, člen 10 in člen 12(4)), začnejo veljati 17. decembra 2026.
+3. Druge določbe, spremenjene tokrat (člen 3(4), člen 4(2) in (4), člen 5, člen 6, člen 9-2, člen 10 in člen 12(4)), začnejo veljati 17. decembra 2026.
 4. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sl.md
