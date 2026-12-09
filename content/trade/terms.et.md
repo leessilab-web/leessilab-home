@@ -12,15 +12,19 @@ Käesolevad tingimused sätestavad LEESSI LAB-i (이씨연구실, edaspidi „Et
 4. „Haldur“ – Ettevõtte määratud isik, kes kontrollib müüjaid ja tooteid.
 5. „Sihtkoha kogukulu teave“ – Teenuses kuvatavad tollimaksu, käibemaksu, veokulu ja tasude arvutused ning impordi- ja ekspordinõuete märkused.
 6. „Postitused“ – liikmete üleslaaditud tooteteave, fotod, dokumendid ja sõnumid.
+7. „Platvormil kohatud ostja“: ostja, kes viidi müüjaga esmakordselt kokku Teenuse hinnapäringuvestluse (hinnapäring või sõnumid), Teenuse kaudu saadetud hinnapakkumise või eelnevalt kantud tootjate kataloogi kaudu edastatud hinnapäringu kaudu.
+8. „Müüja enda ostja“: ostja, keda müüja juba tundis ja kellega ta kauples väljaspool Teenust ning kelle jaoks müüja lõi ekspordijuhtumi ilma Teenuse hinnapäringuvestluse või hinnapakkumiseta.
+9. „Edutasu“: tasu, mille müüja maksab Ettevõttele pärast platvormil kohatud ostjaga tehtud tehingu eest makse saamist (artikkel 6-2).
 
 ## Artikkel 3 (Jõustumine ja muudatused)
 1. Käesolevad tingimused avaldatakse registreerimiskuval ja veebisaidil ning need jõustuvad, kui liige nendega nõustub. Taotluse korral saadab Ettevõte tingimuste koopia e-postiga ja selgitab olulisi tingimusi.
 2. Tingimuste muutmisel teatab Ettevõte muudatustest ja jõustumiskuupäevast 7 päeva ette (30 päeva ette, kui muudatus on liikmetele ebasoodne). Ebasoodsatest muudatustest teatatakse ka e-postiga.
 3. Liige, kes muudetud tingimustega ei nõustu, võib oma konto enne jõustumiskuupäeva sulgeda.
+4. Ettevõte registreerib Tingimuste versiooni (teatavakstegemise kuupäev), millega liige nõustus, ja Privaatsuspoliitika versiooni, mida talle registreerumisel näidati, ning aja.
 
 ## Artikkel 4 (Registreerumine)
 1. Liikmed registreeruvad e-posti aadressiga ja valivad, kas nad on müüjad või ostjad. Halduri õigusi ei ole võimalik registreerumise teel saada.
-2. Müüjad peavad esitama liitumisteabe, näiteks oma ettevõtja registreerimisnumbri. Ettevõte kontrollib seda Korea Riikliku Maksuameti ettevõtja staatuse teenuse, avalike registrite ja esitatud dokumentide alusel. Enne seda kontrolli ei saa tooteid avaldada.
+2. Müüjad peavad esitama liitumisteabe, näiteks oma ettevõtja registreerimisnumbri. Ettevõte kontrollib seda Korea Riikliku Maksuameti ettevõtja staatuse teenuse, avalike registrite ja esitatud dokumentide alusel. Enne seda kontrolli ei saa tooteid avaldada. Kui Riiklik Maksuamet näitab ettevõtja tegevuse peatatuks või lõpetatuks, lükatakse liitumine automaatselt tagasi ja liige võib e-kirjaga paluda uut kontrolli.
 3. Ettevõte võib keelduda liikmesusest või selle tühistada, kui kasutatakse valeteavet või teise isiku andmeid.
 
 ## Artikkel 5 (Teenus)
@@ -28,11 +32,33 @@ Käesolevad tingimused sätestavad LEESSI LAB-i (이씨연구실, edaspidi „Et
 2. Ostjate hinnapäringud ning sõnumid müüjate ja ostjate vahel
 3. Sihtkoha kogukulu teave ning riikide impordi- ja ekspordinõuded
 4. Ekspordi- ja impordijuhtumite haldamine (tingimused, dokumendid, ekspordideklaratsioon, saadetis, maksete andmed)
-5. Tehisintellekti assistent (tootekirjelduste ja hinnapäringute mustandite koostamine)
+5. Tehisintellekti funktsioonid (tehisintellekti assistendi vestlus; tootekirjelduste, hinnapakkumise vastuste ja ekspordijuhtumi dokumentide lugemise mustandid; tõlkimine)
 6. E-posti teavitused
+7. Eelnevalt kantud tootjate kataloogi sirvimine ja haldurite poolt ostjate hinnapäringute edastamine selles olevatele ettevõtetele (artikkel 9-2)
 
 ## Artikkel 6 (Ettevõtte roll)
-Ettevõte pakub platvormi, kus müüjad ja ostjad üksteist leiavad ja omavahel suhtlevad. **Ettevõte ei ole ühegi müügilepingu pool.** Toote kvaliteedi, tarne, maksete, tollideklaratsioonide ja tollivormistuse eest vastutavad tehingu pooled.
+Ettevõte pakub platvormi, kus müüjad ja ostjad üksteist leiavad ja omavahel suhtlevad. **Ettevõte ei ole ühegi müügilepingu pool.** Toote kvaliteedi, tarne, maksete, tollideklaratsioonide ja tollivormistuse eest vastutavad tehingu pooled. Ostja maksab müüjale otse; maksed ei liigu läbi Ettevõtte.
+
+## Artikkel 6-2 (Edutasu)
+1. Ostjad kasutavad Teenust tasuta. Müüjate jaoks on registreerumine, liitumise kontroll, toodete avaldamine, hinnapäringuvestlused ja ekspordijuhtumite haldamine samuti tasuta.
+2. Kui müüja on saanud platvormil kohatud ostjaga tehtud tehingu eest täieliku makse, maksab müüja selle tehingu eest Ettevõttele edutasu. Müüja enda ostjatega tehtud tehingute eest tasu ei võeta ja need ei lähe arvesse lõikes 3 nimetatud 3 tasuta tehingu hulka.
+3. Tasu on:
+- iga müüjaettevõtte esimesed 3 tehingut platvormil kohatud ostjatega: tasuta
+- seejärel esimene tehing konkreetse ostjaga: 1% tehingu summast
+- sama ostjaga tehtud teine ja järgmised tehingud: 0,5% tehingu summast
+- vähemalt 20 USD ja kuni 2000 USD tehingu kohta ning kokku kuni 3000 USD müüjaettevõtte kohta kalendriaastas (1. jaanuarist 31. detsembrini)
+4. „Tehingu summa“ on selle ekspordijuhtumi kaubaarvel olevate kaupade (saadetud kaubad) väärtus, ümber arvestatud USA dollariteks ametliku vahetuskursi alusel tasuarve väljastamise kuupäeval.
+5. Enne tasu nõudmist kinnitab Ettevõte tehingu tõendite abil, näiteks ekspordideklaratsiooni vastuvõtmine ja saatmisandmed, ostja kinnitus makse ja kauba kättesaamise kohta ning link vestlusele Teenuses. Seda, kas ostja on platvormil kohatud ostja, hinnatakse nende tõendite alusel; kui Ettevõte parandab Teenuse hinnangut, teatab ta müüjale põhjuse. Kui müüja esitab andmed, mis näitavad, et ta kauples selle ostjaga või oli temaga kontaktis enne Teenusega liitumist (lepingud, arved, e-kirjad jms), kontrollib Ettevõte neid ja kohtleb ostjat müüja enda ostjana.
+6. Tasuarved väljastatakse Korea vonnides, käibemaks kaasa arvatud, rakenduse kuval „Tasud ja arved“. Kuni Ettevõte on lihtsustatud korras käibemaksukohustuslane, väljastab ta kviitungeid; kui temast saab tavakorras käibemaksukohustuslane, väljastab ta maksuarveid.
+7. Müüja maksab pangaülekandega või sularahamaksena arvel näidatud Ettevõtte kontole 14 päeva jooksul arve väljastamisest. Müüja, kes arvega ei nõustu, võib esitada vastuväite e-kirjaga 14 päeva jooksul arve kättesaamisest ning Ettevõte kontrollib seda ja vastab.
+8. Kui tasu on tähtajaks maksmata, teavitab Ettevõte müüjat ja määrab uue tähtaja; kui see jääb maksmata üle 30 päeva, võib Ettevõte artikli 12 alusel piirata uusi hinnapäringuvestlusi ja toodete avaldamist.
+9. Kui Ettevõte muudab tasumäärasid, piirmäärasid või tasuta tehingute arvu, teatab ta sellest rakenduses ja veebisaidil ning e-kirjaga vähemalt 30 päeva enne jõustumist. Tehingute puhul, mille hinnapakkumisega ostja nõustus enne jõustumiskuupäeva, kohaldatakse varasemaid määrasid.
+
+## Artikkel 6-3 (Väljaspool Teenust tehtud tehingud)
+1. Kui müüja sõlmib 12 kuu jooksul pärast platvormil kohatud ostjaga esmakordset kokkuviimist selle ostjaga tehingu väljaspool Teenust, kuulub ka see tehing edutasu alla. Müüja peab selle Teenuses ekspordijuhtumina registreerima või sellest Ettevõtet teavitama.
+2. Kui on kahtlus väljaspool Teenust tehtud tehingus, näiteks sellepärast, et hinnapakkumisele ei järgne pikka aega ekspordijuhtumit, võib Ettevõte paluda müüjal seda kinnitada ning müüja peab vastama heas usus.
+3. Kui teatamata jäetud väljaspool Teenust tehtud tehing leiab kinnitust, võib Ettevõte nõuda selle eest edutasu ja piirata kasutust artikli 12 alusel.
+4. Väljaspool Teenust sõlmitud tehingud, mis tehti rohkem kui 12 kuud pärast esmakordset kokkuviimist, ei kuulu kohaldamisalasse. Ostjatel ei ole selle artikli alusel kohustusi.
 
 ## Artikkel 7 (Ettevõtte kohustused ja Teenuse muudatused)
 1. Ettevõte järgib kohaldatavaid õigusakte ja käesolevaid tingimusi ning püüab osutada Teenust usaldusväärselt. Isikuandmeid kaitstakse privaatsuspoliitika kohaselt.
@@ -52,10 +78,15 @@ Ettevõte pakub platvormi, kus müüjad ja ostjad üksteist leiavad ja omavahel 
 3. Tegelikud tollimaksud, maksud ja veokulud määratakse tollimaaklerite ja ekspediitorite hinnapakkumiste ning tolli otsustega. Liikmed peavad need enne tehingut kinnitama.
 4. Ettevõte ei vastuta kahju eest, mis tuleneb sihtkoha kogukulu teabe erinevusest tegelikest kuludest, välja arvatud juhul, kui selle on põhjustanud Ettevõtte tahtlus või raske hooletus.
 
+## Artikkel 9-2 (Eelnevalt kantud tootjate kataloog)
+1. Eelnevalt kantud tootjate kataloog on avalike asutuste avaldatud andmete põhjal koostatud Korea tootjate loend (Korea Industrial Complex Corporationi tehaseregistri andmed ja National Pension Service'i töökohaandmed). Selles olevad ettevõtted ei ole Teenuse liikmed ega ettevõtted, mida Ettevõte on kontrollinud või millega ta on partnerlussuhtes. Ettevõte ei taga kataloogi õigsust ega nende ettevõtete kvaliteeti ega krediidivõimet.
+2. Kui ostja palub kataloogis olevalt ettevõttelt hinnapakkumist, edastab haldur päringu sellele ettevõttele ükshaaval, telefoni teel, ettevõtte veebisaidi päringuvormi kaudu või muul sarnasel viisil. Ettevõte võib vastata hilja või mitte üldse. Ostja võib saata kuni 10 päringut päevas ja ühe päringu samale ettevõttele iga 30 päeva järel.
+3. Kui kataloogis olev ettevõte palub end eemaldada, eemaldab Ettevõte ta kohe. Kuidas seda paluda, on sätestatud Privaatsuspoliitika artiklis 1-2.
+
 ## Artikkel 10 (Tehisintellekti funktsioonid)
-1. Tehisintellekti assistent ja dokumentide lugemine kasutavad välist tehisintellekti teenusepakkujat (Anthropic). Ettevõte märgistab tehisintellekti loodud vastused ja mustandid ekraanil.
-2. Tehisintellekti vastused võivad olla ekslikud; liikmed peavad neid enne kasutamist kontrollima.
-3. Dokumentide lugemine abistab halduri kontrolli ega määra dokumentide ehtsust. Liitumise heakskiitmist või tagasilükkamist ei otsusta kunagi üksnes tehisintellekt; lõpliku otsuse teeb haldur.
+1. Tehisintellekti funktsioonid kasutavad välist tehisintellekti teenusepakkujat (Anthropic). Mida iga funktsioon saadab, on sätestatud Privaatsuspoliitika artiklis 3-2. Ettevõte märgistab tehisintellekti loodud vastused, mustandid ja loetud väärtused ekraanil.
+2. Tehisintellekti vastused võivad olla ekslikud; liikmed peavad neid enne kasutamist kontrollima. Tehisintellekti täidetud väljad salvestatakse alles pärast seda, kui liige on need kinnitanud või vajutanud nuppu [Rakenda].
+3. Dokumentide lugemine ei määra dokumendi ehtsust (kas dokument on võltsitud). Ettevõtja registreerimistunnistus kontrollitakse automaatselt ainult siis, kui tehisintellekti loetud väärtused ühtivad Riikliku Maksuameti tulemusega ja on märke, et taotleja tegelikult ettevõtet kontrollib; kui midagi ei ühti, vaatab selle üle haldur. Liitumise heakskiitmist või tagasilükkamist ei otsusta kunagi üksnes tehisintellekt.
 
 ## Artikkel 11 (Liikme kohustused)
 1. Esitada õiget teavet ja hoida seda ajakohasena.
@@ -72,12 +103,13 @@ See ei hõlma otsingumootoreid, mis loevad avalikke lehti nende kuvamiseks otsin
 1. Kui liige rikub käesolevaid tingimusi või seadust, võib Ettevõte teha hoiatuse, eemaldada tooted avaldamiselt, peatada kasutamise või lõpetada liikmesuse. Peatatud müüja tooted peidetakse ostjate eest.
 2. Ettevõte teatab põhjusest ja kestusest ette. Kiireloomulistel juhtudel, näiteks pettuse või ebaseaduslike toodete korral, võib Ettevõte esmalt piirata ja teatada sellest viivitamata tagantjärele.
 3. Liige võib esitada vastuväite e-postiga 14 päeva jooksul teate saamisest. Kui vastuväide on põhjendatud, tühistab Ettevõte piirangu viivitamata.
-4. Liikmed võivad igal ajal lahkuda. Seejärel käsitletakse isikuandmeid privaatsuspoliitika kohaselt.
+4. Liikmed võivad oma konto igal ajal sulgeda rakenduse konto kuval, kinnitades oma praeguse parooli. Kui aga on lõpetamata ekspordijuhtumeid või tellimusi, vastu võetud hinnapakkumisi, millest pole saanud tellimust, või tasumata edutasusid, saab liige konto sulgeda pärast nende lõpetamist või tühistamist. Isegi siis võib liige alati nõuda juurdepääsu oma isikuandmetele, nende parandamist, kustutamist või töötlemise peatamist.
+5. Pärast konto sulgemist käsitletakse isikuandmeid Privaatsuspoliitika artikli 4-2 kohaselt. Vastaspoolega juba vahetatud tehinguandmeid ja edutasu andmeid säilitatakse kehtestatud tähtaja jooksul, nagu seadus nõuab ja vastaspoole kaitseks. Konto sulgemine ei vabasta kohustusest maksta edutasusid, mis tekkisid enne seda.
 
 ## Artikkel 13 (Vastutuse piiramine)
 1. Ettevõte ei vastuta Teenuse osutamata jätmise eest tema kontrolli alt väljas olevatel põhjustel, nagu loodusõnnetused, sõda või väliste teenuste (serverid, tehisintellekt, e-post, avalike asutuste päringud) katkestused, välja arvatud juhul, kui Ettevõte on süüdi.
 2. Ettevõttel ei ole kohustust sekkuda liikmetevahelistesse tehingutesse ega vaidlustesse, kuid ta võib vaidluse lahendamiseks esitada tema valduses olevaid andmeid seadusega lubatud ulatuses.
-3. Tasuta osutatavate teenuste puhul ei vastuta Ettevõte kahju eest, välja arvatud juhul, kui selle on põhjustanud tema tahtlus või raske hooletus.
+3. Funktsioonide puhul, mida Ettevõte pakub tasuta (ostjate Teenuse kasutamine, kohaletoimetatud hinna (landed cost) teave, tehisintellekti funktsioonid, eelnevalt kantud tootjate kataloog jms), ei vastuta Ettevõte kahju eest, välja arvatud juhul, kui selle on põhjustanud tema tahtlus või raske hooletus. Ka tehingutes, mille eest ta saab edutasu, ei ole Ettevõte artikli 6 kohaselt müügilepingu pool ega vastuta toote kvaliteedi, tarne ega makse eest.
 4. Liige, kes rikub käesolevaid tingimusi või seadust ja põhjustab Ettevõttele või teistele liikmetele kahju, peab selle kahju hüvitama.
 
 ## Artikkel 14 (Kohaldatav õigus ja kohtualluvus)
@@ -89,3 +121,9 @@ Käesolevad tingimused jõustuvad 2026-12-04.
 
 ## Lisa (teatavaks tehtud 2026-12-08)
 Artikli 11 lõige 5 (automatiseeritud kogumise keeld; tehisintellekti treenimiseks või konkureerivate teenuste jaoks kasutamise keeld) jõustub 2027-01-08. Liikmete suhtes, kes registreeruvad 2026-12-08 või hiljem, kohaldatakse seda alates registreerumise kuupäevast.
+
+## Lisa (teatavaks tehtud 9. detsembril 2026)
+1. Artikli 2 lõiked 7–9, artikkel 6-2 (Edutasu), artikkel 6-3 (Väljaspool Teenust tehtud tehingud), artikli 12 lõike 5 viimane lause ja artikli 13 lõige 3 jõustuvad 9. jaanuaril 2027. Liikmete suhtes, kes registreeruvad 9. detsembril 2026 või hiljem, kohaldatakse neid alates registreerumise kuupäevast.
+2. Müüjate puhul, kes registreerusid enne lõikes 1 nimetatud jõustumiskuupäeva, ei võeta edutasu tehingute eest, mille puhul ostja täielik makse saadi enne seda kuupäeva. Ostjate puhul, kes viidi kokku enne seda kuupäeva, arvestatakse artiklis 6-3 nimetatud 12 kuud sellest kuupäevast.
+3. Teised sel korral muudetud sätted (artikli 3 lõige 4, artikli 4 lõige 2, artikkel 5, artikkel 6, artikkel 9-2, artikkel 10 ja artikli 12 lõige 4) jõustuvad 16. detsembril 2026.
+4. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.et.md

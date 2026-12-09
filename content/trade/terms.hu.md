@@ -12,15 +12,19 @@ Jelen Feltételek meghatározzák a LEESSI LAB (이씨연구실, a „Társaság
 4. „Üzemeltető”: a Társaság által az eladók és termékek ellenőrzésére kijelölt személy.
 5. „Beszerzési költségre vonatkozó információ”: a Szolgáltatás által megjelenített vám-, ÁFA-, fuvardíj- és díjszámítások, valamint az import/export követelményekre vonatkozó megjegyzések.
 6. „Bejegyzések”: a tagok által feltöltött termékinformációk, fényképek, dokumentumok és üzenetek.
+7. „A platformon megismert vevő”: olyan vevő, akit az eladóval először a Szolgáltatáson belüli árajánlati beszélgetés (árajánlatkérés vagy üzenetek), a Szolgáltatáson keresztül küldött árajánlat, vagy a listázás előtti gyártói jegyzéken keresztül továbbított árajánlatkérés hozott kapcsolatba.
+8. „Az eladó saját vevője”: olyan vevő, akit az eladó már ismert, és akivel a Szolgáltatáson kívül kereskedett, és akinek az eladó a Szolgáltatáson belüli árajánlati beszélgetés vagy árajánlat nélkül hozott létre exportügyet.
+9. „Sikerdíj”: az a díj, amelyet az eladó a platformon megismert vevővel kötött ügylet ellenértékének kézhezvétele után fizet a Társaságnak (6-2. cikk).
 
 ## 3. cikk (Hatály és módosítások)
 1. Jelen Feltételek a regisztrációs képernyőn és a weboldalon kerülnek közzétételre, és a tag általi elfogadással lépnek hatályba. Kérésre a Társaság e-mailben megküldi azok egy példányát, és elmagyarázza a lényeges feltételeket.
 2. A Feltételek módosítása esetén a Társaság a módosításokat és a hatálybalépés napját 7 nappal előre (a tagokra hátrányos módosítás esetén 30 nappal előre) közzéteszi. A hátrányos módosításokat e-mailben is megküldi.
 3. Az a tag, aki nem fogadja el a módosított Feltételeket, a hatálybalépés napja előtt megszüntetheti fiókját.
+4. A Társaság nyilvántartja, hogy a tag a regisztrációkor a Feltételek melyik verzióját (közzétételi dátum) fogadta el és az Adatvédelmi Tájékoztató melyik verzióját mutatták meg neki, valamint ennek időpontját.
 
 ## 4. cikk (Regisztráció)
 1. A tagok e-mail-címmel regisztrálnak, és választanak, hogy eladóként vagy vevőként vesznek részt. Üzemeltetői jogosultság regisztrációval nem szerezhető.
-2. Az eladóknak be kell nyújtaniuk a belépéshez szükséges információkat, például üzleti regisztrációs számukat. A Társaság ezeket a Koreai Nemzeti Adóhivatal vállalkozási státusz szolgáltatásával, nyilvános nyilvántartásokkal és a benyújtott dokumentumokkal veti össze. Az ellenőrzés előtt termékek nem tehetők közzé.
+2. Az eladóknak be kell nyújtaniuk a belépéshez szükséges információkat, például üzleti regisztrációs számukat. A Társaság ezeket a Koreai Nemzeti Adóhivatal vállalkozási státusz szolgáltatásával, nyilvános nyilvántartásokkal és a benyújtott dokumentumokkal veti össze. Az ellenőrzés előtt termékek nem tehetők közzé. Ha a Nemzeti Adóhivatal szerint a vállalkozás felfüggesztett vagy megszűnt, a belépést automatikusan elutasítják, és a tag e-mailben kérheti az ismételt ellenőrzést.
 3. A Társaság megtagadhatja vagy visszavonhatja azt a tagságot, amely valótlan adatokat vagy más személy adatait használja.
 
 ## 5. cikk (A Szolgáltatás)
@@ -28,11 +32,33 @@ Jelen Feltételek meghatározzák a LEESSI LAB (이씨연구실, a „Társaság
 2. A vevők árajánlatkérései, valamint az eladók és vevők közötti üzenetek
 3. Beszerzési költségre vonatkozó információk és az egyes országok import/export követelményei
 4. Export- és importügyek kezelése (feltételek, dokumentumok, kiviteli nyilatkozat, szállítmány, fizetési nyilvántartások)
-5. MI-asszisztens (termékhirdetések és árajánlatkérések tervezetének elkészítése)
+5. MI-funkciók (MI-asszisztens csevegés; termékhirdetések, árajánlati válaszok tervezetei és exportügyi dokumentumok kiolvasása; fordítás)
 6. E-mail-értesítések
+7. A listázás előtti gyártói jegyzék böngészése, valamint az, hogy az üzemeltetők a vevők árajánlatkéréseit továbbítják a jegyzékben szereplő vállalkozásoknak (9-2. cikk)
 
 ## 6. cikk (A Társaság szerepe)
-A Társaság olyan platformot biztosít, amelyen az eladók és a vevők megtalálhatják egymást és kapcsolatba léphetnek egymással. **A Társaság egyetlen adásvételi szerződésben sem szerződő fél.** A termék minőségéért, a szállításért, a fizetésért, a vámáru-nyilatkozatokért és a vámkezelésért a kereskedelmi felek felelnek.
+A Társaság olyan platformot biztosít, amelyen az eladók és a vevők megtalálhatják egymást és kapcsolatba léphetnek egymással. **A Társaság egyetlen adásvételi szerződésben sem szerződő fél.** A termék minőségéért, a szállításért, a fizetésért, a vámáru-nyilatkozatokért és a vámkezelésért a kereskedelmi felek felelnek. A vevő közvetlenül az eladónak fizet; a kifizetések nem a Társaságon keresztül történnek.
+
+## 6-2. cikk (Sikerdíj)
+1. A vevők a Szolgáltatást díjmentesen használják. Az eladók számára a regisztráció, a belépési ellenőrzés, a termékek közzététele, az árajánlati beszélgetések és az exportügyek kezelése szintén díjmentes.
+2. Ha az eladó a platformon megismert vevővel kötött ügylet teljes ellenértékét megkapta, az adott ügyletért sikerdíjat fizet a Társaságnak. Az eladó saját vevőivel kötött ügyletek után nincs díj, és ezek nem számítanak bele a 3. pont szerinti 3 díjmentes ügyletbe.
+3. A díj:
+- az egyes eladó vállalkozások platformon megismert vevőkkel kötött első 3 ügylete: díjmentes
+- ezt követően az adott vevővel kötött első ügylet: az ügyletérték 1%-a
+- ugyanazzal a vevővel kötött második és további ügyletek: az ügyletérték 0,5%-a
+- ügyletenként legalább 20 USD és legfeljebb 2 000 USD, eladó vállalkozásonként pedig naptári évenként (január 1-jétől december 31-éig) legfeljebb 3 000 USD összesen
+4. Az „ügyletérték” az adott exportügy kereskedelmi számláján szereplő áruk (a szállított tételek) értéke, amelyet a díjszámla kiállításának napján érvényes hivatalos árfolyamon számítanak át amerikai dollárra.
+5. A díj felszámítása előtt a Társaság bizonyítékok alapján megerősíti az ügyletet, például a kiviteli nyilatkozat elfogadása és a szállítási nyilvántartások, a vevő fizetésről és az áru átvételéről szóló visszaigazolása, valamint a Szolgáltatáson belüli beszélgetéshez való kapcsolódás alapján. Azt, hogy egy vevő a platformon megismert vevő-e, e bizonyítékok alapján ítélik meg; ha a Társaság korrigálja a Szolgáltatás megállapítását, az okot közli az eladóval. Ha az eladó olyan nyilvántartásokat (szerződések, számlák, e-mailek stb.) nyújt be, amelyek szerint a Szolgáltatáshoz való csatlakozása előtt kereskedett az adott vevővel vagy kapcsolatban állt vele, a Társaság ellenőrzi azokat, és a vevőt az eladó saját vevőjeként kezeli.
+6. A díjszámlákat koreai vonban, ÁFÁ-val együtt, az alkalmazás „Díjak és számlák” képernyőjén állítják ki. Amíg a Társaság egyszerűsített ÁFA-alany, nyugtát állít ki; amint általános ÁFA-alannyá válik, adószámlát állít ki.
+7. Az eladó a számlán megjelölt társasági számlára, banki átutalással vagy készpénzes befizetéssel, a kiállítástól számított 14 napon belül fizet. Az az eladó, aki nem ért egyet a számlával, annak kézhezvételétől számított 14 napon belül e-mailben kifogást emelhet, és a Társaság ellenőrzi azt és válaszol.
+8. Ha a díjat a határidőig nem fizetik meg, a Társaság értesíti az eladót és új határidőt ad; ha az 30 napnál tovább is kifizetetlen marad, a Társaság a 12. cikk alapján korlátozhatja az új árajánlati beszélgetéseket és a termékek közzétételét.
+9. Ha a Társaság módosítja a díjszabást, a felső határokat vagy a díjmentes ügyletek számát, a módosítást legalább 30 nappal a hatálybalépés előtt közzéteszi az alkalmazásban és a weboldalon, és e-mailben is megküldi. Azokat az ügyleteket, amelyek árajánlatát a vevő a hatálybalépés előtt elfogadta, a korábbi díjszabás szerint számítják fel.
+
+## 6-3. cikk (A Szolgáltatáson kívüli ügyletek)
+1. Ha az eladó a platformon megismert vevővel való első kapcsolatfelvételtől számított 12 hónapon belül a Szolgáltatáson kívül köt ügyletet az adott vevővel, erre az ügyletre is a sikerdíj vonatkozik. Az eladónak azt exportügyként regisztrálnia kell a Szolgáltatásban, vagy tájékoztatnia kell róla a Társaságot.
+2. Ha a Szolgáltatáson kívüli ügylet gyanúja merül fel, például mert egy árajánlatot hosszú ideig nem követ exportügy, a Társaság megerősítést kérhet az eladótól, és az eladó köteles jóhiszeműen válaszolni.
+3. Ha be nem jelentett, a Szolgáltatáson kívüli ügylet beigazolódik, a Társaság felszámíthatja rá a sikerdíjat, és a 12. cikk alapján korlátozhatja a használatot.
+4. Az első kapcsolatfelvételtől számított 12 hónapnál később, a Szolgáltatáson kívül megkötött ügyletekre e cikk nem vonatkozik. A vevőknek e cikk alapján nincsenek kötelezettségeik.
 
 ## 7. cikk (A Társaság kötelezettségei és a Szolgáltatás módosítása)
 1. A Társaság betartja az alkalmazandó jogszabályokat és jelen Feltételeket, és törekszik a Szolgáltatás megbízható nyújtására. A személyes adatok védelme az Adatvédelmi Tájékoztató szerint történik.
@@ -52,10 +78,15 @@ A Társaság olyan platformot biztosít, amelyen az eladók és a vevők megtal�
 3. A tényleges vámokat, adókat és fuvardíjakat a vámügynökök és szállítmányozók árajánlatai, valamint a vámhatósági döntések határozzák meg. A tagoknak ezeket a kereskedelmi ügylet előtt meg kell erősíteniük.
 4. A Társaság nem felel az abból eredő károkért, hogy a beszerzési költségre vonatkozó információ eltér a tényleges költségektől, kivéve, ha azt a Társaság szándékos magatartása vagy súlyos gondatlansága okozta.
 
+## 9-2. cikk (A listázás előtti gyártói jegyzék)
+1. A listázás előtti gyártói jegyzék a közintézmények által közzétett adatokból (a Koreai Ipari Parkok Társasága gyárnyilvántartási adatai és a Nemzeti Nyugdíjszolgálat munkahelyi adatai) összeállított koreai gyártók listája. A jegyzékben szereplő vállalkozások nem tagjai a Szolgáltatásnak, és nem olyan vállalkozások, amelyeket a Társaság ellenőrzött vagy amelyekkel együttműködik. A Társaság nem vállal felelősséget a jegyzék pontosságáért, sem a vállalkozások minőségéért vagy hitelképességéért.
+2. Ha egy vevő a jegyzékben szereplő vállalkozástól kér árajánlatot, az üzemeltető egyenként továbbítja a kérést az adott vállalkozásnak telefonon, a vállalkozás weboldalán lévő megkeresési űrlapon vagy hasonló módon. A vállalkozás késve vagy egyáltalán nem válaszolhat. A vevő naponta legfeljebb 10 kérést küldhet, és ugyanahhoz a vállalkozáshoz 30 naponta egy kérést.
+3. Ha a jegyzékben szereplő vállalkozás kéri a törlését, a Társaság azonnal törli. A kérés módját az Adatvédelmi Tájékoztató 1-2. cikke tartalmazza.
+
 ## 10. cikk (MI-funkciók)
-1. Az MI-asszisztens és a dokumentumolvasás külső MI-szolgáltatót (Anthropic) vesz igénybe. A Társaság a képernyőn megjelöli az MI által generált válaszokat és tervezeteket.
-2. Az MI válaszai tévesek lehetnek; a tagoknak felhasználás előtt ellenőrizniük kell azokat.
-3. A dokumentumolvasás az üzemeltetői ellenőrzést segíti, és nem dönt a hitelességről. A belépés jóváhagyásáról vagy elutasításáról soha nem kizárólag az MI dönt; a végső döntést az üzemeltető hozza meg.
+1. Az MI-funkciók külső MI-szolgáltatót (Anthropic) vesznek igénybe. Hogy az egyes funkciók mit küldenek, azt az Adatvédelmi Tájékoztató 3-2. cikke tartalmazza. A Társaság a képernyőn megjelöli az MI által generált válaszokat, tervezeteket és kiolvasott értékeket.
+2. Az MI válaszai tévesek lehetnek; a tagoknak felhasználás előtt ellenőrizniük kell azokat. Az MI által kitöltött mezők csak azután kerülnek mentésre, hogy a tag megerősíti azokat vagy megnyomja az [Alkalmaz] gombot.
+3. A dokumentumolvasás nem állapítja meg a hitelességet (azt, hogy a dokumentum hamisított-e). Az üzleti regisztrációs igazolást csak akkor ellenőrzik automatikusan, ha az MI által kiolvasott értékek egyeznek a Nemzeti Adóhivatal eredményével, és van jele annak, hogy a jelentkező valóban irányítja a vállalkozást; ha bármi nem egyezik, üzemeltető vizsgálja meg. A belépés jóváhagyásáról vagy elutasításáról soha nem kizárólag az MI dönt.
 
 ## 11. cikk (A tagok kötelezettségei)
 1. Pontos információkat kell megadni, és azokat naprakészen kell tartani.
@@ -66,18 +97,19 @@ A Társaság olyan platformot biztosít, amelyen az eladók és a vevők megtal�
 - A Szolgáltatás automatizált eszközökkel (crawlerek, scraperek, botok, MI-ügynökök és hasonlók) történő elérése, illetve tartalmának (termék- és beszállítói információk, a vámra, a fuvardíjra és a beszerzési költségre vonatkozó eredmények, piaci statisztikák, képernyő-elrendezések) gyűjtése vagy másolása
 - Az összegyűjtött tartalom felhasználása mesterséges intelligencia tanító- vagy értékelési adataként, illetve versengő szolgáltatás létrehozására vagy üzemeltetésére
 - A hozzáférési korlátozások (robots.txt, blokkoló oldalak, lekérdezési korlátok és hasonlók) megkerülése
-Ez nem terjed ki arra, ha keresőmotorok a nyilvános oldalakat a keresési találatok között való megjelenítés céljából olvassák be, sem arra, ha a tagok saját kereskedelmi nyilvántartásaikat töltik le. (Hatályos: 2027-01-08-tól)
+Ez nem terjed ki arra, ha keresőmotorok a nyilvános oldalakat a keresési találatok között való megjelenítés céljából olvassák be, sem arra, ha a tagok saját kereskedelmi nyilvántartásaikat töltik le. (Hatályos: 2027. január 8-tól)
 
 ## 12. cikk (Korlátozások és megszüntetés)
 1. Ha egy tag megsérti jelen Feltételeket vagy a jogszabályokat, a Társaság figyelmeztetést adhat, visszavonhatja a termékek közzétételét, felfüggesztheti a használatot vagy megszüntetheti a tagságot. A felfüggesztett eladó termékei a vevők elől rejtve maradnak.
 2. A Társaság az okot és az időtartamot előre közli. Sürgős esetekben, például csalás vagy jogellenes termékek esetén, előbb korlátozhat, és utólag haladéktalanul értesít.
 3. A tag az értesítéstől számított 14 napon belül e-mailben kifogást emelhet. Ha a kifogás megalapozott, a Társaság a korlátozást azonnal feloldja.
-4. A tagok bármikor kiléphetnek. A személyes adatok kezelése ezt követően az Adatvédelmi Tájékoztató szerint történik.
+4. A tagok bármikor megszüntethetik fiókjukat az alkalmazás fiókképernyőjén, jelenlegi jelszavuk megerősítésével. Ha azonban befejezetlen exportügyek vagy megrendelések, megrendeléssé még nem vált elfogadott árajánlatok, vagy ki nem fizetett sikerdíjak vannak, a tag a fiókot ezek befejezése vagy lemondása után szüntetheti meg. Ilyenkor is mindig kérheti személyes adatai hozzáférését, helyesbítését, törlését vagy kezelésük felfüggesztését.
+5. A fiók megszüntetése után a személyes adatok kezelése az Adatvédelmi Tájékoztató 4-2. cikke szerint történik. A partnerrel már kicserélt ügyleti nyilvántartásokat és a sikerdíj-nyilvántartásokat a jogszabályi előírások és a partner védelme érdekében a meghatározott ideig megőrzik. A fiók megszüntetése nem szünteti meg a megszüntetés előtt keletkezett sikerdíjak megfizetésének kötelezettségét.
 
 ## 13. cikk (A felelősség korlátozása)
 1. A Társaság nem felel a Szolgáltatás nyújtásának elmaradásáért, ha az ellenőrzési körén kívül eső okra, például természeti katasztrófára, háborúra vagy külső szolgáltatások (szerverek, MI, e-mail, közhivatali lekérdezések) kiesésére vezethető vissza, kivéve, ha a Társaság hibás.
 2. A Társaságnak nem kötelessége beavatkozni a tagok közötti ügyletekbe vagy jogvitákba, de a jogszabályok által megengedett mértékben a jogvita rendezése érdekében rendelkezésre bocsáthatja a birtokában lévő nyilvántartásokat.
-3. Az ingyenesen nyújtott szolgáltatások tekintetében a Társaság nem felel a károkért, kivéve, ha azokat szándékos magatartása vagy súlyos gondatlansága okozta.
+3. Az ingyenesen nyújtott funkciók (a vevők Szolgáltatás-használata, beszerzési költségre vonatkozó információ, MI-funkciók, a listázás előtti gyártói jegyzék stb.) tekintetében a Társaság nem felel a károkért, kivéve, ha azokat szándékos magatartása vagy súlyos gondatlansága okozta. Azon ügyletek esetében is, amelyekért sikerdíjat kap, a Társaság a 6. cikk szerint nem szerződő fél az adásvételi szerződésben, és nem felel a termék minőségéért, a szállításért vagy a fizetésért.
 4. Az a tag, aki megsérti jelen Feltételeket vagy a jogszabályokat, és ezzel kárt okoz a Társaságnak vagy más tagoknak, köteles e kárt megtéríteni.
 
 ## 14. cikk (Irányadó jog és joghatóság)
@@ -85,7 +117,13 @@ Ez nem terjed ki arra, ha keresőmotorok a nyilvános oldalakat a keresési tal�
 2. A Társaság és a tag közötti jogvitákat a koreai Polgári Perrendtartási Törvény szerint illetékes bíróság bírálja el. Ha a tag vállalkozás, első fokon a Suwoni Kerületi Bíróság (Suwon District Court) illetékes.
 
 ## Záradék
-Jelen Feltételek 2026-12-04-én lépnek hatályba.
+Jelen Feltételek 2026. december 4-én lépnek hatályba.
 
-## Záradék (közzétéve: 2026-12-08)
-A 11. cikk 5. pontja (az automatizált gyűjtés tilalma; az MI tanítására vagy versengő szolgáltatásokhoz való felhasználás tilalma) 2027-01-08-án lép hatályba. Azokra a tagokra, akik 2026-12-08-án vagy azt követően regisztrálnak, a regisztráció napjától alkalmazandó.
+## Záradék (közzétéve: 2026. december 8.)
+A 11. cikk 5. pontja (az automatizált gyűjtés tilalma; az MI tanítására vagy versengő szolgáltatásokhoz való felhasználás tilalma) 2027. január 8-án lép hatályba. Azokra a tagokra, akik 2026. december 8-án vagy azt követően regisztrálnak, a regisztráció napjától alkalmazandó.
+
+## Záradék (közzétéve: 2026. december 9.)
+1. A 2. cikk 7–9. pontja, a 6-2. cikk (Sikerdíj), a 6-3. cikk (A Szolgáltatáson kívüli ügyletek), a 12. cikk 5. pontjának utolsó mondata és a 13. cikk 3. pontja 2027. január 9-én lép hatályba. Azokra a tagokra, akik 2026. december 9-én vagy azt követően regisztrálnak, a regisztráció napjától alkalmazandók.
+2. Azoknál az eladóknál, akik az 1. pont szerinti hatálybalépés előtt regisztráltak, nem számítanak fel sikerdíjat azokra az ügyletekre, amelyek teljes ellenértékét a vevőtől e dátum előtt megkapták. Azoknál a vevőknél, akikkel az első kapcsolatfelvétel e dátum előtt történt, a 6-3. cikkben szereplő 12 hónapot e dátumtól számítják.
+3. A jelen alkalommal módosított többi rendelkezés (a 3. cikk (4), a 4. cikk (2), az 5. cikk, a 6. cikk, a 9-2. cikk, a 10. cikk és a 12. cikk (4)) 2026. december 16-án lép hatályba.
+4. A jelen módosítás előtti Feltételek: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.hu.md

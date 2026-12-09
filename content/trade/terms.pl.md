@@ -12,15 +12,19 @@ Niniejszy Regulamin określa warunki i zasady korzystania z usługi LEESSI LAB (
 4. „Operator”: osoba wyznaczona przez Spółkę do weryfikacji sprzedawców i produktów.
 5. „Informacje o kosztach importu”: wyliczenia ceł, VAT, frachtu i opłat oraz uwagi dotyczące wymogów importowych i eksportowych prezentowane przez Usługę.
 6. „Treści”: informacje o produktach, zdjęcia, dokumenty i wiadomości zamieszczane przez członków.
+7. „Kupujący pozyskany na platformie”: kupujący, z którym sprzedawca po raz pierwszy nawiązał kontakt poprzez korespondencję ofertową w Usłudze (zapytanie ofertowe lub wiadomości), ofertę przesłaną za pośrednictwem Usługi lub zapytanie ofertowe przekazane za pośrednictwem katalogu producentów niezarejestrowanych w Usłudze.
+8. „Własny kupujący sprzedawcy”: kupujący, którego sprzedawca znał już wcześniej i z którym prowadził handel poza Usługą, i dla którego sprzedawca utworzył sprawę eksportową bez korespondencji ofertowej ani oferty w Usłudze.
+9. „Prowizja od sukcesu”: opłata, którą sprzedawca uiszcza na rzecz Spółki po otrzymaniu zapłaty za transakcję z kupującym pozyskanym na platformie (Artykuł 6-2).
 
 ## Artykuł 3 (Obowiązywanie i zmiany)
 1. Niniejszy Regulamin jest publikowany na ekranie rejestracji oraz na stronie internetowej i staje się wiążący z chwilą jego zaakceptowania przez członka. Na żądanie Spółka przesyła kopię pocztą elektroniczną i wyjaśnia istotne postanowienia.
 2. W przypadku zmiany Regulaminu Spółka ogłasza zmiany i datę ich wejścia w życie z 7-dniowym wyprzedzeniem (30-dniowym, jeżeli zmiana jest niekorzystna dla członków). Zmiany niekorzystne są dodatkowo przesyłane pocztą elektroniczną.
 3. Członek, który nie akceptuje zmienionego Regulaminu, może zamknąć konto przed datą wejścia zmian w życie.
+4. Spółka rejestruje wersję (datę ogłoszenia) Regulaminu zaakceptowanego przez członka oraz Polityki prywatności, która została mu przedstawiona przy rejestracji, a także czas akceptacji.
 
 ## Artykuł 4 (Rejestracja)
 1. Członkowie rejestrują się przy użyciu adresu e-mail i wybierają rolę sprzedawcy lub kupującego. Uprawnień operatora nie można uzyskać poprzez rejestrację.
-2. Sprzedawcy są zobowiązani przedłożyć informacje do weryfikacji wstępnej, takie jak numer rejestracyjny przedsiębiorcy. Spółka weryfikuje je w usłudze koreańskiej Krajowej Administracji Podatkowej (National Tax Service) dotyczącej statusu przedsiębiorcy, w rejestrach publicznych oraz na podstawie przedłożonych dokumentów. Przed zakończeniem tej weryfikacji produkty nie mogą zostać opublikowane.
+2. Sprzedawcy są zobowiązani przedłożyć informacje do weryfikacji wstępnej, takie jak numer rejestracyjny przedsiębiorcy. Spółka weryfikuje je w usłudze koreańskiej Krajowej Administracji Podatkowej (National Tax Service) dotyczącej statusu przedsiębiorcy, w rejestrach publicznych oraz na podstawie przedłożonych dokumentów. Przed zakończeniem tej weryfikacji produkty nie mogą zostać opublikowane. Jeżeli Krajowa Administracja Podatkowa wskazuje, że działalność przedsiębiorcy jest zawieszona lub zakończona, weryfikacja wstępna zostaje automatycznie odrzucona, a członek może wystąpić pocztą elektroniczną o ponowne sprawdzenie.
 3. Spółka może odmówić przyjęcia lub anulować członkostwo, przy którym posłużono się nieprawdziwymi informacjami lub danymi innej osoby.
 
 ## Artykuł 5 (Usługa)
@@ -28,11 +32,33 @@ Niniejszy Regulamin określa warunki i zasady korzystania z usługi LEESSI LAB (
 2. Zapytania ofertowe kupujących oraz wiadomości między sprzedawcami a kupującymi
 3. Informacje o kosztach importu oraz wymogach importowych i eksportowych poszczególnych krajów
 4. Zarządzanie sprawami eksportowymi i importowymi (warunki, dokumenty, zgłoszenie wywozowe, wysyłka, ewidencja płatności)
-5. Asystent AI (przygotowywanie projektów ofert produktów i zapytań ofertowych)
+5. Funkcje AI (rozmowa z asystentem AI; projekty ofert produktów i odpowiedzi na zapytania ofertowe oraz odczytywanie dokumentów spraw eksportowych; tłumaczenie)
 6. Powiadomienia e-mail
+7. Przeglądanie katalogu producentów niezarejestrowanych w Usłudze oraz przekazywanie przez operatorów zapytań ofertowych kupujących do ujętych w nim firm (Artykuł 9-2)
 
 ## Artykuł 6 (Rola Spółki)
-Spółka udostępnia platformę, na której sprzedawcy i kupujący mogą się odnaleźć i komunikować. **Spółka nie jest stroną żadnej umowy sprzedaży.** Za jakość produktów, dostawę, płatność, zgłoszenia celne i odprawę odpowiadają strony transakcji.
+Spółka udostępnia platformę, na której sprzedawcy i kupujący mogą się odnaleźć i komunikować. **Spółka nie jest stroną żadnej umowy sprzedaży.** Za jakość produktów, dostawę, płatność, zgłoszenia celne i odprawę odpowiadają strony transakcji. Kupujący płaci bezpośrednio sprzedawcy; płatności nie przechodzą przez Spółkę.
+
+## Artykuł 6-2 (Prowizja od sukcesu)
+1. Kupujący korzystają z Usługi nieodpłatnie. Dla sprzedawców rejestracja, weryfikacja wstępna, zamieszczanie produktów, korespondencja ofertowa i zarządzanie sprawami eksportowymi są również nieodpłatne.
+2. Jeżeli sprzedawca otrzymał pełną zapłatę za transakcję z kupującym pozyskanym na platformie, uiszcza na rzecz Spółki prowizję od sukcesu od tej transakcji. Od transakcji z własnymi kupującymi sprzedawcy prowizja nie jest pobierana i nie są one wliczane do 3 nieodpłatnych transakcji, o których mowa w ust. 3.
+3. Prowizja wynosi:
+- pierwsze 3 transakcje każdej firmy sprzedawcy z kupującymi pozyskanymi na platformie: bez opłat
+- następnie pierwsza transakcja z danym kupującym: 1% kwoty transakcji
+- druga i kolejne transakcje z tym samym kupującym: 0,5% kwoty transakcji
+- co najmniej 20 USD i nie więcej niż 2000 USD za transakcję oraz łącznie nie więcej niż 3000 USD na firmę sprzedawcy w roku kalendarzowym (od 1 stycznia do 31 grudnia)
+4. „Kwota transakcji” oznacza wartość towarów (wysłanych pozycji) wykazaną w fakturze handlowej (commercial invoice) danej sprawy eksportowej, przeliczoną na dolary amerykańskie według oficjalnego kursu walut z dnia wystawienia faktury za prowizję.
+5. Przed naliczeniem prowizji Spółka potwierdza transakcję na podstawie dowodów, takich jak przyjęcie zgłoszenia wywozowego i ewidencja wysyłek, potwierdzenie przez kupującego dokonania płatności i otrzymania towarów oraz powiązanie z korespondencją w Usłudze. To, czy kupujący jest kupującym pozyskanym na platformie, ocenia się na podstawie tych dowodów; jeżeli Spółka koryguje ocenę dokonaną przez Usługę, informuje sprzedawcę o przyczynie. Jeżeli sprzedawca przedstawi dokumenty wskazujące, że prowadził handel lub był w kontakcie z danym kupującym przed przystąpieniem do Usługi (umowy, faktury, wiadomości e-mail itp.), Spółka je sprawdza i traktuje tego kupującego jako własnego kupującego sprzedawcy.
+6. Faktury za prowizję są wystawiane w wonach koreańskich wraz z VAT na ekranie „Fees and invoices” w aplikacji. Dopóki Spółka jest podatnikiem VAT rozliczającym się w trybie uproszczonym, wystawia pokwitowania; po uzyskaniu statusu podatnika VAT w trybie ogólnym wystawia faktury VAT.
+7. Sprzedawca dokonuje zapłaty przelewem bankowym lub wpłatą gotówkową na rachunek Spółki wskazany na fakturze w terminie 14 dni od jej wystawienia. Sprzedawca, który nie zgadza się z fakturą, może wnieść sprzeciw pocztą elektroniczną w terminie 14 dni od jej otrzymania, a Spółka go sprawdzi i udzieli odpowiedzi.
+8. Jeżeli prowizja nie zostanie zapłacona w terminie, Spółka zawiadamia sprzedawcę i wyznacza nowy termin płatności; jeżeli pozostaje ona niezapłacona przez ponad 30 dni, Spółka może ograniczyć nową korespondencję ofertową i publikację produktów na podstawie Artykułu 12.
+9. W przypadku zmiany stawek, limitów lub liczby nieodpłatnych transakcji Spółka ogłasza zmianę w aplikacji i na stronie internetowej oraz pocztą elektroniczną co najmniej 30 dni przed jej wejściem w życie. Transakcje, w których kupujący zaakceptował ofertę przed dniem wejścia zmiany w życie, są rozliczane według dotychczasowych stawek.
+
+## Artykuł 6-3 (Transakcje poza Usługą)
+1. Jeżeli w ciągu 12 miesięcy od pierwszego nawiązania kontaktu z kupującym pozyskanym na platformie sprzedawca zawrze z tym kupującym transakcję poza Usługą, również ta transakcja podlega prowizji od sukcesu. Sprzedawca jest zobowiązany zarejestrować ją w Usłudze jako sprawę eksportową lub poinformować o niej Spółkę.
+2. W przypadku podejrzenia transakcji poza Usługą, np. gdy przez dłuższy czas po ofercie nie zostaje utworzona sprawa eksportowa, Spółka może zwrócić się do sprzedawcy o potwierdzenie, a sprzedawca jest zobowiązany udzielić odpowiedzi w dobrej wierze.
+3. W przypadku potwierdzenia niezgłoszonej transakcji poza Usługą Spółka może naliczyć od niej prowizję od sukcesu i ograniczyć korzystanie z Usługi na podstawie Artykułu 12.
+4. Niniejszy Artykuł nie obejmuje transakcji zawartych poza Usługą po upływie ponad 12 miesięcy od pierwszego nawiązania kontaktu. Kupujący nie mają żadnych obowiązków na podstawie niniejszego Artykułu.
 
 ## Artykuł 7 (Obowiązki Spółki i zmiany Usługi)
 1. Spółka przestrzega obowiązujących przepisów prawa i niniejszego Regulaminu oraz dokłada starań, aby świadczyć Usługę w sposób niezawodny. Dane osobowe są chronione zgodnie z Polityką prywatności.
@@ -52,10 +78,15 @@ Spółka udostępnia platformę, na której sprzedawcy i kupujący mogą się od
 3. Rzeczywiste cła, podatki i koszty frachtu wynikają z ofert agencji celnych i spedytorów oraz z decyzji organów celnych. Członkowie są zobowiązani je potwierdzić przed zawarciem transakcji.
 4. Spółka nie ponosi odpowiedzialności za szkody wynikające z rozbieżności między informacjami o kosztach importu a kosztami rzeczywistymi, chyba że zostały one spowodowane winą umyślną lub rażącym niedbalstwem Spółki.
 
+## Artykuł 9-2 (Katalog producentów niezarejestrowanych w Usłudze)
+1. Katalog producentów niezarejestrowanych w Usłudze to wykaz koreańskich producentów sporządzony na podstawie danych publikowanych przez organy publiczne (dane rejestracyjne zakładów produkcyjnych Korea Industrial Complex Corporation oraz dane o zakładach pracy National Pension Service). Ujęte w nim firmy nie są członkami Usługi ani firmami zweryfikowanymi przez Spółkę lub z nią współpracującymi. Spółka nie gwarantuje poprawności katalogu ani jakości lub wiarygodności kredytowej tych firm.
+2. Gdy kupujący składa zapytanie ofertowe do firmy z katalogu, operator przekazuje je tej firmie indywidualnie, telefonicznie, za pośrednictwem formularza kontaktowego na stronie internetowej firmy lub w podobny sposób. Firma może odpowiedzieć z opóźnieniem lub nie odpowiedzieć wcale. Kupujący może wysłać do 10 zapytań dziennie oraz jedno zapytanie do tej samej firmy na 30 dni.
+3. Jeżeli firma z katalogu zażąda usunięcia, Spółka niezwłocznie ją usuwa. Sposób składania żądania określa Artykuł 1-2 Polityki prywatności.
+
 ## Artykuł 10 (Funkcje AI)
-1. Asystent AI i odczytywanie dokumentów korzystają z usług zewnętrznego dostawcy AI (Anthropic). Spółka oznacza na ekranie odpowiedzi i projekty wygenerowane przez AI.
-2. Odpowiedzi AI mogą być błędne; członkowie są zobowiązani je sprawdzić przed użyciem.
-3. Odczytywanie dokumentów wspomaga weryfikację przez operatora i nie przesądza o autentyczności dokumentów. O zatwierdzeniu lub odrzuceniu w ramach weryfikacji wstępnej nigdy nie decyduje wyłącznie AI; ostateczną decyzję podejmuje operator.
+1. Funkcje AI korzystają z usług zewnętrznego dostawcy AI (Anthropic). Zakres danych przesyłanych przez poszczególne funkcje określa Artykuł 3-2 Polityki prywatności. Spółka oznacza na ekranie odpowiedzi, projekty i odczytane wartości wygenerowane przez AI.
+2. Odpowiedzi AI mogą być błędne; członkowie są zobowiązani je sprawdzić przed użyciem. Pola wypełnione przez AI są zapisywane dopiero po ich potwierdzeniu przez członka lub naciśnięciu przez niego [Apply].
+3. Odczytywanie dokumentów nie przesądza o ich autentyczności (tj. o tym, czy dokument nie jest sfałszowany). Zaświadczenie o rejestracji przedsiębiorcy jest weryfikowane automatycznie wyłącznie wtedy, gdy wartości odczytane przez AI są zgodne z wynikiem z Krajowej Administracji Podatkowej i istnieje przesłanka wskazująca, że wnioskodawca rzeczywiście kontroluje firmę; w przypadku jakiejkolwiek niezgodności weryfikację przeprowadza operator. O zatwierdzeniu lub odrzuceniu w ramach weryfikacji wstępnej nigdy nie decyduje wyłącznie AI.
 
 ## Artykuł 11 (Obowiązki członków)
 1. Podawać prawdziwe informacje i dbać o ich aktualność.
@@ -72,12 +103,13 @@ Powyższe nie obejmuje wyszukiwarek odczytujących strony publiczne w celu wyśw
 1. Jeżeli członek narusza niniejszy Regulamin lub przepisy prawa, Spółka może udzielić ostrzeżenia, wycofać publikację produktów, zawiesić korzystanie z Usługi lub rozwiązać członkostwo. Produkty zawieszonego sprzedawcy są ukrywane przed kupującymi.
 2. Spółka zawiadamia z wyprzedzeniem o przyczynie i okresie. W pilnych przypadkach, takich jak oszustwo lub produkty nielegalne, może najpierw zastosować ograniczenie i niezwłocznie zawiadomić o tym po fakcie.
 3. Członek może wnieść sprzeciw pocztą elektroniczną w terminie 14 dni od zawiadomienia. Jeżeli sprzeciw jest zasadny, Spółka niezwłocznie znosi ograniczenie.
-4. Członkowie mogą w każdej chwili zrezygnować z członkostwa. Dane osobowe są wówczas przetwarzane zgodnie z Polityką prywatności.
+4. Członkowie mogą w każdej chwili zamknąć konto na ekranie konta w aplikacji, potwierdzając swoje aktualne hasło. Jeżeli jednak istnieją niezakończone sprawy eksportowe lub zamówienia, zaakceptowane oferty, które nie przekształciły się w zamówienie, lub niezapłacone prowizje od sukcesu, członek może zamknąć konto po ich zakończeniu lub anulowaniu. Nawet wówczas członek może zawsze żądać dostępu do swoich danych osobowych, ich sprostowania, usunięcia lub wstrzymania ich przetwarzania.
+5. Po zamknięciu konta dane osobowe są przetwarzane zgodnie z Artykułem 4-2 Polityki prywatności. Dokumentacja transakcji wymieniona już z kontrahentem oraz dokumentacja prowizji od sukcesu są przechowywane przez określone okresy, zgodnie z wymogami prawa i w celu ochrony kontrahenta. Zamknięcie konta nie znosi obowiązku zapłaty prowizji od sukcesu powstałych przed jego zamknięciem.
 
 ## Artykuł 13 (Ograniczenie odpowiedzialności)
 1. Spółka nie ponosi odpowiedzialności za niemożność świadczenia Usługi z przyczyn od niej niezależnych, takich jak klęski żywiołowe, wojna lub awarie usług zewnętrznych (serwerów, AI, poczty elektronicznej, systemów weryfikacji w organach publicznych), chyba że Spółka ponosi winę.
 2. Spółka nie ma obowiązku ingerowania w transakcje lub spory między członkami, może jednak udostępnić posiadaną dokumentację w celu rozstrzygnięcia sporu w zakresie dozwolonym przez prawo.
-3. W odniesieniu do usług świadczonych nieodpłatnie Spółka nie ponosi odpowiedzialności za szkody, chyba że zostały one spowodowane jej winą umyślną lub rażącym niedbalstwem.
+3. W odniesieniu do funkcji udostępnianych przez Spółkę nieodpłatnie (korzystanie z Usługi przez kupujących, informacje o kosztach importu, funkcje AI, katalog producentów niezarejestrowanych w Usłudze itp.) Spółka nie ponosi odpowiedzialności za szkody, chyba że zostały one spowodowane jej winą umyślną lub rażącym niedbalstwem. Również w przypadku transakcji, od których pobiera prowizję od sukcesu, Spółka nie jest stroną umowy sprzedaży w rozumieniu Artykułu 6 i nie odpowiada za jakość produktów, dostawę ani płatność.
 4. Członek, który narusza niniejszy Regulamin lub przepisy prawa i wyrządza szkodę Spółce lub innym członkom, jest zobowiązany do jej naprawienia.
 
 ## Artykuł 14 (Prawo właściwe i jurysdykcja)
@@ -89,3 +121,9 @@ Niniejszy Regulamin wchodzi w życie z dniem 4 grudnia 2026 r.
 
 ## Postanowienia końcowe (ogłoszone dnia 8 grudnia 2026 r.)
 Artykuł 11 ust. 5 (zakaz zautomatyzowanego gromadzenia; zakaz wykorzystywania do trenowania AI lub na potrzeby usług konkurencyjnych) wchodzi w życie z dniem 8 stycznia 2027 r. W odniesieniu do członków, którzy zarejestrują się w dniu 8 grudnia 2026 r. lub później, stosuje się go od dnia rejestracji.
+
+## Postanowienia końcowe (ogłoszone dnia 9 grudnia 2026 r.)
+1. Artykuł 2 ust. 7–9, Artykuł 6-2 (Prowizja od sukcesu), Artykuł 6-3 (Transakcje poza Usługą), ostatnie zdanie Artykułu 12 ust. 5 oraz Artykuł 13 ust. 3 wchodzą w życie z dniem 9 stycznia 2027 r. W odniesieniu do członków, którzy zarejestrują się w dniu 9 grudnia 2026 r. lub później, stosuje się je od dnia rejestracji.
+2. W odniesieniu do sprzedawców, którzy zarejestrowali się przed dniem wejścia w życie określonym w ust. 1, prowizja od sukcesu nie jest pobierana od transakcji, za które pełną zapłatę od kupującego otrzymano przed tym dniem. W odniesieniu do kupujących, z którymi pierwszy kontakt nawiązano przed tym dniem, okres 12 miesięcy, o którym mowa w Artykule 6-3, liczy się od tego dnia.
+3. Pozostałe postanowienia zmienione obecnie (Artykuł 3 ust. 4, Artykuł 4 ust. 2, Artykuł 5, Artykuł 6, Artykuł 9-2, Artykuł 10 oraz Artykuł 12 ust. 4) wchodzą w życie z dniem 16 grudnia 2026 r.
+4. Regulamin sprzed niniejszej zmiany: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.pl.md

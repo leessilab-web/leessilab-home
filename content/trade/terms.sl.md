@@ -12,15 +12,19 @@ Ti pogoji določajo pogoje in postopke za uporabo storitve LEESSI LAB (»storite
 4. »Upravljavec«: oseba, ki jo družba določi za pregled prodajalcev in izdelkov.
 5. »Informacije o skupnih stroških uvoza«: izračuni carin, DDV, prevoznin in pristojbin ter opombe o uvoznih/izvoznih zahtevah, ki jih prikazuje storitev.
 6. »Objave«: informacije o izdelkih, fotografije, dokumenti in sporočila, ki jih naložijo člani.
+7. »Kupec, pridobljen na platformi«: kupec, ki je bil s prodajalcem prvič povezan prek pogovora o ponudbi v storitvi (zahteva za ponudbo ali sporočila), prek ponudbe, poslane prek storitve, ali prek zahteve za ponudbo, posredovane prek imenika proizvajalcev pred vključitvijo.
+8. »Lastni kupec prodajalca«: kupec, ki ga je prodajalec že poznal in z njim posloval zunaj storitve ter za katerega je prodajalec ustvaril izvozni primer brez pogovora o ponudbi ali ponudbe v storitvi.
+9. »Provizija ob uspehu«: pristojbina, ki jo prodajalec plača družbi po prejemu plačila za posel s kupcem, pridobljenim na platformi (člen 6-2).
 
 ## Člen 3 (Veljavnost in spremembe)
 1. Ti pogoji so objavljeni na zaslonu za registracijo in na spletnem mestu ter začnejo veljati, ko jih član sprejme. Na zahtevo družba pošlje izvod po e-pošti in pojasni pomembne pogoje.
 2. Ob spremembi pogojev družba spremembe in datum začetka veljavnosti objavi 7 dni vnaprej (30 dni, če je sprememba za člane neugodna). Neugodne spremembe se pošljejo tudi po e-pošti.
 3. Član, ki se s spremenjenimi pogoji ne strinja, lahko svoj račun zapre pred datumom začetka veljavnosti.
+4. Družba evidentira različico (datum objave) pogojev, ki jih je član sprejel, in Politike zasebnosti, ki mu je bila prikazana ob registraciji, ter čas.
 
 ## Člen 4 (Registracija)
 1. Člani se registrirajo z e-poštnim naslovom in izberejo, ali so prodajalec ali kupec. Pravic upravljavca ni mogoče pridobiti z registracijo.
-2. Prodajalci morajo predložiti podatke za vključitev, kot je registrska številka podjetja. Družba jih preveri v storitvi za preverjanje statusa podjetij korejske Državne davčne uprave (National Tax Service), v javnih registrih in v predloženih dokumentih. Pred tem preverjanjem izdelkov ni mogoče objaviti.
+2. Prodajalci morajo predložiti podatke za vključitev, kot je registrska številka podjetja. Družba jih preveri v storitvi za preverjanje statusa podjetij korejske Državne davčne uprave (National Tax Service), v javnih registrih in v predloženih dokumentih. Pred tem preverjanjem izdelkov ni mogoče objaviti. Če Državna davčna uprava kaže, da je dejavnost podjetja začasno prekinjena ali prenehala, se vključitev samodejno zavrne, član pa lahko po e-pošti zahteva ponovno preverjanje.
 3. Družba lahko zavrne ali prekliče članstvo, pri katerem so uporabljeni lažni podatki ali podatki druge osebe.
 
 ## Člen 5 (Storitev)
@@ -28,11 +32,33 @@ Ti pogoji določajo pogoje in postopke za uporabo storitve LEESSI LAB (»storite
 2. Zahteve kupcev za ponudbe in sporočila med prodajalci in kupci
 3. Informacije o skupnih stroških uvoza in uvoznih/izvoznih zahtevah posameznih držav
 4. Vodenje izvoznih in uvoznih primerov (pogoji, dokumenti, izvozna deklaracija, odprema, evidence plačil)
-5. Pomočnik UI (priprava osnutkov objav izdelkov in zahtev za ponudbe)
+5. Funkcije UI (klepet s pomočnikom UI; osnutki objav izdelkov, odgovorov na zahteve za ponudbe in branje dokumentov izvoznih primerov; prevajanje)
 6. Obvestila po e-pošti
+7. Pregledovanje imenika proizvajalcev pred vključitvijo in posredovanje zahtev kupcev za ponudbe podjetjem v njem s strani upravljavcev (člen 9-2)
 
 ## Člen 6 (Vloga družbe)
-Družba zagotavlja platformo, na kateri se prodajalci in kupci najdejo in se sporazumevajo. **Družba ni stranka nobene prodajne pogodbe.** Za kakovost izdelkov, dobavo, plačilo, carinske deklaracije in carinjenje so odgovorne trgovinske stranke.
+Družba zagotavlja platformo, na kateri se prodajalci in kupci najdejo in se sporazumevajo. **Družba ni stranka nobene prodajne pogodbe.** Za kakovost izdelkov, dobavo, plačilo, carinske deklaracije in carinjenje so odgovorne trgovinske stranke. Kupec plača prodajalcu neposredno; plačila ne gredo prek družbe.
+
+## Člen 6-2 (Provizija ob uspehu)
+1. Kupci storitev uporabljajo brezplačno. Za prodajalce so registracija, pregled ob vključitvi, objava izdelkov, pogovori o ponudbah in vodenje izvoznih primerov prav tako brezplačni.
+2. Ko prodajalec prejme celotno plačilo za posel s kupcem, pridobljenim na platformi, za ta posel družbi plača provizijo ob uspehu. Za posle z lastnimi kupci prodajalca provizije ni in se ne štejejo v 3 brezplačne posle iz odstavka 3.
+3. Provizija znaša:
+- prvi 3 posli vsakega prodajalčevega podjetja s kupci, pridobljenimi na platformi: brezplačno
+- nato prvi posel z določenim kupcem: 1 % zneska posla
+- drugi in nadaljnji posli z istim kupcem: 0,5 % zneska posla
+- najmanj 20 USD in največ 2.000 USD na posel ter skupaj največ 3.000 USD na prodajalčevo podjetje v koledarskem letu (od 1. januarja do 31. decembra)
+4. »Znesek posla« je vrednost blaga (odpremljenih postavk) na trgovinskem računu tega izvoznega primera, preračunana v ameriške dolarje po uradnem menjalnem tečaju na dan izdaje računa za provizijo.
+5. Pred zaračunanjem družba posel potrdi z dokazi, kot so sprejem izvozne deklaracije in evidence odpreme, kupčeva potrditev plačila in prejema blaga ter povezava s pogovorom v storitvi. Ali je kupec kupec, pridobljen na platformi, se presodi na podlagi teh dokazov; če družba popravi presojo storitve, prodajalcu sporoči razlog. Če prodajalec predloži evidence, ki kažejo, da je s tem kupcem posloval ali bil z njim v stiku pred včlanitvijo v storitev (pogodbe, računi, e-pošta itd.), jih družba preveri in kupca obravnava kot lastnega kupca prodajalca.
+6. Računi za provizijo se izdajo v korejskih wonih z vključenim DDV na zaslonu »Provizije in računi« v aplikaciji. Dokler je družba zavezanec za DDV po poenostavljeni ureditvi (간이과세자), izdaja potrdila o plačilu; ko postane splošni zavezanec za DDV, izdaja davčne račune.
+7. Prodajalec plača z bančnim nakazilom ali gotovinskim pologom na račun družbe, naveden na računu, v 14 dneh od izdaje. Prodajalec, ki se z računom ne strinja, lahko v 14 dneh od prejema po e-pošti vloži ugovor, družba pa ga preveri in odgovori.
+8. Če provizija ni plačana do roka zapadlosti, družba prodajalca obvesti in določi nov rok; če ostane neplačana več kot 30 dni, lahko družba v skladu s členom 12 omeji nove pogovore o ponudbah in objavo izdelkov.
+9. Ko družba spremeni stopnje, omejitve ali število brezplačnih poslov, spremembo objavi v aplikaciji in na spletnem mestu ter po e-pošti najmanj 30 dni pred začetkom njene veljavnosti. Za posle, pri katerih je kupec ponudbo sprejel pred datumom začetka veljavnosti, se zaračunajo prejšnje stopnje.
+
+## Člen 6-3 (Posli zunaj storitve)
+1. Če prodajalec v 12 mesecih od prve povezave s kupcem, pridobljenim na platformi, s tem kupcem sklene posel zunaj storitve, je tudi ta posel predmet provizije ob uspehu. Prodajalec ga mora registrirati v storitvi kot izvozni primer ali o njem obvestiti družbo.
+2. Če obstaja sum posla zunaj storitve, na primer ker ponudbi dalj časa ne sledi izvozni primer, lahko družba prodajalca prosi za potrditev, prodajalec pa mora odgovoriti v dobri veri.
+3. Če se potrdi neprijavljen posel zunaj storitve, lahko družba zanj zaračuna provizijo ob uspehu in omeji uporabo v skladu s členom 12.
+4. Posli, sklenjeni zunaj storitve več kot 12 mesecev po prvi povezavi, niso zajeti. Kupci po tem členu nimajo obveznosti.
 
 ## Člen 7 (Obveznosti družbe in spremembe storitve)
 1. Družba spoštuje veljavno zakonodajo in te pogoje ter si prizadeva za zanesljivo zagotavljanje storitve. Osebni podatki so varovani v skladu s Politiko zasebnosti.
@@ -52,10 +78,15 @@ Družba zagotavlja platformo, na kateri se prodajalci in kupci najdejo in se spo
 3. Dejanske carine, davke in prevoznine določajo ponudbe carinskih posrednikov in špediterjev ter odločitve carinskih organov. Člani jih morajo pred poslovanjem potrditi.
 4. Družba ne odgovarja za izgube, ki nastanejo, ker se informacije o skupnih stroških uvoza razlikujejo od dejanskih stroškov, razen če so posledica naklepnega ravnanja ali hude malomarnosti družbe.
 
+## Člen 9-2 (Imenik proizvajalcev pred vključitvijo)
+1. Imenik proizvajalcev pred vključitvijo je seznam korejskih proizvajalcev, sestavljen iz podatkov, ki jih objavljajo javni organi (podatki o registraciji tovarn Korejske korporacije za industrijske komplekse (Korea Industrial Complex Corporation) in podatki o delodajalcih Državne pokojninske službe (National Pension Service)). Podjetja v njem niso člani storitve in niso podjetja, ki bi jih družba preverila ali bi z njimi sodelovala. Družba ne jamči za točnost imenika ali za kakovost ali kreditno sposobnost teh podjetij.
+2. Ko kupec zahteva ponudbo od podjetja iz imenika, upravljavec zahtevo posreduje temu podjetju posamično, po telefonu, prek obrazca za povpraševanje na spletnem mestu podjetja ali na podoben način. Podjetje lahko odgovori pozno ali sploh ne. Kupec lahko pošlje največ 10 zahtev na dan in eno zahtevo istemu podjetju vsakih 30 dni.
+3. Če podjetje iz imenika zahteva odstranitev, ga družba takoj odstrani. Način podaje zahteve je določen v členu 1-2 Politike zasebnosti.
+
 ## Člen 10 (Funkcije UI)
-1. Pomočnik UI in branje dokumentov uporabljata zunanjega ponudnika UI (Anthropic). Družba odgovore in osnutke, ustvarjene z UI, na zaslonu označi.
-2. Odgovori UI so lahko napačni; člani jih morajo pred uporabo preveriti.
-3. Branje dokumentov je v pomoč pri pregledu upravljavca in ne ugotavlja pristnosti. O odobritvi ali zavrnitvi vključitve nikoli ne odloča zgolj UI; končno odločitev sprejme upravljavec.
+1. Funkcije UI uporabljajo zunanjega ponudnika UI (Anthropic). Kaj posamezna funkcija pošlje, je določeno v členu 3-2 Politike zasebnosti. Družba odgovore, osnutke in prebrane vrednosti, ustvarjene z UI, na zaslonu označi.
+2. Odgovori UI so lahko napačni; člani jih morajo pred uporabo preveriti. Polja, ki jih izpolni UI, se shranijo šele, ko jih član potrdi ali pritisne [Uporabi].
+3. Branje dokumentov ne ugotavlja pristnosti (ali je dokument ponarejen). Potrdilo o registraciji podjetja se samodejno preveri le, če se vrednosti, ki jih prebere UI, ujemajo z rezultatom Državne davčne uprave in obstaja znak, da vlagatelj podjetje dejansko obvladuje; če se kar koli ne ujema, ga pregleda upravljavec. O odobritvi ali zavrnitvi vključitve nikoli ne odloča zgolj UI.
 
 ## Člen 11 (Obveznosti članov)
 1. Zagotavljajte točne podatke in jih posodabljajte.
@@ -72,12 +103,13 @@ To ne zajema iskalnikov, ki berejo javne strani, da jih prikažejo med rezultati
 1. Če član krši te pogoje ali zakon, lahko družba izreče opozorilo, umakne objavo izdelkov, začasno ustavi uporabo ali prekine članstvo. Izdelki začasno izključenega prodajalca so kupcem skriti.
 2. Družba razlog in trajanje sporoči vnaprej. V nujnih primerih, kot so goljufije ali nezakoniti izdelki, lahko najprej omeji uporabo in o tem nemudoma obvesti po tem.
 3. Član lahko v 14 dneh od obvestila po e-pošti vloži ugovor. Če je ugovor utemeljen, družba omejitev takoj odpravi.
-4. Člani lahko kadar koli izstopijo. Z osebnimi podatki se nato ravna v skladu s Politiko zasebnosti.
+4. Člani lahko kadar koli zaprejo svoj račun na zaslonu računa v aplikaciji s potrditvijo trenutnega gesla. Če pa obstajajo nedokončani izvozni primeri ali naročila, sprejete ponudbe, ki še niso postale naročilo, ali neplačane provizije ob uspehu, lahko član račun zapre, ko jih dokonča ali prekliče. Tudi takrat lahko član vedno zahteva dostop do svojih osebnih podatkov, njihov popravek, izbris ali prekinitev obdelave.
+5. Po zaprtju računa se z osebnimi podatki ravna v skladu s členom 4-2 Politike zasebnosti. Evidence poslov, ki so bile že izmenjane z nasprotno stranko, in evidence provizij ob uspehu se hranijo za določena obdobja, kot zahteva zakon, in zaradi zaščite nasprotne stranke. Zaprtje računa ne odpravi obveznosti plačila provizij ob uspehu, ki so nastale pred njim.
 
 ## Člen 13 (Omejitev odgovornosti)
 1. Družba ne odgovarja za nezagotavljanje storitve zaradi vzrokov zunaj njenega nadzora, kot so naravne nesreče, vojna ali izpadi zunanjih storitev (strežniki, UI, e-pošta, poizvedbe pri javnih organih), razen če je družba kriva.
 2. Družba nima dolžnosti posredovati v poslih ali sporih med člani, lahko pa za rešitev spora zagotovi evidence, ki jih hrani, v obsegu, ki ga dovoljuje zakon.
-3. Za brezplačne storitve družba ne odgovarja za izgube, razen če so posledica njenega naklepnega ravnanja ali hude malomarnosti.
+3. Za funkcije, ki jih družba zagotavlja brezplačno (uporaba storitve s strani kupcev, informacije o skupnih stroških uvoza, funkcije UI, imenik proizvajalcev pred vključitvijo itd.), družba ne odgovarja za izgube, razen če so posledica njenega naklepnega ravnanja ali hude malomarnosti. Tudi pri poslih, za katere prejme provizijo ob uspehu, družba v skladu s členom 6 ni stranka prodajne pogodbe in ne odgovarja za kakovost izdelkov, dobavo ali plačilo.
 4. Član, ki krši te pogoje ali zakon in družbi ali drugim članom povzroči izgubo, mora to izgubo povrniti.
 
 ## Člen 14 (Veljavno pravo in pristojnost)
@@ -89,3 +121,9 @@ Ti pogoji začnejo veljati 4. decembra 2026.
 
 ## Dodatek (objavljeno 8. decembra 2026)
 Člen 11, odstavek 5 (prepoved avtomatiziranega zbiranja; prepoved uporabe za učenje UI ali za konkurenčne storitve) začne veljati 8. januarja 2027. Za člane, ki se registrirajo 8. decembra 2026 ali pozneje, velja od datuma registracije.
+
+## Dodatek (objavljeno 9. decembra 2026)
+1. Člen 2, odstavki 7 do 9, člen 6-2 (Provizija ob uspehu), člen 6-3 (Posli zunaj storitve), zadnji stavek člena 12, odstavek 5, in člen 13, odstavek 3 začnejo veljati 9. januarja 2027. Za člane, ki se registrirajo 9. decembra 2026 ali pozneje, veljajo od datuma registracije.
+2. Za prodajalce, ki so se registrirali pred datumom začetka veljavnosti iz odstavka 1, se provizija ob uspehu ne zaračuna za posle, pri katerih je bilo celotno plačilo kupca prejeto pred tem datumom. Za kupce, ki so bili prvič povezani pred tem datumom, se 12 mesecev iz člena 6-3 šteje od tega datuma.
+3. Druge določbe, spremenjene tokrat (člen 3(4), člen 4(2), člen 5, člen 6, člen 9-2, člen 10 in člen 12(4)), začnejo veljati 16. decembra 2026.
+4. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sl.md

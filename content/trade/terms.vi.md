@@ -12,15 +12,19 @@
 4. "Người vận hành": người được Công ty chỉ định để thẩm định người bán và sản phẩm.
 5. "Thông tin chi phí đến nơi": các tính toán thuế nhập khẩu, thuế GTGT, cước vận chuyển và phí, cùng các ghi chú về yêu cầu xuất nhập khẩu do Dịch vụ hiển thị.
 6. "Bài đăng": thông tin sản phẩm, hình ảnh, tài liệu và tin nhắn do thành viên tải lên.
+7. "Người mua gặp trên nền tảng": người mua lần đầu được kết nối với người bán thông qua cuộc trao đổi báo giá trong Dịch vụ (yêu cầu báo giá hoặc tin nhắn), báo giá được gửi qua Dịch vụ, hoặc yêu cầu báo giá được chuyển tiếp qua danh mục nhà sản xuất chưa đăng ký.
+8. "Người mua riêng của người bán": người mua mà người bán đã biết và đã giao dịch bên ngoài Dịch vụ, và người bán đã tạo hồ sơ xuất khẩu cho người mua đó mà không có cuộc trao đổi báo giá hay báo giá trong Dịch vụ.
+9. "Phí thành công": khoản phí người bán trả cho Công ty sau khi nhận được thanh toán cho giao dịch với người mua gặp trên nền tảng (Điều 6-2).
 
 ## Điều 3 (Hiệu lực và sửa đổi)
 1. Điều khoản này được đăng trên màn hình đăng ký và trang web, và có hiệu lực khi thành viên đồng ý. Khi có yêu cầu, Công ty gửi bản sao qua email và giải thích các điều khoản quan trọng.
 2. Khi Điều khoản thay đổi, Công ty thông báo nội dung thay đổi và ngày có hiệu lực trước 7 ngày (trước 30 ngày nếu thay đổi bất lợi cho thành viên). Các thay đổi bất lợi cũng được gửi qua email.
 3. Thành viên không đồng ý với Điều khoản đã sửa đổi có thể đóng tài khoản trước ngày có hiệu lực.
+4. Công ty ghi lại phiên bản (ngày công bố) của Điều khoản mà thành viên đã đồng ý và của Chính sách quyền riêng tư đã được hiển thị cho thành viên khi đăng ký, cùng với thời điểm.
 
 ## Điều 4 (Đăng ký)
 1. Thành viên đăng ký bằng địa chỉ email và lựa chọn là người bán hoặc người mua. Không thể có được quyền người vận hành thông qua việc đăng ký.
-2. Người bán phải cung cấp thông tin gia nhập như số đăng ký kinh doanh. Công ty kiểm tra thông tin này bằng cách đối chiếu với dịch vụ tra cứu tình trạng kinh doanh của Cơ quan Thuế Quốc gia Hàn Quốc, các sổ đăng ký công và tài liệu đã nộp. Sản phẩm không thể được công bố trước khi hoàn tất việc kiểm tra này.
+2. Người bán phải cung cấp thông tin gia nhập như số đăng ký kinh doanh. Công ty kiểm tra thông tin này bằng cách đối chiếu với dịch vụ tra cứu tình trạng kinh doanh của Cơ quan Thuế Quốc gia Hàn Quốc, các sổ đăng ký công và tài liệu đã nộp. Sản phẩm không thể được công bố trước khi hoàn tất việc kiểm tra này. Nếu Cơ quan Thuế Quốc gia cho thấy doanh nghiệp đang tạm ngừng kinh doanh hoặc đã đóng cửa, yêu cầu gia nhập sẽ tự động bị từ chối, và thành viên có thể yêu cầu kiểm tra lại qua email.
 3. Công ty có thể từ chối hoặc hủy tư cách thành viên sử dụng thông tin sai sự thật hoặc thông tin của người khác.
 
 ## Điều 5 (Dịch vụ)
@@ -28,11 +32,33 @@
 2. Yêu cầu báo giá từ người mua và tin nhắn giữa người bán và người mua
 3. Thông tin chi phí đến nơi và yêu cầu xuất nhập khẩu của từng quốc gia
 4. Quản lý hồ sơ xuất khẩu và nhập khẩu (điều kiện, chứng từ, tờ khai xuất khẩu, lô hàng, hồ sơ thanh toán)
-5. Trợ lý AI (soạn thảo bản nháp đăng sản phẩm và yêu cầu báo giá)
+5. Tính năng AI (trò chuyện với trợ lý AI; bản nháp đăng sản phẩm, trả lời báo giá và đọc chứng từ hồ sơ xuất khẩu; dịch thuật)
 6. Thông báo qua email
+7. Xem danh mục nhà sản xuất chưa đăng ký, và việc người vận hành chuyển yêu cầu báo giá của người mua đến các công ty trong danh mục đó (Điều 9-2)
 
 ## Điều 6 (Vai trò của Công ty)
-Công ty cung cấp nền tảng để người bán và người mua tìm thấy và trao đổi với nhau. **Công ty không phải là một bên trong bất kỳ hợp đồng mua bán nào.** Chất lượng sản phẩm, giao hàng, thanh toán, khai báo hải quan và thông quan thuộc trách nhiệm của các bên giao dịch.
+Công ty cung cấp nền tảng để người bán và người mua tìm thấy và trao đổi với nhau. **Công ty không phải là một bên trong bất kỳ hợp đồng mua bán nào.** Chất lượng sản phẩm, giao hàng, thanh toán, khai báo hải quan và thông quan thuộc trách nhiệm của các bên giao dịch. Người mua thanh toán trực tiếp cho người bán; khoản thanh toán không đi qua Công ty.
+
+## Điều 6-2 (Phí thành công)
+1. Người mua sử dụng Dịch vụ miễn phí. Đối với người bán, việc đăng ký, thẩm định gia nhập, đăng sản phẩm, trao đổi báo giá và quản lý hồ sơ xuất khẩu cũng miễn phí.
+2. Khi người bán đã nhận đủ thanh toán cho một giao dịch với người mua gặp trên nền tảng, người bán trả cho Công ty phí thành công cho giao dịch đó. Không thu phí đối với giao dịch với người mua riêng của người bán, và các giao dịch này không được tính vào 3 giao dịch miễn phí tại khoản 3.
+3. Mức phí như sau:
+- 3 giao dịch đầu tiên của mỗi công ty người bán với người mua gặp trên nền tảng: miễn phí
+- sau đó, giao dịch đầu tiên với một người mua nhất định: 1% giá trị giao dịch
+- giao dịch thứ hai trở đi với cùng người mua đó: 0,5% giá trị giao dịch
+- tối thiểu 20 USD và tối đa 2.000 USD cho mỗi giao dịch, và tổng cộng tối đa 3.000 USD cho mỗi công ty người bán trong mỗi năm dương lịch (từ ngày 1 tháng 1 đến ngày 31 tháng 12)
+4. "Giá trị giao dịch" là giá trị hàng hóa (các mặt hàng đã xuất) trên hóa đơn thương mại của hồ sơ xuất khẩu đó, được quy đổi sang đô la Mỹ theo tỷ giá chính thức vào ngày phát hành hóa đơn phí.
+5. Trước khi thu phí, Công ty xác nhận giao dịch bằng các bằng chứng như việc tờ khai xuất khẩu được chấp nhận và hồ sơ giao hàng, xác nhận của người mua về việc thanh toán và nhận hàng, và liên kết với một cuộc trao đổi trong Dịch vụ. Việc một người mua có phải là người mua gặp trên nền tảng hay không được đánh giá dựa trên các bằng chứng này; nếu Công ty điều chỉnh đánh giá của Dịch vụ, Công ty sẽ thông báo lý do cho người bán. Nếu người bán cung cấp hồ sơ cho thấy đã giao dịch hoặc liên hệ với người mua đó trước khi tham gia Dịch vụ (hợp đồng, hóa đơn, email, v.v.), Công ty sẽ kiểm tra và coi người mua đó là người mua riêng của người bán.
+6. Hóa đơn phí được phát hành bằng đồng won Hàn Quốc, đã bao gồm thuế GTGT, trên màn hình "Phí và hóa đơn" của ứng dụng. Trong thời gian Công ty là người nộp thuế GTGT theo chế độ giản đơn, Công ty phát hành biên lai; khi trở thành người nộp thuế GTGT thông thường, Công ty phát hành hóa đơn thuế.
+7. Người bán thanh toán bằng chuyển khoản ngân hàng hoặc nộp tiền mặt vào tài khoản của Công ty ghi trên hóa đơn trong vòng 14 ngày kể từ ngày phát hành. Người bán không đồng ý với hóa đơn có thể phản đối qua email trong vòng 14 ngày kể từ ngày nhận được hóa đơn, và Công ty sẽ kiểm tra và trả lời.
+8. Nếu phí không được thanh toán đúng hạn, Công ty thông báo cho người bán và đưa ra hạn thanh toán mới; nếu phí vẫn chưa được thanh toán quá 30 ngày, Công ty có thể hạn chế việc trao đổi báo giá mới và công bố sản phẩm theo Điều 12.
+9. Khi Công ty thay đổi mức phí, giới hạn hoặc số giao dịch miễn phí, Công ty thông báo thay đổi trong ứng dụng, trên trang web và qua email ít nhất 30 ngày trước khi có hiệu lực. Các giao dịch có báo giá được người mua chấp nhận trước ngày có hiệu lực được tính phí theo mức cũ.
+
+## Điều 6-3 (Giao dịch bên ngoài Dịch vụ)
+1. Nếu trong vòng 12 tháng kể từ khi lần đầu được kết nối với người mua gặp trên nền tảng, người bán ký kết giao dịch với người mua đó bên ngoài Dịch vụ, giao dịch đó cũng phải chịu phí thành công. Người bán phải đăng ký giao dịch đó trong Dịch vụ dưới dạng hồ sơ xuất khẩu hoặc thông báo cho Công ty.
+2. Nếu có nghi ngờ về giao dịch bên ngoài Dịch vụ, chẳng hạn như không có hồ sơ xuất khẩu nào sau một báo giá trong thời gian dài, Công ty có thể yêu cầu người bán xác nhận, và người bán phải trả lời một cách thiện chí.
+3. Nếu xác nhận có giao dịch bên ngoài Dịch vụ không được báo cáo, Công ty có thể thu phí thành công cho giao dịch đó và hạn chế việc sử dụng theo Điều 12.
+4. Các giao dịch được ký kết bên ngoài Dịch vụ sau hơn 12 tháng kể từ lần kết nối đầu tiên không thuộc phạm vi áp dụng. Người mua không có nghĩa vụ nào theo Điều này.
 
 ## Điều 7 (Nghĩa vụ của Công ty và thay đổi Dịch vụ)
 1. Công ty tuân thủ pháp luật hiện hành và Điều khoản này, và nỗ lực cung cấp Dịch vụ một cách ổn định. Thông tin cá nhân được bảo vệ theo Chính sách quyền riêng tư.
@@ -52,10 +78,15 @@ Công ty cung cấp nền tảng để người bán và người mua tìm thấ
 3. Thuế quan, thuế và cước vận chuyển thực tế được xác định theo báo giá của đại lý hải quan và công ty giao nhận cũng như quyết định của cơ quan hải quan. Thành viên phải xác nhận các khoản này trước khi giao dịch.
 4. Công ty không chịu trách nhiệm đối với thiệt hại phát sinh do thông tin chi phí đến nơi khác với chi phí thực tế, trừ trường hợp do lỗi cố ý hoặc lỗi vô ý nghiêm trọng của Công ty.
 
+## Điều 9-2 (Danh mục nhà sản xuất chưa đăng ký)
+1. Danh mục nhà sản xuất chưa đăng ký là danh sách các nhà sản xuất Hàn Quốc được lập từ dữ liệu do các cơ quan công quyền công bố (dữ liệu đăng ký nhà máy của Tổng công ty Khu công nghiệp Hàn Quốc và dữ liệu nơi làm việc của Quỹ Hưu trí Quốc gia). Các công ty trong danh mục không phải là thành viên của Dịch vụ và không phải là công ty đã được Công ty xác minh hoặc hợp tác. Công ty không bảo đảm tính chính xác của danh mục cũng như chất lượng hay mức độ tín nhiệm của các công ty đó.
+2. Khi người mua yêu cầu báo giá từ một công ty trong danh mục, người vận hành chuyển yêu cầu đó đến từng công ty một, qua điện thoại, biểu mẫu liên hệ trên trang web của công ty hoặc cách tương tự. Công ty đó có thể trả lời muộn hoặc không trả lời. Người mua có thể gửi tối đa 10 yêu cầu mỗi ngày, và một yêu cầu đến cùng một công ty mỗi 30 ngày.
+3. Nếu một công ty trong danh mục yêu cầu được xóa, Công ty sẽ xóa ngay lập tức. Cách yêu cầu được quy định tại Điều 1-2 của Chính sách quyền riêng tư.
+
 ## Điều 10 (Tính năng AI)
-1. Trợ lý AI và chức năng đọc tài liệu sử dụng nhà cung cấp AI bên ngoài (Anthropic). Công ty gắn nhãn các câu trả lời và bản nháp do AI tạo ra trên màn hình.
-2. Câu trả lời của AI có thể sai; thành viên phải kiểm tra trước khi sử dụng.
-3. Chức năng đọc tài liệu hỗ trợ việc thẩm định của người vận hành và không xác định tính xác thực của tài liệu. Việc chấp thuận hoặc từ chối gia nhập không bao giờ được quyết định bởi riêng AI; người vận hành đưa ra quyết định cuối cùng.
+1. Các tính năng AI sử dụng nhà cung cấp AI bên ngoài (Anthropic). Thông tin mà mỗi tính năng gửi đi được quy định tại Điều 3-2 của Chính sách quyền riêng tư. Công ty gắn nhãn các câu trả lời, bản nháp và giá trị đọc được do AI tạo ra trên màn hình.
+2. Câu trả lời của AI có thể sai; thành viên phải kiểm tra trước khi sử dụng. Các trường do AI điền chỉ được lưu sau khi thành viên xác nhận hoặc nhấn [Áp dụng].
+3. Chức năng đọc tài liệu không xác định tính xác thực của tài liệu (tài liệu có bị giả mạo hay không). Giấy chứng nhận đăng ký kinh doanh chỉ được xác minh tự động nếu các giá trị do AI đọc được khớp với kết quả của Cơ quan Thuế Quốc gia và có dấu hiệu cho thấy người nộp đơn thực sự kiểm soát công ty; nếu có bất kỳ điểm nào không khớp, người vận hành sẽ thẩm định. Việc chấp thuận hoặc từ chối gia nhập không bao giờ được quyết định bởi riêng AI.
 
 ## Điều 11 (Nghĩa vụ của thành viên)
 1. Cung cấp thông tin chính xác và luôn cập nhật.
@@ -72,12 +103,13 @@ Quy định này không bao gồm việc công cụ tìm kiếm đọc các tran
 1. Nếu thành viên vi phạm Điều khoản này hoặc pháp luật, Công ty có thể cảnh cáo, hủy công bố sản phẩm, tạm ngừng sử dụng hoặc chấm dứt tư cách thành viên. Sản phẩm của người bán bị tạm ngừng sẽ bị ẩn khỏi người mua.
 2. Công ty thông báo trước lý do và thời hạn. Trong trường hợp khẩn cấp như lừa đảo hoặc sản phẩm bất hợp pháp, Công ty có thể hạn chế trước và thông báo ngay sau đó.
 3. Thành viên có thể phản đối qua email trong vòng 14 ngày kể từ ngày thông báo. Nếu phản đối là có căn cứ, Công ty dỡ bỏ hạn chế ngay lập tức.
-4. Thành viên có thể rời khỏi Dịch vụ bất cứ lúc nào. Khi đó, thông tin cá nhân được xử lý theo Chính sách quyền riêng tư.
+4. Thành viên có thể đóng tài khoản bất cứ lúc nào tại màn hình tài khoản của ứng dụng bằng cách xác nhận mật khẩu hiện tại. Tuy nhiên, nếu còn hồ sơ xuất khẩu hoặc đơn hàng chưa hoàn tất, báo giá đã được chấp nhận nhưng chưa trở thành đơn hàng, hoặc phí thành công chưa thanh toán, thành viên có thể đóng tài khoản sau khi hoàn tất hoặc hủy các mục đó. Ngay cả trong trường hợp đó, thành viên luôn có thể yêu cầu truy cập, chỉnh sửa, xóa hoặc tạm ngừng xử lý thông tin cá nhân của mình.
+5. Sau khi tài khoản bị đóng, thông tin cá nhân được xử lý theo Điều 4-2 của Chính sách quyền riêng tư. Hồ sơ giao dịch đã trao đổi với bên đối tác và hồ sơ phí thành công được lưu giữ trong các thời hạn đã định, theo yêu cầu của pháp luật và để bảo vệ bên đối tác. Việc đóng tài khoản không làm mất nghĩa vụ thanh toán phí thành công đã phát sinh trước đó.
 
 ## Điều 13 (Giới hạn trách nhiệm)
 1. Công ty không chịu trách nhiệm về việc không cung cấp được Dịch vụ do các nguyên nhân nằm ngoài khả năng kiểm soát của Công ty, chẳng hạn như thiên tai, chiến tranh hoặc sự cố gián đoạn của các dịch vụ bên ngoài (máy chủ, AI, email, tra cứu của cơ quan công quyền), trừ trường hợp Công ty có lỗi.
 2. Công ty không có nghĩa vụ can thiệp vào các giao dịch hoặc tranh chấp giữa các thành viên, nhưng có thể cung cấp hồ sơ mà Công ty lưu giữ để giải quyết tranh chấp trong phạm vi pháp luật cho phép.
-3. Đối với các dịch vụ được cung cấp miễn phí, Công ty không chịu trách nhiệm về thiệt hại trừ trường hợp do lỗi cố ý hoặc lỗi vô ý nghiêm trọng của Công ty.
+3. Đối với các tính năng Công ty cung cấp miễn phí (việc người mua sử dụng Dịch vụ, thông tin chi phí đến nơi, tính năng AI, danh mục nhà sản xuất chưa đăng ký, v.v.), Công ty không chịu trách nhiệm về thiệt hại trừ trường hợp do lỗi cố ý hoặc lỗi vô ý nghiêm trọng của Công ty. Ngay cả trong các giao dịch mà Công ty nhận phí thành công, Công ty không phải là một bên trong hợp đồng mua bán theo Điều 6 và không chịu trách nhiệm về chất lượng sản phẩm, giao hàng hay thanh toán.
 4. Thành viên vi phạm Điều khoản này hoặc pháp luật và gây thiệt hại cho Công ty hoặc các thành viên khác phải bồi thường thiệt hại đó.
 
 ## Điều 14 (Luật áp dụng và thẩm quyền xét xử)
@@ -89,3 +121,9 @@ Quy định này không bao gồm việc công cụ tìm kiếm đọc các tran
 
 ## Phụ lục (công bố ngày 2026-12-08)
 Khoản 5 Điều 11 (cấm thu thập tự động; cấm sử dụng để huấn luyện AI hoặc cho dịch vụ cạnh tranh) có hiệu lực từ ngày 2027-01-08. Đối với thành viên đăng ký từ ngày 2026-12-08 trở đi, quy định này được áp dụng kể từ ngày đăng ký.
+
+## Phụ lục (công bố ngày 2026-12-09)
+1. Khoản 7 đến khoản 9 Điều 2, Điều 6-2 (Phí thành công), Điều 6-3 (Giao dịch bên ngoài Dịch vụ), câu cuối của khoản 5 Điều 12 và khoản 3 Điều 13 có hiệu lực từ ngày 2027-01-09. Đối với thành viên đăng ký từ ngày 2026-12-09 trở đi, các quy định này được áp dụng kể từ ngày đăng ký.
+2. Đối với người bán đã đăng ký trước ngày có hiệu lực nêu tại khoản 1, không thu phí thành công đối với các giao dịch mà khoản thanh toán đầy đủ từ người mua đã được nhận trước ngày đó. Đối với người mua được kết nối lần đầu trước ngày đó, thời hạn 12 tháng tại Điều 6-3 được tính từ ngày đó.
+3. Các quy định khác được thay đổi lần này (khoản 4 Điều 3, khoản 2 Điều 4, Điều 5, Điều 6, Điều 9-2, Điều 10 và khoản 4 Điều 12) có hiệu lực từ ngày 2026-12-16.
+4. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

@@ -12,15 +12,19 @@ Os presentes Termos estabelecem as condições e os procedimentos de utilizaçã
 4. "Operador": pessoa designada pela Empresa para analisar vendedores e produtos.
 5. "Informação sobre o custo no destino": cálculos de direitos aduaneiros, IVA, frete e comissões, bem como notas sobre requisitos de importação e exportação, apresentados pelo Serviço.
 6. "Publicações": informações sobre produtos, fotografias, documentos e mensagens carregados pelos membros.
+7. "Comprador conhecido na plataforma": comprador que foi posto em contacto com o vendedor pela primeira vez através de uma conversa de orçamento no Serviço (pedido de orçamento ou mensagens), de um orçamento enviado através do Serviço ou de um pedido de orçamento transmitido através do diretório de fabricantes pré-registo.
+8. "Comprador próprio do vendedor": comprador que o vendedor já conhecia e com quem já negociava fora do Serviço, para o qual o vendedor criou um processo de exportação sem conversa de orçamento nem orçamento no Serviço.
+9. "Comissão de sucesso": a comissão que o vendedor paga à Empresa depois de receber o pagamento de uma transação com um comprador conhecido na plataforma (artigo 6.º-2).
 
 ## Artigo 3.º (Vigência e alterações)
 1. Os presentes Termos são publicados no ecrã de registo e no sítio web e produzem efeitos quando o membro os aceita. Mediante pedido, a Empresa envia uma cópia por correio eletrónico e explica as cláusulas importantes.
 2. Quando os Termos forem alterados, a Empresa anuncia as alterações e a data de entrada em vigor com 7 dias de antecedência (30 dias se a alteração for desfavorável aos membros). As alterações desfavoráveis são também enviadas por correio eletrónico.
 3. O membro que não aceite os Termos alterados pode encerrar a sua conta antes da data de entrada em vigor.
+4. A Empresa regista a versão (data de anúncio) dos Termos que o membro aceitou e da Política de Privacidade que lhe foi apresentada no registo, bem como o momento em que tal ocorreu.
 
 ## Artigo 4.º (Registo)
 1. Os membros registam-se com um endereço de correio eletrónico e escolhem ser vendedor ou comprador. Os direitos de operador não podem ser obtidos através do registo.
-2. Os vendedores devem apresentar as informações de admissão, como o seu número de registo comercial. A Empresa verifica-as junto do serviço de consulta da situação de empresas da Autoridade Tributária Nacional da Coreia, dos registos públicos e dos documentos apresentados. Os produtos não podem ser publicados antes desta verificação.
+2. Os vendedores devem apresentar as informações de admissão, como o seu número de registo comercial. A Empresa verifica-as junto do serviço de consulta da situação de empresas da Autoridade Tributária Nacional da Coreia, dos registos públicos e dos documentos apresentados. Os produtos não podem ser publicados antes desta verificação. Se a Autoridade Tributária Nacional indicar que a empresa se encontra suspensa ou encerrada, a admissão é rejeitada automaticamente, podendo o membro pedir por correio eletrónico uma nova verificação.
 3. A Empresa pode recusar ou cancelar a qualidade de membro obtida com informações falsas ou com informações de terceiros.
 
 ## Artigo 5.º (O Serviço)
@@ -28,11 +32,33 @@ Os presentes Termos estabelecem as condições e os procedimentos de utilizaçã
 2. Pedidos de orçamento dos compradores e mensagens entre vendedores e compradores
 3. Informação sobre o custo no destino e requisitos de importação e exportação de cada país
 4. Gestão de processos de exportação e importação (condições, documentos, declaração de exportação, expedição, registos de pagamento)
-5. Assistente de IA (redação de fichas de produto e pedidos de orçamento)
+5. Funcionalidades de IA (conversa com o assistente de IA; rascunhos de fichas de produto, de respostas a orçamentos e de leitura de documentos de processos de exportação; tradução)
 6. Notificações por correio eletrónico
+7. Consulta do diretório de fabricantes pré-registo e transmissão, pelos operadores, dos pedidos de orçamento dos compradores às empresas nele incluídas (artigo 9.º-2)
 
 ## Artigo 6.º (Papel da Empresa)
-A Empresa disponibiliza uma plataforma onde vendedores e compradores se encontram e comunicam. **A Empresa não é parte em nenhum contrato de compra e venda.** A qualidade dos produtos, a entrega, o pagamento, as declarações aduaneiras e o desalfandegamento são da responsabilidade das partes contratantes.
+A Empresa disponibiliza uma plataforma onde vendedores e compradores se encontram e comunicam. **A Empresa não é parte em nenhum contrato de compra e venda.** A qualidade dos produtos, a entrega, o pagamento, as declarações aduaneiras e o desalfandegamento são da responsabilidade das partes contratantes. O comprador paga diretamente ao vendedor; os pagamentos não passam pela Empresa.
+
+## Artigo 6.º-2 (Comissão de sucesso)
+1. Os compradores utilizam o Serviço gratuitamente. Para os vendedores, o registo, a análise de admissão, a publicação de produtos, as conversas de orçamento e a gestão de processos de exportação são igualmente gratuitos.
+2. Quando o vendedor tiver recebido o pagamento integral de uma transação com um comprador conhecido na plataforma, paga à Empresa uma comissão de sucesso relativa a essa transação. Não há comissão nas transações com compradores próprios do vendedor, e estas não contam para as 3 transações gratuitas previstas no n.º 3.
+3. A comissão é a seguinte:
+- as 3 primeiras transações de cada empresa vendedora com compradores conhecidos na plataforma: gratuitas
+- a partir daí, a primeira transação com um determinado comprador: 1% do montante da transação
+- a segunda transação e as seguintes com o mesmo comprador: 0,5% do montante da transação
+- no mínimo USD 20 e no máximo USD 2.000 por transação, e no máximo USD 3.000 no total por empresa vendedora por ano civil (1 de janeiro a 31 de dezembro)
+4. O "montante da transação" é o valor das mercadorias (artigos expedidos) constante da fatura comercial do processo de exportação em causa, convertido em dólares dos Estados Unidos à taxa de câmbio oficial da data de emissão da fatura da comissão.
+5. Antes de cobrar, a Empresa confirma a transação com elementos de prova como a aceitação da declaração de exportação e os registos de expedição, a confirmação pelo comprador do pagamento e da receção das mercadorias, e a ligação a uma conversa no Serviço. A qualificação de um comprador como comprador conhecido na plataforma é apreciada com base nestes elementos; se a Empresa corrigir a apreciação do Serviço, informa o vendedor do motivo. Se o vendedor apresentar registos que demonstrem que negociava ou estava em contacto com esse comprador antes de aderir ao Serviço (contratos, faturas, mensagens de correio eletrónico, etc.), a Empresa verifica-os e trata o comprador como comprador próprio do vendedor.
+6. As faturas da comissão são emitidas em won coreano, com IVA incluído, no ecrã "Fees and invoices" (Comissões e faturas) da aplicação. Enquanto a Empresa for sujeito passivo de IVA no regime simplificado, emite recibos; quando passar a sujeito passivo no regime geral, emite faturas fiscais.
+7. O vendedor paga por transferência bancária ou depósito em numerário na conta da Empresa indicada na fatura, no prazo de 14 dias a contar da emissão. O vendedor que não concorde com uma fatura pode apresentar oposição por correio eletrónico no prazo de 14 dias a contar da sua receção, e a Empresa verifica e responde.
+8. Se uma comissão não for paga até à data de vencimento, a Empresa notifica o vendedor e fixa uma nova data de vencimento; se permanecer por pagar durante mais de 30 dias, a Empresa pode restringir novas conversas de orçamento e a publicação de produtos nos termos do artigo 12.º.
+9. Quando a Empresa alterar as taxas, os limites ou o número de transações gratuitas, anuncia a alteração na aplicação, no sítio web e por correio eletrónico com, pelo menos, 30 dias de antecedência relativamente à entrada em vigor. As transações cujo orçamento o comprador tenha aceitado antes da data de entrada em vigor são cobradas às taxas anteriores.
+
+## Artigo 6.º-3 (Transações fora do Serviço)
+1. Se, no prazo de 12 meses a contar do primeiro contacto com um comprador conhecido na plataforma, o vendedor celebrar uma transação com esse comprador fora do Serviço, essa transação fica igualmente sujeita à comissão de sucesso. O vendedor deve registá-la no Serviço como processo de exportação ou comunicá-la à Empresa.
+2. Se houver suspeita de uma transação fora do Serviço, por exemplo porque nenhum processo de exportação se segue a um orçamento durante muito tempo, a Empresa pode pedir confirmação ao vendedor, que deve responder de boa-fé.
+3. Se for confirmada uma transação fora do Serviço não comunicada, a Empresa pode cobrar a respetiva comissão de sucesso e restringir a utilização nos termos do artigo 12.º.
+4. Não estão abrangidas as transações celebradas fora do Serviço mais de 12 meses após o primeiro contacto. Os compradores não têm obrigações ao abrigo do presente artigo.
 
 ## Artigo 7.º (Obrigações da Empresa e alterações ao Serviço)
 1. A Empresa cumpre a legislação aplicável e os presentes Termos e esforça-se por prestar o Serviço de forma fiável. As informações pessoais são protegidas nos termos da Política de Privacidade.
@@ -52,10 +78,15 @@ A Empresa disponibiliza uma plataforma onde vendedores e compradores se encontra
 3. Os direitos, impostos e fretes efetivos são determinados pelos orçamentos dos despachantes aduaneiros e transitários e pelas decisões das alfândegas. Os membros devem confirmá-los antes de realizarem operações comerciais.
 4. A Empresa não é responsável por perdas decorrentes de a informação sobre o custo no destino divergir dos custos efetivos, salvo se causadas por dolo ou negligência grave da Empresa.
 
+## Artigo 9.º-2 (Diretório de fabricantes pré-registo)
+1. O diretório de fabricantes pré-registo é uma lista de fabricantes coreanos elaborada a partir de dados publicados por entidades públicas (dados de registo de fábricas da Korea Industrial Complex Corporation e dados de locais de trabalho do Serviço Nacional de Pensões). As empresas nele incluídas não são membros do Serviço nem empresas verificadas pela Empresa ou suas parceiras. A Empresa não garante a exatidão do diretório nem a qualidade ou a solvabilidade dessas empresas.
+2. Quando um comprador solicita um orçamento a uma empresa do diretório, um operador transmite o pedido a essa empresa, um a um, por telefone, através do formulário de contacto do sítio web da empresa ou por meio semelhante. A empresa pode responder tarde ou não responder. O comprador pode enviar até 10 pedidos por dia e um pedido à mesma empresa a cada 30 dias.
+3. Se uma empresa do diretório pedir para ser removida, a Empresa remove-a de imediato. A forma de o pedir consta do artigo 1.º-2 da Política de Privacidade.
+
 ## Artigo 10.º (Funcionalidades de IA)
-1. O assistente de IA e a leitura de documentos utilizam um fornecedor externo de IA (Anthropic). A Empresa identifica no ecrã as respostas e os rascunhos gerados por IA.
-2. As respostas da IA podem estar erradas; os membros devem verificá-las antes de as utilizar.
-3. A leitura de documentos apoia a análise do operador e não determina a autenticidade. A aprovação ou rejeição da admissão nunca é decidida apenas por IA; a decisão final cabe a um operador.
+1. As funcionalidades de IA utilizam um fornecedor externo de IA (Anthropic). Os dados enviados por cada funcionalidade constam do artigo 3.º-2 da Política de Privacidade. A Empresa identifica no ecrã as respostas, os rascunhos e os valores lidos gerados por IA.
+2. As respostas da IA podem estar erradas; os membros devem verificá-las antes de as utilizar. Os campos preenchidos por IA só são guardados depois de o membro os confirmar ou premir [Apply] (Aplicar).
+3. A leitura de documentos não determina a autenticidade (se um documento é falsificado). Uma certidão de registo comercial só é verificada automaticamente se os valores lidos pela IA coincidirem com o resultado da Autoridade Tributária Nacional e existir um indício de que o requerente controla efetivamente a empresa; se algo não coincidir, um operador procede à análise. A aprovação ou rejeição da admissão nunca é decidida apenas por IA.
 
 ## Artigo 11.º (Obrigações dos membros)
 1. Prestar informações exatas e mantê-las atualizadas.
@@ -72,12 +103,13 @@ O disposto não abrange os motores de pesquisa que leem páginas públicas para 
 1. Se um membro violar os presentes Termos ou a lei, a Empresa pode emitir uma advertência, retirar produtos de publicação, suspender a utilização ou fazer cessar a qualidade de membro. Os produtos de um vendedor suspenso ficam ocultos para os compradores.
 2. A Empresa notifica previamente o motivo e o período. Em casos urgentes, como fraude ou produtos ilícitos, pode restringir primeiro e notificar prontamente após o facto.
 3. O membro pode apresentar oposição por correio eletrónico no prazo de 14 dias a contar da notificação. Se a oposição for fundamentada, a Empresa levanta a restrição de imediato.
-4. Os membros podem sair a qualquer momento. As informações pessoais são então tratadas nos termos da Política de Privacidade.
+4. Os membros podem encerrar a sua conta a qualquer momento no ecrã da conta da aplicação, confirmando a sua palavra-passe atual. Contudo, se existirem processos de exportação ou encomendas por concluir, orçamentos aceites que ainda não deram origem a uma encomenda ou comissões de sucesso por pagar, o membro só pode encerrar a conta depois de os concluir ou cancelar. Mesmo nesse caso, o membro pode sempre pedir o acesso, a retificação, o apagamento ou a suspensão do tratamento das suas informações pessoais.
+5. Após o encerramento da conta, as informações pessoais são tratadas nos termos do artigo 4.º-2 da Política de Privacidade. Os registos de transações já trocados com a contraparte e os registos de comissões de sucesso são conservados durante os prazos fixados, conforme exigido por lei e para proteção da contraparte. O encerramento da conta não extingue a obrigação de pagar as comissões de sucesso constituídas antes dele.
 
 ## Artigo 13.º (Limitação de responsabilidade)
 1. A Empresa não é responsável pela não prestação do Serviço por causas alheias ao seu controlo, como catástrofes naturais, guerra ou interrupções de serviços externos (servidores, IA, correio eletrónico, consultas a entidades públicas), salvo culpa da Empresa.
 2. A Empresa não tem o dever de intervir em transações ou litígios entre membros, mas pode fornecer os registos que detenha para a resolução de um litígio, na medida permitida por lei.
-3. Relativamente aos serviços prestados gratuitamente, a Empresa não é responsável por perdas, salvo se causadas por dolo ou negligência grave da sua parte.
+3. Relativamente às funcionalidades que a Empresa presta gratuitamente (utilização do Serviço pelos compradores, informação sobre o custo no destino, funcionalidades de IA, diretório de fabricantes pré-registo, etc.), a Empresa não é responsável por perdas, salvo se causadas por dolo ou negligência grave da sua parte. Mesmo nas transações pelas quais recebe uma comissão de sucesso, a Empresa não é parte no contrato de compra e venda, nos termos do artigo 6.º, e não é responsável pela qualidade dos produtos, pela entrega ou pelo pagamento.
 4. O membro que viole os presentes Termos ou a lei e cause perdas à Empresa ou a outros membros deve indemnizar essas perdas.
 
 ## Artigo 14.º (Lei aplicável e foro competente)
@@ -89,3 +121,9 @@ Os presentes Termos entram em vigor em 4 de dezembro de 2026.
 
 ## Disposição adicional (anunciada em 8 de dezembro de 2026)
 O artigo 11.º, n.º 5 (proibição de recolha automatizada; proibição de utilização para treino de IA ou para serviços concorrentes) entra em vigor em 8 de janeiro de 2027. Para os membros que se registem em ou após 8 de dezembro de 2026, aplica-se a partir da data de registo.
+
+## Disposição adicional (anunciada em 9 de dezembro de 2026)
+1. O artigo 2.º, n.ºs 7 a 9, o artigo 6.º-2 (Comissão de sucesso), o artigo 6.º-3 (Transações fora do Serviço), o último período do artigo 12.º, n.º 5, e o artigo 13.º, n.º 3, entram em vigor em 9 de janeiro de 2027. Para os membros que se registem em ou após 9 de dezembro de 2026, aplicam-se a partir da data de registo.
+2. Para os vendedores registados antes da data de entrada em vigor referida no n.º 1, não é cobrada comissão de sucesso sobre as transações cujo pagamento integral pelo comprador tenha sido recebido antes dessa data. Para os compradores com quem o primeiro contacto ocorreu antes dessa data, os 12 meses previstos no artigo 6.º-3 contam-se a partir dessa data.
+3. As restantes disposições alteradas nesta ocasião (artigo 3.º, n.º 4, artigo 4.º, n.º 2, artigo 5.º, artigo 6.º, artigo 9.º-2, artigo 10.º e artigo 12.º, n.º 4) entram em vigor em 16 de dezembro de 2026.
+4. Termos anteriores a esta alteração: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.pt.md

@@ -12,15 +12,19 @@ Disse vilkår fastsætter betingelserne og procedurerne for brug af tjenesten LE
 4. "Operatør": en person udpeget af Virksomheden til at gennemgå sælgere og produkter.
 5. "Oplysninger om samlede importomkostninger": beregninger af told, moms, fragt og gebyrer samt bemærkninger om import- og eksportkrav, som vises af Tjenesten.
 6. "Indlæg": produktoplysninger, fotos, dokumenter og beskeder, som medlemmer uploader.
+7. "Køber fundet på platformen": en køber, der første gang blev sat i forbindelse med sælgeren gennem en tilbudssamtale i Tjenesten (tilbudsanmodning eller beskeder), et tilbud sendt gennem Tjenesten eller en tilbudsanmodning videresendt via producentfortegnelsen før optagelse.
+8. "Sælgers egen køber": en køber, som sælgeren allerede kendte og handlede med uden for Tjenesten, og for hvem sælgeren oprettede en eksportsag uden en tilbudssamtale eller et tilbud i Tjenesten.
+9. "Succesgebyr": det gebyr, en sælger betaler til Virksomheden, efter at sælgeren har modtaget betaling for en transaktion med en køber fundet på platformen (artikel 6-2).
 
 ## Artikel 3 (Gyldighed og ændringer)
 1. Disse vilkår offentliggøres på tilmeldingsskærmen og på webstedet og træder i kraft, når et medlem accepterer dem. På anmodning sender Virksomheden en kopi pr. e-mail og forklarer de væsentlige vilkår.
 2. Når vilkårene ændres, bekendtgør Virksomheden ændringerne og ikrafttrædelsesdatoen 7 dage i forvejen (30 dage, hvis ændringen er til ugunst for medlemmerne). Ændringer til ugunst sendes desuden pr. e-mail.
 3. Et medlem, der ikke accepterer de ændrede vilkår, kan lukke sin konto inden ikrafttrædelsesdatoen.
+4. Virksomheden registrerer den version (bekendtgørelsesdato) af vilkårene, som et medlem har accepteret, og af den privatlivspolitik, som medlemmet fik vist ved tilmeldingen, samt tidspunktet.
 
 ## Artikel 4 (Tilmelding)
 1. Medlemmer tilmelder sig med en e-mailadresse og vælger at være sælger eller køber. Operatørrettigheder kan ikke opnås ved tilmelding.
-2. Sælgere skal indsende optagelsesoplysninger såsom deres virksomhedsregistreringsnummer. Virksomheden kontrollerer oplysningerne mod virksomhedsstatustjenesten hos Koreas nationale skattemyndighed (National Tax Service), offentlige registre og indsendte dokumenter. Produkter kan ikke offentliggøres før denne kontrol.
+2. Sælgere skal indsende optagelsesoplysninger såsom deres virksomhedsregistreringsnummer. Virksomheden kontrollerer oplysningerne mod virksomhedsstatustjenesten hos Koreas nationale skattemyndighed (National Tax Service), offentlige registre og indsendte dokumenter. Produkter kan ikke offentliggøres før denne kontrol. Hvis skattemyndigheden viser, at virksomheden er suspenderet eller lukket, afvises optagelsen automatisk, og medlemmet kan pr. e-mail bede om en ny kontrol.
 3. Virksomheden kan afvise eller annullere et medlemskab, der anvender falske oplysninger eller en andens oplysninger.
 
 ## Artikel 5 (Tjenesten)
@@ -28,11 +32,33 @@ Disse vilkår fastsætter betingelserne og procedurerne for brug af tjenesten LE
 2. Tilbudsanmodninger fra købere og beskeder mellem sælgere og købere
 3. Oplysninger om samlede importomkostninger og landespecifikke import- og eksportkrav
 4. Håndtering af eksport- og importsager (vilkår, dokumenter, eksportangivelse, forsendelse, betalingsoplysninger)
-5. AI-assistent (udkast til produktopslag og tilbudsanmodninger)
+5. AI-funktioner (AI-assistentchat; udkast til produktopslag, tilbudssvar og aflæsning af dokumenter i eksportsager; oversættelse)
 6. Notifikationer pr. e-mail
+7. Browsing i producentfortegnelsen før optagelse, og operatørers videresendelse af købers tilbudsanmodninger til virksomheder i den (artikel 9-2)
 
 ## Artikel 6 (Virksomhedens rolle)
-Virksomheden stiller en platform til rådighed, hvor sælgere og købere finder og kommunikerer med hinanden. **Virksomheden er ikke part i nogen salgsaftale.** Produktkvalitet, levering, betaling, toldangivelser og toldbehandling er handelsparternes ansvar.
+Virksomheden stiller en platform til rådighed, hvor sælgere og købere finder og kommunikerer med hinanden. **Virksomheden er ikke part i nogen salgsaftale.** Produktkvalitet, levering, betaling, toldangivelser og toldbehandling er handelsparternes ansvar. Køberen betaler sælgeren direkte; betalinger går ikke gennem Virksomheden.
+
+## Artikel 6-2 (Succesgebyr)
+1. Købere bruger Tjenesten gratis. For sælgere er tilmelding, gennemgang ved optagelse, produktopslag, tilbudssamtaler og styring af eksportsager også gratis.
+2. Når en sælger har modtaget fuld betaling for en transaktion med en køber fundet på platformen, betaler sælgeren Virksomheden et succesgebyr for den transaktion. Der er intet gebyr for transaktioner med sælgerens egne købere, og de tæller ikke med i de 3 gratis transaktioner i stk. 3.
+3. Gebyret er:
+- de første 3 transaktioner for hver sælgervirksomhed med købere fundet på platformen: gratis
+- derefter den første transaktion med en given køber: 1 % af transaktionsbeløbet
+- den anden og senere transaktioner med den samme køber: 0,5 % af transaktionsbeløbet
+- mindst 20 USD og højst 2.000 USD pr. transaktion og højst 3.000 USD i alt pr. sælgervirksomhed pr. kalenderår (1. januar til 31. december)
+4. "Transaktionsbeløbet" er værdien af varerne (de afsendte varer) på den kommercielle faktura for den pågældende eksportsag, omregnet til amerikanske dollar til den officielle vekselkurs på den dato, hvor gebyrfakturaen udstedes.
+5. Før opkrævning bekræfter Virksomheden transaktionen ved hjælp af dokumentation såsom accept af eksportangivelsen og forsendelsesoptegnelser, købers bekræftelse af betaling og modtagelse af varerne samt henvisningen til en samtale i Tjenesten. Om en køber er en køber fundet på platformen, vurderes på grundlag af denne dokumentation; hvis Virksomheden korrigerer Tjenestens vurdering, oplyser den sælgeren om årsagen. Hvis sælgeren fremlægger optegnelser, der viser, at den handlede med eller var i kontakt med den pågældende køber, før den tilmeldte sig Tjenesten (kontrakter, fakturaer, e-mails osv.), kontrollerer Virksomheden dem og behandler køberen som sælgerens egen køber.
+6. Gebyrfakturaer udstedes i sydkoreanske won inklusive moms på skærmen "Gebyrer og fakturaer" i appen. Så længe Virksomheden er simplificeret momspligtig, udstedes kvitteringer; når den bliver almindelig momspligtig, udstedes momsfakturaer.
+7. Sælgeren betaler ved bankoverførsel eller kontantindbetaling til Virksomhedens konto, som er angivet på fakturaen, inden for 14 dage efter udstedelsen. En sælger, der er uenig i en faktura, kan gøre indsigelse pr. e-mail inden for 14 dage efter modtagelsen, og Virksomheden vil kontrollere sagen og svare.
+8. Hvis et gebyr ikke er betalt inden forfaldsdatoen, underretter Virksomheden sælgeren og fastsætter en ny forfaldsdato; hvis det forbliver ubetalt i mere end 30 dage, kan Virksomheden begrænse nye tilbudssamtaler og offentliggørelse af produkter i henhold til artikel 12.
+9. Når Virksomheden ændrer satserne, grænserne eller antallet af gratis transaktioner, bekendtgør den ændringen i appen og på webstedet og pr. e-mail mindst 30 dage før ikrafttrædelsen. Transaktioner, hvor køberen har accepteret tilbuddet før ikrafttrædelsesdatoen, afregnes til de tidligere satser.
+
+## Artikel 6-3 (Transaktioner uden for Tjenesten)
+1. Hvis en sælger inden for 12 måneder efter første forbindelse med en køber fundet på platformen indgår en transaktion med den pågældende køber uden for Tjenesten, er den transaktion også omfattet af succesgebyret. Sælgeren skal registrere den i Tjenesten som en eksportsag eller oplyse Virksomheden om den.
+2. Hvis der er mistanke om en transaktion uden for Tjenesten, f.eks. fordi der i lang tid ikke følger en eksportsag efter et tilbud, kan Virksomheden bede sælgeren om at bekræfte, og sælgeren skal svare i god tro.
+3. Hvis en ikke-indberettet transaktion uden for Tjenesten bekræftes, kan Virksomheden opkræve succesgebyret for den og begrænse brugen i henhold til artikel 12.
+4. Transaktioner, der indgås uden for Tjenesten mere end 12 måneder efter den første forbindelse, er ikke omfattet. Købere har ingen forpligtelser i henhold til denne artikel.
 
 ## Artikel 7 (Virksomhedens forpligtelser og ændringer af Tjenesten)
 1. Virksomheden overholder gældende lovgivning og disse vilkår og bestræber sig på at levere Tjenesten pålideligt. Personoplysninger beskyttes i henhold til privatlivspolitikken.
@@ -52,10 +78,15 @@ Virksomheden stiller en platform til rådighed, hvor sælgere og købere finder 
 3. Faktiske told, afgifter og fragtomkostninger fastsættes ved tilbud fra toldklarerere og speditører samt ved toldmyndighedernes afgørelser. Medlemmer skal bekræfte dem før handel.
 4. Virksomheden er ikke ansvarlig for tab, der opstår, fordi oplysningerne om samlede importomkostninger afviger fra de faktiske omkostninger, medmindre tabet skyldes Virksomhedens forsæt eller grove uagtsomhed.
 
+## Artikel 9-2 (Producentfortegnelse før optagelse)
+1. Producentfortegnelsen før optagelse er en liste over koreanske producenter, der er opbygget på grundlag af data offentliggjort af offentlige myndigheder (Korea Industrial Complex Corporations data om fabriksregistrering og National Pension Services data om arbejdspladser). Virksomhederne i den er ikke medlemmer af Tjenesten og er ikke virksomheder, som Virksomheden har verificeret eller indgået partnerskab med. Virksomheden garanterer ikke fortegnelsens rigtighed eller disse virksomheders kvalitet eller kreditværdighed.
+2. Når en køber anmoder om et tilbud fra en virksomhed i fortegnelsen, videresender en operatør anmodningen til den pågældende virksomhed én ad gangen, pr. telefon, via virksomhedens henvendelsesformular på webstedet eller lignende. Virksomheden kan svare sent eller slet ikke. En køber kan sende op til 10 anmodninger om dagen og én anmodning til den samme virksomhed hver 30. dag.
+3. Hvis en virksomhed i fortegnelsen anmoder om at blive fjernet, fjerner Virksomheden den straks. Hvordan man anmoder herom, fremgår af artikel 1-2 i privatlivspolitikken.
+
 ## Artikel 10 (AI-funktioner)
-1. AI-assistenten og dokumentaflæsningen anvender en ekstern AI-udbyder (Anthropic). Virksomheden mærker AI-genererede svar og udkast på skærmen.
-2. AI-svar kan være forkerte; medlemmer skal kontrollere dem før brug.
-3. Dokumentaflæsningen understøtter operatørens gennemgang og afgør ikke ægthed. Godkendelse eller afvisning af optagelse afgøres aldrig af AI alene; en operatør træffer den endelige afgørelse.
+1. AI-funktioner anvender en ekstern AI-udbyder (Anthropic). Hvad hver funktion sender, fremgår af artikel 3-2 i privatlivspolitikken. Virksomheden mærker AI-genererede svar, udkast og aflæste værdier på skærmen.
+2. AI-svar kan være forkerte; medlemmer skal kontrollere dem før brug. Felter, der er udfyldt af AI, gemmes først, når medlemmet har bekræftet dem eller trykket på [Anvend].
+3. Dokumentaflæsning afgør ikke ægthed (om et dokument er forfalsket). Et virksomhedsregistreringsbevis verificeres kun automatisk, hvis de værdier, som AI har aflæst, stemmer overens med resultatet fra skattemyndigheden, og der er tegn på, at ansøgeren reelt kontrollerer virksomheden; hvis noget ikke stemmer, gennemgår en operatør det. Godkendelse eller afvisning af optagelse afgøres aldrig af AI alene.
 
 ## Artikel 11 (Medlemmernes forpligtelser)
 1. Afgive korrekte oplysninger og holde dem ajour.
@@ -72,12 +103,13 @@ Dette omfatter ikke søgemaskiner, der læser offentlige sider for at vise dem i
 1. Hvis et medlem overtræder disse vilkår eller loven, kan Virksomheden give en advarsel, afpublicere produkter, suspendere brugen eller opsige medlemskabet. Produkter fra en suspenderet sælger skjules for købere.
 2. Virksomheden meddeler årsagen og perioden på forhånd. I hastende tilfælde, såsom svig eller ulovlige produkter, kan Virksomheden først indføre begrænsninger og straks efterfølgende give meddelelse.
 3. Et medlem kan gøre indsigelse pr. e-mail inden for 14 dage efter meddelelsen. Hvis indsigelsen er berettiget, ophæver Virksomheden straks begrænsningen.
-4. Medlemmer kan til enhver tid udtræde. Personoplysninger behandles derefter i henhold til privatlivspolitikken.
+4. Medlemmer kan til enhver tid lukke deres konto på kontoskærmen i appen ved at bekræfte deres nuværende adgangskode. Hvis der imidlertid er uafsluttede eksportsager eller ordrer, accepterede tilbud, der ikke er blevet til en ordre, eller ubetalte succesgebyrer, kan medlemmet lukke kontoen, efter at de er afsluttet eller annulleret. Selv da kan medlemmet altid anmode om indsigt i, berigtigelse, sletning eller suspension af behandlingen af sine personoplysninger.
+5. Efter lukningen af en konto behandles personoplysninger i henhold til artikel 4-2 i privatlivspolitikken. Transaktionsoptegnelser, der allerede er udvekslet med modparten, og optegnelser om succesgebyrer opbevares i de fastsatte perioder, som loven kræver, og for at beskytte modparten. Lukning af en konto fjerner ikke forpligtelsen til at betale succesgebyrer, der er opstået før lukningen.
 
 ## Artikel 13 (Ansvarsbegrænsning)
 1. Virksomheden er ikke ansvarlig for manglende levering af Tjenesten som følge af forhold uden for dens kontrol, såsom naturkatastrofer, krig eller nedbrud i eksterne tjenester (servere, AI, e-mail, opslag hos offentlige myndigheder), medmindre Virksomheden har udvist skyld.
 2. Virksomheden har ingen pligt til at gribe ind i transaktioner eller tvister mellem medlemmer, men kan i det omfang, loven tillader det, udlevere oplysninger, som den er i besiddelse af, for at løse en tvist.
-3. For tjenester, der leveres vederlagsfrit, er Virksomheden ikke ansvarlig for tab, medmindre de skyldes dens forsæt eller grove uagtsomhed.
+3. For funktioner, som Virksomheden leverer vederlagsfrit (købernes brug af Tjenesten, oplysninger om leveret pris (landed cost), AI-funktioner, producentfortegnelsen før optagelse osv.), er Virksomheden ikke ansvarlig for tab, medmindre de skyldes dens forsæt eller grove uagtsomhed. Selv ved transaktioner, hvor den modtager et succesgebyr, er Virksomheden ikke part i salgsaftalen i henhold til artikel 6 og er ikke ansvarlig for produktkvalitet, levering eller betaling.
 4. Et medlem, der overtræder disse vilkår eller loven og derved påfører Virksomheden eller andre medlemmer tab, skal erstatte dette tab.
 
 ## Artikel 14 (Lovvalg og værneting)
@@ -89,3 +121,9 @@ Disse vilkår træder i kraft den 4. december 2026.
 
 ## Tillæg (bekendtgjort den 8. december 2026)
 Artikel 11, stk. 5 (ingen automatiseret indsamling; ingen brug til AI-træning eller konkurrerende tjenester) træder i kraft den 8. januar 2027. For medlemmer, der tilmelder sig den 8. december 2026 eller senere, gælder det fra tilmeldingsdatoen.
+
+## Tillæg (bekendtgjort den 9. december 2026)
+1. Artikel 2, stk. 7 til 9, artikel 6-2 (Succesgebyr), artikel 6-3 (Transaktioner uden for Tjenesten), sidste punktum i artikel 12, stk. 5, og artikel 13, stk. 3 træder i kraft den 9. januar 2027. For medlemmer, der tilmelder sig den 9. december 2026 eller senere, gælder de fra tilmeldingsdatoen.
+2. For sælgere, der tilmeldte sig før ikrafttrædelsesdatoen i stk. 1, opkræves intet succesgebyr for transaktioner, hvor den fulde betaling fra køberen blev modtaget før denne dato. For købere, der første gang blev sat i forbindelse før denne dato, regnes de 12 måneder i artikel 6-3 fra denne dato.
+3. De øvrige bestemmelser, der er ændret denne gang (artikel 3, stk. 4, artikel 4, stk. 2, artikel 5, artikel 6, artikel 9-2, artikel 10 og artikel 12, stk. 4), træder i kraft den 16. december 2026.
+4. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.da.md

@@ -12,15 +12,19 @@ Tai korėjiečių kalba parengtų Naudojimosi sąlygų vertimas į lietuvių kal
 4. „Operatorius“ – Bendrovės paskirtas asmuo, tikrinantis pardavėjus ir produktus.
 5. „Galutinių importo sąnaudų informacija“ – Paslaugos rodomi muitų, PVM, frachto ir mokesčių skaičiavimai bei pastabos apie importo ir eksporto reikalavimus.
 6. „Įrašai“ – narių įkeliama informacija apie produktus, nuotraukos, dokumentai ir žinutės.
+7. „Platformoje rastas pirkėjas“ – pirkėjas, su kuriuo pardavėjas pirmą kartą susisiekė per pasiūlymo pokalbį Paslaugoje (pasiūlymo užklausą ar žinutes), per Paslaugoje išsiųstą pasiūlymą arba per pasiūlymo užklausą, perduotą per dar neprisijungusių gamintojų katalogą.
+8. „Pardavėjo nuosavas pirkėjas“ – pirkėjas, kurį pardavėjas jau pažinojo ir su kuriuo prekiavo už Paslaugos ribų ir kuriam pardavėjas sukūrė eksporto bylą be pasiūlymo pokalbio ar pasiūlymo Paslaugoje.
+9. „Sėkmės mokestis“ – mokestis, kurį pardavėjas sumoka Bendrovei, gavęs apmokėjimą už sandorį su platformoje rastu pirkėju (6-2 straipsnis).
 
 ## 3 straipsnis (Galiojimas ir pakeitimai)
 1. Šios Sąlygos skelbiamos registracijos ekrane ir interneto svetainėje ir įsigalioja, kai narys su jomis sutinka. Paprašius Bendrovė el. paštu atsiunčia jų kopiją ir paaiškina svarbias sąlygas.
 2. Keičiant Sąlygas, Bendrovė apie pakeitimus ir jų įsigaliojimo dieną paskelbia prieš 7 dienas (prieš 30 dienų, jei pakeitimas nariams nepalankus). Apie nepalankius pakeitimus taip pat pranešama el. paštu.
 3. Narys, nesutinkantis su pakeistomis Sąlygomis, gali uždaryti savo paskyrą iki jų įsigaliojimo dienos.
+4. Bendrovė registruoja Sąlygų, su kuriomis narys sutiko, ir registruojantis jam parodytos Privatumo politikos versiją (paskelbimo datą) bei laiką.
 
 ## 4 straipsnis (Registracija)
 1. Nariai registruojasi naudodami el. pašto adresą ir pasirenka, ar bus pardavėjai, ar pirkėjai. Operatoriaus teisių registruojantis įgyti negalima.
-2. Pardavėjai privalo pateikti prisijungimo informaciją, pavyzdžiui, įmonės registracijos numerį. Bendrovė ją patikrina naudodamasi Korėjos nacionalinės mokesčių tarnybos įmonių statuso paslauga, viešaisiais registrais ir pateiktais dokumentais. Iki šios patikros produktai negali būti paskelbti.
+2. Pardavėjai privalo pateikti prisijungimo informaciją, pavyzdžiui, įmonės registracijos numerį. Bendrovė ją patikrina naudodamasi Korėjos nacionalinės mokesčių tarnybos įmonių statuso paslauga, viešaisiais registrais ir pateiktais dokumentais. Iki šios patikros produktai negali būti paskelbti. Jei Nacionalinės mokesčių tarnybos duomenimis įmonės veikla sustabdyta arba nutraukta, prisijungimas automatiškai atmetamas, o narys gali el. paštu paprašyti patikrinti dar kartą.
 3. Bendrovė gali atsisakyti suteikti arba panaikinti narystę, kai naudojama melaginga informacija arba kito asmens informacija.
 
 ## 5 straipsnis (Paslauga)
@@ -28,11 +32,33 @@ Tai korėjiečių kalba parengtų Naudojimosi sąlygų vertimas į lietuvių kal
 2. Pirkėjų pasiūlymų užklausos ir pardavėjų bei pirkėjų tarpusavio žinutės
 3. Galutinių importo sąnaudų informacija ir šalių importo ir eksporto reikalavimai
 4. Eksporto ir importo bylų valdymas (sąlygos, dokumentai, eksporto deklaracija, siunta, mokėjimų įrašai)
-5. DI asistentas (produktų skelbimų ir pasiūlymų užklausų projektų rengimas)
+5. DI funkcijos (pokalbiai su DI asistentu; produktų skelbimų ir atsakymų į pasiūlymų užklausas projektai bei eksporto bylų dokumentų nuskaitymas; vertimas)
 6. Pranešimai el. paštu
+7. Dar neprisijungusių gamintojų katalogo naršymas ir operatorių vykdomas pirkėjų pasiūlymų užklausų perdavimas jame esančioms įmonėms (9-2 straipsnis)
 
 ## 6 straipsnis (Bendrovės vaidmuo)
-Bendrovė teikia platformą, kurioje pardavėjai ir pirkėjai susiranda vieni kitus ir bendrauja. **Bendrovė nėra jokios pirkimo–pardavimo sutarties šalis.** Už produktų kokybę, pristatymą, mokėjimą, muitinės deklaracijas ir muitinės formalumus atsako prekybos šalys.
+Bendrovė teikia platformą, kurioje pardavėjai ir pirkėjai susiranda vieni kitus ir bendrauja. **Bendrovė nėra jokios pirkimo–pardavimo sutarties šalis.** Už produktų kokybę, pristatymą, mokėjimą, muitinės deklaracijas ir muitinės formalumus atsako prekybos šalys. Pirkėjas moka tiesiogiai pardavėjui; mokėjimai neina per Bendrovę.
+
+## 6-2 straipsnis (Sėkmės mokestis)
+1. Pirkėjai Paslauga naudojasi nemokamai. Pardavėjams registracija, prisijungimo patikra, produktų skelbimas, pasiūlymų pokalbiai ir eksporto bylų valdymas taip pat nemokami.
+2. Kai pardavėjas gauna visą apmokėjimą už sandorį su platformoje rastu pirkėju, jis už tą sandorį sumoka Bendrovei sėkmės mokestį. Už sandorius su pardavėjo nuosavais pirkėjais mokestis neimamas, ir jie neįskaičiuojami į 3 dalyje nurodytus 3 nemokamus sandorius.
+3. Mokestis:
+- pirmieji 3 kiekvienos pardavėjo įmonės sandoriai su platformoje rastais pirkėjais: nemokamai
+- vėliau pirmasis sandoris su konkrečiu pirkėju: 1 % sandorio sumos
+- antrasis ir vėlesni sandoriai su tuo pačiu pirkėju: 0,5 % sandorio sumos
+- ne mažiau kaip 20 USD ir ne daugiau kaip 2 000 USD už sandorį ir ne daugiau kaip 3 000 USD iš viso vienai pardavėjo įmonei per kalendorinius metus (nuo sausio 1 d. iki gruodžio 31 d.)
+4. „Sandorio suma“ – tos eksporto bylos komercinėje sąskaitoje faktūroje nurodyta prekių (išsiųstų prekių) vertė, perskaičiuota į JAV dolerius pagal oficialų valiutos kursą mokesčio sąskaitos išrašymo dieną.
+5. Prieš pareikalaudama mokėti, Bendrovė patvirtina sandorį tokiais įrodymais kaip eksporto deklaracijos priėmimo ir siuntos įrašai, pirkėjo patvirtinimas apie mokėjimą ir prekių gavimą bei sąsaja su pokalbiu Paslaugoje. Ar pirkėjas yra platformoje rastas pirkėjas, sprendžiama pagal šiuos įrodymus; jei Bendrovė pataiso Paslaugos sprendimą, ji praneša pardavėjui priežastį. Jei pardavėjas pateikia įrašus, rodančius, kad jis prekiavo ar palaikė ryšį su tuo pirkėju iki prisijungdamas prie Paslaugos (sutartis, sąskaitas faktūras, el. laiškus ir kt.), Bendrovė juos patikrina ir laiko tą pirkėją pardavėjo nuosavu pirkėju.
+6. Mokesčio sąskaitos išrašomos Korėjos vonais, įskaitant PVM, programėlės ekrane „Mokesčiai ir sąskaitos“. Kol Bendrovė yra supaprastintą PVM tvarką taikantis mokesčių mokėtojas, ji išrašo kvitus; tapusi bendrąja tvarka PVM mokančiu mokesčių mokėtoju, ji išrašo PVM sąskaitas faktūras.
+7. Pardavėjas sumoka banko pavedimu arba grynųjų pinigų įmoka į sąskaitoje nurodytą Bendrovės sąskaitą per 14 dienų nuo jos išrašymo. Su sąskaita nesutinkantis pardavėjas per 14 dienų nuo jos gavimo gali pateikti prieštaravimą el. paštu, o Bendrovė jį patikrins ir atsakys.
+8. Jei mokestis nesumokamas iki mokėjimo termino, Bendrovė apie tai praneša pardavėjui ir nustato naują terminą; jei mokestis lieka nesumokėtas ilgiau nei 30 dienų, Bendrovė pagal 12 straipsnį gali apriboti naujus pasiūlymų pokalbius ir produktų skelbimą.
+9. Keisdama tarifus, ribas ar nemokamų sandorių skaičių, Bendrovė apie pakeitimą paskelbia programėlėje ir interneto svetainėje bei praneša el. paštu ne vėliau kaip prieš 30 dienų iki jo įsigaliojimo. Sandoriams, kurių pasiūlymą pirkėjas priėmė iki įsigaliojimo dienos, taikomi ankstesni tarifai.
+
+## 6-3 straipsnis (Sandoriai už Paslaugos ribų)
+1. Jei per 12 mėnesių nuo pirmojo susisiekimo su platformoje rastu pirkėju pardavėjas sudaro sandorį su tuo pirkėju už Paslaugos ribų, tam sandoriui taip pat taikomas sėkmės mokestis. Pardavėjas privalo jį užregistruoti Paslaugoje kaip eksporto bylą arba apie jį pranešti Bendrovei.
+2. Kilus įtarimui dėl sandorio už Paslaugos ribų, pavyzdžiui, kai po pasiūlymo ilgą laiką nesukuriama eksporto byla, Bendrovė gali paprašyti pardavėjo tai patvirtinti, o pardavėjas privalo atsakyti sąžiningai.
+3. Nustačius nepraneštą sandorį už Paslaugos ribų, Bendrovė gali už jį pareikalauti sėkmės mokesčio ir pagal 12 straipsnį apriboti naudojimąsi.
+4. Sandoriams, sudarytiems už Paslaugos ribų praėjus daugiau nei 12 mėnesių nuo pirmojo susisiekimo, šis straipsnis netaikomas. Pirkėjams pagal šį straipsnį jokios pareigos nenustatomos.
 
 ## 7 straipsnis (Bendrovės pareigos ir Paslaugos pakeitimai)
 1. Bendrovė laikosi taikomų teisės aktų ir šių Sąlygų ir siekia patikimai teikti Paslaugą. Asmens duomenys saugomi pagal Privatumo politiką.
@@ -52,10 +78,15 @@ Bendrovė teikia platformą, kurioje pardavėjai ir pirkėjai susiranda vieni ki
 3. Faktinius muitus, mokesčius ir frachtą nustato muitinės tarpininkų ir ekspeditorių pasiūlymai bei muitinės sprendimai. Nariai privalo juos patvirtinti prieš sudarydami sandorį.
 4. Bendrovė neatsako už nuostolius, atsiradusius dėl to, kad galutinių importo sąnaudų informacija skiriasi nuo faktinių sąnaudų, nebent jie atsirado dėl Bendrovės tyčios ar didelio neatsargumo.
 
+## 9-2 straipsnis (Dar neprisijungusių gamintojų katalogas)
+1. Dar neprisijungusių gamintojų katalogas – tai Korėjos gamintojų sąrašas, sudarytas iš viešųjų institucijų paskelbtų duomenų (Korėjos pramoninių kompleksų korporacijos gamyklų registracijos duomenų ir Nacionalinės pensijų tarnybos darbovietių duomenų). Jame esančios įmonės nėra Paslaugos narės ir nėra Bendrovės patikrintos ar su ja bendradarbiaujančios įmonės. Bendrovė negarantuoja katalogo tikslumo ar tų įmonių kokybės ar patikimumo.
+2. Kai pirkėjas prašo pasiūlymo iš katalogo įmonės, operatorius perduoda užklausą tai įmonei atskirai telefonu, per įmonės interneto svetainės užklausų formą ar panašiu būdu. Įmonė gali atsakyti pavėluotai arba visai neatsakyti. Pirkėjas gali išsiųsti ne daugiau kaip 10 užklausų per dieną ir vieną užklausą tai pačiai įmonei kas 30 dienų.
+3. Jei katalogo įmonė paprašo ją pašalinti, Bendrovė ją nedelsdama pašalina. Kaip to paprašyti, nustatyta Privatumo politikos 1-2 straipsnyje.
+
 ## 10 straipsnis (DI funkcijos)
-1. DI asistentas ir dokumentų nuskaitymas naudoja išorinį DI paslaugų teikėją (Anthropic). Bendrovė ekrane pažymi DI sugeneruotus atsakymus ir projektus.
-2. DI atsakymai gali būti klaidingi; nariai privalo juos patikrinti prieš naudodami.
-3. Dokumentų nuskaitymas padeda operatoriui atlikti patikrą ir nenustato dokumentų autentiškumo. Sprendimas patvirtinti ar atmesti prisijungimą niekada nepriimamas vien DI; galutinį sprendimą priima operatorius.
+1. DI funkcijos naudoja išorinį DI paslaugų teikėją (Anthropic). Ką siunčia kiekviena funkcija, nustatyta Privatumo politikos 3-2 straipsnyje. Bendrovė ekrane pažymi DI sugeneruotus atsakymus, projektus ir nuskaitytas vertes.
+2. DI atsakymai gali būti klaidingi; nariai privalo juos patikrinti prieš naudodami. DI užpildyti laukai išsaugomi tik nariui juos patvirtinus arba paspaudus [Taikyti].
+3. Dokumentų nuskaitymas nenustato autentiškumo (ar dokumentas nėra suklastotas). Įmonės registracijos pažymėjimas automatiškai patvirtinamas tik tada, kai DI nuskaitytos vertės sutampa su Nacionalinės mokesčių tarnybos rezultatu ir yra požymis, kad pareiškėjas iš tikrųjų kontroliuoja įmonę; jei kas nors nesutampa, jį peržiūri operatorius. Sprendimas patvirtinti ar atmesti prisijungimą niekada nepriimamas vien DI.
 
 ## 11 straipsnis (Narių pareigos)
 1. Teikti tikslią informaciją ir ją nuolat atnaujinti.
@@ -72,12 +103,13 @@ Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rod
 1. Jei narys pažeidžia šias Sąlygas ar įstatymus, Bendrovė gali pareikšti įspėjimą, atšaukti produktų paskelbimą, sustabdyti naudojimąsi arba nutraukti narystę. Sustabdyto pardavėjo produktai slepiami nuo pirkėjų.
 2. Bendrovė iš anksto praneša priežastį ir laikotarpį. Skubiais atvejais, pavyzdžiui, sukčiavimo ar neteisėtų produktų atveju, ji gali pirmiau taikyti apribojimą ir nedelsdama pranešti vėliau.
 3. Narys per 14 dienų nuo pranešimo gali pateikti prieštaravimą el. paštu. Jei prieštaravimas pagrįstas, Bendrovė nedelsdama panaikina apribojimą.
-4. Nariai gali pasitraukti bet kuriuo metu. Po to asmens duomenys tvarkomi pagal Privatumo politiką.
+4. Nariai bet kuriuo metu gali uždaryti savo paskyrą programėlės paskyros ekrane, patvirtinę dabartinį slaptažodį. Tačiau jei yra nebaigtų eksporto bylų ar užsakymų, priimtų pasiūlymų, kurie dar netapo užsakymu, arba nesumokėtų sėkmės mokesčių, narys gali uždaryti paskyrą juos užbaigęs arba atšaukęs. Net ir tokiu atveju narys visada gali prašyti susipažinti su savo asmens duomenimis, juos ištaisyti, ištrinti arba sustabdyti jų tvarkymą.
+5. Uždarius paskyrą, asmens duomenys tvarkomi pagal Privatumo politikos 4-2 straipsnį. Su kita šalimi jau apsikeisti sandorių įrašai ir sėkmės mokesčių įrašai saugomi nustatytą laikotarpį, kaip reikalauja įstatymai ir siekiant apsaugoti kitą šalį. Paskyros uždarymas nepanaikina pareigos sumokėti iki jo atsiradusius sėkmės mokesčius.
 
 ## 13 straipsnis (Atsakomybės ribojimas)
 1. Bendrovė neatsako už Paslaugos neteikimą dėl nuo jos nepriklausančių priežasčių, pavyzdžiui, stichinių nelaimių, karo ar išorinių paslaugų (serverių, DI, el. pašto, viešųjų institucijų užklausų) sutrikimų, nebent Bendrovė yra kalta.
 2. Bendrovė neprivalo kištis į narių tarpusavio sandorius ar ginčus, tačiau, kiek leidžia įstatymai, ginčui išspręsti gali pateikti turimus įrašus.
-3. Už nemokamai teikiamas paslaugas Bendrovė neatsako už nuostolius, nebent jie atsirado dėl jos tyčios ar didelio neatsargumo.
+3. Už Bendrovės nemokamai teikiamas funkcijas (pirkėjų naudojimąsi Paslauga, galutinių importo sąnaudų informaciją, DI funkcijas, dar neprisijungusių gamintojų katalogą ir kt.) Bendrovė neatsako už nuostolius, nebent jie atsirado dėl jos tyčios ar didelio neatsargumo. Net ir sandoriuose, už kuriuos ji gauna sėkmės mokestį, Bendrovė pagal 6 straipsnį nėra pirkimo–pardavimo sutarties šalis ir neatsako už produktų kokybę, pristatymą ar mokėjimą.
 4. Narys, kuris pažeidžia šias Sąlygas ar įstatymus ir padaro nuostolių Bendrovei ar kitiems nariams, privalo tuos nuostolius atlyginti.
 
 ## 14 straipsnis (Taikytina teisė ir jurisdikcija)
@@ -89,3 +121,9 @@ Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rod
 
 ## Priedas (paskelbta 2026-12-08)
 11 straipsnio 5 dalis (draudimas rinkti automatizuotai; draudimas naudoti DI mokymui ar konkuruojančioms paslaugoms) įsigalioja 2027-01-08. Nariams, kurie užsiregistruoja 2026-12-08 arba vėliau, ji taikoma nuo registracijos dienos.
+
+## Priedas (paskelbta 2026-12-09)
+1. 2 straipsnio 7–9 dalys, 6-2 straipsnis (Sėkmės mokestis), 6-3 straipsnis (Sandoriai už Paslaugos ribų), 12 straipsnio 5 dalies paskutinis sakinys ir 13 straipsnio 3 dalis įsigalioja 2027-01-09. Nariams, kurie užsiregistruoja 2026-12-09 arba vėliau, jos taikomos nuo registracijos dienos.
+2. Pardavėjams, užsiregistravusiems iki 1 dalyje nurodytos įsigaliojimo dienos, sėkmės mokestis neimamas už sandorius, už kuriuos visas pirkėjo apmokėjimas gautas iki tos dienos. Pirkėjams, su kuriais pirmą kartą susisiekta iki tos dienos, 6-3 straipsnyje nurodyti 12 mėnesių skaičiuojami nuo tos dienos.
+3. Kitos šį kartą pakeistos nuostatos (3 straipsnio 4 dalis, 4 straipsnio 2 dalis, 5 straipsnis, 6 straipsnis, 9-2 straipsnis, 10 straipsnis ir 12 straipsnio 4 dalis) įsigalioja 2026-12-16.
+4. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

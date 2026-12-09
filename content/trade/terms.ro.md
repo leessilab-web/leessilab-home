@@ -12,15 +12,19 @@ Prezenții Termeni stabilesc condițiile și procedurile de utilizare a serviciu
 4. „Operator”: o persoană desemnată de Companie pentru verificarea vânzătorilor și a produselor.
 5. „Informații privind costul la destinație”: calculele privind taxele vamale, TVA-ul, transportul și comisioanele, precum și notele privind cerințele de import și export, afișate de Serviciu.
 6. „Conținut”: informațiile despre produse, fotografiile, documentele și mesajele încărcate de membri.
+7. „Cumpărător întâlnit pe platformă”: un cumpărător care a fost pus pentru prima dată în legătură cu vânzătorul printr-o conversație privind o ofertă în cadrul Serviciului (solicitare de ofertă sau mesaje), printr-o ofertă trimisă prin Serviciu sau printr-o solicitare de ofertă transmisă prin intermediul registrului producătorilor neînscriși.
+8. „Cumpărător propriu al vânzătorului”: un cumpărător pe care vânzătorul îl cunoștea deja și cu care a efectuat tranzacții în afara Serviciului, pentru care vânzătorul a creat un dosar de export fără o conversație privind o ofertă sau o ofertă în cadrul Serviciului.
+9. „Comision de succes”: comisionul pe care un vânzător îl plătește Companiei după încasarea plății pentru o tranzacție cu un cumpărător întâlnit pe platformă (articolul 6-2).
 
 ## Articolul 3 (Intrarea în vigoare și modificări)
 1. Prezenții Termeni sunt publicați pe ecranul de înregistrare și pe site-ul web și produc efecte în momentul în care membrul îi acceptă. La cerere, Compania trimite o copie prin e-mail și explică clauzele importante.
 2. În cazul modificării Termenilor, Compania anunță modificările și data intrării în vigoare cu 7 zile înainte (30 de zile dacă modificarea este defavorabilă membrilor). Modificările defavorabile sunt transmise și prin e-mail.
 3. Membrul care nu acceptă Termenii modificați își poate închide contul înainte de data intrării în vigoare.
+4. Compania înregistrează versiunea (data anunțării) Termenilor pe care membrul i-a acceptat și a Politicii de confidențialitate care i-a fost prezentată la înregistrare, precum și momentul acestora.
 
 ## Articolul 4 (Înregistrarea)
 1. Membrii se înregistrează cu o adresă de e-mail și aleg să fie vânzător sau cumpărător. Drepturile de operator nu pot fi obținute prin înregistrare.
-2. Vânzătorii trebuie să prezinte informațiile de admitere, cum ar fi numărul de înregistrare al întreprinderii. Compania le verifică prin intermediul serviciului de consultare a statutului întreprinderilor al Administrației Fiscale Naționale a Coreei (National Tax Service), al registrelor publice și al documentelor prezentate. Produsele nu pot fi publicate înainte de această verificare.
+2. Vânzătorii trebuie să prezinte informațiile de admitere, cum ar fi numărul de înregistrare al întreprinderii. Compania le verifică prin intermediul serviciului de consultare a statutului întreprinderilor al Administrației Fiscale Naționale a Coreei (National Tax Service), al registrelor publice și al documentelor prezentate. Produsele nu pot fi publicate înainte de această verificare. Dacă Administrația Fiscală Națională indică faptul că activitatea întreprinderii este suspendată sau încetată, admiterea este respinsă automat, iar membrul poate solicita prin e-mail o nouă verificare.
 3. Compania poate refuza sau anula calitatea de membru obținută pe baza unor informații false sau a informațiilor unei alte persoane.
 
 ## Articolul 5 (Serviciul)
@@ -28,11 +32,33 @@ Prezenții Termeni stabilesc condițiile și procedurile de utilizare a serviciu
 2. Solicitări de ofertă din partea cumpărătorilor și mesaje între vânzători și cumpărători
 3. Informații privind costul la destinație și cerințele de import și export ale fiecărei țări
 4. Gestionarea dosarelor de export și import (condiții, documente, declarație de export, expediere, evidența plăților)
-5. Asistent IA (redactarea fișelor de produs și a solicitărilor de ofertă)
+5. Funcții IA (conversație cu asistentul IA; ciorne pentru fișele de produs, pentru răspunsurile la solicitările de ofertă și citirea documentelor din dosarele de export; traducere)
 6. Notificări prin e-mail
+7. Consultarea registrului producătorilor neînscriși și transmiterea de către operatori a solicitărilor de ofertă ale cumpărătorilor către întreprinderile din acesta (articolul 9-2)
 
 ## Articolul 6 (Rolul Companiei)
-Compania pune la dispoziție o platformă prin care vânzătorii și cumpărătorii se găsesc și comunică. **Compania nu este parte la niciun contract de vânzare.** Calitatea produselor, livrarea, plata, declarațiile vamale și vămuirea intră în responsabilitatea părților la tranzacție.
+Compania pune la dispoziție o platformă prin care vânzătorii și cumpărătorii se găsesc și comunică. **Compania nu este parte la niciun contract de vânzare.** Calitatea produselor, livrarea, plata, declarațiile vamale și vămuirea intră în responsabilitatea părților la tranzacție. Cumpărătorul plătește direct vânzătorului; plățile nu trec prin Companie.
+
+## Articolul 6-2 (Comisionul de succes)
+1. Cumpărătorii utilizează Serviciul gratuit. Pentru vânzători, înregistrarea, verificarea de admitere, listarea produselor, conversațiile privind ofertele și gestionarea dosarelor de export sunt, de asemenea, gratuite.
+2. Atunci când un vânzător a încasat integral plata pentru o tranzacție cu un cumpărător întâlnit pe platformă, vânzătorul plătește Companiei un comision de succes pentru tranzacția respectivă. Pentru tranzacțiile cu cumpărătorii proprii ai vânzătorului nu se percepe comision, iar acestea nu se iau în calcul pentru cele 3 tranzacții gratuite prevăzute la alineatul 3.
+3. Comisionul este:
+- primele 3 tranzacții ale fiecărei întreprinderi vânzătoare cu cumpărători întâlniți pe platformă: gratuit
+- ulterior, prima tranzacție cu un anumit cumpărător: 1% din valoarea tranzacției
+- a doua tranzacție și următoarele cu același cumpărător: 0,5% din valoarea tranzacției
+- minimum 20 USD și maximum 2.000 USD per tranzacție și maximum 3.000 USD în total per întreprindere vânzătoare per an calendaristic (1 ianuarie – 31 decembrie)
+4. „Valoarea tranzacției” este valoarea mărfurilor (articolele expediate) înscrisă în factura comercială a dosarului de export respectiv, convertită în dolari americani la cursul de schimb oficial din data emiterii facturii de comision.
+5. Înainte de facturare, Compania confirmă tranzacția pe baza unor dovezi precum acceptarea declarației de export și evidențele de expediere, confirmarea de către cumpărător a plății și a primirii mărfurilor, precum și legătura cu o conversație din cadrul Serviciului. Calitatea unui cumpărător de cumpărător întâlnit pe platformă se apreciază pe baza acestor dovezi; dacă Compania corectează aprecierea făcută de Serviciu, comunică vânzătorului motivul. Dacă vânzătorul prezintă documente care arată că a efectuat tranzacții sau a fost în contact cu acel cumpărător înainte de a adera la Serviciu (contracte, facturi, e-mailuri etc.), Compania le verifică și tratează cumpărătorul ca fiind cumpărător propriu al vânzătorului.
+6. Facturile de comision se emit în woni coreeni, cu TVA inclus, în ecranul „Comisioane și facturi” din aplicație. Cât timp Compania este plătitor de TVA în regim simplificat, emite chitanțe; după ce devine plătitor de TVA în regim general, emite facturi fiscale.
+7. Vânzătorul plătește prin transfer bancar sau depunere de numerar în contul Companiei indicat în factură, în termen de 14 zile de la emitere. Vânzătorul care nu este de acord cu o factură poate formula obiecții prin e-mail în termen de 14 zile de la primirea acesteia, iar Compania o va verifica și va răspunde.
+8. Dacă un comision nu este plătit până la scadență, Compania îl notifică pe vânzător și stabilește un nou termen de plată; dacă rămâne neplătit mai mult de 30 de zile, Compania poate restricționa noile conversații privind ofertele și publicarea produselor în temeiul articolului 12.
+9. Atunci când Compania modifică cotele, plafoanele sau numărul de tranzacții gratuite, anunță modificarea în aplicație, pe site-ul web și prin e-mail cu cel puțin 30 de zile înainte de intrarea în vigoare. Tranzacțiile a căror ofertă a fost acceptată de cumpărător înainte de data intrării în vigoare sunt facturate la cotele anterioare.
+
+## Articolul 6-3 (Tranzacții în afara Serviciului)
+1. Dacă, în termen de 12 luni de la prima punere în legătură cu un cumpărător întâlnit pe platformă, un vânzător încheie o tranzacție cu acel cumpărător în afara Serviciului, tranzacția respectivă este, de asemenea, supusă comisionului de succes. Vânzătorul trebuie să o înregistreze în Serviciu ca dosar de export sau să o comunice Companiei.
+2. Dacă există suspiciunea unei tranzacții în afara Serviciului, de exemplu pentru că unei oferte nu îi urmează un dosar de export o perioadă îndelungată, Compania poate solicita vânzătorului confirmarea, iar vânzătorul trebuie să răspundă cu bună-credință.
+3. Dacă se confirmă o tranzacție în afara Serviciului nedeclarată, Compania poate percepe comisionul de succes pentru aceasta și poate restricționa utilizarea în temeiul articolului 12.
+4. Tranzacțiile încheiate în afara Serviciului la mai mult de 12 luni de la prima punere în legătură nu intră sub incidența prezentului articol. Cumpărătorii nu au obligații în temeiul prezentului articol.
 
 ## Articolul 7 (Obligațiile Companiei și modificări ale Serviciului)
 1. Compania respectă legislația aplicabilă și prezenții Termeni și depune eforturi pentru a furniza Serviciul în mod fiabil. Informațiile personale sunt protejate în conformitate cu Politica de confidențialitate.
@@ -52,10 +78,15 @@ Compania pune la dispoziție o platformă prin care vânzătorii și cumpărăto
 3. Taxele vamale, impozitele și costurile de transport efective sunt stabilite prin ofertele comisionarilor vamali și ale casei de expediții și prin deciziile autorităților vamale. Membrii trebuie să le confirme înainte de a efectua tranzacții.
 4. Compania nu răspunde pentru pierderile rezultate din diferența dintre informațiile privind costul la destinație și costurile efective, cu excepția cazului în care acestea sunt cauzate de intenția sau culpa gravă a Companiei.
 
+## Articolul 9-2 (Registrul producătorilor neînscriși)
+1. Registrul producătorilor neînscriși este o listă de producători coreeni întocmită pe baza datelor publicate de instituții publice (datele privind înregistrarea fabricilor ale Korea Industrial Complex Corporation și datele privind locurile de muncă ale National Pension Service). Întreprinderile din acesta nu sunt membri ai Serviciului și nu sunt întreprinderi verificate de Companie sau partenere ale acesteia. Compania nu garantează exactitatea registrului și nici calitatea sau bonitatea acestor întreprinderi.
+2. Atunci când un cumpărător solicită o ofertă unei întreprinderi din registru, un operator transmite solicitarea întreprinderii respective, una câte una, prin telefon, prin formularul de contact de pe site-ul web al întreprinderii sau prin mijloace similare. Întreprinderea poate răspunde cu întârziere sau poate să nu răspundă deloc. Un cumpărător poate trimite cel mult 10 solicitări pe zi și o singură solicitare către aceeași întreprindere la fiecare 30 de zile.
+3. Dacă o întreprindere din registru solicită eliminarea, Compania o elimină imediat. Modul de formulare a solicitării este prevăzut la articolul 1-2 din Politica de confidențialitate.
+
 ## Articolul 10 (Funcții IA)
-1. Asistentul IA și citirea documentelor utilizează un furnizor extern de IA (Anthropic). Compania marchează pe ecran răspunsurile și ciornele generate de IA.
-2. Răspunsurile IA pot fi eronate; membrii trebuie să le verifice înainte de utilizare.
-3. Citirea documentelor sprijină verificarea efectuată de operator și nu stabilește autenticitatea. Aprobarea sau respingerea admiterii nu este niciodată decisă exclusiv de IA; decizia finală aparține unui operator.
+1. Funcțiile IA utilizează un furnizor extern de IA (Anthropic). Datele transmise de fiecare funcție sunt prevăzute la articolul 3-2 din Politica de confidențialitate. Compania marchează pe ecran răspunsurile, ciornele și valorile citite generate de IA.
+2. Răspunsurile IA pot fi eronate; membrii trebuie să le verifice înainte de utilizare. Câmpurile completate de IA sunt salvate numai după ce membrul le confirmă sau apasă [Aplică].
+3. Citirea documentelor nu stabilește autenticitatea (dacă un document este fals). Un certificat de înregistrare a întreprinderii este verificat automat numai dacă valorile citite de IA corespund rezultatului Administrației Fiscale Naționale și există un indiciu că solicitantul controlează efectiv întreprinderea; dacă vreun element nu corespunde, acesta este verificat de un operator. Aprobarea sau respingerea admiterii nu este niciodată decisă exclusiv de IA.
 
 ## Articolul 11 (Obligațiile membrilor)
 1. Să furnizeze informații exacte și să le mențină actualizate.
@@ -72,12 +103,13 @@ Cele de mai sus nu privesc motoarele de căutare care citesc pagini publice pent
 1. Dacă un membru încalcă prezenții Termeni sau legea, Compania poate emite un avertisment, poate retrage produsele de la publicare, poate suspenda utilizarea sau poate înceta calitatea de membru. Produsele unui vânzător suspendat sunt ascunse cumpărătorilor.
 2. Compania notifică în prealabil motivul și durata. În cazuri urgente, cum ar fi frauda sau produsele ilegale, poate aplica mai întâi restricția și notifica fără întârziere ulterior.
 3. Membrul poate formula contestație prin e-mail în termen de 14 zile de la notificare. Dacă contestația este întemeiată, Compania ridică imediat restricția.
-4. Membrii se pot retrage în orice moment. Informațiile personale sunt apoi tratate în conformitate cu Politica de confidențialitate.
+4. Membrii își pot închide contul în orice moment din ecranul contului din aplicație, confirmând parola actuală. Cu toate acestea, dacă există dosare de export sau comenzi nefinalizate, oferte acceptate care nu au devenit comenzi sau comisioane de succes neplătite, membrul își poate închide contul după finalizarea sau anularea acestora. Chiar și în acest caz, membrul poate solicita oricând accesul la informațiile sale personale, rectificarea sau ștergerea acestora ori suspendarea prelucrării lor.
+5. După închiderea contului, informațiile personale sunt tratate în conformitate cu articolul 4-2 din Politica de confidențialitate. Evidențele tranzacțiilor deja schimbate cu partenerul și evidențele privind comisioanele de succes se păstrează pe perioadele stabilite, astfel cum impune legea și pentru protejarea partenerului. Închiderea contului nu înlătură obligația de plată a comisioanelor de succes născute anterior.
 
 ## Articolul 13 (Limitarea răspunderii)
 1. Compania nu răspunde pentru nefurnizarea Serviciului din cauze aflate în afara controlului său, cum ar fi dezastre naturale, război sau întreruperi ale serviciilor externe (servere, IA, e-mail, consultări ale instituțiilor publice), cu excepția cazului în care Compania este în culpă.
 2. Compania nu are obligația de a interveni în tranzacțiile sau litigiile dintre membri, dar poate furniza evidențele pe care le deține pentru soluționarea unui litigiu, în măsura permisă de lege.
-3. Pentru serviciile furnizate cu titlu gratuit, Compania nu răspunde pentru pierderi, cu excepția cazului în care acestea sunt cauzate de intenția sau culpa sa gravă.
+3. Pentru funcțiile pe care Compania le furnizează cu titlu gratuit (utilizarea Serviciului de către cumpărători, informațiile privind costul la destinație, funcțiile IA, registrul producătorilor neînscriși etc.), Compania nu răspunde pentru pierderi, cu excepția cazului în care acestea sunt cauzate de intenția sau culpa sa gravă. Chiar și în tranzacțiile pentru care încasează un comision de succes, Compania nu este parte la contractul de vânzare potrivit articolului 6 și nu răspunde pentru calitatea produselor, livrare sau plată.
 4. Membrul care încalcă prezenții Termeni sau legea și cauzează pierderi Companiei sau altor membri este obligat să repare aceste pierderi.
 
 ## Articolul 14 (Legea aplicabilă și competența jurisdicțională)
@@ -89,3 +121,9 @@ Prezenții Termeni intră în vigoare la 4 decembrie 2026.
 
 ## Dispoziție suplimentară (anunțată la 8 decembrie 2026)
 Articolul 11 alineatul 5 (interzicerea colectării automatizate; interzicerea utilizării pentru antrenarea IA sau pentru servicii concurente) intră în vigoare la 8 ianuarie 2027. Pentru membrii care se înregistrează la 8 decembrie 2026 sau ulterior, acesta se aplică de la data înregistrării.
+
+## Dispoziție suplimentară (anunțată la 9 decembrie 2026)
+1. Articolul 2 punctele 7–9, articolul 6-2 (Comisionul de succes), articolul 6-3 (Tranzacții în afara Serviciului), ultima teză a articolului 12 alineatul 5 și articolul 13 alineatul 3 intră în vigoare la 9 ianuarie 2027. Pentru membrii care se înregistrează la 9 decembrie 2026 sau ulterior, acestea se aplică de la data înregistrării.
+2. Pentru vânzătorii înregistrați înainte de data intrării în vigoare prevăzute la alineatul 1, nu se percepe comision de succes pentru tranzacțiile a căror plată integrală de la cumpărător a fost încasată înainte de această dată. Pentru cumpărătorii puși pentru prima dată în legătură înainte de această dată, cele 12 luni prevăzute la articolul 6-3 se calculează de la această dată.
+3. Celelalte dispoziții modificate cu această ocazie (articolul 3 alineatul 4, articolul 4 alineatul 2, articolul 5, articolul 6, articolul 9-2, articolul 10 și articolul 12 alineatul 4) intră în vigoare la 16 decembrie 2026.
+4. Termenii anteriori acestei modificări: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

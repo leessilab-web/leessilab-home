@@ -12,15 +12,19 @@ Ketentuan ini mengatur syarat dan prosedur penggunaan layanan LEESSI LAB ("Layan
 4. "Operator": orang yang ditunjuk oleh Perusahaan untuk meninjau penjual dan produk.
 5. "Informasi biaya sampai tujuan": perhitungan bea masuk, PPN, ongkos angkut dan biaya, serta catatan persyaratan impor/ekspor yang ditampilkan oleh Layanan.
 6. "Unggahan": informasi produk, foto, dokumen, dan pesan yang diunggah oleh anggota.
+7. "Pembeli yang ditemui di platform": pembeli yang pertama kali terhubung dengan penjual melalui percakapan penawaran harga di dalam Layanan (permintaan penawaran harga atau pesan), penawaran harga yang dikirim melalui Layanan, atau permintaan penawaran harga yang diteruskan melalui direktori produsen pra-pendaftaran.
+8. "Pembeli milik penjual sendiri": pembeli yang sudah dikenal penjual dan pernah bertransaksi dengannya di luar Layanan, yang untuknya penjual membuat kasus ekspor tanpa percakapan penawaran harga atau penawaran harga di dalam Layanan.
+9. "Biaya keberhasilan": biaya yang dibayar penjual kepada Perusahaan setelah menerima pembayaran atas transaksi dengan pembeli yang ditemui di platform (Pasal 6-2).
 
 ## Pasal 3 (Keberlakuan dan perubahan)
 1. Ketentuan ini dimuat pada layar pendaftaran dan situs web serta mulai berlaku pada saat anggota menyetujuinya. Atas permintaan, Perusahaan mengirimkan salinannya melalui email dan menjelaskan ketentuan-ketentuan penting.
 2. Apabila Ketentuan berubah, Perusahaan mengumumkan perubahan dan tanggal berlakunya 7 hari sebelumnya (30 hari sebelumnya apabila perubahan merugikan anggota). Perubahan yang merugikan juga dikirimkan melalui email.
 3. Anggota yang tidak menyetujui Ketentuan yang telah diubah dapat menutup akunnya sebelum tanggal berlakunya.
+4. Perusahaan mencatat versi (tanggal pengumuman) Ketentuan yang disetujui anggota dan Kebijakan Privasi yang ditunjukkan kepadanya saat pendaftaran, beserta waktunya.
 
 ## Pasal 4 (Pendaftaran)
 1. Anggota mendaftar dengan alamat email dan memilih menjadi penjual atau pembeli. Hak operator tidak dapat diperoleh melalui pendaftaran.
-2. Penjual wajib menyerahkan informasi pendaftaran seperti nomor registrasi usaha. Perusahaan memeriksanya dengan mencocokkan pada layanan status usaha Badan Pajak Nasional Korea, registri publik, dan dokumen yang diserahkan. Produk tidak dapat dipublikasikan sebelum pemeriksaan ini.
+2. Penjual wajib menyerahkan informasi pendaftaran seperti nomor registrasi usaha. Perusahaan memeriksanya dengan mencocokkan pada layanan status usaha Badan Pajak Nasional Korea, registri publik, dan dokumen yang diserahkan. Produk tidak dapat dipublikasikan sebelum pemeriksaan ini. Apabila Badan Pajak Nasional menunjukkan usaha tersebut dalam status ditangguhkan atau ditutup, pendaftaran ditolak secara otomatis, dan anggota dapat meminta pemeriksaan ulang melalui email.
 3. Perusahaan dapat menolak atau membatalkan keanggotaan yang menggunakan informasi palsu atau informasi milik orang lain.
 
 ## Pasal 5 (Layanan)
@@ -28,11 +32,33 @@ Ketentuan ini mengatur syarat dan prosedur penggunaan layanan LEESSI LAB ("Layan
 2. Permintaan penawaran harga dari pembeli dan pesan antara penjual dan pembeli
 3. Informasi biaya sampai tujuan dan persyaratan impor/ekspor setiap negara
 4. Pengelolaan kasus ekspor dan impor (syarat, dokumen, pemberitahuan ekspor, pengiriman, catatan pembayaran)
-5. Asisten AI (penyusunan draf pencantuman produk dan permintaan penawaran harga)
+5. Fitur AI (percakapan dengan asisten AI; draf pencantuman produk, balasan penawaran harga, dan pembacaan dokumen kasus ekspor; penerjemahan)
 6. Notifikasi email
+7. Penelusuran direktori produsen pra-pendaftaran, dan penerusan permintaan penawaran harga pembeli oleh operator kepada perusahaan di dalamnya (Pasal 9-2)
 
 ## Pasal 6 (Peran Perusahaan)
-Perusahaan menyediakan platform tempat penjual dan pembeli saling menemukan dan berkomunikasi. **Perusahaan bukan merupakan pihak dalam perjanjian jual beli apa pun.** Kualitas produk, pengiriman, pembayaran, pemberitahuan pabean, dan pengurusan kepabeanan merupakan tanggung jawab para pihak yang bertransaksi.
+Perusahaan menyediakan platform tempat penjual dan pembeli saling menemukan dan berkomunikasi. **Perusahaan bukan merupakan pihak dalam perjanjian jual beli apa pun.** Kualitas produk, pengiriman, pembayaran, pemberitahuan pabean, dan pengurusan kepabeanan merupakan tanggung jawab para pihak yang bertransaksi. Pembeli membayar langsung kepada penjual; pembayaran tidak melalui Perusahaan.
+
+## Pasal 6-2 (Biaya keberhasilan)
+1. Pembeli menggunakan Layanan tanpa biaya. Bagi penjual, pendaftaran akun, peninjauan pendaftaran, pencantuman produk, percakapan penawaran harga, dan pengelolaan kasus ekspor juga tidak dikenakan biaya.
+2. Apabila penjual telah menerima pembayaran penuh atas transaksi dengan pembeli yang ditemui di platform, penjual membayar biaya keberhasilan atas transaksi tersebut kepada Perusahaan. Tidak ada biaya untuk transaksi dengan pembeli milik penjual sendiri, dan transaksi tersebut tidak dihitung dalam 3 transaksi gratis sebagaimana dimaksud dalam angka 3.
+3. Besarnya biaya adalah sebagai berikut:
+- 3 transaksi pertama setiap perusahaan penjual dengan pembeli yang ditemui di platform: gratis
+- setelah itu, transaksi pertama dengan pembeli tertentu: 1% dari nilai transaksi
+- transaksi kedua dan selanjutnya dengan pembeli yang sama: 0,5% dari nilai transaksi
+- paling sedikit USD 20 dan paling banyak USD 2.000 per transaksi, dan paling banyak USD 3.000 secara keseluruhan per perusahaan penjual per tahun kalender (1 Januari sampai 31 Desember)
+4. "Nilai transaksi" adalah nilai barang (barang yang dikirim) pada faktur komersial (commercial invoice) kasus ekspor tersebut, yang dikonversi ke dolar AS dengan kurs resmi pada tanggal tagihan biaya diterbitkan.
+5. Sebelum menagih, Perusahaan memastikan transaksi dengan bukti seperti penerimaan pemberitahuan ekspor dan catatan pengiriman, konfirmasi pembeli atas pembayaran dan penerimaan barang, serta keterkaitan dengan percakapan di dalam Layanan. Apakah seorang pembeli merupakan pembeli yang ditemui di platform dinilai berdasarkan bukti tersebut; apabila Perusahaan mengoreksi penilaian Layanan, Perusahaan memberitahukan alasannya kepada penjual. Apabila penjual menyerahkan catatan yang menunjukkan bahwa ia pernah bertransaksi atau berhubungan dengan pembeli tersebut sebelum bergabung dengan Layanan (kontrak, faktur, email, dan sebagainya), Perusahaan memeriksanya dan memperlakukan pembeli tersebut sebagai pembeli milik penjual sendiri.
+6. Tagihan biaya diterbitkan dalam won Korea termasuk PPN pada layar "Biaya dan tagihan" di aplikasi. Selama Perusahaan berstatus wajib pajak PPN sederhana, Perusahaan menerbitkan tanda terima; setelah menjadi wajib pajak PPN umum, Perusahaan menerbitkan faktur pajak.
+7. Penjual membayar melalui transfer bank atau setoran tunai ke rekening Perusahaan yang tercantum pada tagihan dalam waktu 14 hari sejak tanggal penerbitan. Penjual yang tidak setuju dengan suatu tagihan dapat mengajukan keberatan melalui email dalam waktu 14 hari sejak menerimanya, dan Perusahaan akan memeriksa dan menjawabnya.
+8. Apabila biaya tidak dibayar sampai tanggal jatuh tempo, Perusahaan memberitahukan penjual dan memberikan tanggal jatuh tempo baru; apabila biaya tetap belum dibayar lebih dari 30 hari, Perusahaan dapat membatasi percakapan penawaran harga baru dan publikasi produk berdasarkan Pasal 12.
+9. Apabila Perusahaan mengubah tarif, batas, atau jumlah transaksi gratis, Perusahaan mengumumkan perubahan tersebut di aplikasi dan situs web serta melalui email sekurang-kurangnya 30 hari sebelum berlaku. Transaksi yang penawaran harganya telah diterima pembeli sebelum tanggal berlaku dikenakan tarif sebelumnya.
+
+## Pasal 6-3 (Transaksi di luar Layanan)
+1. Apabila dalam waktu 12 bulan sejak pertama kali terhubung dengan pembeli yang ditemui di platform, penjual melakukan transaksi dengan pembeli tersebut di luar Layanan, transaksi tersebut juga dikenakan biaya keberhasilan. Penjual wajib mendaftarkannya di dalam Layanan sebagai kasus ekspor atau memberitahukannya kepada Perusahaan.
+2. Apabila terdapat dugaan transaksi di luar Layanan, misalnya karena tidak ada kasus ekspor setelah suatu penawaran harga dalam waktu yang lama, Perusahaan dapat meminta konfirmasi kepada penjual, dan penjual wajib menjawab dengan itikad baik.
+3. Apabila dipastikan adanya transaksi di luar Layanan yang tidak dilaporkan, Perusahaan dapat menagih biaya keberhasilan atas transaksi tersebut dan membatasi penggunaan berdasarkan Pasal 12.
+4. Transaksi yang dilakukan di luar Layanan lebih dari 12 bulan setelah hubungan pertama tidak tercakup. Pembeli tidak memiliki kewajiban berdasarkan Pasal ini.
 
 ## Pasal 7 (Kewajiban Perusahaan dan perubahan Layanan)
 1. Perusahaan mematuhi peraturan perundang-undangan yang berlaku dan Ketentuan ini serta berupaya menyediakan Layanan secara andal. Informasi pribadi dilindungi berdasarkan Kebijakan Privasi.
@@ -52,10 +78,15 @@ Perusahaan menyediakan platform tempat penjual dan pembeli saling menemukan dan 
 3. Bea, pajak, dan ongkos angkut yang sebenarnya ditetapkan oleh penawaran harga dari pengusaha jasa kepabeanan dan forwarder serta oleh keputusan pabean. Anggota wajib memastikannya sebelum bertransaksi.
 4. Perusahaan tidak bertanggung jawab atas kerugian yang timbul karena informasi biaya sampai tujuan berbeda dari biaya yang sebenarnya, kecuali disebabkan oleh kesengajaan atau kelalaian berat Perusahaan.
 
+## Pasal 9-2 (Direktori produsen pra-pendaftaran)
+1. Direktori produsen pra-pendaftaran adalah daftar produsen Korea yang disusun dari data yang dipublikasikan oleh instansi publik (data registrasi pabrik Korea Industrial Complex Corporation dan data tempat kerja National Pension Service). Perusahaan yang tercantum di dalamnya bukan anggota Layanan dan bukan perusahaan yang telah diverifikasi oleh atau bermitra dengan Perusahaan. Perusahaan tidak menjamin keakuratan direktori ini maupun kualitas atau kelayakan kredit perusahaan-perusahaan tersebut.
+2. Apabila pembeli meminta penawaran harga dari perusahaan dalam direktori, operator meneruskan permintaan tersebut kepada perusahaan itu satu per satu melalui telepon, formulir pertanyaan di situs web perusahaan, atau cara serupa. Perusahaan tersebut dapat menjawab terlambat atau tidak menjawab sama sekali. Pembeli dapat mengirim paling banyak 10 permintaan per hari, dan satu permintaan kepada perusahaan yang sama setiap 30 hari.
+3. Apabila perusahaan dalam direktori meminta untuk dihapus, Perusahaan segera menghapusnya. Cara mengajukan permintaan diatur dalam Pasal 1-2 Kebijakan Privasi.
+
 ## Pasal 10 (Fitur AI)
-1. Asisten AI dan pembacaan dokumen menggunakan penyedia AI eksternal (Anthropic). Perusahaan memberi label pada jawaban dan draf yang dihasilkan AI di layar.
-2. Jawaban AI dapat keliru; anggota wajib memeriksanya sebelum digunakan.
-3. Pembacaan dokumen membantu peninjauan oleh operator dan tidak menentukan keaslian dokumen. Persetujuan atau penolakan pendaftaran tidak pernah diputuskan oleh AI semata; operator yang membuat keputusan akhir.
+1. Fitur AI menggunakan penyedia AI eksternal (Anthropic). Data yang dikirim oleh setiap fitur diatur dalam Pasal 3-2 Kebijakan Privasi. Perusahaan memberi label pada jawaban, draf, dan nilai hasil pembacaan yang dihasilkan AI di layar.
+2. Jawaban AI dapat keliru; anggota wajib memeriksanya sebelum digunakan. Kolom yang diisi oleh AI hanya disimpan setelah anggota memastikannya atau menekan [Terapkan].
+3. Pembacaan dokumen tidak menentukan keaslian dokumen (apakah dokumen dipalsukan). Sertifikat registrasi usaha diverifikasi secara otomatis hanya apabila nilai yang dibaca AI cocok dengan hasil Badan Pajak Nasional dan terdapat tanda bahwa pemohon benar-benar mengendalikan perusahaan tersebut; apabila ada yang tidak cocok, operator meninjaunya. Persetujuan atau penolakan pendaftaran tidak pernah diputuskan oleh AI semata.
 
 ## Pasal 11 (Kewajiban anggota)
 1. Memberikan informasi yang akurat dan selalu memperbaruinya.
@@ -72,12 +103,13 @@ Ketentuan ini tidak mencakup mesin pencari yang membaca halaman publik untuk men
 1. Apabila anggota melanggar Ketentuan ini atau hukum, Perusahaan dapat memberikan peringatan, membatalkan publikasi produk, menangguhkan penggunaan, atau mengakhiri keanggotaan. Produk penjual yang ditangguhkan disembunyikan dari pembeli.
 2. Perusahaan memberitahukan alasan dan jangka waktunya terlebih dahulu. Dalam keadaan mendesak seperti penipuan atau produk ilegal, Perusahaan dapat melakukan pembatasan terlebih dahulu dan memberitahukannya segera setelahnya.
 3. Anggota dapat mengajukan keberatan melalui email dalam waktu 14 hari sejak pemberitahuan. Apabila keberatan tersebut beralasan, Perusahaan segera mencabut pembatasan.
-4. Anggota dapat keluar kapan saja. Selanjutnya informasi pribadi ditangani berdasarkan Kebijakan Privasi.
+4. Anggota dapat menutup akunnya kapan saja pada layar akun di aplikasi dengan mengonfirmasi kata sandi saat ini. Namun, apabila terdapat kasus ekspor atau pesanan yang belum selesai, penawaran harga yang telah diterima tetapi belum menjadi pesanan, atau biaya keberhasilan yang belum dibayar, anggota dapat menutup akunnya setelah menyelesaikan atau membatalkannya. Meskipun demikian, anggota selalu dapat meminta akses, perbaikan, penghapusan, atau penangguhan pemrosesan informasi pribadinya.
+5. Setelah akun ditutup, informasi pribadi ditangani berdasarkan Pasal 4-2 Kebijakan Privasi. Catatan transaksi yang telah dipertukarkan dengan pihak lawan dan catatan biaya keberhasilan disimpan selama jangka waktu yang ditetapkan, sebagaimana diwajibkan oleh hukum dan untuk melindungi pihak lawan. Penutupan akun tidak menghapus kewajiban membayar biaya keberhasilan yang timbul sebelumnya.
 
 ## Pasal 13 (Pembatasan tanggung jawab)
 1. Perusahaan tidak bertanggung jawab atas tidak tersedianya Layanan karena sebab di luar kendalinya, seperti bencana alam, perang, atau gangguan layanan eksternal (server, AI, email, penelusuran instansi publik), kecuali Perusahaan bersalah.
 2. Perusahaan tidak berkewajiban untuk campur tangan dalam transaksi atau sengketa antaranggota, tetapi dapat memberikan catatan yang dimilikinya untuk menyelesaikan sengketa sejauh diizinkan oleh hukum.
-3. Untuk layanan yang diberikan secara cuma-cuma, Perusahaan tidak bertanggung jawab atas kerugian kecuali disebabkan oleh kesengajaan atau kelalaian beratnya.
+3. Untuk fitur yang disediakan Perusahaan secara cuma-cuma (penggunaan Layanan oleh pembeli, informasi biaya sampai tujuan, fitur AI, direktori produsen pra-pendaftaran, dan sebagainya), Perusahaan tidak bertanggung jawab atas kerugian kecuali disebabkan oleh kesengajaan atau kelalaian beratnya. Bahkan dalam transaksi yang untuknya Perusahaan menerima biaya keberhasilan, Perusahaan bukan merupakan pihak dalam perjanjian jual beli berdasarkan Pasal 6 dan tidak bertanggung jawab atas kualitas produk, pengiriman, atau pembayaran.
 4. Anggota yang melanggar Ketentuan ini atau hukum dan menimbulkan kerugian bagi Perusahaan atau anggota lain wajib mengganti kerugian tersebut.
 
 ## Pasal 14 (Hukum yang berlaku dan yurisdiksi)
@@ -89,3 +121,9 @@ Ketentuan ini mulai berlaku pada 2026-12-04.
 
 ## Adendum (diumumkan pada 2026-12-08)
 Pasal 11 angka 5 (larangan pengumpulan otomatis; larangan penggunaan untuk pelatihan AI atau layanan pesaing) mulai berlaku pada 2027-01-08. Bagi anggota yang mendaftar pada atau setelah 2026-12-08, ketentuan tersebut berlaku sejak tanggal pendaftaran.
+
+## Adendum (diumumkan pada 2026-12-09)
+1. Pasal 2 angka 7 sampai 9, Pasal 6-2 (Biaya keberhasilan), Pasal 6-3 (Transaksi di luar Layanan), kalimat terakhir Pasal 12 angka 5, dan Pasal 13 angka 3 mulai berlaku pada 2027-01-09. Bagi anggota yang mendaftar pada atau setelah 2026-12-09, ketentuan tersebut berlaku sejak tanggal pendaftaran.
+2. Bagi penjual yang mendaftar sebelum tanggal berlaku dalam angka 1, biaya keberhasilan tidak dikenakan atas transaksi yang pembayaran penuhnya dari pembeli telah diterima sebelum tanggal tersebut. Bagi pembeli yang pertama kali terhubung sebelum tanggal tersebut, jangka waktu 12 bulan dalam Pasal 6-3 dihitung sejak tanggal tersebut.
+3. Ketentuan lain yang diubah kali ini (Pasal 3 angka 4, Pasal 4 angka 2, Pasal 5, Pasal 6, Pasal 9-2, Pasal 10, dan Pasal 12 angka 4) mulai berlaku pada 2026-12-16.
+4. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.id.md

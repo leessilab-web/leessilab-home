@@ -12,15 +12,19 @@ These Terms set out the conditions and procedures for using the LEESSI LAB servi
 4. "Operator": a person designated by the Company to review sellers and products.
 5. "Landed-cost information": duty, VAT, freight and fee calculations and import/export requirement notes shown by the Service.
 6. "Posts": product information, photos, documents and messages that members upload.
+7. "Buyer met on the platform": a buyer who was first connected with the seller through a quote conversation in the Service (quote request or messages), a quote sent through the Service, or a quote request passed on through the pre-listing manufacturer directory.
+8. "Seller's own buyer": a buyer the seller already knew and traded with outside the Service, for whom the seller created an export case without a quote conversation or quote in the Service.
+9. "Success fee": the fee a seller pays the Company after receiving payment for a transaction with a buyer met on the platform (Article 6-2).
 
 ## Article 3 (Effect and changes)
 1. These Terms are posted on the sign-up screen and the website and take effect when a member agrees to them. On request, the Company emails a copy and explains the important terms.
 2. When the Terms change, the Company announces the changes and the effective date 7 days in advance (30 days if the change is unfavourable to members). Unfavourable changes are also sent by email.
 3. A member who does not agree to the changed Terms may close their account before the effective date.
+4. The Company records the version (announcement date) of the Terms a member agreed to and of the Privacy Policy they were shown at sign-up, and the time.
 
 ## Article 4 (Sign-up)
 1. Members sign up with an email address and choose to be a seller or a buyer. Operator rights cannot be obtained by signing up.
-2. Sellers must submit onboarding information such as their business registration number. The Company checks it against the Korean National Tax Service business status service, public registries and submitted documents. Products cannot be published before this check.
+2. Sellers must submit onboarding information such as their business registration number. The Company checks it against the Korean National Tax Service business status service, public registries and submitted documents. Products cannot be published before this check. If the National Tax Service shows the business as suspended or closed, onboarding is rejected automatically, and the member may ask by email for it to be checked again.
 3. The Company may refuse or cancel a membership that uses false information or someone else's information.
 
 ## Article 5 (The Service)
@@ -28,11 +32,33 @@ These Terms set out the conditions and procedures for using the LEESSI LAB servi
 2. Quote requests from buyers and messages between sellers and buyers
 3. Landed-cost information and country import/export requirements
 4. Export and import case management (terms, documents, export declaration, shipment, payment records)
-5. AI assistant (drafting product listings and quote requests)
+5. AI features (AI assistant chat; drafts for product listings, quote replies and reading export case documents; translation)
 6. Email notifications
+7. Browsing the pre-listing manufacturer directory, and operators passing buyers' quote requests to companies in it (Article 9-2)
 
 ## Article 6 (Role of the Company)
-The Company provides a platform where sellers and buyers find and talk to each other. **The Company is not a party to any sales contract.** Product quality, delivery, payment, customs declarations and clearance are the responsibility of the trading parties.
+The Company provides a platform where sellers and buyers find and talk to each other. **The Company is not a party to any sales contract.** Product quality, delivery, payment, customs declarations and clearance are the responsibility of the trading parties. The buyer pays the seller directly; payments do not pass through the Company.
+
+## Article 6-2 (Success fee)
+1. Buyers use the Service free of charge. For sellers, sign-up, onboarding review, product listing, quote conversations and export case management are also free.
+2. When a seller has received full payment for a transaction with a buyer met on the platform, the seller pays the Company a success fee for that transaction. There is no fee for transactions with the seller's own buyers, and they do not count towards the 3 free transactions in paragraph 3.
+3. The fee is:
+- the first 3 transactions of each seller company with buyers met on the platform: free
+- after that, the first transaction with a given buyer: 1% of the transaction amount
+- the second and later transactions with the same buyer: 0.5% of the transaction amount
+- at least USD 20 and at most USD 2,000 per transaction, and at most USD 3,000 in total per seller company per calendar year (1 January to 31 December)
+4. The "transaction amount" is the value of the goods (items shipped) on the commercial invoice of that export case, converted into US dollars at the official exchange rate on the date the fee invoice is issued.
+5. Before charging, the Company confirms the transaction with evidence such as export declaration acceptance and shipment records, the buyer's confirmation of payment and receipt of goods, and the link to a conversation in the Service. Whether a buyer is a buyer met on the platform is judged on this evidence; if the Company corrects the Service's judgement, it tells the seller why. If the seller provides records showing it traded or was in contact with that buyer before joining the Service (contracts, invoices, emails, etc.), the Company checks them and treats the buyer as the seller's own buyer.
+6. Fee invoices are issued in Korean won including VAT on the "Fees and invoices" screen of the app. While the Company is a simplified VAT taxpayer it issues receipts; once it becomes a general VAT taxpayer it issues tax invoices.
+7. The seller pays by bank transfer or cash deposit to the Company account shown on the invoice within 14 days of issue. A seller who disagrees with an invoice may object by email within 14 days of receiving it, and the Company will check and reply.
+8. If a fee is not paid by the due date, the Company notifies the seller and gives a new due date; if it remains unpaid for more than 30 days, the Company may restrict new quote conversations and product publication under Article 12.
+9. When the Company changes the rates, limits or number of free transactions, it announces the change in the app and on the website and by email at least 30 days before it takes effect. Transactions whose quote the buyer accepted before the effective date are charged at the previous rates.
+
+## Article 6-3 (Transactions outside the Service)
+1. If, within 12 months of being first connected with a buyer met on the platform, a seller concludes a transaction with that buyer outside the Service, that transaction is also subject to the success fee. The seller must register it in the Service as an export case or tell the Company about it.
+2. If a transaction outside the Service is suspected, for example because no export case follows a quote for a long time, the Company may ask the seller to confirm, and the seller must answer in good faith.
+3. If an unreported transaction outside the Service is confirmed, the Company may charge the success fee for it and restrict use under Article 12.
+4. Transactions concluded outside the Service more than 12 months after the first connection are not covered. Buyers have no obligations under this Article.
 
 ## Article 7 (Company obligations and changes to the Service)
 1. The Company follows applicable law and these Terms and works to provide the Service reliably. Personal information is protected under the Privacy Policy.
@@ -52,10 +78,15 @@ The Company provides a platform where sellers and buyers find and talk to each o
 3. Actual duties, taxes and freight are set by customs brokers' and forwarders' quotes and by customs decisions. Members must confirm them before trading.
 4. The Company is not liable for losses arising because landed-cost information differs from actual costs, unless caused by the Company's wilful misconduct or gross negligence.
 
+## Article 9-2 (Pre-listing manufacturer directory)
+1. The pre-listing manufacturer directory is a list of Korean manufacturers built from data published by public agencies (Korea Industrial Complex Corporation factory registration data and National Pension Service workplace data). Companies in it are not members of the Service and are not companies the Company has verified or partnered with. The Company does not guarantee the accuracy of the directory or the quality or creditworthiness of those companies.
+2. When a buyer requests a quote from a directory company, an operator passes the request on to that company one by one, by phone, the company's website enquiry form or similar. The company may answer late or not at all. A buyer may send up to 10 requests a day, and one request to the same company every 30 days.
+3. If a directory company asks to be removed, the Company removes it at once. How to ask is set out in Article 1-2 of the Privacy Policy.
+
 ## Article 10 (AI features)
-1. The AI assistant and document reading use an external AI provider (Anthropic). The Company labels AI-generated answers and drafts on screen.
-2. AI answers can be wrong; members must check them before use.
-3. Document reading assists operator review and does not determine authenticity. Onboarding approval or rejection is never decided by AI alone; an operator makes the final decision.
+1. AI features use an external AI provider (Anthropic). What each feature sends is set out in Article 3-2 of the Privacy Policy. The Company labels AI-generated answers, drafts and read values on screen.
+2. AI answers can be wrong; members must check them before use. Fields filled in by AI are saved only after the member confirms them or presses [Apply].
+3. Document reading does not determine authenticity (whether a document is forged). A business registration certificate is verified automatically only if the values read by AI match the National Tax Service result and there is a sign that the applicant really controls the company; if anything does not match, an operator reviews it. Onboarding approval or rejection is never decided by AI alone.
 
 ## Article 11 (Member obligations)
 1. Provide accurate information and keep it up to date.
@@ -72,12 +103,13 @@ This does not cover search engines reading public pages in order to show them in
 1. If a member breaches these Terms or the law, the Company may issue a warning, unpublish products, suspend use or terminate the membership. Products of a suspended seller are hidden from buyers.
 2. The Company notifies the reason and period in advance. In urgent cases such as fraud or illegal products, it may restrict first and notify promptly afterwards.
 3. A member may object by email within 14 days of the notice. If the objection is justified, the Company lifts the restriction immediately.
-4. Members may leave at any time. Personal information is then handled under the Privacy Policy.
+4. Members may close their account at any time on the account screen of the app by confirming their current password. However, if there are unfinished export cases or orders, accepted quotes that have not become an order, or unpaid success fees, the member can close the account after finishing or cancelling them. Even then, the member may always ask to access, correct, delete or suspend the processing of their personal information.
+5. After an account is closed, personal information is handled under Article 4-2 of the Privacy Policy. Transaction records already exchanged with the counterparty and success fee records are kept for the set periods, as required by law and to protect the counterparty. Closing an account does not remove the obligation to pay success fees that arose before it.
 
 ## Article 13 (Limitation of liability)
 1. The Company is not liable for failing to provide the Service due to causes beyond its control, such as natural disasters, war, or outages of external services (servers, AI, email, public-agency lookups), unless the Company is at fault.
 2. The Company has no duty to intervene in transactions or disputes between members, but may provide records it holds to resolve a dispute as permitted by law.
-3. For services provided free of charge, the Company is not liable for losses unless caused by its wilful misconduct or gross negligence.
+3. For features the Company provides free of charge (buyers' use of the Service, landed-cost information, AI features, the pre-listing manufacturer directory, etc.), the Company is not liable for losses unless caused by its wilful misconduct or gross negligence. Even in transactions for which it receives a success fee, the Company is not a party to the sales contract under Article 6 and is not responsible for product quality, delivery or payment.
 4. A member who breaches these Terms or the law and causes loss to the Company or other members must compensate that loss.
 
 ## Article 14 (Governing law and jurisdiction)
@@ -89,3 +121,9 @@ These Terms take effect on 4 December 2026.
 
 ## Addendum (announced 8 December 2026)
 Article 11, paragraph 5 (no automated collection; no use for AI training or competing services) takes effect on 8 January 2027. For members who sign up on or after 8 December 2026 it applies from the date of sign-up.
+
+## Addendum (announced 9 December 2026)
+1. Article 2, paragraphs 7 to 9, Article 6-2 (Success fee), Article 6-3 (Transactions outside the Service), the last sentence of Article 12, paragraph 5, and Article 13, paragraph 3 take effect on 9 January 2027. For members who sign up on or after 9 December 2026 they apply from the date of sign-up.
+2. For sellers who signed up before the effective date in paragraph 1, no success fee is charged on transactions for which full payment from the buyer was received before that date. For buyers first connected before that date, the 12 months in Article 6-3 are counted from that date.
+3. The other provisions changed this time (Article 3(4), Article 4(2), Article 5, Article 6, Article 9-2, Article 10 and Article 12(4)) take effect on 16 December 2026.
+4. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

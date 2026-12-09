@@ -12,15 +12,19 @@ Diese Bedingungen regeln die Voraussetzungen und Verfahren für die Nutzung des 
 4. „Betreiber“: eine vom Unternehmen benannte Person, die Verkäufer und Produkte prüft.
 5. „Einstandskosteninformationen“: vom Dienst angezeigte Berechnungen zu Zöllen, Mehrwertsteuer, Fracht und Gebühren sowie Hinweise zu Einfuhr- und Ausfuhrvoraussetzungen.
 6. „Beiträge“: Produktinformationen, Fotos, Dokumente und Nachrichten, die Mitglieder hochladen.
+7. „Über die Plattform gewonnener Käufer“: ein Käufer, mit dem der Verkäufer erstmals über eine Angebotskonversation im Dienst (Angebotsanfrage oder Nachrichten), ein über den Dienst versandtes Angebot oder eine über das Verzeichnis noch nicht registrierter Hersteller weitergeleitete Angebotsanfrage in Verbindung gebracht wurde.
+8. „Eigener Käufer des Verkäufers“: ein Käufer, den der Verkäufer bereits kannte und mit dem er außerhalb des Dienstes Handel getrieben hat und für den der Verkäufer ohne Angebotskonversation oder Angebot im Dienst einen Exportvorgang angelegt hat.
+9. „Erfolgsprovision“: die Vergütung, die ein Verkäufer dem Unternehmen nach Erhalt der Zahlung für eine Transaktion mit einem über die Plattform gewonnenen Käufer zahlt (Artikel 6-2).
 
 ## Artikel 3 (Wirksamkeit und Änderungen)
 1. Diese Bedingungen werden auf dem Registrierungsbildschirm und auf der Website veröffentlicht und werden wirksam, sobald ein Mitglied ihnen zustimmt. Auf Anfrage sendet das Unternehmen eine Kopie per E-Mail und erläutert die wesentlichen Bestimmungen.
 2. Bei Änderungen der Bedingungen gibt das Unternehmen die Änderungen und das Datum des Inkrafttretens 7 Tage im Voraus bekannt (30 Tage, wenn die Änderung für Mitglieder nachteilig ist). Nachteilige Änderungen werden zusätzlich per E-Mail mitgeteilt.
 3. Ein Mitglied, das den geänderten Bedingungen nicht zustimmt, kann sein Konto vor dem Datum des Inkrafttretens schließen.
+4. Das Unternehmen speichert die Fassung (Datum der Bekanntgabe) der Bedingungen, denen ein Mitglied bei der Registrierung zugestimmt hat, und der Datenschutzerklärung, die ihm dabei angezeigt wurde, sowie den Zeitpunkt.
 
 ## Artikel 4 (Registrierung)
 1. Mitglieder registrieren sich mit einer E-Mail-Adresse und wählen, ob sie Verkäufer oder Käufer sind. Betreiberrechte können nicht durch Registrierung erlangt werden.
-2. Verkäufer müssen Aufnahmeinformationen wie ihre Unternehmensregistrierungsnummer übermitteln. Das Unternehmen gleicht diese mit dem Unternehmensstatusdienst des koreanischen Nationalen Steueramts (National Tax Service), öffentlichen Registern und den eingereichten Dokumenten ab. Vor dieser Prüfung können keine Produkte veröffentlicht werden.
+2. Verkäufer müssen Aufnahmeinformationen wie ihre Unternehmensregistrierungsnummer übermitteln. Das Unternehmen gleicht diese mit dem Unternehmensstatusdienst des koreanischen Nationalen Steueramts (National Tax Service), öffentlichen Registern und den eingereichten Dokumenten ab. Vor dieser Prüfung können keine Produkte veröffentlicht werden. Weist das Nationale Steueramt das Unternehmen als ruhend oder abgemeldet aus, wird die Aufnahme automatisch abgelehnt; das Mitglied kann per E-Mail eine erneute Prüfung verlangen.
 3. Das Unternehmen kann eine Mitgliedschaft, bei der falsche Angaben oder Angaben einer anderen Person verwendet werden, ablehnen oder aufheben.
 
 ## Artikel 5 (Der Dienst)
@@ -28,11 +32,33 @@ Diese Bedingungen regeln die Voraussetzungen und Verfahren für die Nutzung des 
 2. Angebotsanfragen von Käufern und Nachrichten zwischen Verkäufern und Käufern
 3. Einstandskosteninformationen und länderspezifische Einfuhr- und Ausfuhrvoraussetzungen
 4. Verwaltung von Export- und Importvorgängen (Bedingungen, Dokumente, Ausfuhranmeldung, Versand, Zahlungsaufzeichnungen)
-5. KI-Assistent (Entwurf von Produktangeboten und Angebotsanfragen)
+5. KI-Funktionen (Chat mit dem KI-Assistenten; Entwürfe für Produktangebote, Antworten auf Angebotsanfragen und das Auslesen von Dokumenten zu Exportvorgängen; Übersetzung)
 6. E-Mail-Benachrichtigungen
+7. Durchsuchen des Verzeichnisses noch nicht registrierter Hersteller und Weiterleitung von Angebotsanfragen der Käufer an die darin aufgeführten Unternehmen durch Betreiber (Artikel 9-2)
 
 ## Artikel 6 (Rolle des Unternehmens)
-Das Unternehmen stellt eine Plattform bereit, auf der Verkäufer und Käufer einander finden und miteinander kommunizieren. **Das Unternehmen ist nicht Partei eines Kaufvertrags.** Produktqualität, Lieferung, Zahlung, Zollanmeldungen und Zollabfertigung liegen in der Verantwortung der Handelsparteien.
+Das Unternehmen stellt eine Plattform bereit, auf der Verkäufer und Käufer einander finden und miteinander kommunizieren. **Das Unternehmen ist nicht Partei eines Kaufvertrags.** Produktqualität, Lieferung, Zahlung, Zollanmeldungen und Zollabfertigung liegen in der Verantwortung der Handelsparteien. Der Käufer zahlt direkt an den Verkäufer; Zahlungen laufen nicht über das Unternehmen.
+
+## Artikel 6-2 (Erfolgsprovision)
+1. Käufer nutzen den Dienst unentgeltlich. Für Verkäufer sind Registrierung, Aufnahmeprüfung, Produkteinstellung, Angebotskonversationen und die Verwaltung von Exportvorgängen ebenfalls unentgeltlich.
+2. Hat ein Verkäufer für eine Transaktion mit einem über die Plattform gewonnenen Käufer die vollständige Zahlung erhalten, zahlt er dem Unternehmen für diese Transaktion eine Erfolgsprovision. Für Transaktionen mit eigenen Käufern des Verkäufers fällt keine Provision an, und sie werden nicht auf die 3 provisionsfreien Transaktionen nach Absatz 3 angerechnet.
+3. Die Provision beträgt:
+- die ersten 3 Transaktionen jedes verkaufenden Unternehmens mit über die Plattform gewonnenen Käufern: provisionsfrei
+- danach die erste Transaktion mit einem bestimmten Käufer: 1 % des Transaktionsbetrags
+- die zweite und jede weitere Transaktion mit demselben Käufer: 0,5 % des Transaktionsbetrags
+- mindestens USD 20 und höchstens USD 2.000 je Transaktion sowie insgesamt höchstens USD 3.000 je verkaufendem Unternehmen und Kalenderjahr (1. Januar bis 31. Dezember)
+4. Der „Transaktionsbetrag“ ist der Warenwert (versandte Positionen) laut Handelsrechnung des betreffenden Exportvorgangs, umgerechnet in US-Dollar zum amtlichen Wechselkurs am Tag der Ausstellung der Provisionsrechnung.
+5. Vor der Abrechnung bestätigt das Unternehmen die Transaktion anhand von Nachweisen wie der Annahme der Ausfuhranmeldung und Versandaufzeichnungen, der Bestätigung des Käufers über Zahlung und Wareneingang sowie der Verknüpfung mit einer Konversation im Dienst. Ob ein Käufer ein über die Plattform gewonnener Käufer ist, wird anhand dieser Nachweise beurteilt; berichtigt das Unternehmen die Beurteilung des Dienstes, teilt es dem Verkäufer die Gründe mit. Legt der Verkäufer Unterlagen vor, aus denen hervorgeht, dass er vor seinem Beitritt zum Dienst mit diesem Käufer Handel getrieben hat oder in Kontakt stand (Verträge, Rechnungen, E-Mails usw.), prüft das Unternehmen diese und behandelt den Käufer als eigenen Käufer des Verkäufers.
+6. Provisionsrechnungen werden in koreanischen Won einschließlich Mehrwertsteuer auf dem Bildschirm „Fees and invoices“ der App ausgestellt. Solange das Unternehmen nach koreanischem Mehrwertsteuerrecht der vereinfachten Besteuerung unterliegt, stellt es Quittungen aus; sobald es der Regelbesteuerung unterliegt, stellt es Steuerrechnungen aus.
+7. Der Verkäufer zahlt innerhalb von 14 Tagen nach Ausstellung per Banküberweisung oder Bareinzahlung auf das in der Rechnung angegebene Konto des Unternehmens. Ein Verkäufer, der mit einer Rechnung nicht einverstanden ist, kann innerhalb von 14 Tagen nach Erhalt per E-Mail Einwände erheben; das Unternehmen prüft diese und antwortet.
+8. Wird eine Provision nicht bis zum Fälligkeitsdatum gezahlt, benachrichtigt das Unternehmen den Verkäufer und setzt ein neues Fälligkeitsdatum; bleibt sie länger als 30 Tage unbezahlt, kann das Unternehmen neue Angebotskonversationen und die Veröffentlichung von Produkten nach Artikel 12 beschränken.
+9. Ändert das Unternehmen die Sätze, Grenzbeträge oder die Anzahl der provisionsfreien Transaktionen, gibt es die Änderung mindestens 30 Tage vor ihrem Inkrafttreten in der App, auf der Website und per E-Mail bekannt. Transaktionen, deren Angebot der Käufer vor dem Datum des Inkrafttretens angenommen hat, werden zu den bisherigen Sätzen abgerechnet.
+
+## Artikel 6-3 (Transaktionen außerhalb des Dienstes)
+1. Schließt ein Verkäufer innerhalb von 12 Monaten nach der ersten Verbindung mit einem über die Plattform gewonnenen Käufer mit diesem Käufer eine Transaktion außerhalb des Dienstes ab, unterliegt auch diese Transaktion der Erfolgsprovision. Der Verkäufer muss sie im Dienst als Exportvorgang erfassen oder dem Unternehmen mitteilen.
+2. Besteht der Verdacht einer Transaktion außerhalb des Dienstes, etwa weil auf ein Angebot über längere Zeit kein Exportvorgang folgt, kann das Unternehmen den Verkäufer um Bestätigung bitten, und der Verkäufer muss nach Treu und Glauben antworten.
+3. Wird eine nicht gemeldete Transaktion außerhalb des Dienstes festgestellt, kann das Unternehmen dafür die Erfolgsprovision berechnen und die Nutzung nach Artikel 12 beschränken.
+4. Transaktionen, die mehr als 12 Monate nach der ersten Verbindung außerhalb des Dienstes abgeschlossen werden, sind nicht erfasst. Käufer haben nach diesem Artikel keine Pflichten.
 
 ## Artikel 7 (Pflichten des Unternehmens und Änderungen des Dienstes)
 1. Das Unternehmen beachtet das geltende Recht und diese Bedingungen und bemüht sich, den Dienst zuverlässig bereitzustellen. Personenbezogene Daten werden gemäß der Datenschutzerklärung geschützt.
@@ -52,10 +78,15 @@ Das Unternehmen stellt eine Plattform bereit, auf der Verkäufer und Käufer ein
 3. Tatsächliche Zölle, Steuern und Frachtkosten ergeben sich aus den Angeboten von Zollagenten und Spediteuren sowie aus Entscheidungen der Zollbehörden. Mitglieder müssen diese vor dem Handel bestätigen.
 4. Das Unternehmen haftet nicht für Schäden, die dadurch entstehen, dass Einstandskosteninformationen von den tatsächlichen Kosten abweichen, es sei denn, sie beruhen auf Vorsatz oder grober Fahrlässigkeit des Unternehmens.
 
+## Artikel 9-2 (Verzeichnis noch nicht registrierter Hersteller)
+1. Das Verzeichnis noch nicht registrierter Hersteller ist eine Liste koreanischer Hersteller, die aus von öffentlichen Stellen veröffentlichten Daten erstellt wird (Fabrikregistrierungsdaten der Korea Industrial Complex Corporation und Betriebsstättendaten des National Pension Service). Die darin aufgeführten Unternehmen sind keine Mitglieder des Dienstes und keine vom Unternehmen verifizierten oder mit ihm partnerschaftlich verbundenen Unternehmen. Das Unternehmen übernimmt keine Gewähr für die Richtigkeit des Verzeichnisses oder für die Qualität oder Kreditwürdigkeit dieser Unternehmen.
+2. Fordert ein Käufer ein Angebot bei einem Unternehmen aus dem Verzeichnis an, leitet ein Betreiber die Anfrage einzeln an dieses Unternehmen weiter, telefonisch, über das Anfrageformular auf der Website des Unternehmens oder auf ähnliche Weise. Das Unternehmen antwortet möglicherweise verspätet oder gar nicht. Ein Käufer kann bis zu 10 Anfragen pro Tag senden und an dasselbe Unternehmen eine Anfrage alle 30 Tage.
+3. Verlangt ein Unternehmen aus dem Verzeichnis seine Entfernung, entfernt das Unternehmen es unverzüglich. Wie dies verlangt werden kann, ist in Artikel 1-2 der Datenschutzerklärung geregelt.
+
 ## Artikel 10 (KI-Funktionen)
-1. Der KI-Assistent und das Auslesen von Dokumenten nutzen einen externen KI-Anbieter (Anthropic). Das Unternehmen kennzeichnet KI-generierte Antworten und Entwürfe auf dem Bildschirm.
-2. KI-Antworten können fehlerhaft sein; Mitglieder müssen sie vor der Verwendung überprüfen.
-3. Das Auslesen von Dokumenten unterstützt die Prüfung durch Betreiber und entscheidet nicht über die Echtheit. Über die Genehmigung oder Ablehnung der Aufnahme wird niemals allein durch KI entschieden; die endgültige Entscheidung trifft ein Betreiber.
+1. KI-Funktionen nutzen einen externen KI-Anbieter (Anthropic). Welche Daten jede Funktion übermittelt, ist in Artikel 3-2 der Datenschutzerklärung geregelt. Das Unternehmen kennzeichnet KI-generierte Antworten, Entwürfe und ausgelesene Werte auf dem Bildschirm.
+2. KI-Antworten können fehlerhaft sein; Mitglieder müssen sie vor der Verwendung überprüfen. Von der KI ausgefüllte Felder werden erst gespeichert, nachdem das Mitglied sie bestätigt oder [Apply] gedrückt hat.
+3. Das Auslesen von Dokumenten entscheidet nicht über die Echtheit (ob ein Dokument gefälscht ist). Eine Unternehmensregistrierungsbescheinigung wird nur dann automatisch als verifiziert behandelt, wenn die von der KI ausgelesenen Werte mit dem Ergebnis des Nationalen Steueramts übereinstimmen und ein Anhaltspunkt dafür besteht, dass der Antragsteller tatsächlich über das Unternehmen verfügt; stimmt etwas nicht überein, prüft ein Betreiber. Über die Genehmigung oder Ablehnung der Aufnahme wird niemals allein durch KI entschieden.
 
 ## Artikel 11 (Pflichten der Mitglieder)
 1. Richtige Angaben machen und diese aktuell halten.
@@ -72,12 +103,13 @@ Dies gilt nicht für Suchmaschinen, die öffentliche Seiten lesen, um sie in Suc
 1. Verstößt ein Mitglied gegen diese Bedingungen oder das Gesetz, kann das Unternehmen eine Verwarnung aussprechen, Produkte von der Veröffentlichung zurückziehen, die Nutzung sperren oder die Mitgliedschaft kündigen. Produkte eines gesperrten Verkäufers werden für Käufer ausgeblendet.
 2. Das Unternehmen teilt den Grund und die Dauer im Voraus mit. In dringenden Fällen wie Betrug oder illegalen Produkten kann es zunächst Beschränkungen verhängen und dies unverzüglich im Nachhinein mitteilen.
 3. Ein Mitglied kann innerhalb von 14 Tagen nach der Mitteilung per E-Mail Widerspruch einlegen. Ist der Widerspruch begründet, hebt das Unternehmen die Beschränkung unverzüglich auf.
-4. Mitglieder können jederzeit austreten. Personenbezogene Daten werden sodann gemäß der Datenschutzerklärung behandelt.
+4. Mitglieder können ihr Konto jederzeit auf dem Kontobildschirm der App durch Bestätigung ihres aktuellen Passworts schließen. Bestehen jedoch nicht abgeschlossene Exportvorgänge oder Bestellungen, angenommene Angebote, aus denen noch keine Bestellung geworden ist, oder unbezahlte Erfolgsprovisionen, kann das Mitglied sein Konto erst schließen, nachdem es diese abgeschlossen oder storniert hat. Auch dann kann das Mitglied jederzeit Auskunft über seine personenbezogenen Daten sowie deren Berichtigung, Löschung oder die Aussetzung ihrer Verarbeitung verlangen.
+5. Nach der Schließung eines Kontos werden personenbezogene Daten gemäß Artikel 4-2 der Datenschutzerklärung behandelt. Bereits mit der Gegenseite ausgetauschte Transaktionsaufzeichnungen und Aufzeichnungen über Erfolgsprovisionen werden aufgrund gesetzlicher Vorschriften und zum Schutz der Gegenseite für die festgelegten Fristen aufbewahrt. Die Schließung eines Kontos lässt die Pflicht zur Zahlung zuvor entstandener Erfolgsprovisionen unberührt.
 
 ## Artikel 13 (Haftungsbeschränkung)
 1. Das Unternehmen haftet nicht dafür, dass der Dienst aus Gründen außerhalb seines Einflussbereichs nicht erbracht werden kann, etwa bei Naturkatastrophen, Krieg oder Ausfällen externer Dienste (Server, KI, E-Mail, Abfragen bei öffentlichen Stellen), es sei denn, das Unternehmen trifft ein Verschulden.
 2. Das Unternehmen ist nicht verpflichtet, in Transaktionen oder Streitigkeiten zwischen Mitgliedern einzugreifen, kann jedoch im gesetzlich zulässigen Rahmen ihm vorliegende Aufzeichnungen zur Beilegung einer Streitigkeit zur Verfügung stellen.
-3. Bei unentgeltlich erbrachten Diensten haftet das Unternehmen nicht für Schäden, es sei denn, sie beruhen auf seinem Vorsatz oder seiner groben Fahrlässigkeit.
+3. Bei Funktionen, die das Unternehmen unentgeltlich bereitstellt (Nutzung des Dienstes durch Käufer, Einstandskosteninformationen, KI-Funktionen, Verzeichnis noch nicht registrierter Hersteller usw.), haftet das Unternehmen nicht für Schäden, es sei denn, sie beruhen auf seinem Vorsatz oder seiner groben Fahrlässigkeit. Auch bei Transaktionen, für die es eine Erfolgsprovision erhält, ist das Unternehmen nach Artikel 6 nicht Partei des Kaufvertrags und nicht für Produktqualität, Lieferung oder Zahlung verantwortlich.
 4. Ein Mitglied, das gegen diese Bedingungen oder das Gesetz verstößt und dem Unternehmen oder anderen Mitgliedern dadurch einen Schaden zufügt, hat diesen Schaden zu ersetzen.
 
 ## Artikel 14 (Anwendbares Recht und Gerichtsstand)
@@ -89,3 +121,9 @@ Diese Bedingungen treten am 4. Dezember 2026 in Kraft.
 
 ## Nachtrag (bekannt gegeben am 8. Dezember 2026)
 Artikel 11 Absatz 5 (keine automatisierte Erfassung; keine Verwendung für KI-Training oder konkurrierende Dienste) tritt am 8. Januar 2027 in Kraft. Für Mitglieder, die sich am oder nach dem 8. Dezember 2026 registrieren, gilt er ab dem Datum der Registrierung.
+
+## Nachtrag (bekannt gegeben am 9. Dezember 2026)
+1. Artikel 2 Nummern 7 bis 9, Artikel 6-2 (Erfolgsprovision), Artikel 6-3 (Transaktionen außerhalb des Dienstes), der letzte Satz von Artikel 12 Absatz 5 und Artikel 13 Absatz 3 treten am 9. Januar 2027 in Kraft. Für Mitglieder, die sich am oder nach dem 9. Dezember 2026 registrieren, gelten sie ab dem Datum der Registrierung.
+2. Für Verkäufer, die sich vor dem in Absatz 1 genannten Datum des Inkrafttretens registriert haben, wird für Transaktionen, bei denen die vollständige Zahlung des Käufers vor diesem Datum eingegangen ist, keine Erfolgsprovision erhoben. Für Käufer, mit denen die erste Verbindung vor diesem Datum zustande kam, werden die 12 Monate nach Artikel 6-3 ab diesem Datum berechnet.
+3. Die übrigen diesmal geänderten Bestimmungen (Artikel 3 Absatz 4, Artikel 4 Absatz 2, Artikel 5, Artikel 6, Artikel 9-2, Artikel 10 und Artikel 12 Absatz 4) treten am 16. Dezember 2026 in Kraft.
+4. Bedingungen vor dieser Änderung: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.de.md

@@ -12,15 +12,19 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 4. "Yönetici": Satıcıları ve ürünleri incelemek üzere Şirket tarafından görevlendirilen kişi.
 5. "Varış maliyeti bilgisi": Hizmet'te gösterilen gümrük vergisi, KDV, navlun ve ücret hesaplamaları ile ithalat/ihracat gereklilikleri notları.
 6. "Paylaşımlar": Üyelerin yüklediği ürün bilgileri, fotoğraflar, belgeler ve mesajlar.
+7. "Platformda tanışılan alıcı": Satıcıyla ilk kez Hizmet içindeki bir fiyat teklifi yazışması (fiyat teklifi talebi veya mesajlar), Hizmet üzerinden gönderilen bir fiyat teklifi ya da listelenmemiş üretici rehberi aracılığıyla iletilen bir fiyat teklifi talebi yoluyla bağlantı kuran alıcı.
+8. "Satıcının kendi alıcısı": Satıcının Hizmet dışında zaten tanıdığı ve ticaret yaptığı, Hizmet içinde fiyat teklifi yazışması veya fiyat teklifi olmaksızın satıcının ihracat dosyası oluşturduğu alıcı.
+9. "Başarı ücreti": Satıcının, platformda tanışılan bir alıcıyla yaptığı işlemin ödemesini aldıktan sonra Şirket'e ödediği ücret (Madde 6-2).
 
 ## Madde 3 (Yürürlük ve değişiklikler)
 1. Bu Şartlar kayıt ekranında ve web sitesinde yayımlanır ve üye tarafından kabul edildiğinde yürürlüğe girer. Talep hâlinde Şirket, Şartların bir örneğini e-posta ile gönderir ve önemli hükümleri açıklar.
 2. Şartlar değiştiğinde Şirket, değişiklikleri ve yürürlük tarihini 7 gün önceden (değişiklik üyelerin aleyhine ise 30 gün önceden) duyurur. Aleyhe değişiklikler ayrıca e-posta ile de bildirilir.
 3. Değişen Şartları kabul etmeyen üye, yürürlük tarihinden önce hesabını kapatabilir.
+4. Şirket, üyenin kayıt sırasında kabul ettiği Şartların ve kendisine gösterilen Gizlilik Politikası'nın sürümünü (duyuru tarihi) ve zamanını kaydeder.
 
 ## Madde 4 (Kayıt)
 1. Üyeler bir e-posta adresi ile kaydolur ve satıcı ya da alıcı olmayı seçer. Yönetici yetkileri kayıt yoluyla elde edilemez.
-2. Satıcılar, işletme sicil numarası gibi katılım bilgilerini sunmak zorundadır. Şirket bu bilgileri Kore Ulusal Vergi İdaresi işletme durumu hizmeti, kamu sicilleri ve sunulan belgelerle karşılaştırarak kontrol eder. Bu kontrolden önce ürünler yayımlanamaz.
+2. Satıcılar, işletme sicil numarası gibi katılım bilgilerini sunmak zorundadır. Şirket bu bilgileri Kore Ulusal Vergi İdaresi işletme durumu hizmeti, kamu sicilleri ve sunulan belgelerle karşılaştırarak kontrol eder. Bu kontrolden önce ürünler yayımlanamaz. Ulusal Vergi İdaresi işletmeyi faaliyetine ara vermiş veya kapanmış olarak gösterirse katılım otomatik olarak reddedilir ve üye, yeniden kontrol edilmesini e-posta ile talep edebilir.
 3. Şirket, yanlış bilgi veya başkasına ait bilgi kullanılan bir üyeliği reddedebilir veya iptal edebilir.
 
 ## Madde 5 (Hizmet)
@@ -28,11 +32,33 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 2. Alıcıların fiyat teklifi talepleri ve satıcılar ile alıcılar arasındaki mesajlar
 3. Varış maliyeti bilgisi ve ülkelerin ithalat/ihracat gereklilikleri
 4. İhracat ve ithalat dosyası yönetimi (koşullar, belgeler, ihracat beyannamesi, sevkiyat, ödeme kayıtları)
-5. Yapay zekâ asistanı (ürün listelemeleri ve fiyat teklifi taleplerinin taslağının hazırlanması)
+5. Yapay zekâ özellikleri (yapay zekâ asistanı sohbeti; ürün listelemeleri, fiyat teklifi yanıtları ve ihracat dosyası belgelerinin okunması için taslaklar; çeviri)
 6. E-posta bildirimleri
+7. Listelenmemiş üretici rehberinin görüntülenmesi ve alıcıların fiyat teklifi taleplerinin yöneticiler tarafından rehberdeki şirketlere iletilmesi (Madde 9-2)
 
 ## Madde 6 (Şirket'in rolü)
-Şirket, satıcıların ve alıcıların birbirini bulduğu ve birbiriyle iletişim kurduğu bir platform sağlar. **Şirket, hiçbir satış sözleşmesinin tarafı değildir.** Ürün kalitesi, teslimat, ödeme, gümrük beyannameleri ve gümrük işlemleri ticaret yapan tarafların sorumluluğundadır.
+Şirket, satıcıların ve alıcıların birbirini bulduğu ve birbiriyle iletişim kurduğu bir platform sağlar. **Şirket, hiçbir satış sözleşmesinin tarafı değildir.** Ürün kalitesi, teslimat, ödeme, gümrük beyannameleri ve gümrük işlemleri ticaret yapan tarafların sorumluluğundadır. Alıcı ödemeyi doğrudan satıcıya yapar; ödemeler Şirket üzerinden geçmez.
+
+## Madde 6-2 (Başarı ücreti)
+1. Alıcılar Hizmet'i ücretsiz kullanır. Satıcılar için de kayıt, katılım incelemesi, ürün listeleme, fiyat teklifi yazışmaları ve ihracat dosyası yönetimi ücretsizdir.
+2. Satıcı, platformda tanışılan bir alıcıyla yaptığı bir işlemin bedelini tam olarak tahsil ettiğinde, o işlem için Şirket'e başarı ücreti öder. Satıcının kendi alıcılarıyla yapılan işlemler için ücret alınmaz ve bu işlemler 3. fıkradaki 3 ücretsiz işleme dâhil edilmez.
+3. Ücret aşağıdaki gibidir:
+- her satıcı şirketin platformda tanışılan alıcılarla yaptığı ilk 3 işlem: ücretsiz
+- bundan sonra, belirli bir alıcıyla yapılan ilk işlem: işlem tutarının %1'i
+- aynı alıcıyla yapılan ikinci ve sonraki işlemler: işlem tutarının %0,5'i
+- işlem başına en az 20 USD ve en fazla 2.000 USD; her satıcı şirket için takvim yılı başına (1 Ocak - 31 Aralık) toplamda en fazla 3.000 USD
+4. "İşlem tutarı", ilgili ihracat dosyasının ticari faturasında yer alan malların (sevk edilen kalemlerin) değerinin, ücret faturasının düzenlendiği tarihteki resmî döviz kuru üzerinden ABD dolarına çevrilmiş hâlidir.
+5. Şirket, ücreti talep etmeden önce işlemi ihracat beyannamesinin kabulü ve sevkiyat kayıtları, alıcının ödemeyi ve malların teslim alındığını teyit etmesi ve Hizmet içindeki bir yazışmayla bağlantı gibi kanıtlarla teyit eder. Bir alıcının platformda tanışılan alıcı olup olmadığı bu kanıtlara göre değerlendirilir; Şirket Hizmet'in değerlendirmesini düzeltirse, gerekçesini satıcıya bildirir. Satıcı, Hizmet'e katılmadan önce o alıcıyla ticaret yaptığını veya iletişim hâlinde olduğunu gösteren kayıtlar (sözleşmeler, faturalar, e-postalar vb.) sunarsa Şirket bunları kontrol eder ve alıcıyı satıcının kendi alıcısı olarak kabul eder.
+6. Ücret faturaları, uygulamanın "Ücretler ve faturalar" ekranında KDV dâhil Kore wonu cinsinden düzenlenir. Şirket, basit usule tabi KDV mükellefi olduğu sürece makbuz düzenler; genel usule tabi KDV mükellefi olduğunda vergi faturası düzenler.
+7. Satıcı, ödemeyi düzenleme tarihinden itibaren 14 gün içinde faturada gösterilen Şirket hesabına banka havalesi veya nakit yatırma yoluyla yapar. Bir faturaya itiraz eden satıcı, faturayı aldığı tarihten itibaren 14 gün içinde e-posta ile itiraz edebilir; Şirket itirazı kontrol eder ve yanıt verir.
+8. Bir ücret vadesinde ödenmezse Şirket satıcıyı bilgilendirir ve yeni bir vade verir; ücret 30 günden uzun süre ödenmemiş kalırsa Şirket, Madde 12 uyarınca yeni fiyat teklifi yazışmalarını ve ürün yayımlamayı kısıtlayabilir.
+9. Şirket oranları, sınırları veya ücretsiz işlem sayısını değiştirdiğinde, değişikliği yürürlüğe girmesinden en az 30 gün önce uygulamada, web sitesinde ve e-posta ile duyurur. Fiyat teklifi alıcı tarafından yürürlük tarihinden önce kabul edilmiş işlemler için önceki oranlar uygulanır.
+
+## Madde 6-3 (Hizmet dışındaki işlemler)
+1. Satıcı, platformda tanışılan bir alıcıyla ilk bağlantı kurulmasından itibaren 12 ay içinde o alıcıyla Hizmet dışında bir işlem yaparsa, bu işlem de başarı ücretine tabidir. Satıcı bu işlemi Hizmet'e ihracat dosyası olarak kaydetmek veya Şirket'e bildirmek zorundadır.
+2. Örneğin bir fiyat teklifinin ardından uzun süre ihracat dosyası oluşturulmaması gibi nedenlerle Hizmet dışında bir işlem yapıldığından şüphelenilirse, Şirket satıcıdan teyit isteyebilir ve satıcı iyi niyetle yanıt vermek zorundadır.
+3. Bildirilmemiş bir Hizmet dışı işlem tespit edilirse Şirket, bu işlem için başarı ücreti talep edebilir ve Madde 12 uyarınca kullanımı kısıtlayabilir.
+4. İlk bağlantıdan 12 aydan fazla süre sonra Hizmet dışında yapılan işlemler kapsam dışındadır. Alıcıların bu Madde kapsamında herhangi bir yükümlülüğü yoktur.
 
 ## Madde 7 (Şirket'in yükümlülükleri ve Hizmet'teki değişiklikler)
 1. Şirket, yürürlükteki mevzuata ve bu Şartlara uyar ve Hizmet'i güvenilir şekilde sunmaya çalışır. Kişisel veriler Gizlilik Politikası kapsamında korunur.
@@ -52,10 +78,15 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 3. Fiili gümrük vergileri, vergiler ve navlun; gümrük müşavirlerinin ve taşıma işleri organizatörlerinin teklifleri ile gümrük kararlarına göre belirlenir. Üyeler, ticaret yapmadan önce bunları teyit etmek zorundadır.
 4. Şirket, Şirket'in kastı veya ağır ihmalinden kaynaklanmadıkça, varış maliyeti bilgisinin fiili maliyetlerden farklı olmasından doğan zararlardan sorumlu değildir.
 
+## Madde 9-2 (Listelenmemiş üretici rehberi)
+1. Listelenmemiş üretici rehberi, kamu kurumlarının yayımladığı verilerden (Kore Sanayi Siteleri Kurumu fabrika sicil verileri ve Ulusal Emeklilik Kurumu işyeri verileri) oluşturulan bir Kore üreticileri listesidir. Rehberdeki şirketler Hizmet'in üyesi değildir ve Şirket'in doğruladığı veya iş birliği yaptığı şirketler değildir. Şirket, rehberin doğruluğunu veya bu şirketlerin kalitesini ya da kredi değerliliğini garanti etmez.
+2. Bir alıcı rehberdeki bir şirketten fiyat teklifi talep ettiğinde, bir yönetici talebi o şirkete tek tek telefonla, şirketin web sitesindeki iletişim formuyla veya benzeri bir yolla iletir. Şirket geç yanıt verebilir veya hiç yanıt vermeyebilir. Bir alıcı günde en fazla 10 talep ve aynı şirkete 30 günde bir talep gönderebilir.
+3. Rehberdeki bir şirket kaldırılmayı talep ederse Şirket onu derhâl kaldırır. Talebin nasıl yapılacağı Gizlilik Politikası'nın 1-2. maddesinde belirtilmiştir.
+
 ## Madde 10 (Yapay zekâ özellikleri)
-1. Yapay zekâ asistanı ve belge okuma, harici bir yapay zekâ sağlayıcısını (Anthropic) kullanır. Şirket, yapay zekâ tarafından üretilen yanıtları ve taslakları ekranda etiketler.
-2. Yapay zekâ yanıtları hatalı olabilir; üyeler bunları kullanmadan önce kontrol etmek zorundadır.
-3. Belge okuma, yönetici incelemesine yardımcı olur ve belgelerin gerçekliğini belirlemez. Katılımın onaylanmasına veya reddedilmesine hiçbir zaman yalnızca yapay zekâ ile karar verilmez; nihai kararı yönetici verir.
+1. Yapay zekâ özellikleri harici bir yapay zekâ sağlayıcısını (Anthropic) kullanır. Her özelliğin ne gönderdiği Gizlilik Politikası'nın 3-2. maddesinde belirtilmiştir. Şirket, yapay zekâ tarafından üretilen yanıtları, taslakları ve okunan değerleri ekranda etiketler.
+2. Yapay zekâ yanıtları hatalı olabilir; üyeler bunları kullanmadan önce kontrol etmek zorundadır. Yapay zekâ tarafından doldurulan alanlar ancak üye bunları onayladıktan veya [Uygula] düğmesine bastıktan sonra kaydedilir.
+3. Belge okuma, belgelerin gerçekliğini (sahte olup olmadığını) belirlemez. İşletme sicil belgesi, ancak yapay zekânın okuduğu değerler Ulusal Vergi İdaresi sonucuyla eşleşirse ve başvuru sahibinin şirketi gerçekten kontrol ettiğine dair bir işaret varsa otomatik olarak doğrulanır; herhangi bir şey eşleşmezse bir yönetici inceler. Katılımın onaylanmasına veya reddedilmesine hiçbir zaman yalnızca yapay zekâ ile karar verilmez.
 
 ## Madde 11 (Üye yükümlülükleri)
 1. Doğru bilgi sağlamak ve bu bilgiyi güncel tutmak.
@@ -72,12 +103,13 @@ Arama motorlarının kamuya açık sayfaları arama sonuçlarında göstermek am
 1. Bir üye bu Şartları veya mevzuatı ihlal ederse Şirket uyarı verebilir, ürünleri yayından kaldırabilir, kullanımı askıya alabilir veya üyeliği sona erdirebilir. Askıya alınan satıcının ürünleri alıcılardan gizlenir.
 2. Şirket, gerekçeyi ve süreyi önceden bildirir. Dolandırıcılık veya yasa dışı ürünler gibi acil durumlarda önce kısıtlama uygulayabilir ve sonradan gecikmeksizin bildirimde bulunabilir.
 3. Üye, bildirimden itibaren 14 gün içinde e-posta yoluyla itiraz edebilir. İtiraz haklı bulunursa Şirket kısıtlamayı derhâl kaldırır.
-4. Üyeler istedikleri zaman ayrılabilir. Bu durumda kişisel veriler Gizlilik Politikası'na göre işlenir.
+4. Üyeler, uygulamanın hesap ekranında mevcut parolalarını teyit ederek hesaplarını istedikleri zaman kapatabilir. Ancak tamamlanmamış ihracat dosyaları veya siparişler, kabul edilip henüz siparişe dönüşmemiş fiyat teklifleri ya da ödenmemiş başarı ücretleri varsa üye, bunları tamamladıktan veya iptal ettikten sonra hesabını kapatabilir. Bu durumda dahi üye, kişisel verilerine erişilmesini, bunların düzeltilmesini, silinmesini veya işlenmesinin durdurulmasını her zaman talep edebilir.
+5. Hesap kapatıldıktan sonra kişisel veriler Gizlilik Politikası'nın 4-2. maddesine göre işlenir. Karşı tarafla hâlihazırda karşılıklı gönderilmiş işlem kayıtları ve başarı ücreti kayıtları, mevzuatın gerektirdiği şekilde ve karşı tarafı korumak amacıyla belirlenen süreler boyunca saklanır. Hesabın kapatılması, kapatmadan önce doğmuş başarı ücretlerini ödeme yükümlülüğünü ortadan kaldırmaz.
 
 ## Madde 13 (Sorumluluğun sınırlandırılması)
 1. Şirket, kusurlu olmadığı sürece, doğal afetler, savaş veya harici hizmetlerdeki (sunucular, yapay zekâ, e-posta, kamu kurumu sorguları) kesintiler gibi kendi kontrolü dışındaki nedenlerle Hizmet'in sunulamamasından sorumlu değildir.
 2. Şirket'in üyeler arasındaki işlemlere veya uyuşmazlıklara müdahale etme yükümlülüğü yoktur; ancak bir uyuşmazlığın çözümü için elinde bulunan kayıtları mevzuatın izin verdiği ölçüde sağlayabilir.
-3. Ücretsiz sunulan hizmetler için Şirket, kastı veya ağır ihmalinden kaynaklanmadıkça zararlardan sorumlu değildir.
+3. Şirket'in ücretsiz sunduğu özellikler (alıcıların Hizmet'i kullanımı, varış maliyeti bilgisi, yapay zekâ özellikleri, listelenmemiş üretici rehberi vb.) için Şirket, kastı veya ağır ihmalinden kaynaklanmadıkça zararlardan sorumlu değildir. Başarı ücreti aldığı işlemlerde dahi Şirket, Madde 6 uyarınca satış sözleşmesinin tarafı değildir ve ürün kalitesinden, teslimattan veya ödemeden sorumlu değildir.
 4. Bu Şartları veya mevzuatı ihlal ederek Şirket'e veya diğer üyelere zarar veren üye, bu zararı tazmin etmek zorundadır.
 
 ## Madde 14 (Uygulanacak hukuk ve yetkili mahkeme)
@@ -89,3 +121,9 @@ Bu Şartlar 2026-12-04 tarihinde yürürlüğe girer.
 
 ## Ek (2026-12-08 tarihinde duyurulmuştur)
 Madde 11'in 5. fıkrası (otomatik toplama yasağı; yapay zekâ eğitimi veya rakip hizmetler için kullanım yasağı) 2027-01-08 tarihinde yürürlüğe girer. 2026-12-08 tarihinde veya sonrasında üye olanlar bakımından üyelik tarihinden itibaren uygulanır.
+
+## Ek (2026-12-09 tarihinde duyurulmuştur)
+1. Madde 2'nin 7 ila 9. bentleri, Madde 6-2 (Başarı ücreti), Madde 6-3 (Hizmet dışındaki işlemler), Madde 12'nin 5. fıkrasının son cümlesi ve Madde 13'ün 3. fıkrası 2027-01-09 tarihinde yürürlüğe girer. 2026-12-09 tarihinde veya sonrasında üye olanlar bakımından üyelik tarihinden itibaren uygulanır.
+2. 1. fıkradaki yürürlük tarihinden önce kaydolan satıcılar için, alıcıdan tam ödemenin bu tarihten önce alındığı işlemlerden başarı ücreti alınmaz. Bu tarihten önce ilk bağlantı kurulan alıcılar için Madde 6-3'teki 12 ay bu tarihten itibaren hesaplanır.
+3. Bu kez değiştirilen diğer hükümler (Madde 3(4), Madde 4(2), Madde 5, Madde 6, Madde 9-2, Madde 10 ve Madde 12(4)) 2026-12-16 tarihinde yürürlüğe girer.
+4. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.tr.md

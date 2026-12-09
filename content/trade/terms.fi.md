@@ -12,15 +12,19 @@ Näissä ehdoissa määrätään LEESSI LABin (이씨연구실, "Yhtiö") ylläp
 4. "Ylläpitäjä": Yhtiön nimeämä henkilö, joka tarkastaa myyjät ja tuotteet.
 5. "Kokonaistuontikustannustiedot": Palvelun näyttämät tulli-, arvonlisävero-, rahti- ja maksulaskelmat sekä tuonti- ja vientivaatimuksia koskevat huomautukset.
 6. "Sisällöt": jäsenten lataamat tuotetiedot, valokuvat, asiakirjat ja viestit.
+7. "Alustalla tavattu ostaja": ostaja, joka saatettiin ensimmäisen kerran yhteyteen myyjän kanssa Palvelun tarjouskeskustelun (tarjouspyyntö tai viestit), Palvelun kautta lähetetyn tarjouksen tai esiluettelon valmistajahakemiston kautta välitetyn tarjouspyynnön kautta.
+8. "Myyjän oma ostaja": ostaja, jonka myyjä tunsi jo ennestään ja jonka kanssa se kävi kauppaa Palvelun ulkopuolella ja jota varten myyjä loi vientitapauksen ilman Palvelun tarjouskeskustelua tai tarjousta.
+9. "Menestysmaksu": maksu, jonka myyjä maksaa Yhtiölle saatuaan maksun alustalla tavatun ostajan kanssa tehdystä kaupasta (artikla 6-2).
 
 ## 3 artikla (Voimassaolo ja muutokset)
 1. Nämä ehdot julkaistaan rekisteröitymisnäkymässä ja verkkosivustolla, ja ne tulevat voimaan, kun jäsen hyväksyy ne. Pyynnöstä Yhtiö lähettää jäljennöksen sähköpostitse ja selittää keskeiset ehdot.
 2. Kun ehtoja muutetaan, Yhtiö ilmoittaa muutoksista ja voimaantulopäivästä 7 päivää etukäteen (30 päivää, jos muutos on jäsenille epäedullinen). Epäedullisista muutoksista ilmoitetaan lisäksi sähköpostitse.
 3. Jäsen, joka ei hyväksy muutettuja ehtoja, voi sulkea tilinsä ennen voimaantulopäivää.
+4. Yhtiö tallentaa sen Ehtojen version (julkistamispäivä), jonka jäsen hyväksyi, ja sen Tietosuojaselosteen version, joka hänelle näytettiin rekisteröitymisen yhteydessä, sekä ajankohdan.
 
 ## 4 artikla (Rekisteröityminen)
 1. Jäsenet rekisteröityvät sähköpostiosoitteella ja valitsevat, ovatko he myyjiä vai ostajia. Ylläpitäjän oikeuksia ei voi saada rekisteröitymällä.
-2. Myyjien on toimitettava hyväksymistiedot, kuten yrityksen rekisteröintinumero. Yhtiö tarkistaa tiedot Korean kansallisen verohallinnon (National Tax Service) yritystilannepalvelusta, julkisista rekistereistä ja toimitetuista asiakirjoista. Tuotteita ei voi julkaista ennen tätä tarkistusta.
+2. Myyjien on toimitettava hyväksymistiedot, kuten yrityksen rekisteröintinumero. Yhtiö tarkistaa tiedot Korean kansallisen verohallinnon (National Tax Service) yritystilannepalvelusta, julkisista rekistereistä ja toimitetuista asiakirjoista. Tuotteita ei voi julkaista ennen tätä tarkistusta. Jos verohallinto ilmoittaa yrityksen toiminnan keskeytetyksi tai lopetetuksi, hyväksyminen hylätään automaattisesti, ja jäsen voi pyytää sähköpostitse uutta tarkistusta.
 3. Yhtiö voi evätä tai peruuttaa jäsenyyden, jossa käytetään vääriä tietoja tai toisen henkilön tietoja.
 
 ## 5 artikla (Palvelu)
@@ -28,11 +32,33 @@ Näissä ehdoissa määrätään LEESSI LABin (이씨연구실, "Yhtiö") ylläp
 2. Ostajien tarjouspyynnöt sekä myyjien ja ostajien väliset viestit
 3. Kokonaistuontikustannustiedot ja maakohtaiset tuonti- ja vientivaatimukset
 4. Vienti- ja tuontitapausten hallinta (ehdot, asiakirjat, vienti-ilmoitus, lähetys, maksutiedot)
-5. Tekoälyavustaja (tuoteilmoitusten ja tarjouspyyntöjen luonnostelu)
+5. Tekoälytoiminnot (tekoälyavustajan keskustelu; luonnokset tuoteilmoituksista, tarjousvastauksista ja vientitapausten asiakirjojen luennasta; kääntäminen)
 6. Sähköposti-ilmoitukset
+7. Esiluettelon valmistajahakemiston selaaminen ja ylläpitäjien tekemä ostajien tarjouspyyntöjen välittäminen siinä oleville yrityksille (artikla 9-2)
 
 ## 6 artikla (Yhtiön rooli)
-Yhtiö tarjoaa alustan, jolla myyjät ja ostajat löytävät toisensa ja viestivät keskenään. **Yhtiö ei ole minkään kauppasopimuksen osapuoli.** Tuotteiden laatu, toimitus, maksu, tulli-ilmoitukset ja tulliselvitys ovat kaupan osapuolten vastuulla.
+Yhtiö tarjoaa alustan, jolla myyjät ja ostajat löytävät toisensa ja viestivät keskenään. **Yhtiö ei ole minkään kauppasopimuksen osapuoli.** Tuotteiden laatu, toimitus, maksu, tulli-ilmoitukset ja tulliselvitys ovat kaupan osapuolten vastuulla. Ostaja maksaa myyjälle suoraan; maksut eivät kulje Yhtiön kautta.
+
+## Artikla 6-2 (Menestysmaksu)
+1. Ostajat käyttävät Palvelua maksutta. Myyjille rekisteröityminen, hyväksymistarkastus, tuoteilmoitusten julkaiseminen, tarjouskeskustelut ja vientitapausten hallinta ovat myös maksuttomia.
+2. Kun myyjä on saanut täyden maksun alustalla tavatun ostajan kanssa tehdystä kaupasta, myyjä maksaa Yhtiölle menestysmaksun kyseisestä kaupasta. Myyjän omien ostajien kanssa tehdyistä kaupoista ei peritä maksua, eivätkä ne lasketa mukaan 3 kohdan 3 maksuttomaan kauppaan.
+3. Maksu on:
+- kunkin myyjäyrityksen ensimmäiset 3 kauppaa alustalla tavattujen ostajien kanssa: maksuton
+- sen jälkeen ensimmäinen kauppa tietyn ostajan kanssa: 1 % kaupan määrästä
+- saman ostajan kanssa tehty toinen ja sitä seuraavat kaupat: 0,5 % kaupan määrästä
+- vähintään 20 USD ja enintään 2 000 USD kauppaa kohden sekä yhteensä enintään 3 000 USD myyjäyritystä kohden kalenterivuodessa (1. tammikuuta - 31. joulukuuta)
+4. "Kaupan määrä" on kyseisen vientitapauksen kauppalaskun tavaroiden (lähetettyjen tuotteiden) arvo muunnettuna Yhdysvaltain dollareiksi maksulaskun antamispäivän virallisella vaihtokurssilla.
+5. Ennen maksun perimistä Yhtiö vahvistaa kaupan todisteilla, kuten vientiilmoituksen hyväksyminen ja lähetystiedot, ostajan vahvistus maksusta ja tavaroiden vastaanottamisesta sekä linkki Palvelun keskusteluun. Se, onko ostaja alustalla tavattu ostaja, arvioidaan näiden todisteiden perusteella; jos Yhtiö korjaa Palvelun arvion, se kertoo myyjälle syyn. Jos myyjä toimittaa asiakirjoja, jotka osoittavat, että se kävi kauppaa kyseisen ostajan kanssa tai oli yhteydessä häneen ennen Palveluun liittymistä (sopimukset, laskut, sähköpostit jne.), Yhtiö tarkistaa ne ja käsittelee ostajaa myyjän omana ostajana.
+6. Maksulaskut annetaan Korean woneina arvonlisävero mukaan lukien sovelluksen näkymässä "Maksut ja laskut". Niin kauan kuin Yhtiö on yksinkertaistetun menettelyn arvonlisäverovelvollinen, se antaa kuitteja; kun siitä tulee yleisen menettelyn arvonlisäverovelvollinen, se antaa verolaskuja.
+7. Myyjä maksaa pankkisiirrolla tai käteistalletuksella laskussa ilmoitetulle Yhtiön tilille 14 päivän kuluessa laskun antamisesta. Myyjä, joka on laskusta eri mieltä, voi tehdä sähköpostitse vastalauseen 14 päivän kuluessa laskun vastaanottamisesta, ja Yhtiö tarkistaa asian ja vastaa.
+8. Jos maksua ei makseta eräpäivään mennessä, Yhtiö ilmoittaa asiasta myyjälle ja antaa uuden eräpäivän; jos maksu on edelleen maksamatta yli 30 päivän ajan, Yhtiö voi rajoittaa uusia tarjouskeskusteluja ja tuotteiden julkaisemista artiklan 12 mukaisesti.
+9. Kun Yhtiö muuttaa maksuprosentteja, rajoja tai maksuttomien kauppojen määrää, se ilmoittaa muutoksesta sovelluksessa ja verkkosivustolla sekä sähköpostitse vähintään 30 päivää ennen voimaantuloa. Kaupoista, joiden tarjouksen ostaja hyväksyi ennen voimaantulopäivää, peritään aiemmat maksuprosentit.
+
+## Artikla 6-3 (Palvelun ulkopuolella tehdyt kaupat)
+1. Jos myyjä tekee 12 kuukauden kuluessa siitä, kun se saatettiin ensimmäisen kerran yhteyteen alustalla tavatun ostajan kanssa, kaupan kyseisen ostajan kanssa Palvelun ulkopuolella, myös siihen kauppaan sovelletaan menestysmaksua. Myyjän on rekisteröitävä kauppa Palveluun vientitapauksena tai ilmoitettava siitä Yhtiölle.
+2. Jos Palvelun ulkopuolisesta kaupasta on epäilys, esimerkiksi koska tarjouksen jälkeen ei pitkään aikaan seuraa vientitapausta, Yhtiö voi pyytää myyjää vahvistamaan asian, ja myyjän on vastattava vilpittömässä mielessä.
+3. Jos ilmoittamaton Palvelun ulkopuolinen kauppa varmistuu, Yhtiö voi periä siitä menestysmaksun ja rajoittaa käyttöä artiklan 12 mukaisesti.
+4. Palvelun ulkopuolella tehdyt kaupat, jotka on tehty yli 12 kuukautta ensimmäisen yhteyden jälkeen, eivät kuulu soveltamisalaan. Ostajilla ei ole tämän artiklan mukaisia velvollisuuksia.
 
 ## 7 artikla (Yhtiön velvollisuudet ja Palvelun muutokset)
 1. Yhtiö noudattaa sovellettavaa lainsäädäntöä ja näitä ehtoja ja pyrkii tarjoamaan Palvelun luotettavasti. Henkilötietoja suojataan tietosuojaselosteen mukaisesti.
@@ -52,10 +78,15 @@ Yhtiö tarjoaa alustan, jolla myyjät ja ostajat löytävät toisensa ja viestiv
 3. Todelliset tullit, verot ja rahtikustannukset määräytyvät tulliasiamiesten ja huolitsijoiden tarjousten sekä tulliviranomaisten päätösten perusteella. Jäsenten on vahvistettava ne ennen kaupankäyntiä.
 4. Yhtiö ei vastaa menetyksistä, jotka aiheutuvat siitä, että kokonaistuontikustannustiedot poikkeavat todellisista kustannuksista, ellei menetys johdu Yhtiön tahallisuudesta tai törkeästä huolimattomuudesta.
 
+## Artikla 9-2 (Esiluettelon valmistajahakemisto)
+1. Esiluettelon valmistajahakemisto on luettelo korealaisista valmistajista, joka on koottu viranomaisten julkaisemista tiedoista (Korea Industrial Complex Corporationin tehtaiden rekisteröintitiedot ja National Pension Servicen työpaikkatiedot). Hakemistossa olevat yritykset eivät ole Palvelun jäseniä eivätkä yrityksiä, jotka Yhtiö on todentanut tai joiden kanssa se on yhteistyössä. Yhtiö ei takaa hakemiston tietojen oikeellisuutta eikä näiden yritysten laatua tai luottokelpoisuutta.
+2. Kun ostaja pyytää tarjousta hakemistossa olevalta yritykseltä, ylläpitäjä välittää pyynnön kyseiselle yritykselle yksi kerrallaan puhelimitse, yrityksen verkkosivuston yhteydenottolomakkeella tai vastaavalla tavalla. Yritys voi vastata myöhään tai ei lainkaan. Ostaja voi lähettää enintään 10 pyyntöä päivässä ja yhden pyynnön samalle yritykselle 30 päivän välein.
+3. Jos hakemistossa oleva yritys pyytää poistamaan itsensä, Yhtiö poistaa sen välittömästi. Pyytämisen tapa on kuvattu Tietosuojaselosteen artiklassa 1-2.
+
 ## 10 artikla (Tekoälytoiminnot)
-1. Tekoälyavustaja ja asiakirjojen luenta käyttävät ulkoista tekoälypalveluntarjoajaa (Anthropic). Yhtiö merkitsee tekoälyn tuottamat vastaukset ja luonnokset näytöllä.
-2. Tekoälyn vastaukset voivat olla virheellisiä; jäsenten on tarkistettava ne ennen käyttöä.
-3. Asiakirjojen luenta tukee ylläpitäjän tarkastusta eikä ratkaise asiakirjan aitoutta. Hyväksymisestä tai hylkäämisestä ei koskaan päätetä yksinomaan tekoälyn avulla; lopullisen päätöksen tekee ylläpitäjä.
+1. Tekoälytoiminnot käyttävät ulkoista tekoälypalveluntarjoajaa (Anthropic). Mitä kukin toiminto lähettää, on kuvattu Tietosuojaselosteen artiklassa 3-2. Yhtiö merkitsee tekoälyn tuottamat vastaukset, luonnokset ja luetut arvot näytöllä.
+2. Tekoälyn vastaukset voivat olla virheellisiä; jäsenten on tarkistettava ne ennen käyttöä. Tekoälyn täyttämät kentät tallennetaan vasta, kun jäsen on vahvistanut ne tai painanut [Käytä].
+3. Asiakirjojen luenta ei ratkaise asiakirjan aitoutta (onko asiakirja väärennetty). Yritysrekisteröintitodistus todennetaan automaattisesti vain, jos tekoälyn lukemat arvot vastaavat verohallinnon tulosta ja on merkkejä siitä, että hakija todella hallitsee yritystä; jos jokin ei täsmää, ylläpitäjä tarkistaa sen. Hyväksymisestä tai hylkäämisestä ei koskaan päätetä yksinomaan tekoälyn avulla.
 
 ## 11 artikla (Jäsenten velvollisuudet)
 1. Antaa oikeat tiedot ja pitää ne ajan tasalla.
@@ -72,12 +103,13 @@ Tämä ei koske hakukoneita, jotka lukevat julkisia sivuja näyttääkseen ne ha
 1. Jos jäsen rikkoo näitä ehtoja tai lakia, Yhtiö voi antaa varoituksen, poistaa tuotteita julkaisusta, keskeyttää käytön tai päättää jäsenyyden. Keskeytetyn myyjän tuotteet piilotetaan ostajilta.
 2. Yhtiö ilmoittaa syyn ja keston etukäteen. Kiireellisissä tapauksissa, kuten petoksissa tai laittomien tuotteiden kohdalla, se voi ensin asettaa rajoituksen ja ilmoittaa siitä viipymättä jälkikäteen.
 3. Jäsen voi tehdä vastalauseen sähköpostitse 14 päivän kuluessa ilmoituksesta. Jos vastalause on perusteltu, Yhtiö poistaa rajoituksen välittömästi.
-4. Jäsenet voivat erota milloin tahansa. Henkilötietoja käsitellään tämän jälkeen tietosuojaselosteen mukaisesti.
+4. Jäsenet voivat sulkea tilinsä milloin tahansa sovelluksen tilinäkymässä vahvistamalla nykyisen salasanansa. Jos kuitenkin on keskeneräisiä vientitapauksia tai tilauksia, hyväksyttyjä tarjouksia, joista ei ole tullut tilausta, tai maksamattomia menestysmaksuja, jäsen voi sulkea tilin, kun ne on saatettu loppuun tai peruttu. Silloinkin jäsen voi aina pyytää pääsyä henkilötietoihinsa, niiden oikaisua, poistamista tai käsittelyn rajoittamista.
+5. Tilin sulkemisen jälkeen henkilötietoja käsitellään Tietosuojaselosteen artiklan 4-2 mukaisesti. Vastapuolen kanssa jo vaihdetut kauppatiedot ja menestysmaksutiedot säilytetään määrätyt ajat lain vaatimalla tavalla ja vastapuolen suojaamiseksi. Tilin sulkeminen ei poista velvollisuutta maksaa menestysmaksuja, jotka syntyivät ennen sulkemista.
 
 ## 13 artikla (Vastuunrajoitus)
 1. Yhtiö ei vastaa Palvelun tarjoamatta jäämisestä sen vaikutusmahdollisuuksien ulkopuolella olevista syistä, kuten luonnonkatastrofeista, sodasta tai ulkoisten palvelujen (palvelimet, tekoäly, sähköposti, viranomaiskyselyt) käyttökatkoista, ellei Yhtiö ole syyllinen.
 2. Yhtiöllä ei ole velvollisuutta puuttua jäsenten välisiin liiketoimiin tai riitoihin, mutta se voi lain sallimissa rajoissa luovuttaa hallussaan olevia tietoja riidan ratkaisemiseksi.
-3. Maksutta tarjottujen palvelujen osalta Yhtiö ei vastaa menetyksistä, elleivät ne johdu sen tahallisuudesta tai törkeästä huolimattomuudesta.
+3. Toimintojen osalta, jotka Yhtiö tarjoaa maksutta (ostajien Palvelun käyttö, toimitettuna-hinnan (landed cost) tiedot, tekoälytoiminnot, esiluettelon valmistajahakemisto jne.), Yhtiö ei vastaa menetyksistä, elleivät ne johdu sen tahallisuudesta tai törkeästä huolimattomuudesta. Myös kaupoissa, joista se saa menestysmaksun, Yhtiö ei ole artiklan 6 mukaisesti kauppasopimuksen osapuoli eikä vastaa tuotteiden laadusta, toimituksesta tai maksusta.
 4. Jäsenen, joka rikkoo näitä ehtoja tai lakia ja aiheuttaa siten vahinkoa Yhtiölle tai muille jäsenille, on korvattava tämä vahinko.
 
 ## 14 artikla (Sovellettava laki ja oikeuspaikka)
@@ -89,3 +121,9 @@ Nämä ehdot tulevat voimaan 4. joulukuuta 2026.
 
 ## Lisäys (ilmoitettu 8. joulukuuta 2026)
 11 artiklan 5 kohta (automaattisen keräämisen kielto; kielto käyttää tekoälyn kouluttamiseen tai kilpaileviin palveluihin) tulee voimaan 8. tammikuuta 2027. Jäseniin, jotka rekisteröityvät 8. joulukuuta 2026 tai sen jälkeen, sitä sovelletaan rekisteröitymispäivästä alkaen.
+
+## Liite (julkistettu 9. joulukuuta 2026)
+1. Artiklan 2 kohdat 7-9, artikla 6-2 (Menestysmaksu), artikla 6-3 (Palvelun ulkopuolella tehdyt kaupat), artiklan 12 5 kohdan viimeinen virke ja artiklan 13 3 kohta tulevat voimaan 9. tammikuuta 2027. Jäseniin, jotka rekisteröityvät 9. joulukuuta 2026 tai sen jälkeen, niitä sovelletaan rekisteröitymispäivästä alkaen.
+2. Myyjiltä, jotka rekisteröityivät ennen 1 kohdan voimaantulopäivää, ei peritä menestysmaksua kaupoista, joissa ostajan täysi maksu saatiin ennen kyseistä päivää. Ostajien osalta, jotka saatettiin yhteyteen ennen kyseistä päivää, artiklan 6-3 12 kuukautta lasketaan kyseisestä päivästä.
+3. Muut tällä kertaa muutetut määräykset (artiklan 3 4 kohta, artiklan 4 2 kohta, artikla 5, artikla 6, artikla 9-2, artikla 10 ja artiklan 12 4 kohta) tulevat voimaan 16. joulukuuta 2026.
+4. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.fi.md

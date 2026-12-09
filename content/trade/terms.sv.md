@@ -12,15 +12,19 @@ Dessa villkor anger förutsättningarna och förfarandena för användningen av 
 4. "Operatör": en person som utsetts av Bolaget för att granska säljare och produkter.
 5. "Information om totala importkostnader": beräkningar av tull, moms, frakt och avgifter samt upplysningar om import- och exportkrav som visas av Tjänsten.
 6. "Inlägg": produktinformation, foton, dokument och meddelanden som medlemmar laddar upp.
+7. "Köpare som påträffats via plattformen": en köpare som säljaren först kom i kontakt med genom en offertkonversation i Tjänsten (offertförfrågan eller meddelanden), en offert som skickats via Tjänsten eller en offertförfrågan som förmedlats via katalogen över ännu inte anslutna tillverkare.
+8. "Säljarens egen köpare": en köpare som säljaren redan kände och handlade med utanför Tjänsten, och för vilken säljaren har skapat ett exportärende utan offertkonversation eller offert i Tjänsten.
+9. "Framgångsavgift": den avgift som en säljare betalar till Bolaget efter att ha mottagit betalning för en transaktion med en köpare som påträffats via plattformen (artikel 6-2).
 
 ## Artikel 3 (Giltighet och ändringar)
 1. Dessa villkor publiceras på registreringsskärmen och på webbplatsen och träder i kraft när en medlem godkänner dem. På begäran skickar Bolaget en kopia via e-post och förklarar de viktiga villkoren.
 2. När villkoren ändras meddelar Bolaget ändringarna och ikraftträdandedagen 7 dagar i förväg (30 dagar om ändringen är till nackdel för medlemmarna). Ändringar till nackdel skickas även via e-post.
 3. En medlem som inte godkänner de ändrade villkoren kan avsluta sitt konto före ikraftträdandedagen.
+4. Bolaget registrerar vilken version (kungörelsedatum) av villkoren en medlem har godkänt och vilken version av integritetspolicyn som visades för medlemmen vid registreringen, samt tidpunkten.
 
 ## Artikel 4 (Registrering)
 1. Medlemmar registrerar sig med en e-postadress och väljer att vara säljare eller köpare. Operatörsbehörighet kan inte erhållas genom registrering.
-2. Säljare ska lämna antagningsuppgifter såsom sitt företagsregistreringsnummer. Bolaget kontrollerar uppgifterna mot företagsstatustjänsten hos Koreas nationella skattemyndighet (National Tax Service), offentliga register och inlämnade dokument. Produkter kan inte publiceras före denna kontroll.
+2. Säljare ska lämna antagningsuppgifter såsom sitt företagsregistreringsnummer. Bolaget kontrollerar uppgifterna mot företagsstatustjänsten hos Koreas nationella skattemyndighet (National Tax Service), offentliga register och inlämnade dokument. Produkter kan inte publiceras före denna kontroll. Om den nationella skattemyndigheten anger att verksamheten är vilande eller nedlagd avslås antagningen automatiskt, och medlemmen kan via e-post begära att den kontrolleras på nytt.
 3. Bolaget kan vägra eller upphäva ett medlemskap som bygger på falska uppgifter eller någon annans uppgifter.
 
 ## Artikel 5 (Tjänsten)
@@ -28,11 +32,33 @@ Dessa villkor anger förutsättningarna och förfarandena för användningen av 
 2. Offertförfrågningar från köpare och meddelanden mellan säljare och köpare
 3. Information om totala importkostnader och import- och exportkrav per land
 4. Hantering av export- och importärenden (villkor, dokument, exportdeklaration, leverans, betalningsuppgifter)
-5. AI-assistent (utkast till produktannonser och offertförfrågningar)
+5. AI-funktioner (chatt med AI-assistenten; utkast till produktannonser, offertsvar och avläsning av dokument i exportärenden; översättning)
 6. Aviseringar via e-post
+7. Sökning i katalogen över ännu inte anslutna tillverkare, och operatörers förmedling av köpares offertförfrågningar till företag i katalogen (artikel 9-2)
 
 ## Artikel 6 (Bolagets roll)
-Bolaget tillhandahåller en plattform där säljare och köpare hittar och kommunicerar med varandra. **Bolaget är inte part i något köpeavtal.** Produktkvalitet, leverans, betalning, tulldeklarationer och tullklarering är handelsparternas ansvar.
+Bolaget tillhandahåller en plattform där säljare och köpare hittar och kommunicerar med varandra. **Bolaget är inte part i något köpeavtal.** Produktkvalitet, leverans, betalning, tulldeklarationer och tullklarering är handelsparternas ansvar. Köparen betalar direkt till säljaren; betalningar går inte via Bolaget.
+
+## Artikel 6-2 (Framgångsavgift)
+1. Köpare använder Tjänsten kostnadsfritt. För säljare är även registrering, antagningsgranskning, produktannonser, offertkonversationer och hantering av exportärenden kostnadsfria.
+2. När en säljare har mottagit full betalning för en transaktion med en köpare som påträffats via plattformen betalar säljaren en framgångsavgift till Bolaget för den transaktionen. Ingen avgift tas ut för transaktioner med säljarens egna köpare, och dessa räknas inte in i de 3 kostnadsfria transaktionerna enligt punkt 3.
+3. Avgiften är:
+- varje säljarföretags första 3 transaktioner med köpare som påträffats via plattformen: kostnadsfria
+- därefter, den första transaktionen med en viss köpare: 1 % av transaktionsbeloppet
+- den andra och senare transaktioner med samma köpare: 0,5 % av transaktionsbeloppet
+- lägst USD 20 och högst USD 2 000 per transaktion, och sammanlagt högst USD 3 000 per säljarföretag och kalenderår (1 januari–31 december)
+4. "Transaktionsbeloppet" är värdet av varorna (de skickade artiklarna) enligt handelsfakturan i det aktuella exportärendet, omräknat till amerikanska dollar enligt den officiella växelkursen den dag då avgiftsfakturan utfärdas.
+5. Innan avgiften debiteras bekräftar Bolaget transaktionen med hjälp av underlag såsom godkännande av exportdeklarationen och leveransuppgifter, köparens bekräftelse av betalning och mottagande av varorna samt kopplingen till en konversation i Tjänsten. Huruvida en köpare är en köpare som påträffats via plattformen bedöms utifrån detta underlag; om Bolaget korrigerar Tjänstens bedömning meddelar det säljaren skälet. Om säljaren lämnar underlag som visar att den handlade med eller hade kontakt med köparen innan den anslöt sig till Tjänsten (avtal, fakturor, e-postmeddelanden m.m.) kontrollerar Bolaget underlaget och behandlar köparen som säljarens egen köpare.
+6. Avgiftsfakturor utfärdas i koreanska won inklusive moms på skärmen "Fees and invoices" i appen. Så länge Bolaget omfattas av det förenklade momssystemet utfärdar det kvitton; när det omfattas av det allmänna momssystemet utfärdar det momsfakturor.
+7. Säljaren betalar genom banköverföring eller kontantinsättning till det konto hos Bolaget som anges på fakturan inom 14 dagar från utfärdandet. En säljare som inte godtar en faktura kan invända via e-post inom 14 dagar från mottagandet, och Bolaget kontrollerar invändningen och svarar.
+8. Om en avgift inte betalas senast på förfallodagen underrättar Bolaget säljaren och anger en ny förfallodag; om avgiften förblir obetald i mer än 30 dagar kan Bolaget begränsa nya offertkonversationer och publicering av produkter enligt artikel 12.
+9. När Bolaget ändrar avgiftssatserna, gränserna eller antalet kostnadsfria transaktioner kungör det ändringen i appen, på webbplatsen och via e-post minst 30 dagar innan den träder i kraft. Transaktioner där köparen godtog offerten före ikraftträdandedagen debiteras enligt de tidigare satserna.
+
+## Artikel 6-3 (Transaktioner utanför Tjänsten)
+1. Om en säljare inom 12 månader från det att den först kom i kontakt med en köpare som påträffats via plattformen ingår en transaktion med den köparen utanför Tjänsten, omfattas även den transaktionen av framgångsavgiften. Säljaren ska registrera transaktionen i Tjänsten som ett exportärende eller underrätta Bolaget om den.
+2. Om en transaktion utanför Tjänsten misstänks, till exempel för att inget exportärende följer på en offert under lång tid, kan Bolaget be säljaren om en bekräftelse, och säljaren ska svara i god tro.
+3. Om en ej anmäld transaktion utanför Tjänsten bekräftas kan Bolaget debitera framgångsavgiften för den och begränsa användningen enligt artikel 12.
+4. Transaktioner som ingås utanför Tjänsten mer än 12 månader efter den första kontakten omfattas inte. Köpare har inga skyldigheter enligt denna artikel.
 
 ## Artikel 7 (Bolagets skyldigheter och ändringar av Tjänsten)
 1. Bolaget följer tillämplig lag och dessa villkor och strävar efter att tillhandahålla Tjänsten på ett tillförlitligt sätt. Personuppgifter skyddas enligt integritetspolicyn.
@@ -52,10 +78,15 @@ Bolaget tillhandahåller en plattform där säljare och köpare hittar och kommu
 3. Faktiska tullar, skatter och fraktkostnader fastställs genom offerter från tullombud och speditörer samt genom tullmyndigheternas beslut. Medlemmar ska bekräfta dem före handel.
 4. Bolaget ansvarar inte för förluster som uppstår på grund av att informationen om totala importkostnader avviker från de faktiska kostnaderna, om de inte orsakats av Bolagets uppsåt eller grova vårdslöshet.
 
+## Artikel 9-2 (Katalogen över ännu inte anslutna tillverkare)
+1. Katalogen över ännu inte anslutna tillverkare är en förteckning över koreanska tillverkare som sammanställts ur uppgifter som offentliggjorts av myndigheter (fabriksregistreringsuppgifter från Korea Industrial Complex Corporation och arbetsställeuppgifter från National Pension Service). Företagen i katalogen är inte medlemmar i Tjänsten och är inte företag som Bolaget har verifierat eller samarbetar med. Bolaget garanterar inte katalogens riktighet eller dessa företags kvalitet eller kreditvärdighet.
+2. När en köpare begär en offert från ett företag i katalogen förmedlar en operatör förfrågan till det företaget en i taget, per telefon, via företagets kontaktformulär på webbplatsen eller på liknande sätt. Företaget kan svara sent eller inte alls. En köpare får skicka högst 10 förfrågningar per dag och en förfrågan till samma företag var 30:e dag.
+3. Om ett företag i katalogen begär att bli borttaget tar Bolaget omedelbart bort det. Hur en sådan begäran görs anges i artikel 1-2 i integritetspolicyn.
+
 ## Artikel 10 (AI-funktioner)
-1. AI-assistenten och dokumentavläsningen använder en extern AI-leverantör (Anthropic). Bolaget märker AI-genererade svar och utkast på skärmen.
-2. AI-svar kan vara felaktiga; medlemmar ska kontrollera dem före användning.
-3. Dokumentavläsningen stöder operatörens granskning och avgör inte äktheten. Godkännande eller avslag av antagning beslutas aldrig enbart av AI; en operatör fattar det slutliga beslutet.
+1. AI-funktionerna använder en extern AI-leverantör (Anthropic). Vad varje funktion skickar anges i artikel 3-2 i integritetspolicyn. Bolaget märker AI-genererade svar, utkast och avlästa värden på skärmen.
+2. AI-svar kan vara felaktiga; medlemmar ska kontrollera dem före användning. Fält som fyllts i av AI sparas först när medlemmen har bekräftat dem eller tryckt på [Apply].
+3. Dokumentavläsningen avgör inte äktheten (om ett dokument är förfalskat). Ett registreringsbevis för företaget verifieras automatiskt endast om de värden som AI har läst ut stämmer överens med den nationella skattemyndighetens resultat och det finns tecken på att sökanden faktiskt har kontroll över företaget; om något inte stämmer granskas det av en operatör. Godkännande eller avslag av antagning beslutas aldrig enbart av AI.
 
 ## Artikel 11 (Medlemmarnas skyldigheter)
 1. Lämna korrekta uppgifter och hålla dem uppdaterade.
@@ -72,12 +103,13 @@ Detta omfattar inte sökmotorer som läser offentliga sidor för att visa dem i 
 1. Om en medlem bryter mot dessa villkor eller mot lag kan Bolaget utfärda en varning, avpublicera produkter, stänga av användningen eller säga upp medlemskapet. Produkter från en avstängd säljare döljs för köpare.
 2. Bolaget meddelar skälet och perioden i förväg. I brådskande fall, såsom bedrägeri eller olagliga produkter, kan Bolaget först införa begränsningar och skyndsamt meddela detta i efterhand.
 3. En medlem kan invända via e-post inom 14 dagar från meddelandet. Om invändningen är befogad häver Bolaget omedelbart begränsningen.
-4. Medlemmar kan när som helst lämna Tjänsten. Personuppgifter hanteras därefter enligt integritetspolicyn.
+4. Medlemmar kan när som helst avsluta sitt konto på kontoskärmen i appen genom att bekräfta sitt nuvarande lösenord. Om det finns oavslutade exportärenden eller order, godtagna offerter som inte har blivit en order eller obetalda framgångsavgifter kan medlemmen dock avsluta kontot först efter att ha slutfört eller avbrutit dessa. Även då kan medlemmen alltid begära tillgång till, rättelse eller radering av sina personuppgifter eller att behandlingen av dem avbryts.
+5. Efter att ett konto har avslutats hanteras personuppgifter enligt artikel 4-2 i integritetspolicyn. Transaktionsuppgifter som redan har utväxlats med motparten och uppgifter om framgångsavgifter sparas under de fastställda tiderna, i enlighet med lagkrav och för att skydda motparten. Att ett konto avslutas upphäver inte skyldigheten att betala framgångsavgifter som uppkommit dessförinnan.
 
 ## Artikel 13 (Ansvarsbegränsning)
 1. Bolaget ansvarar inte för att Tjänsten inte kan tillhandahållas på grund av omständigheter utanför dess kontroll, såsom naturkatastrofer, krig eller avbrott i externa tjänster (servrar, AI, e-post, förfrågningar hos myndigheter), om inte Bolaget är vållande.
 2. Bolaget har ingen skyldighet att ingripa i transaktioner eller tvister mellan medlemmar, men får i den utsträckning lagen tillåter tillhandahålla uppgifter som det innehar för att lösa en tvist.
-3. För tjänster som tillhandahålls kostnadsfritt ansvarar Bolaget inte för förluster, om de inte orsakats av dess uppsåt eller grova vårdslöshet.
+3. För funktioner som Bolaget tillhandahåller kostnadsfritt (köpares användning av Tjänsten, information om totala importkostnader, AI-funktioner, katalogen över ännu inte anslutna tillverkare m.m.) ansvarar Bolaget inte för förluster, om de inte orsakats av dess uppsåt eller grova vårdslöshet. Även vid transaktioner för vilka Bolaget erhåller en framgångsavgift är Bolaget inte part i köpeavtalet enligt artikel 6 och ansvarar inte för produktkvalitet, leverans eller betalning.
 4. En medlem som bryter mot dessa villkor eller mot lag och därigenom orsakar Bolaget eller andra medlemmar skada ska ersätta den skadan.
 
 ## Artikel 14 (Tillämplig lag och behörig domstol)
@@ -89,3 +121,9 @@ Dessa villkor träder i kraft den 4 december 2026.
 
 ## Tillägg (kungjort den 8 december 2026)
 Artikel 11, punkt 5 (ingen automatiserad insamling; ingen användning för AI-träning eller konkurrerande tjänster) träder i kraft den 8 januari 2027. För medlemmar som registrerar sig den 8 december 2026 eller senare gäller den från registreringsdagen.
+
+## Tillägg (kungjort den 9 december 2026)
+1. Artikel 2 punkterna 7–9, artikel 6-2 (Framgångsavgift), artikel 6-3 (Transaktioner utanför Tjänsten), sista meningen i artikel 12 punkt 5 samt artikel 13 punkt 3 träder i kraft den 9 januari 2027. För medlemmar som registrerar sig den 9 december 2026 eller senare gäller de från registreringsdagen.
+2. För säljare som registrerade sig före ikraftträdandedagen enligt punkt 1 tas ingen framgångsavgift ut för transaktioner för vilka full betalning från köparen mottogs före den dagen. För köpare som säljaren först kom i kontakt med före den dagen räknas de 12 månaderna i artikel 6-3 från den dagen.
+3. Övriga bestämmelser som ändrats denna gång (artikel 3 punkt 4, artikel 4 punkt 2, artikel 5, artikel 6, artikel 9-2, artikel 10 och artikel 12 punkt 4) träder i kraft den 16 december 2026.
+4. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sv.md

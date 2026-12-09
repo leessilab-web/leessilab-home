@@ -12,15 +12,19 @@ Tieto Podmienky upravujú podmienky a postupy používania služby LEESSI LAB (�
 4. „Operátor“: osoba určená Spoločnosťou na preverovanie predávajúcich a výrobkov.
 5. „Informácie o nákladoch na dodanie“: výpočty cla, DPH, prepravného a poplatkov a poznámky k dovozným a vývozným požiadavkám zobrazované Službou.
 6. „Príspevky“: informácie o výrobkoch, fotografie, dokumenty a správy, ktoré členovia nahrajú.
+7. „Kupujúci získaný cez platformu“: kupujúci, ktorý bol s predávajúcim prvýkrát spojený prostredníctvom komunikácie o cenovej ponuke v Službe (žiadosť o cenovú ponuku alebo správy), cenovej ponuky zaslanej prostredníctvom Služby alebo žiadosti o cenovú ponuku postúpenej prostredníctvom adresára výrobcov pred registráciou.
+8. „Vlastný kupujúci predávajúceho“: kupujúci, ktorého predávajúci už poznal a s ktorým obchodoval mimo Služby a pre ktorého predávajúci vytvoril vývozný prípad bez komunikácie o cenovej ponuke alebo cenovej ponuky v Službe.
+9. „Provízia za úspešný obchod“: poplatok, ktorý predávajúci platí Spoločnosti po prijatí platby za transakciu s kupujúcim získaným cez platformu (článok 6-2).
 
 ## Článok 3 (Účinnosť a zmeny)
 1. Tieto Podmienky sú zverejnené na registračnej obrazovke a na webovej stránke a nadobúdajú účinnosť, keď s nimi člen vyjadrí súhlas. Na žiadosť Spoločnosť zašle ich kópiu e-mailom a vysvetlí dôležité ustanovenia.
 2. Pri zmene Podmienok Spoločnosť oznámi zmeny a dátum ich účinnosti 7 dní vopred (30 dní, ak je zmena pre členov nevýhodná). Nevýhodné zmeny sa zasielajú aj e-mailom.
 3. Člen, ktorý so zmenenými Podmienkami nesúhlasí, môže pred dátumom ich účinnosti zrušiť svoj účet.
+4. Spoločnosť zaznamenáva verziu (dátum oznámenia) Podmienok, s ktorými člen pri registrácii súhlasil, a Zásad ochrany osobných údajov, ktoré mu boli zobrazené, ako aj čas.
 
 ## Článok 4 (Registrácia)
 1. Členovia sa registrujú pomocou e-mailovej adresy a zvolia si, či budú predávajúcim alebo kupujúcim. Oprávnenia operátora nemožno získať registráciou.
-2. Predávajúci musia predložiť registračné údaje, napríklad identifikačné číslo podniku. Spoločnosť ich overí prostredníctvom služby kórejskej Národnej daňovej správy (National Tax Service) na overenie stavu podniku, verejných registrov a predložených dokumentov. Pred týmto overením nemožno výrobky zverejniť.
+2. Predávajúci musia predložiť registračné údaje, napríklad identifikačné číslo podniku. Spoločnosť ich overí prostredníctvom služby kórejskej Národnej daňovej správy (National Tax Service) na overenie stavu podniku, verejných registrov a predložených dokumentov. Pred týmto overením nemožno výrobky zverejniť. Ak Národná daňová správa uvádza podnik ako pozastavený alebo zrušený, registrácia sa automaticky zamietne a člen môže e-mailom požiadať o opätovné overenie.
 3. Spoločnosť môže odmietnuť alebo zrušiť členstvo, pri ktorom boli použité nepravdivé údaje alebo údaje inej osoby.
 
 ## Článok 5 (Služba)
@@ -28,11 +32,33 @@ Tieto Podmienky upravujú podmienky a postupy používania služby LEESSI LAB (�
 2. Žiadosti kupujúcich o cenové ponuky a správy medzi predávajúcimi a kupujúcimi
 3. Informácie o nákladoch na dodanie a dovozné a vývozné požiadavky jednotlivých krajín
 4. Správa vývozných a dovozných prípadov (podmienky, dokumenty, vývozné colné vyhlásenie, zásielka, záznamy o platbách)
-5. Asistent AI (príprava návrhov ponúk výrobkov a žiadostí o cenové ponuky)
+5. Funkcie AI (konverzácia s asistentom AI; návrhy ponúk výrobkov, odpovedí na žiadosti o cenové ponuky a čítanie dokumentov vývozných prípadov; preklad)
 6. E-mailové oznámenia
+7. Prehliadanie adresára výrobcov pred registráciou a postupovanie žiadostí kupujúcich o cenové ponuky spoločnostiam v ňom uvedeným operátormi (článok 9-2)
 
 ## Článok 6 (Úloha Spoločnosti)
-Spoločnosť poskytuje platformu, na ktorej sa predávajúci a kupujúci navzájom vyhľadávajú a komunikujú. **Spoločnosť nie je zmluvnou stranou žiadnej kúpnej zmluvy.** Za kvalitu výrobkov, dodanie, platbu, colné vyhlásenia a colné konanie zodpovedajú obchodujúce strany.
+Spoločnosť poskytuje platformu, na ktorej sa predávajúci a kupujúci navzájom vyhľadávajú a komunikujú. **Spoločnosť nie je zmluvnou stranou žiadnej kúpnej zmluvy.** Za kvalitu výrobkov, dodanie, platbu, colné vyhlásenia a colné konanie zodpovedajú obchodujúce strany. Kupujúci platí predávajúcemu priamo; platby neprechádzajú cez Spoločnosť.
+
+## Článok 6-2 (Provízia za úspešný obchod)
+1. Kupujúci používajú Službu bezplatne. Pre predávajúcich je bezplatná aj registrácia, preverenie pri registrácii, uverejňovanie výrobkov, komunikácia o cenových ponukách a správa vývozných prípadov.
+2. Keď predávajúci prijal úplnú platbu za transakciu s kupujúcim získaným cez platformu, zaplatí Spoločnosti za túto transakciu províziu za úspešný obchod. Za transakcie s vlastnými kupujúcimi predávajúceho sa provízia neplatí a nezapočítavajú sa do 3 bezplatných transakcií podľa odseku 3.
+3. Provízia je:
+- prvé 3 transakcie každej spoločnosti predávajúceho s kupujúcimi získanými cez platformu: bezplatne
+- potom prvá transakcia s daným kupujúcim: 1 % zo sumy transakcie
+- druhá a ďalšie transakcie s tým istým kupujúcim: 0,5 % zo sumy transakcie
+- najmenej 20 USD a najviac 2 000 USD za transakciu a spolu najviac 3 000 USD na spoločnosť predávajúceho za kalendárny rok (od 1. januára do 31. decembra)
+4. „Suma transakcie“ je hodnota tovaru (odoslaných položiek) uvedená v obchodnej faktúre daného vývozného prípadu, prepočítaná na americké doláre podľa oficiálneho výmenného kurzu ku dňu vystavenia faktúry za províziu.
+5. Pred vyúčtovaním Spoločnosť overí transakciu na základe dôkazov, ako sú prijatie vývozného colného vyhlásenia a záznamy o zásielke, potvrdenie kupujúceho o zaplatení a prevzatí tovaru a prepojenie s komunikáciou v Službe. Či ide o kupujúceho získaného cez platformu, sa posudzuje na základe týchto dôkazov; ak Spoločnosť posúdenie Služby opraví, oznámi predávajúcemu dôvod. Ak predávajúci predloží záznamy preukazujúce, že s daným kupujúcim obchodoval alebo bol v kontakte pred vstupom do Služby (zmluvy, faktúry, e-maily atď.), Spoločnosť ich preverí a s kupujúcim zaobchádza ako s vlastným kupujúcim predávajúceho.
+6. Faktúry za províziu sa vystavujú v kórejských wonoch vrátane DPH na obrazovke aplikácie „Poplatky a faktúry“. Kým je Spoločnosť platiteľom DPH v zjednodušenom režime, vystavuje potvrdenia; keď sa stane platiteľom DPH v bežnom režime, vystavuje daňové faktúry.
+7. Predávajúci zaplatí bankovým prevodom alebo hotovostným vkladom na účet Spoločnosti uvedený na faktúre do 14 dní od jej vystavenia. Predávajúci, ktorý s faktúrou nesúhlasí, môže podať námietku e-mailom do 14 dní od jej doručenia a Spoločnosť ju preverí a odpovie.
+8. Ak provízia nie je zaplatená do dátumu splatnosti, Spoločnosť to predávajúcemu oznámi a určí nový dátum splatnosti; ak zostane nezaplatená viac ako 30 dní, Spoločnosť môže podľa článku 12 obmedziť novú komunikáciu o cenových ponukách a zverejňovanie výrobkov.
+9. Ak Spoločnosť mení sadzby, limity alebo počet bezplatných transakcií, oznámi zmenu v aplikácii, na webovej stránke a e-mailom najmenej 30 dní pred nadobudnutím jej účinnosti. Transakcie, ktorých cenovú ponuku kupujúci prijal pred dátumom účinnosti, sa účtujú podľa predchádzajúcich sadzieb.
+
+## Článok 6-3 (Transakcie mimo Služby)
+1. Ak predávajúci do 12 mesiacov od prvého spojenia s kupujúcim získaným cez platformu uzavrie s týmto kupujúcim transakciu mimo Služby, aj táto transakcia podlieha provízii za úspešný obchod. Predávajúci ju musí zaregistrovať v Službe ako vývozný prípad alebo o nej informovať Spoločnosť.
+2. Ak existuje podozrenie na transakciu mimo Služby, napríklad preto, že po cenovej ponuke dlho nenasleduje žiadny vývozný prípad, Spoločnosť môže predávajúceho požiadať o potvrdenie a predávajúci musí odpovedať v dobrej viere.
+3. Ak sa potvrdí neohlásená transakcia mimo Služby, Spoločnosť môže za ňu vyúčtovať províziu za úspešný obchod a obmedziť používanie podľa článku 12.
+4. Na transakcie uzavreté mimo Služby po uplynutí viac ako 12 mesiacov od prvého spojenia sa tento článok nevzťahuje. Kupujúcim z tohto článku nevyplývajú žiadne povinnosti.
 
 ## Článok 7 (Povinnosti Spoločnosti a zmeny Služby)
 1. Spoločnosť dodržiava platné právne predpisy a tieto Podmienky a usiluje sa o spoľahlivé poskytovanie Služby. Osobné údaje sú chránené v súlade so Zásadami ochrany osobných údajov.
@@ -52,10 +78,15 @@ Spoločnosť poskytuje platformu, na ktorej sa predávajúci a kupujúci navzáj
 3. Skutočné clá, dane a prepravné určujú cenové ponuky colných deklarantov a špeditérov a rozhodnutia colných orgánov. Členovia ich musia pred uskutočnením obchodu overiť.
 4. Spoločnosť nezodpovedá za straty vzniknuté v dôsledku rozdielu medzi informáciami o nákladoch na dodanie a skutočnými nákladmi, ibaže boli spôsobené úmyselným konaním alebo hrubou nedbanlivosťou Spoločnosti.
 
+## Článok 9-2 (Adresár výrobcov pred registráciou)
+1. Adresár výrobcov pred registráciou je zoznam kórejských výrobcov zostavený z údajov zverejnených verejnými orgánmi (údaje o registrácii tovární Kórejskej korporácie priemyselných komplexov (Korea Industrial Complex Corporation) a údaje o pracoviskách Národnej dôchodkovej služby (National Pension Service)). Spoločnosti v ňom uvedené nie sú členmi Služby a nie sú to spoločnosti, ktoré Spoločnosť overila alebo s ktorými spolupracuje. Spoločnosť neručí za presnosť adresára ani za kvalitu či dôveryhodnosť týchto spoločností.
+2. Keď kupujúci požiada spoločnosť z adresára o cenovú ponuku, operátor postúpi žiadosť tejto spoločnosti jednotlivo, telefonicky, prostredníctvom formulára na otázky na webovej stránke spoločnosti alebo podobne. Spoločnosť môže odpovedať neskoro alebo vôbec. Kupujúci môže poslať najviac 10 žiadostí denne a tej istej spoločnosti jednu žiadosť každých 30 dní.
+3. Ak spoločnosť z adresára požiada o odstránenie, Spoločnosť ju okamžite odstráni. Spôsob podania žiadosti upravuje článok 1-2 Zásad ochrany osobných údajov.
+
 ## Článok 10 (Funkcie AI)
-1. Asistent AI a čítanie dokumentov využívajú externého poskytovateľa AI (Anthropic). Spoločnosť na obrazovke označuje odpovede a návrhy vytvorené AI.
-2. Odpovede AI môžu byť nesprávne; členovia ich musia pred použitím overiť.
-3. Čítanie dokumentov slúži ako pomôcka pri preverovaní operátorom a neurčuje pravosť dokumentov. O schválení alebo zamietnutí registrácie nikdy nerozhoduje výlučne AI; konečné rozhodnutie prijíma operátor.
+1. Funkcie AI využívajú externého poskytovateľa AI (Anthropic). Čo jednotlivé funkcie odosielajú, upravuje článok 3-2 Zásad ochrany osobných údajov. Spoločnosť na obrazovke označuje odpovede, návrhy a prečítané hodnoty vytvorené AI.
+2. Odpovede AI môžu byť nesprávne; členovia ich musia pred použitím overiť. Polia vyplnené AI sa uložia až po tom, čo ich člen potvrdí alebo stlačí [Použiť].
+3. Čítanie dokumentov neurčuje pravosť (či je dokument sfalšovaný). Osvedčenie o registrácii podniku sa overí automaticky len vtedy, ak sa hodnoty prečítané AI zhodujú s výsledkom Národnej daňovej správy a existuje znak, že žiadateľ spoločnosť skutočne ovláda; ak sa čokoľvek nezhoduje, preverí ho operátor. O schválení alebo zamietnutí registrácie nikdy nerozhoduje výlučne AI.
 
 ## Článok 11 (Povinnosti členov)
 1. Poskytovať presné informácie a udržiavať ich aktuálne.
@@ -72,12 +103,13 @@ Toto sa nevzťahuje na vyhľadávače, ktoré čítajú verejné stránky s cie�
 1. Ak člen poruší tieto Podmienky alebo právne predpisy, Spoločnosť môže udeliť upozornenie, zrušiť zverejnenie výrobkov, pozastaviť používanie alebo ukončiť členstvo. Výrobky predávajúceho s pozastaveným používaním sú pred kupujúcimi skryté.
 2. Spoločnosť vopred oznámi dôvod a dobu trvania. V naliehavých prípadoch, ako sú podvody alebo nezákonné výrobky, môže najprv obmedziť používanie a bezodkladne to dodatočne oznámiť.
 3. Člen môže podať námietku e-mailom do 14 dní od oznámenia. Ak je námietka opodstatnená, Spoločnosť obmedzenie okamžite zruší.
-4. Členovia môžu kedykoľvek odísť. S osobnými údajmi sa potom zaobchádza v súlade so Zásadami ochrany osobných údajov.
+4. Členovia môžu kedykoľvek zrušiť svoj účet na obrazovke účtu v aplikácii po potvrdení svojho aktuálneho hesla. Ak však existujú nedokončené vývozné prípady alebo objednávky, prijaté cenové ponuky, z ktorých sa ešte nestala objednávka, alebo nezaplatené provízie za úspešný obchod, člen môže zrušiť účet až po ich dokončení alebo zrušení. Aj vtedy môže člen vždy požiadať o prístup k svojim osobným údajom, ich opravu, vymazanie alebo pozastavenie ich spracúvania.
+5. Po zrušení účtu sa s osobnými údajmi zaobchádza podľa článku 4-2 Zásad ochrany osobných údajov. Záznamy o transakciách už vymenené s protistranou a záznamy o províziách za úspešný obchod sa uchovávajú počas stanovených dôb, ako to vyžaduje zákon, a na ochranu protistrany. Zrušenie účtu neodstraňuje povinnosť zaplatiť provízie za úspešný obchod, ktoré vznikli pred ním.
 
 ## Článok 13 (Obmedzenie zodpovednosti)
 1. Spoločnosť nezodpovedá za neposkytnutie Služby z dôvodov mimo jej kontroly, ako sú prírodné katastrofy, vojna alebo výpadky externých služieb (servery, AI, e-mail, overovanie u verejných orgánov), ibaže ide o zavinenie Spoločnosti.
 2. Spoločnosť nie je povinná zasahovať do transakcií alebo sporov medzi členmi, môže však v rozsahu povolenom zákonom poskytnúť záznamy, ktoré má k dispozícii, na vyriešenie sporu.
-3. Pri bezplatne poskytovaných službách Spoločnosť nezodpovedá za straty, ibaže boli spôsobené jej úmyselným konaním alebo hrubou nedbanlivosťou.
+3. Pri funkciách, ktoré Spoločnosť poskytuje bezplatne (používanie Služby kupujúcimi, informácie o nákladoch na dodanie, funkcie AI, adresár výrobcov pred registráciou atď.), Spoločnosť nezodpovedá za straty, ibaže boli spôsobené jej úmyselným konaním alebo hrubou nedbanlivosťou. Ani pri transakciách, za ktoré dostáva províziu za úspešný obchod, nie je Spoločnosť podľa článku 6 zmluvnou stranou kúpnej zmluvy a nezodpovedá za kvalitu výrobkov, dodanie ani platbu.
 4. Člen, ktorý poruší tieto Podmienky alebo právne predpisy a spôsobí tým stratu Spoločnosti alebo iným členom, je povinný túto stratu nahradiť.
 
 ## Článok 14 (Rozhodné právo a príslušnosť súdov)
@@ -89,3 +121,9 @@ Tieto Podmienky nadobúdajú účinnosť dňa 4. decembra 2026.
 
 ## Dodatok (oznámené dňa 8. decembra 2026)
 Článok 11 ods. 5 (zákaz automatizovaného zberu; zákaz použitia na trénovanie AI alebo pre konkurenčné služby) nadobúda účinnosť dňa 8. januára 2027. Na členov, ktorí sa zaregistrujú dňa 8. decembra 2026 alebo neskôr, sa vzťahuje odo dňa registrácie.
+
+## Dodatok (oznámené dňa 9. decembra 2026)
+1. Článok 2 body 7 až 9, článok 6-2 (Provízia za úspešný obchod), článok 6-3 (Transakcie mimo Služby), posledná veta článku 12 ods. 5 a článok 13 ods. 3 nadobúdajú účinnosť dňa 9. januára 2027. Na členov, ktorí sa zaregistrujú dňa 9. decembra 2026 alebo neskôr, sa vzťahujú odo dňa registrácie.
+2. Predávajúcim, ktorí sa zaregistrovali pred dátumom účinnosti podľa odseku 1, sa provízia za úspešný obchod neúčtuje za transakcie, za ktoré bola úplná platba od kupujúceho prijatá pred týmto dátumom. Pri kupujúcich, s ktorými došlo k prvému spojeniu pred týmto dátumom, sa 12 mesiacov podľa článku 6-3 počíta od tohto dátumu.
+3. Ostatné ustanovenia zmenené touto zmenou (článok 3 ods. 4, článok 4 ods. 2, článok 5, článok 6, článok 9-2, článok 10 a článok 12 ods. 4) nadobúdajú účinnosť dňa 16. decembra 2026.
+4. Podmienky pred touto zmenou: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sk.md
