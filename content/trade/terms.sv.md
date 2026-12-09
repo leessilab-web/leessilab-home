@@ -122,8 +122,8 @@ Dessa villkor träder i kraft den 4 december 2026.
 ## Tillägg (kungjort den 8 december 2026)
 Artikel 11, punkt 5 (ingen automatiserad insamling; ingen användning för AI-träning eller konkurrerande tjänster) träder i kraft den 8 januari 2027. För medlemmar som registrerar sig den 8 december 2026 eller senare gäller den från registreringsdagen.
 
-## Tillägg (kungjort den 9 december 2026)
-1. Artikel 2 punkterna 7–9, artikel 6-2 (Framgångsavgift), artikel 6-3 (Transaktioner utanför Tjänsten), sista meningen i artikel 12 punkt 5 samt artikel 13 punkt 3 träder i kraft den 9 januari 2027. För medlemmar som registrerar sig den 9 december 2026 eller senare gäller de från registreringsdagen.
+## Tillägg (kungjort den 10 december 2026)
+1. Artikel 2 punkterna 7–9, artikel 6-2 (Framgångsavgift), artikel 6-3 (Transaktioner utanför Tjänsten), sista meningen i artikel 12 punkt 5 samt artikel 13 punkt 3 träder i kraft den 9 januari 2027. För medlemmar som registrerar sig den 10 december 2026 eller senare gäller de från registreringsdagen.
 2. För säljare som registrerade sig före ikraftträdandedagen enligt punkt 1 tas ingen framgångsavgift ut för transaktioner för vilka full betalning från köparen mottogs före den dagen. För köpare som säljaren först kom i kontakt med före den dagen räknas de 12 månaderna i artikel 6-3 från den dagen.
-3. Övriga bestämmelser som ändrats denna gång (artikel 3 punkt 4, artikel 4 punkt 2, artikel 5, artikel 6, artikel 9-2, artikel 10 och artikel 12 punkt 4) träder i kraft den 16 december 2026.
+3. Övriga bestämmelser som ändrats denna gång (artikel 3 punkt 4, artikel 4 punkt 2, artikel 5, artikel 6, artikel 9-2, artikel 10 och artikel 12 punkt 4) träder i kraft den 17 december 2026.
 4. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sv.md

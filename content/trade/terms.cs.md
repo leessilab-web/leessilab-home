@@ -122,8 +122,8 @@ Tyto Podmínky nabývají účinnosti dnem 4. prosince 2026.
 ## Dodatek (oznámeno dne 8. prosince 2026)
 Článek 11 odst. 5 (zákaz automatizovaného sběru; zákaz použití k trénování AI nebo pro konkurenční služby) nabývá účinnosti dnem 8. ledna 2027. Pro členy, kteří se zaregistrují dne 8. prosince 2026 nebo později, platí ode dne registrace.
 
-## Dodatek (oznámeno dne 9. prosince 2026)
-1. Článek 2 odst. 7 až 9, článek 6-2 (Provize za úspěšný obchod), článek 6-3 (Transakce mimo Službu), poslední věta článku 12 odst. 5 a článek 13 odst. 3 nabývají účinnosti dnem 9. ledna 2027. Pro členy, kteří se zaregistrují dne 9. prosince 2026 nebo později, platí ode dne registrace.
+## Dodatek (oznámeno dne 10. prosince 2026)
+1. Článek 2 odst. 7 až 9, článek 6-2 (Provize za úspěšný obchod), článek 6-3 (Transakce mimo Službu), poslední věta článku 12 odst. 5 a článek 13 odst. 3 nabývají účinnosti dnem 9. ledna 2027. Pro členy, kteří se zaregistrují dne 10. prosince 2026 nebo později, platí ode dne registrace.
 2. U prodávajících, kteří se zaregistrovali před datem účinnosti podle odstavce 1, se provize za úspěšný obchod neúčtuje z transakcí, u nichž byla úplná platba od kupujícího přijata před tímto datem. U kupujících, se kterými došlo k prvnímu propojení před tímto datem, se lhůta 12 měsíců podle článku 6-3 počítá od tohoto data.
-3. Ostatní ustanovení změněná touto změnou (článek 3 odst. 4, článek 4 odst. 2, článek 5, článek 6, článek 9-2, článek 10 a článek 12 odst. 4) nabývají účinnosti dnem 16. prosince 2026.
+3. Ostatní ustanovení změněná touto změnou (článek 3 odst. 4, článek 4 odst. 2, článek 5, článek 6, článek 9-2, článek 10 a článek 12 odst. 4) nabývají účinnosti dnem 17. prosince 2026.
 4. Podmínky před touto změnou: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.cs.md

@@ -122,8 +122,8 @@ Bu Şartlar 2026-12-04 tarihinde yürürlüğe girer.
 ## Ek (2026-12-08 tarihinde duyurulmuştur)
 Madde 11'in 5. fıkrası (otomatik toplama yasağı; yapay zekâ eğitimi veya rakip hizmetler için kullanım yasağı) 2027-01-08 tarihinde yürürlüğe girer. 2026-12-08 tarihinde veya sonrasında üye olanlar bakımından üyelik tarihinden itibaren uygulanır.
 
-## Ek (2026-12-09 tarihinde duyurulmuştur)
-1. Madde 2'nin 7 ila 9. bentleri, Madde 6-2 (Başarı ücreti), Madde 6-3 (Hizmet dışındaki işlemler), Madde 12'nin 5. fıkrasının son cümlesi ve Madde 13'ün 3. fıkrası 2027-01-09 tarihinde yürürlüğe girer. 2026-12-09 tarihinde veya sonrasında üye olanlar bakımından üyelik tarihinden itibaren uygulanır.
+## Ek (2026-12-10 tarihinde duyurulmuştur)
+1. Madde 2'nin 7 ila 9. bentleri, Madde 6-2 (Başarı ücreti), Madde 6-3 (Hizmet dışındaki işlemler), Madde 12'nin 5. fıkrasının son cümlesi ve Madde 13'ün 3. fıkrası 2027-01-09 tarihinde yürürlüğe girer. 2026-12-10 tarihinde veya sonrasında üye olanlar bakımından üyelik tarihinden itibaren uygulanır.
 2. 1. fıkradaki yürürlük tarihinden önce kaydolan satıcılar için, alıcıdan tam ödemenin bu tarihten önce alındığı işlemlerden başarı ücreti alınmaz. Bu tarihten önce ilk bağlantı kurulan alıcılar için Madde 6-3'teki 12 ay bu tarihten itibaren hesaplanır.
-3. Bu kez değiştirilen diğer hükümler (Madde 3(4), Madde 4(2), Madde 5, Madde 6, Madde 9-2, Madde 10 ve Madde 12(4)) 2026-12-16 tarihinde yürürlüğe girer.
+3. Bu kez değiştirilen diğer hükümler (Madde 3(4), Madde 4(2), Madde 5, Madde 6, Madde 9-2, Madde 10 ve Madde 12(4)) 2026-12-17 tarihinde yürürlüğe girer.
 4. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.tr.md

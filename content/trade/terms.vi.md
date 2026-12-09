@@ -122,8 +122,8 @@ Quy định này không bao gồm việc công cụ tìm kiếm đọc các tran
 ## Phụ lục (công bố ngày 2026-12-08)
 Khoản 5 Điều 11 (cấm thu thập tự động; cấm sử dụng để huấn luyện AI hoặc cho dịch vụ cạnh tranh) có hiệu lực từ ngày 2027-01-08. Đối với thành viên đăng ký từ ngày 2026-12-08 trở đi, quy định này được áp dụng kể từ ngày đăng ký.
 
-## Phụ lục (công bố ngày 2026-12-09)
-1. Khoản 7 đến khoản 9 Điều 2, Điều 6-2 (Phí thành công), Điều 6-3 (Giao dịch bên ngoài Dịch vụ), câu cuối của khoản 5 Điều 12 và khoản 3 Điều 13 có hiệu lực từ ngày 2027-01-09. Đối với thành viên đăng ký từ ngày 2026-12-09 trở đi, các quy định này được áp dụng kể từ ngày đăng ký.
+## Phụ lục (công bố ngày 2026-12-10)
+1. Khoản 7 đến khoản 9 Điều 2, Điều 6-2 (Phí thành công), Điều 6-3 (Giao dịch bên ngoài Dịch vụ), câu cuối của khoản 5 Điều 12 và khoản 3 Điều 13 có hiệu lực từ ngày 2027-01-09. Đối với thành viên đăng ký từ ngày 2026-12-10 trở đi, các quy định này được áp dụng kể từ ngày đăng ký.
 2. Đối với người bán đã đăng ký trước ngày có hiệu lực nêu tại khoản 1, không thu phí thành công đối với các giao dịch mà khoản thanh toán đầy đủ từ người mua đã được nhận trước ngày đó. Đối với người mua được kết nối lần đầu trước ngày đó, thời hạn 12 tháng tại Điều 6-3 được tính từ ngày đó.
-3. Các quy định khác được thay đổi lần này (khoản 4 Điều 3, khoản 2 Điều 4, Điều 5, Điều 6, Điều 9-2, Điều 10 và khoản 4 Điều 12) có hiệu lực từ ngày 2026-12-16.
+3. Các quy định khác được thay đổi lần này (khoản 4 Điều 3, khoản 2 Điều 4, Điều 5, Điều 6, Điều 9-2, Điều 10 và khoản 4 Điều 12) có hiệu lực từ ngày 2026-12-17.
 4. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

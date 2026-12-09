@@ -122,8 +122,8 @@ Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rod
 ## Priedas (paskelbta 2026-12-08)
 11 straipsnio 5 dalis (draudimas rinkti automatizuotai; draudimas naudoti DI mokymui ar konkuruojančioms paslaugoms) įsigalioja 2027-01-08. Nariams, kurie užsiregistruoja 2026-12-08 arba vėliau, ji taikoma nuo registracijos dienos.
 
-## Priedas (paskelbta 2026-12-09)
-1. 2 straipsnio 7–9 dalys, 6-2 straipsnis (Sėkmės mokestis), 6-3 straipsnis (Sandoriai už Paslaugos ribų), 12 straipsnio 5 dalies paskutinis sakinys ir 13 straipsnio 3 dalis įsigalioja 2027-01-09. Nariams, kurie užsiregistruoja 2026-12-09 arba vėliau, jos taikomos nuo registracijos dienos.
+## Priedas (paskelbta 2026-12-10)
+1. 2 straipsnio 7–9 dalys, 6-2 straipsnis (Sėkmės mokestis), 6-3 straipsnis (Sandoriai už Paslaugos ribų), 12 straipsnio 5 dalies paskutinis sakinys ir 13 straipsnio 3 dalis įsigalioja 2027-01-09. Nariams, kurie užsiregistruoja 2026-12-10 arba vėliau, jos taikomos nuo registracijos dienos.
 2. Pardavėjams, užsiregistravusiems iki 1 dalyje nurodytos įsigaliojimo dienos, sėkmės mokestis neimamas už sandorius, už kuriuos visas pirkėjo apmokėjimas gautas iki tos dienos. Pirkėjams, su kuriais pirmą kartą susisiekta iki tos dienos, 6-3 straipsnyje nurodyti 12 mėnesių skaičiuojami nuo tos dienos.
-3. Kitos šį kartą pakeistos nuostatos (3 straipsnio 4 dalis, 4 straipsnio 2 dalis, 5 straipsnis, 6 straipsnis, 9-2 straipsnis, 10 straipsnis ir 12 straipsnio 4 dalis) įsigalioja 2026-12-16.
+3. Kitos šį kartą pakeistos nuostatos (3 straipsnio 4 dalis, 4 straipsnio 2 dalis, 5 straipsnis, 6 straipsnis, 9-2 straipsnis, 10 straipsnis ir 12 straipsnio 4 dalis) įsigalioja 2026-12-17.
 4. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

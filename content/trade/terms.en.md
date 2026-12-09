@@ -122,8 +122,8 @@ These Terms take effect on 4 December 2026.
 ## Addendum (announced 8 December 2026)
 Article 11, paragraph 5 (no automated collection; no use for AI training or competing services) takes effect on 8 January 2027. For members who sign up on or after 8 December 2026 it applies from the date of sign-up.
 
-## Addendum (announced 9 December 2026)
-1. Article 2, paragraphs 7 to 9, Article 6-2 (Success fee), Article 6-3 (Transactions outside the Service), the last sentence of Article 12, paragraph 5, and Article 13, paragraph 3 take effect on 9 January 2027. For members who sign up on or after 9 December 2026 they apply from the date of sign-up.
+## Addendum (announced 10 December 2026)
+1. Article 2, paragraphs 7 to 9, Article 6-2 (Success fee), Article 6-3 (Transactions outside the Service), the last sentence of Article 12, paragraph 5, and Article 13, paragraph 3 take effect on 9 January 2027. For members who sign up on or after 10 December 2026 they apply from the date of sign-up.
 2. For sellers who signed up before the effective date in paragraph 1, no success fee is charged on transactions for which full payment from the buyer was received before that date. For buyers first connected before that date, the 12 months in Article 6-3 are counted from that date.
-3. The other provisions changed this time (Article 3(4), Article 4(2), Article 5, Article 6, Article 9-2, Article 10 and Article 12(4)) take effect on 16 December 2026.
+3. The other provisions changed this time (Article 3(4), Article 4(2), Article 5, Article 6, Article 9-2, Article 10 and Article 12(4)) take effect on 17 December 2026.
 4. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

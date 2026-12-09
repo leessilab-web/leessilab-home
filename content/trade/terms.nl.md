@@ -122,8 +122,8 @@ Deze Voorwaarden treden in werking op 4 december 2026.
 ## Addendum (bekendgemaakt op 8 december 2026)
 Artikel 11, lid 5 (geen geautomatiseerde verzameling; geen gebruik voor AI-training of concurrerende diensten) treedt in werking op 8 januari 2027. Voor leden die zich op of na 8 december 2026 registreren, geldt het vanaf de datum van registratie.
 
-## Addendum (bekendgemaakt op 9 december 2026)
-1. Artikel 2, leden 7 tot en met 9, artikel 6-2 (Succesvergoeding), artikel 6-3 (Transacties buiten de Dienst), de laatste zin van artikel 12, lid 5, en artikel 13, lid 3, treden in werking op 9 januari 2027. Voor leden die zich op of na 9 december 2026 registreren, gelden zij vanaf de datum van registratie.
+## Addendum (bekendgemaakt op 10 december 2026)
+1. Artikel 2, leden 7 tot en met 9, artikel 6-2 (Succesvergoeding), artikel 6-3 (Transacties buiten de Dienst), de laatste zin van artikel 12, lid 5, en artikel 13, lid 3, treden in werking op 9 januari 2027. Voor leden die zich op of na 10 december 2026 registreren, gelden zij vanaf de datum van registratie.
 2. Voor verkopers die zich vóór de in lid 1 genoemde ingangsdatum hebben geregistreerd, wordt geen succesvergoeding in rekening gebracht voor transacties waarvoor de volledige betaling van de koper vóór die datum is ontvangen. Voor kopers met wie vóór die datum voor het eerst contact is gelegd, worden de 12 maanden van artikel 6-3 vanaf die datum gerekend.
-3. De overige bij deze wijziging gewijzigde bepalingen (artikel 3, lid 4, artikel 4, lid 2, artikel 5, artikel 6, artikel 9-2, artikel 10 en artikel 12, lid 4) treden in werking op 16 december 2026.
+3. De overige bij deze wijziging gewijzigde bepalingen (artikel 3, lid 4, artikel 4, lid 2, artikel 5, artikel 6, artikel 9-2, artikel 10 en artikel 12, lid 4) treden in werking op 17 december 2026.
 4. Voorwaarden vóór deze wijziging: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.nl.md

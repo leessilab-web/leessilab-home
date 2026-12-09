@@ -122,8 +122,8 @@ Los presentes Términos entran en vigor el 4 de diciembre de 2026.
 ## Disposición adicional (anunciada el 8 de diciembre de 2026)
 El artículo 11, apartado 5 (prohibición de la recopilación automatizada; prohibición del uso para el entrenamiento de IA o para servicios competidores) entra en vigor el 8 de enero de 2027. Para los miembros que se registren a partir del 8 de diciembre de 2026, se aplica desde la fecha de registro.
 
-## Disposición adicional (anunciada el 9 de diciembre de 2026)
-1. El artículo 2, apartados 7 a 9, el artículo 6-2 (Comisión de éxito), el artículo 6-3 (Transacciones fuera del Servicio), la última oración del artículo 12, apartado 5, y el artículo 13, apartado 3, entran en vigor el 9 de enero de 2027. Para los miembros que se registren a partir del 9 de diciembre de 2026, se aplican desde la fecha de registro.
+## Disposición adicional (anunciada el 10 de diciembre de 2026)
+1. El artículo 2, apartados 7 a 9, el artículo 6-2 (Comisión de éxito), el artículo 6-3 (Transacciones fuera del Servicio), la última oración del artículo 12, apartado 5, y el artículo 13, apartado 3, entran en vigor el 9 de enero de 2027. Para los miembros que se registren a partir del 10 de diciembre de 2026, se aplican desde la fecha de registro.
 2. A los vendedores registrados antes de la fecha de entrada en vigor del apartado 1 no se les cobra comisión de éxito por las transacciones cuyo pago íntegro por parte del comprador se haya recibido antes de dicha fecha. Para los compradores con los que se entró en contacto por primera vez antes de dicha fecha, los 12 meses del artículo 6-3 se computan a partir de dicha fecha.
-3. Las demás disposiciones modificadas en esta ocasión (artículo 3, apartado 4; artículo 4, apartado 2; artículo 5; artículo 6; artículo 9-2; artículo 10 y artículo 12, apartado 4) entran en vigor el 16 de diciembre de 2026.
+3. Las demás disposiciones modificadas en esta ocasión (artículo 3, apartado 4; artículo 4, apartado 2; artículo 5; artículo 6; artículo 9-2; artículo 10 y artículo 12, apartado 4) entran en vigor el 17 de diciembre de 2026.
 4. Términos anteriores a esta modificación: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

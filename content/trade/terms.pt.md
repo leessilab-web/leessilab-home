@@ -122,8 +122,8 @@ Os presentes Termos entram em vigor em 4 de dezembro de 2026.
 ## Disposição adicional (anunciada em 8 de dezembro de 2026)
 O artigo 11.º, n.º 5 (proibição de recolha automatizada; proibição de utilização para treino de IA ou para serviços concorrentes) entra em vigor em 8 de janeiro de 2027. Para os membros que se registem em ou após 8 de dezembro de 2026, aplica-se a partir da data de registo.
 
-## Disposição adicional (anunciada em 9 de dezembro de 2026)
-1. O artigo 2.º, n.ºs 7 a 9, o artigo 6.º-2 (Comissão de sucesso), o artigo 6.º-3 (Transações fora do Serviço), o último período do artigo 12.º, n.º 5, e o artigo 13.º, n.º 3, entram em vigor em 9 de janeiro de 2027. Para os membros que se registem em ou após 9 de dezembro de 2026, aplicam-se a partir da data de registo.
+## Disposição adicional (anunciada em 10 de dezembro de 2026)
+1. O artigo 2.º, n.ºs 7 a 9, o artigo 6.º-2 (Comissão de sucesso), o artigo 6.º-3 (Transações fora do Serviço), o último período do artigo 12.º, n.º 5, e o artigo 13.º, n.º 3, entram em vigor em 9 de janeiro de 2027. Para os membros que se registem em ou após 10 de dezembro de 2026, aplicam-se a partir da data de registo.
 2. Para os vendedores registados antes da data de entrada em vigor referida no n.º 1, não é cobrada comissão de sucesso sobre as transações cujo pagamento integral pelo comprador tenha sido recebido antes dessa data. Para os compradores com quem o primeiro contacto ocorreu antes dessa data, os 12 meses previstos no artigo 6.º-3 contam-se a partir dessa data.
-3. As restantes disposições alteradas nesta ocasião (artigo 3.º, n.º 4, artigo 4.º, n.º 2, artigo 5.º, artigo 6.º, artigo 9.º-2, artigo 10.º e artigo 12.º, n.º 4) entram em vigor em 16 de dezembro de 2026.
+3. As restantes disposições alteradas nesta ocasião (artigo 3.º, n.º 4, artigo 4.º, n.º 2, artigo 5.º, artigo 6.º, artigo 9.º-2, artigo 10.º e artigo 12.º, n.º 4) entram em vigor em 17 de dezembro de 2026.
 4. Termos anteriores a esta alteração: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.pt.md

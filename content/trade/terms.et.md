@@ -122,8 +122,8 @@ Käesolevad tingimused jõustuvad 2026-12-04.
 ## Lisa (teatavaks tehtud 2026-12-08)
 Artikli 11 lõige 5 (automatiseeritud kogumise keeld; tehisintellekti treenimiseks või konkureerivate teenuste jaoks kasutamise keeld) jõustub 2027-01-08. Liikmete suhtes, kes registreeruvad 2026-12-08 või hiljem, kohaldatakse seda alates registreerumise kuupäevast.
 
-## Lisa (teatavaks tehtud 9. detsembril 2026)
-1. Artikli 2 lõiked 7–9, artikkel 6-2 (Edutasu), artikkel 6-3 (Väljaspool Teenust tehtud tehingud), artikli 12 lõike 5 viimane lause ja artikli 13 lõige 3 jõustuvad 9. jaanuaril 2027. Liikmete suhtes, kes registreeruvad 9. detsembril 2026 või hiljem, kohaldatakse neid alates registreerumise kuupäevast.
+## Lisa (teatavaks tehtud 10. detsembril 2026)
+1. Artikli 2 lõiked 7–9, artikkel 6-2 (Edutasu), artikkel 6-3 (Väljaspool Teenust tehtud tehingud), artikli 12 lõike 5 viimane lause ja artikli 13 lõige 3 jõustuvad 9. jaanuaril 2027. Liikmete suhtes, kes registreeruvad 10. detsembril 2026 või hiljem, kohaldatakse neid alates registreerumise kuupäevast.
 2. Müüjate puhul, kes registreerusid enne lõikes 1 nimetatud jõustumiskuupäeva, ei võeta edutasu tehingute eest, mille puhul ostja täielik makse saadi enne seda kuupäeva. Ostjate puhul, kes viidi kokku enne seda kuupäeva, arvestatakse artiklis 6-3 nimetatud 12 kuud sellest kuupäevast.
-3. Teised sel korral muudetud sätted (artikli 3 lõige 4, artikli 4 lõige 2, artikkel 5, artikkel 6, artikkel 9-2, artikkel 10 ja artikli 12 lõige 4) jõustuvad 16. detsembril 2026.
+3. Teised sel korral muudetud sätted (artikli 3 lõige 4, artikli 4 lõige 2, artikkel 5, artikkel 6, artikkel 9-2, artikkel 10 ja artikli 12 lõige 4) jõustuvad 17. detsembril 2026.
 4. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.et.md

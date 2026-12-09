@@ -122,8 +122,8 @@ Les présentes Conditions entrent en vigueur le 4 décembre 2026.
 ## Disposition complémentaire (annoncée le 8 décembre 2026)
 L'article 11, paragraphe 5 (interdiction de la collecte automatisée ; interdiction de l'utilisation pour l'entraînement d'IA ou pour des services concurrents) entre en vigueur le 8 janvier 2027. Pour les membres qui s'inscrivent à compter du 8 décembre 2026, il s'applique dès la date d'inscription.
 
-## Disposition complémentaire (annoncée le 9 décembre 2026)
-1. L'article 2, paragraphes 7 à 9, l'article 6-2 (Commission de succès), l'article 6-3 (Transactions en dehors du Service), la dernière phrase de l'article 12, paragraphe 5, et l'article 13, paragraphe 3 entrent en vigueur le 9 janvier 2027. Pour les membres qui s'inscrivent à compter du 9 décembre 2026, ils s'appliquent dès la date d'inscription.
+## Disposition complémentaire (annoncée le 10 décembre 2026)
+1. L'article 2, paragraphes 7 à 9, l'article 6-2 (Commission de succès), l'article 6-3 (Transactions en dehors du Service), la dernière phrase de l'article 12, paragraphe 5, et l'article 13, paragraphe 3 entrent en vigueur le 9 janvier 2027. Pour les membres qui s'inscrivent à compter du 10 décembre 2026, ils s'appliquent dès la date d'inscription.
 2. Pour les vendeurs inscrits avant la date d'entrée en vigueur prévue au paragraphe 1, aucune commission de succès n'est facturée sur les transactions pour lesquelles le paiement intégral de l'acheteur a été reçu avant cette date. Pour les acheteurs mis en relation pour la première fois avant cette date, le délai de 12 mois prévu à l'article 6-3 court à compter de cette date.
-3. Les autres dispositions modifiées à cette occasion (article 3(4), article 4(2), article 5, article 6, article 9-2, article 10 et article 12(4)) entrent en vigueur le 16 décembre 2026.
+3. Les autres dispositions modifiées à cette occasion (article 3(4), article 4(2), article 5, article 6, article 9-2, article 10 et article 12(4)) entrent en vigueur le 17 décembre 2026.
 4. Conditions antérieures à la présente modification : https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.fr.md

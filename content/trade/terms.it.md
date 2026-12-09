@@ -122,8 +122,8 @@ I presenti Termini entrano in vigore il 4 dicembre 2026.
 ## Disposizione aggiuntiva (annunciata l'8 dicembre 2026)
 L'articolo 11, comma 5 (divieto di raccolta automatizzata; divieto di utilizzo per l'addestramento di IA o per servizi concorrenti) entra in vigore l'8 gennaio 2027. Per i membri che si registrano a partire dall'8 dicembre 2026, si applica dalla data di registrazione.
 
-## Disposizione aggiuntiva (annunciata il 9 dicembre 2026)
-1. L'articolo 2, commi da 7 a 9, l'articolo 6-2 (Commissione di successo), l'articolo 6-3 (Transazioni al di fuori del Servizio), l'ultimo periodo dell'articolo 12, comma 5, e l'articolo 13, comma 3 entrano in vigore il 9 gennaio 2027. Per i membri che si registrano a partire dal 9 dicembre 2026, si applicano dalla data di registrazione.
+## Disposizione aggiuntiva (annunciata il 10 dicembre 2026)
+1. L'articolo 2, commi da 7 a 9, l'articolo 6-2 (Commissione di successo), l'articolo 6-3 (Transazioni al di fuori del Servizio), l'ultimo periodo dell'articolo 12, comma 5, e l'articolo 13, comma 3 entrano in vigore il 9 gennaio 2027. Per i membri che si registrano a partire dal 10 dicembre 2026, si applicano dalla data di registrazione.
 2. Per i venditori registrati prima della data di entrata in vigore di cui al comma 1, non è addebitata alcuna commissione di successo sulle transazioni per le quali il pagamento integrale dell'acquirente è stato ricevuto prima di tale data. Per gli acquirenti con cui il primo contatto è avvenuto prima di tale data, i 12 mesi di cui all'articolo 6-3 decorrono da tale data.
-3. Le altre disposizioni modificate in questa occasione (articolo 3, comma 4, articolo 4, comma 2, articolo 5, articolo 6, articolo 9-2, articolo 10 e articolo 12, comma 4) entrano in vigore il 16 dicembre 2026.
+3. Le altre disposizioni modificate in questa occasione (articolo 3, comma 4, articolo 4, comma 2, articolo 5, articolo 6, articolo 9-2, articolo 10 e articolo 12, comma 4) entrano in vigore il 17 dicembre 2026.
 4. Termini precedenti alla presente modifica: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md

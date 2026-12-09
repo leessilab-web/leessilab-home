@@ -122,8 +122,8 @@ Ketentuan ini mulai berlaku pada 2026-12-04.
 ## Adendum (diumumkan pada 2026-12-08)
 Pasal 11 angka 5 (larangan pengumpulan otomatis; larangan penggunaan untuk pelatihan AI atau layanan pesaing) mulai berlaku pada 2027-01-08. Bagi anggota yang mendaftar pada atau setelah 2026-12-08, ketentuan tersebut berlaku sejak tanggal pendaftaran.
 
-## Adendum (diumumkan pada 2026-12-09)
-1. Pasal 2 angka 7 sampai 9, Pasal 6-2 (Biaya keberhasilan), Pasal 6-3 (Transaksi di luar Layanan), kalimat terakhir Pasal 12 angka 5, dan Pasal 13 angka 3 mulai berlaku pada 2027-01-09. Bagi anggota yang mendaftar pada atau setelah 2026-12-09, ketentuan tersebut berlaku sejak tanggal pendaftaran.
+## Adendum (diumumkan pada 2026-12-10)
+1. Pasal 2 angka 7 sampai 9, Pasal 6-2 (Biaya keberhasilan), Pasal 6-3 (Transaksi di luar Layanan), kalimat terakhir Pasal 12 angka 5, dan Pasal 13 angka 3 mulai berlaku pada 2027-01-09. Bagi anggota yang mendaftar pada atau setelah 2026-12-10, ketentuan tersebut berlaku sejak tanggal pendaftaran.
 2. Bagi penjual yang mendaftar sebelum tanggal berlaku dalam angka 1, biaya keberhasilan tidak dikenakan atas transaksi yang pembayaran penuhnya dari pembeli telah diterima sebelum tanggal tersebut. Bagi pembeli yang pertama kali terhubung sebelum tanggal tersebut, jangka waktu 12 bulan dalam Pasal 6-3 dihitung sejak tanggal tersebut.
-3. Ketentuan lain yang diubah kali ini (Pasal 3 angka 4, Pasal 4 angka 2, Pasal 5, Pasal 6, Pasal 9-2, Pasal 10, dan Pasal 12 angka 4) mulai berlaku pada 2026-12-16.
+3. Ketentuan lain yang diubah kali ini (Pasal 3 angka 4, Pasal 4 angka 2, Pasal 5, Pasal 6, Pasal 9-2, Pasal 10, dan Pasal 12 angka 4) mulai berlaku pada 2026-12-17.
 4. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.id.md

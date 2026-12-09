@@ -122,8 +122,8 @@ Niniejszy Regulamin wchodzi w życie z dniem 4 grudnia 2026 r.
 ## Postanowienia końcowe (ogłoszone dnia 8 grudnia 2026 r.)
 Artykuł 11 ust. 5 (zakaz zautomatyzowanego gromadzenia; zakaz wykorzystywania do trenowania AI lub na potrzeby usług konkurencyjnych) wchodzi w życie z dniem 8 stycznia 2027 r. W odniesieniu do członków, którzy zarejestrują się w dniu 8 grudnia 2026 r. lub później, stosuje się go od dnia rejestracji.
 
-## Postanowienia końcowe (ogłoszone dnia 9 grudnia 2026 r.)
-1. Artykuł 2 ust. 7–9, Artykuł 6-2 (Prowizja od sukcesu), Artykuł 6-3 (Transakcje poza Usługą), ostatnie zdanie Artykułu 12 ust. 5 oraz Artykuł 13 ust. 3 wchodzą w życie z dniem 9 stycznia 2027 r. W odniesieniu do członków, którzy zarejestrują się w dniu 9 grudnia 2026 r. lub później, stosuje się je od dnia rejestracji.
+## Postanowienia końcowe (ogłoszone dnia 10 grudnia 2026 r.)
+1. Artykuł 2 ust. 7–9, Artykuł 6-2 (Prowizja od sukcesu), Artykuł 6-3 (Transakcje poza Usługą), ostatnie zdanie Artykułu 12 ust. 5 oraz Artykuł 13 ust. 3 wchodzą w życie z dniem 9 stycznia 2027 r. W odniesieniu do członków, którzy zarejestrują się w dniu 10 grudnia 2026 r. lub później, stosuje się je od dnia rejestracji.
 2. W odniesieniu do sprzedawców, którzy zarejestrowali się przed dniem wejścia w życie określonym w ust. 1, prowizja od sukcesu nie jest pobierana od transakcji, za które pełną zapłatę od kupującego otrzymano przed tym dniem. W odniesieniu do kupujących, z którymi pierwszy kontakt nawiązano przed tym dniem, okres 12 miesięcy, o którym mowa w Artykule 6-3, liczy się od tego dnia.
-3. Pozostałe postanowienia zmienione obecnie (Artykuł 3 ust. 4, Artykuł 4 ust. 2, Artykuł 5, Artykuł 6, Artykuł 9-2, Artykuł 10 oraz Artykuł 12 ust. 4) wchodzą w życie z dniem 16 grudnia 2026 r.
+3. Pozostałe postanowienia zmienione obecnie (Artykuł 3 ust. 4, Artykuł 4 ust. 2, Artykuł 5, Artykuł 6, Artykuł 9-2, Artykuł 10 oraz Artykuł 12 ust. 4) wchodzą w życie z dniem 17 grudnia 2026 r.
 4. Regulamin sprzed niniejszej zmiany: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.pl.md

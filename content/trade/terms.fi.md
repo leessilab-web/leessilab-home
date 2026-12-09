@@ -122,8 +122,8 @@ Nämä ehdot tulevat voimaan 4. joulukuuta 2026.
 ## Lisäys (ilmoitettu 8. joulukuuta 2026)
 11 artiklan 5 kohta (automaattisen keräämisen kielto; kielto käyttää tekoälyn kouluttamiseen tai kilpaileviin palveluihin) tulee voimaan 8. tammikuuta 2027. Jäseniin, jotka rekisteröityvät 8. joulukuuta 2026 tai sen jälkeen, sitä sovelletaan rekisteröitymispäivästä alkaen.
 
-## Liite (julkistettu 9. joulukuuta 2026)
-1. Artiklan 2 kohdat 7-9, artikla 6-2 (Menestysmaksu), artikla 6-3 (Palvelun ulkopuolella tehdyt kaupat), artiklan 12 5 kohdan viimeinen virke ja artiklan 13 3 kohta tulevat voimaan 9. tammikuuta 2027. Jäseniin, jotka rekisteröityvät 9. joulukuuta 2026 tai sen jälkeen, niitä sovelletaan rekisteröitymispäivästä alkaen.
+## Liite (julkistettu 10. joulukuuta 2026)
+1. Artiklan 2 kohdat 7-9, artikla 6-2 (Menestysmaksu), artikla 6-3 (Palvelun ulkopuolella tehdyt kaupat), artiklan 12 5 kohdan viimeinen virke ja artiklan 13 3 kohta tulevat voimaan 9. tammikuuta 2027. Jäseniin, jotka rekisteröityvät 10. joulukuuta 2026 tai sen jälkeen, niitä sovelletaan rekisteröitymispäivästä alkaen.
 2. Myyjiltä, jotka rekisteröityivät ennen 1 kohdan voimaantulopäivää, ei peritä menestysmaksua kaupoista, joissa ostajan täysi maksu saatiin ennen kyseistä päivää. Ostajien osalta, jotka saatettiin yhteyteen ennen kyseistä päivää, artiklan 6-3 12 kuukautta lasketaan kyseisestä päivästä.
-3. Muut tällä kertaa muutetut määräykset (artiklan 3 4 kohta, artiklan 4 2 kohta, artikla 5, artikla 6, artikla 9-2, artikla 10 ja artiklan 12 4 kohta) tulevat voimaan 16. joulukuuta 2026.
+3. Muut tällä kertaa muutetut määräykset (artiklan 3 4 kohta, artiklan 4 2 kohta, artikla 5, artikla 6, artikla 9-2, artikla 10 ja artiklan 12 4 kohta) tulevat voimaan 17. joulukuuta 2026.
 4. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.fi.md

@@ -122,8 +122,8 @@ Ti pogoji začnejo veljati 4. decembra 2026.
 ## Dodatek (objavljeno 8. decembra 2026)
 Člen 11, odstavek 5 (prepoved avtomatiziranega zbiranja; prepoved uporabe za učenje UI ali za konkurenčne storitve) začne veljati 8. januarja 2027. Za člane, ki se registrirajo 8. decembra 2026 ali pozneje, velja od datuma registracije.
 
-## Dodatek (objavljeno 9. decembra 2026)
-1. Člen 2, odstavki 7 do 9, člen 6-2 (Provizija ob uspehu), člen 6-3 (Posli zunaj storitve), zadnji stavek člena 12, odstavek 5, in člen 13, odstavek 3 začnejo veljati 9. januarja 2027. Za člane, ki se registrirajo 9. decembra 2026 ali pozneje, veljajo od datuma registracije.
+## Dodatek (objavljeno 10. decembra 2026)
+1. Člen 2, odstavki 7 do 9, člen 6-2 (Provizija ob uspehu), člen 6-3 (Posli zunaj storitve), zadnji stavek člena 12, odstavek 5, in člen 13, odstavek 3 začnejo veljati 9. januarja 2027. Za člane, ki se registrirajo 10. decembra 2026 ali pozneje, veljajo od datuma registracije.
 2. Za prodajalce, ki so se registrirali pred datumom začetka veljavnosti iz odstavka 1, se provizija ob uspehu ne zaračuna za posle, pri katerih je bilo celotno plačilo kupca prejeto pred tem datumom. Za kupce, ki so bili prvič povezani pred tem datumom, se 12 mesecev iz člena 6-3 šteje od tega datuma.
-3. Druge določbe, spremenjene tokrat (člen 3(4), člen 4(2), člen 5, člen 6, člen 9-2, člen 10 in člen 12(4)), začnejo veljati 16. decembra 2026.
+3. Druge določbe, spremenjene tokrat (člen 3(4), člen 4(2), člen 5, člen 6, člen 9-2, člen 10 in člen 12(4)), začnejo veljati 17. decembra 2026.
 4. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sl.md

@@ -122,8 +122,8 @@ Disse vilkår træder i kraft den 4. december 2026.
 ## Tillæg (bekendtgjort den 8. december 2026)
 Artikel 11, stk. 5 (ingen automatiseret indsamling; ingen brug til AI-træning eller konkurrerende tjenester) træder i kraft den 8. januar 2027. For medlemmer, der tilmelder sig den 8. december 2026 eller senere, gælder det fra tilmeldingsdatoen.
 
-## Tillæg (bekendtgjort den 9. december 2026)
-1. Artikel 2, stk. 7 til 9, artikel 6-2 (Succesgebyr), artikel 6-3 (Transaktioner uden for Tjenesten), sidste punktum i artikel 12, stk. 5, og artikel 13, stk. 3 træder i kraft den 9. januar 2027. For medlemmer, der tilmelder sig den 9. december 2026 eller senere, gælder de fra tilmeldingsdatoen.
+## Tillæg (bekendtgjort den 10. december 2026)
+1. Artikel 2, stk. 7 til 9, artikel 6-2 (Succesgebyr), artikel 6-3 (Transaktioner uden for Tjenesten), sidste punktum i artikel 12, stk. 5, og artikel 13, stk. 3 træder i kraft den 9. januar 2027. For medlemmer, der tilmelder sig den 10. december 2026 eller senere, gælder de fra tilmeldingsdatoen.
 2. For sælgere, der tilmeldte sig før ikrafttrædelsesdatoen i stk. 1, opkræves intet succesgebyr for transaktioner, hvor den fulde betaling fra køberen blev modtaget før denne dato. For købere, der første gang blev sat i forbindelse før denne dato, regnes de 12 måneder i artikel 6-3 fra denne dato.
-3. De øvrige bestemmelser, der er ændret denne gang (artikel 3, stk. 4, artikel 4, stk. 2, artikel 5, artikel 6, artikel 9-2, artikel 10 og artikel 12, stk. 4), træder i kraft den 16. december 2026.
+3. De øvrige bestemmelser, der er ændret denne gang (artikel 3, stk. 4, artikel 4, stk. 2, artikel 5, artikel 6, artikel 9-2, artikel 10 og artikel 12, stk. 4), træder i kraft den 17. december 2026.
 4. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.da.md

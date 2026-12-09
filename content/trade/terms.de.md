@@ -122,8 +122,8 @@ Diese Bedingungen treten am 4. Dezember 2026 in Kraft.
 ## Nachtrag (bekannt gegeben am 8. Dezember 2026)
 Artikel 11 Absatz 5 (keine automatisierte Erfassung; keine Verwendung für KI-Training oder konkurrierende Dienste) tritt am 8. Januar 2027 in Kraft. Für Mitglieder, die sich am oder nach dem 8. Dezember 2026 registrieren, gilt er ab dem Datum der Registrierung.
 
-## Nachtrag (bekannt gegeben am 9. Dezember 2026)
-1. Artikel 2 Nummern 7 bis 9, Artikel 6-2 (Erfolgsprovision), Artikel 6-3 (Transaktionen außerhalb des Dienstes), der letzte Satz von Artikel 12 Absatz 5 und Artikel 13 Absatz 3 treten am 9. Januar 2027 in Kraft. Für Mitglieder, die sich am oder nach dem 9. Dezember 2026 registrieren, gelten sie ab dem Datum der Registrierung.
+## Nachtrag (bekannt gegeben am 10. Dezember 2026)
+1. Artikel 2 Nummern 7 bis 9, Artikel 6-2 (Erfolgsprovision), Artikel 6-3 (Transaktionen außerhalb des Dienstes), der letzte Satz von Artikel 12 Absatz 5 und Artikel 13 Absatz 3 treten am 9. Januar 2027 in Kraft. Für Mitglieder, die sich am oder nach dem 10. Dezember 2026 registrieren, gelten sie ab dem Datum der Registrierung.
 2. Für Verkäufer, die sich vor dem in Absatz 1 genannten Datum des Inkrafttretens registriert haben, wird für Transaktionen, bei denen die vollständige Zahlung des Käufers vor diesem Datum eingegangen ist, keine Erfolgsprovision erhoben. Für Käufer, mit denen die erste Verbindung vor diesem Datum zustande kam, werden die 12 Monate nach Artikel 6-3 ab diesem Datum berechnet.
-3. Die übrigen diesmal geänderten Bestimmungen (Artikel 3 Absatz 4, Artikel 4 Absatz 2, Artikel 5, Artikel 6, Artikel 9-2, Artikel 10 und Artikel 12 Absatz 4) treten am 16. Dezember 2026 in Kraft.
+3. Die übrigen diesmal geänderten Bestimmungen (Artikel 3 Absatz 4, Artikel 4 Absatz 2, Artikel 5, Artikel 6, Artikel 9-2, Artikel 10 und Artikel 12 Absatz 4) treten am 17. Dezember 2026 in Kraft.
 4. Bedingungen vor dieser Änderung: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.de.md

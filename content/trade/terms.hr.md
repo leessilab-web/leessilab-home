@@ -122,8 +122,8 @@ Ovi Uvjeti stupaju na snagu 4. prosinca 2026.
 ## Dodatak (objavljen 8. prosinca 2026.)
 Članak 11. stavak 5. (zabrana automatiziranog prikupljanja; zabrana korištenja za treniranje umjetne inteligencije ili za konkurentske usluge) stupa na snagu 8. siječnja 2027. Na članove koji se registriraju 8. prosinca 2026. ili kasnije primjenjuje se od datuma registracije.
 
-## Dodatak (objavljen 9. prosinca 2026.)
-1. Članak 2. stavci 7. do 9., članak 6-2. (Naknada za uspjeh), članak 6-3. (Transakcije izvan Usluge), posljednja rečenica članka 12. stavka 5. i članak 13. stavak 3. stupaju na snagu 9. siječnja 2027. Na članove koji se registriraju 9. prosinca 2026. ili kasnije primjenjuju se od datuma registracije.
+## Dodatak (objavljen 10. prosinca 2026.)
+1. Članak 2. stavci 7. do 9., članak 6-2. (Naknada za uspjeh), članak 6-3. (Transakcije izvan Usluge), posljednja rečenica članka 12. stavka 5. i članak 13. stavak 3. stupaju na snagu 9. siječnja 2027. Na članove koji se registriraju 10. prosinca 2026. ili kasnije primjenjuju se od datuma registracije.
 2. Za prodavatelje koji su se registrirali prije datuma stupanja na snagu iz stavka 1. naknada za uspjeh ne naplaćuje se za transakcije za koje je puni iznos plaćanja od kupca primljen prije tog datuma. Za kupce s kojima je prvo povezivanje ostvareno prije tog datuma, razdoblje od 12 mjeseci iz članka 6-3. računa se od tog datuma.
-3. Ostale odredbe izmijenjene ovom prilikom (članak 3. stavak 4., članak 4. stavak 2., članak 5., članak 6., članak 9-2., članak 10. i članak 12. stavak 4.) stupaju na snagu 16. prosinca 2026.
+3. Ostale odredbe izmijenjene ovom prilikom (članak 3. stavak 4., članak 4. stavak 2., članak 5., članak 6., članak 9-2., članak 10. i članak 12. stavak 4.) stupaju na snagu 17. prosinca 2026.
 4. Uvjeti prije ove izmjene: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.hr.md
