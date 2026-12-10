@@ -7,7 +7,7 @@
   try { if (/[?&]lsnotrack=1/.test(location.search)) localStorage.setItem("leessi.notrack", "1"); if (localStorage.getItem("leessi.notrack") === "1") return; } catch (e) { /* 저장 불가 */ }
   try { if (navigator.doNotTrack === "1") return; if (/[?&]lsdebug=1/.test(location.search)) sessionStorage.setItem("lsdebug", "1"); } catch (e) { return; }
   // 2026-12-06: 방문 기록은 바로 보냄(익명 집계). 브라우저에 첫 유입 저장·탭 표시는 처리방침 개정 시행일(2026-12-13 한국 0시)부터
-  var full = Date.now() >= Date.parse("2026-12-12T15:00:00Z");
+  var full = Date.now() >= Date.parse("2026-12-10T15:00:00Z");
   var u = new URLSearchParams(location.search), t = { s: u.get("utm_source") || "", m: u.get("utm_medium") || "", c: u.get("utm_campaign") || "", ct: u.get("utm_content") || "", tm: u.get("utm_term") || "" };
   var C = [["gclid", "g"], ["gbraid", "g"], ["wbraid", "g"], ["msclkid", "ms"], ["fbclid", "f"], ["ttclid", "tt"], ["li_fat_id", "li"]];
   for (var i = 0; i < C.length; i++) if (u.has(C[i][0])) { t.clk = C[i][1]; break; }
