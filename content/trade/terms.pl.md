@@ -15,6 +15,7 @@ Niniejszy Regulamin określa warunki i zasady korzystania z usługi LEESSI LAB (
 7. „Kupujący pozyskany na platformie”: kupujący, z którym sprzedawca po raz pierwszy nawiązał kontakt poprzez korespondencję ofertową w Usłudze (zapytanie ofertowe lub wiadomości), ofertę przesłaną za pośrednictwem Usługi lub zapytanie ofertowe przekazane za pośrednictwem katalogu producentów niezarejestrowanych w Usłudze.
 8. „Własny kupujący sprzedawcy”: kupujący, którego sprzedawca znał już wcześniej i z którym prowadził handel poza Usługą, i dla którego sprzedawca utworzył sprawę eksportową bez korespondencji ofertowej ani oferty w Usłudze.
 9. „Prowizja od sukcesu”: opłata, którą sprzedawca uiszcza na rzecz Spółki po otrzymaniu zapłaty za transakcję z kupującym pozyskanym na platformie (Artykuł 6-2).
+10. „Partner”: agent celny, spedytor, pakowacz eksportowy, przewoźnik krajowy lub doradca, albo dostawca materiałów, którego sprzedawca zaprasza lub do którego wysyła link do pracy lub e-mail z dokumentami, aby zlecić pracę w swojej sprawie eksportowej (w tym spedytor wybrany przez kupującego). Oznacza przedsiębiorcę współpracującego ze sprzedawcą; nie oznacza, że ten przedsiębiorca pozostaje ze Spółką w jakimkolwiek stosunku partnerstwa, outsourcingu ani gwarancji. Członek-partner to partner, który zarejestrował się za pośrednictwem e-maila z zaproszeniem od sprzedawcy.
 
 ## Artykuł 3 (Obowiązywanie i zmiany)
 1. Niniejszy Regulamin jest publikowany na ekranie rejestracji oraz na stronie internetowej i staje się wiążący z chwilą jego zaakceptowania przez członka. Na żądanie Spółka przesyła kopię pocztą elektroniczną i wyjaśnia istotne postanowienia.
@@ -39,6 +40,8 @@ Niniejszy Regulamin określa warunki i zasady korzystania z usługi LEESSI LAB (
 
 ## Artykuł 6 (Rola Spółki)
 Spółka udostępnia platformę, na której sprzedawcy i kupujący mogą się odnaleźć i komunikować. **Spółka nie jest stroną żadnej umowy sprzedaży.** Za jakość produktów, dostawę, płatność, zgłoszenia celne i odprawę odpowiadają strony transakcji. Kupujący płaci bezpośrednio sprzedawcy; płatności nie przechodzą przez Spółkę.
+
+Umowy przewozu i pakowania oraz pełnomocnictwa do zgłoszeń eksportowych między sprzedawcą a partnerem zawierane są bezpośrednio między sprzedawcą a partnerem. Spółka nie jest ich stroną, nie przewozi towarów ani nie dokonuje zgłoszeń eksportowych i nie gwarantuje pracy partnera. Spółka nie przyjmuje ani nie żąda żadnego wynagrodzenia za kojarzenie partnerów, ani od partnerów, ani od sprzedawców, i nie uczestniczy w wynagrodzeniu, które otrzymują partnerzy. Prowizja od sukcesu (art. 6-2) jest ustalana niezależnie od tego, czy korzysta się z partnerów. W razie sporu Spółka może udostępnić posiadane zapisy zgodnie z prawem.
 
 ## Artykuł 6-2 (Prowizja od sukcesu)
 1. Kupujący korzystają z Usługi nieodpłatnie. Dla sprzedawców rejestracja, weryfikacja wstępna, zamieszczanie produktów, korespondencja ofertowa i zarządzanie sprawami eksportowymi są również nieodpłatne.
@@ -100,6 +103,8 @@ Spółka udostępnia platformę, na której sprzedawcy i kupujący mogą się od
 - Obchodzenie ograniczeń dostępu (robots.txt, strony blokady, limity częstotliwości zapytań i tym podobne)
 Powyższe nie obejmuje wyszukiwarek odczytujących strony publiczne w celu wyświetlania ich w wynikach wyszukiwania ani członków pobierających własną dokumentację transakcji. (Obowiązuje od dnia 8 stycznia 2027 r.)
 
+6. Członkowie-partnerzy wykorzystują informacje o sprzedawcy i kupującym, które poznają z ekranu pracy i jego treści, wyłącznie do zleconej pracy (kontakt spedytora wybranego przez kupującego z kupującym jest częścią tej pracy), nie kontaktują się z kupującym sprzedawcy w celach sprzedażowych i informują sprzedawcę o każdym koszcie nieujętym w ofercie, zanim powstanie. Członkowie-partnerzy nie dają ani nie przyjmują żadnego wynagrodzenia za wprowadzenie lub polecenie w relacji ze Spółką lub innymi partnerami oraz podejmują się prac wymagających licencji (takich jak klasyfikacja taryfowa, obliczanie podatków i doradztwo celne zgodnie z art. 2 koreańskiej ustawy o licencjonowanych agentach celnych) tylko wtedy, gdy posiadają taką licencję.
+
 ## Artykuł 12 (Ograniczenia i rozwiązanie)
 1. Jeżeli członek narusza niniejszy Regulamin lub przepisy prawa, Spółka może udzielić ostrzeżenia, wycofać publikację produktów, zawiesić korzystanie z Usługi lub rozwiązać członkostwo. Produkty zawieszonego sprzedawcy są ukrywane przed kupującymi.
 2. Spółka zawiadamia z wyprzedzeniem o przyczynie i okresie. W pilnych przypadkach, takich jak oszustwo lub produkty nielegalne, może najpierw zastosować ograniczenie i niezwłocznie zawiadomić o tym po fakcie.
@@ -133,3 +138,7 @@ Artykuł 11 ust. 5 (zakaz zautomatyzowanego gromadzenia; zakaz wykorzystywania d
 1. Art. 3 ust. 2 i 3 zmienia się w ten sposób, że Regulamin wchodzi w życie w dniu opublikowania.
 2. Każda data wejścia w życie określona we wcześniejszych postanowieniach na dzień późniejszy niż 11 grudnia 2026 r. zostaje przyspieszona do 11 grudnia 2026 r., a wszystkie postanowienia niniejszego Regulaminu obowiązują wszystkich członków od 11 grudnia 2026 r.
 3. Regulamin sprzed niniejszej zmiany: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.pl.md
+
+## Postanowienia końcowe (drugie ogłoszenie z dnia 11 grudnia 2026 r.)
+1. Dodaje się art. 2 pkt 10, drugi akapit art. 6 oraz art. 11 pkt 6. Wchodzą w życie 11 grudnia 2026 r., w dniu opublikowania.
+2. Regulamin sprzed niniejszej zmiany: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.pl.md

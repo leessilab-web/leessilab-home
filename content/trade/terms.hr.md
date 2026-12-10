@@ -15,6 +15,7 @@ Ovim se Uvjetima utvrđuju uvjeti i postupci korištenja usluge LEESSI LAB („U
 7. „Kupac upoznat na platformi”: kupac s kojim je prodavatelj prvi put povezan putem razgovora o ponudi u Usluzi (zahtjev za ponudu ili poruke), ponude poslane putem Usluge ili zahtjeva za ponudu proslijeđenog putem imenika proizvođača koji još nisu uvršteni.
 8. „Vlastiti kupac prodavatelja”: kupac kojega je prodavatelj već poznavao i s kojim je trgovao izvan Usluge te za kojega je prodavatelj otvorio izvozni predmet bez razgovora o ponudi ili ponude u Usluzi.
 9. „Naknada za uspjeh”: naknada koju prodavatelj plaća Društvu nakon primitka plaćanja za transakciju s kupcem upoznatim na platformi (članak 6-2.).
+10. „Partner”: carinski zastupnik, špediter, izvozni pakirač, kopneni prijevoznik ili savjetnik, odnosno dobavljač materijala, kojem prodavatelj šalje poziv, poveznicu za rad ili e-poruku s dokumentima radi povjeravanja posla u svom izvoznom predmetu (uključujući špeditera kojeg je odabrao kupac). Označava poslovni subjekt koji radi s prodavateljem; ne znači da taj subjekt ima bilo kakav odnos partnerstva, vanjske suradnje ili jamstva s Društvom. Član-partner je partner koji se registrirao putem e-poruke s pozivom prodavatelja.
 
 ## Članak 3. (Učinak i izmjene)
 1. Ovi su Uvjeti objavljeni na zaslonu za registraciju i na internetskoj stranici te stupaju na snagu kada ih član prihvati. Na zahtjev Društvo e-poštom šalje primjerak i objašnjava važne odredbe.
@@ -39,6 +40,8 @@ Ovim se Uvjetima utvrđuju uvjeti i postupci korištenja usluge LEESSI LAB („U
 
 ## Članak 6. (Uloga Društva)
 Društvo pruža platformu na kojoj se prodavatelji i kupci pronalaze i međusobno komuniciraju. **Društvo nije stranka nijednog kupoprodajnog ugovora.** Za kvalitetu proizvoda, isporuku, plaćanje, carinske deklaracije i carinjenje odgovorne su trgovinske strane. Kupac plaća izravno prodavatelju; plaćanja ne prolaze kroz Društvo.
+
+Ugovore o prijevozu i pakiranju te ovlasti za izvozne carinske prijave između prodavatelja i partnera sklapaju izravno prodavatelj i partner. Društvo nije njihova stranka, ne prevozi robu niti podnosi izvozne carinske prijave i ne jamči za rad partnera. Društvo ne prima niti traži nikakvu naknadu za povezivanje partnera ni od partnera ni od prodavatelja te ne sudjeluje u naknadama koje partneri primaju. Naknada za uspjeh (članak 6-2.) određuje se bez obzira na to koriste li se partneri. Ako dođe do spora, Društvo može dostaviti evidenciju koju posjeduje u skladu sa zakonom.
 
 ## Članak 6-2. (Naknada za uspjeh)
 1. Kupci se Uslugom koriste besplatno. Za prodavatelje su registracija, provjera pri uključivanju, objava proizvoda, razgovori o ponudama i upravljanje izvoznim predmetima također besplatni.
@@ -100,6 +103,8 @@ Društvo pruža platformu na kojoj se prodavatelji i kupci pronalaze i međusobn
 - Zaobilaziti ograničenja pristupa (robots.txt, stranice za blokiranje, ograničenja broja zahtjeva i slično)
 Navedeno se ne odnosi na tražilice koje čitaju javne stranice kako bi ih prikazale u rezultatima pretraživanja ni na članove koji preuzimaju vlastite trgovinske evidencije. (Na snazi od 8. siječnja 2027.)
 
+6. Članovi-partneri podatke o prodavatelju i kupcu koje saznaju s radnog zaslona i njegova sadržaja koriste samo za povjereni posao (kontaktiranje kupca od strane špeditera kojeg je odabrao kupac dio je tog posla), ne kontaktiraju kupca prodavatelja u prodajne svrhe i obavještavaju prodavatelja o svakom trošku koji nije u ponudi prije nego što nastane. Članovi-partneri ne daju niti primaju nikakvu naknadu za preporuke ili upućivanje od Društva ni od drugih partnera te preuzimaju poslove za koje je potrebna dozvola (kao što su tarifno razvrstavanje, obračun poreza i carinsko savjetovanje prema članku 2. korejskog Zakona o ovlaštenim carinskim zastupnicima) samo ako tu dozvolu imaju.
+
 ## Članak 12. (Ograničenja i prestanak)
 1. Ako član prekrši ove Uvjete ili zakon, Društvo može izdati upozorenje, povući objavu proizvoda, suspendirati korištenje ili raskinuti članstvo. Proizvodi suspendiranog prodavatelja skrivaju se od kupaca.
 2. Društvo unaprijed obavještava o razlogu i trajanju. U hitnim slučajevima, kao što su prijevara ili nezakoniti proizvodi, može najprije ograničiti korištenje i zatim bez odgode obavijestiti.
@@ -133,3 +138,7 @@ Ovi Uvjeti stupaju na snagu 4. prosinca 2026.
 1. Članak 3. stavci 2. i 3. mijenjaju se tako da Uvjeti stupaju na snagu na dan objave.
 2. Svaki datum stupanja na snagu određen u ranijim dodacima za dan nakon 11. prosinca 2026. pomiče se na 11. prosinca 2026., a sve odredbe ovih Uvjeta primjenjuju se na sve članove od 11. prosinca 2026.
 3. Uvjeti prije ove izmjene: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.hr.md
+
+## Dodatak (druga objava 11. prosinca 2026.)
+1. Dodaju se članak 2. stavak 10., drugi odlomak članka 6. i članak 11. stavak 6. Stupaju na snagu 11. prosinca 2026., na dan objave.
+2. Uvjeti prije ove izmjene: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.hr.md

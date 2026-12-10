@@ -15,6 +15,7 @@
 7. "Người mua gặp trên nền tảng": người mua lần đầu được kết nối với người bán thông qua cuộc trao đổi báo giá trong Dịch vụ (yêu cầu báo giá hoặc tin nhắn), báo giá được gửi qua Dịch vụ, hoặc yêu cầu báo giá được chuyển tiếp qua danh mục nhà sản xuất chưa đăng ký.
 8. "Người mua riêng của người bán": người mua mà người bán đã biết và đã giao dịch bên ngoài Dịch vụ, và người bán đã tạo hồ sơ xuất khẩu cho người mua đó mà không có cuộc trao đổi báo giá hay báo giá trong Dịch vụ.
 9. "Phí thành công": khoản phí người bán trả cho Công ty sau khi nhận được thanh toán cho giao dịch với người mua gặp trên nền tảng (Điều 6-2).
+10. "Đối tác": đại lý hải quan, công ty giao nhận, đơn vị đóng gói xuất khẩu, đơn vị vận tải nội địa hoặc cố vấn, hoặc nhà cung cấp vật liệu, mà người bán mời hoặc gửi liên kết công việc hay email tài liệu để giao việc cho hồ sơ xuất khẩu của mình (gồm cả công ty giao nhận do người mua chọn). Đó là doanh nghiệp làm việc với người bán; điều này không có nghĩa là doanh nghiệp đó có quan hệ hợp tác, thuê ngoài hay bảo lãnh nào với Công ty. Thành viên đối tác là đối tác đã đăng ký qua email mời của người bán.
 
 ## Điều 3 (Hiệu lực và sửa đổi)
 1. Điều khoản này được đăng trên màn hình đăng ký và trang web, và có hiệu lực khi thành viên đồng ý. Khi có yêu cầu, Công ty gửi bản sao qua email và giải thích các điều khoản quan trọng.
@@ -39,6 +40,8 @@
 
 ## Điều 6 (Vai trò của Công ty)
 Công ty cung cấp nền tảng để người bán và người mua tìm thấy và trao đổi với nhau. **Công ty không phải là một bên trong bất kỳ hợp đồng mua bán nào.** Chất lượng sản phẩm, giao hàng, thanh toán, khai báo hải quan và thông quan thuộc trách nhiệm của các bên giao dịch. Người mua thanh toán trực tiếp cho người bán; khoản thanh toán không đi qua Công ty.
+
+Hợp đồng vận chuyển và đóng gói cũng như việc ủy quyền khai báo xuất khẩu giữa người bán và đối tác được ký trực tiếp giữa người bán và đối tác. Công ty không phải là một bên của các hợp đồng đó, không vận chuyển hàng hóa, không khai báo xuất khẩu và không bảo đảm công việc của đối tác. Công ty không nhận và không yêu cầu bất kỳ khoản phí nào cho việc kết nối đối tác, dù từ đối tác hay từ người bán, và không chia phần trong khoản phí mà đối tác nhận. Phí thành công (Điều 6-2) được xác định bất kể có dùng đối tác hay không. Nếu phát sinh tranh chấp, Công ty có thể cung cấp các hồ sơ đang lưu giữ theo đúng quy định của pháp luật.
 
 ## Điều 6-2 (Phí thành công)
 1. Người mua sử dụng Dịch vụ miễn phí. Đối với người bán, việc đăng ký, thẩm định gia nhập, đăng sản phẩm, trao đổi báo giá và quản lý hồ sơ xuất khẩu cũng miễn phí.
@@ -100,6 +103,8 @@ Công ty cung cấp nền tảng để người bán và người mua tìm thấ
 - Vượt qua các biện pháp hạn chế truy cập (robots.txt, trang chặn, giới hạn tần suất yêu cầu và các biện pháp tương tự)
 Quy định này không bao gồm việc công cụ tìm kiếm đọc các trang công khai để hiển thị trong kết quả tìm kiếm, hoặc việc thành viên tải xuống hồ sơ giao dịch của chính mình. (Có hiệu lực từ ngày 2027-01-08)
 
+6. Thành viên đối tác chỉ dùng thông tin về người bán và người mua biết được từ màn hình làm việc và nội dung của nó cho công việc được giao (việc công ty giao nhận do người mua chọn liên hệ với người mua là một phần của công việc đó), không liên hệ người mua của người bán vì mục đích chào bán, và báo cho người bán về mọi chi phí không có trong báo giá trước khi chi phí đó phát sinh. Thành viên đối tác không cho hoặc nhận bất kỳ khoản phí nào về việc giới thiệu hay chuyển tiếp với Công ty hoặc các đối tác khác, và chỉ nhận những công việc cần có giấy phép (như phân loại biểu thuế, tính thuế và tư vấn hải quan theo Điều 2 của Luật Đại lý hải quan được cấp phép của Hàn Quốc) khi có giấy phép đó.
+
 ## Điều 12 (Hạn chế và chấm dứt)
 1. Nếu thành viên vi phạm Điều khoản này hoặc pháp luật, Công ty có thể cảnh cáo, hủy công bố sản phẩm, tạm ngừng sử dụng hoặc chấm dứt tư cách thành viên. Sản phẩm của người bán bị tạm ngừng sẽ bị ẩn khỏi người mua.
 2. Công ty thông báo trước lý do và thời hạn. Trong trường hợp khẩn cấp như lừa đảo hoặc sản phẩm bất hợp pháp, Công ty có thể hạn chế trước và thông báo ngay sau đó.
@@ -133,3 +138,7 @@ Khoản 5 Điều 11 (cấm thu thập tự động; cấm sử dụng để hu�
 1. Khoản 2 và khoản 3 Điều 3 được sửa đổi để Điều khoản có hiệu lực vào ngày được đăng.
 2. Mọi ngày có hiệu lực được ấn định trong các phụ lục trước đó vào một ngày sau 2026-12-11 được đưa lên thành 2026-12-11, và mọi quy định của Điều khoản này áp dụng cho tất cả thành viên từ 2026-12-11.
 3. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.vi.md
+
+## Phụ lục (công bố lần thứ hai ngày 2026-12-11)
+1. Bổ sung khoản 10 Điều 2, đoạn thứ hai của Điều 6 và khoản 6 Điều 11. Các nội dung này có hiệu lực vào ngày 2026-12-11, ngày được đăng.
+2. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.vi.md

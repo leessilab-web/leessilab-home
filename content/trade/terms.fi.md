@@ -15,6 +15,7 @@ Näissä ehdoissa määrätään LEESSI LABin (이씨연구실, "Yhtiö") ylläp
 7. "Alustalla tavattu ostaja": ostaja, joka saatettiin ensimmäisen kerran yhteyteen myyjän kanssa Palvelun tarjouskeskustelun (tarjouspyyntö tai viestit), Palvelun kautta lähetetyn tarjouksen tai esiluettelon valmistajahakemiston kautta välitetyn tarjouspyynnön kautta.
 8. "Myyjän oma ostaja": ostaja, jonka myyjä tunsi jo ennestään ja jonka kanssa se kävi kauppaa Palvelun ulkopuolella ja jota varten myyjä loi vientitapauksen ilman Palvelun tarjouskeskustelua tai tarjousta.
 9. "Menestysmaksu": maksu, jonka myyjä maksaa Yhtiölle saatuaan maksun alustalla tavatun ostajan kanssa tehdystä kaupasta (artikla 6-2).
+10. ”Kumppani”: tulliasiamies, huolitsija, vientipakkaaja, sisämaankuljettaja tai neuvonantaja taikka materiaalitoimittaja, jonka myyjä kutsuu tai jolle myyjä lähettää työlinkin tai asiakirjasähköpostin antaakseen hänelle työtä vientitapauksessaan (mukaan lukien ostajan valitsema huolitsija). Se tarkoittaa yritystä, joka työskentelee myyjän kanssa; se ei tarkoita, että kyseisellä yrityksellä olisi Yhtiön kanssa kumppanuus-, ulkoistus- tai takuusuhdetta. Kumppanijäsen on kumppani, joka on rekisteröitynyt myyjän kutsusähköpostin kautta.
 
 ## 3 artikla (Voimassaolo ja muutokset)
 1. Nämä ehdot julkaistaan rekisteröitymisnäkymässä ja verkkosivustolla, ja ne tulevat voimaan, kun jäsen hyväksyy ne. Pyynnöstä Yhtiö lähettää jäljennöksen sähköpostitse ja selittää keskeiset ehdot.
@@ -39,6 +40,8 @@ Näissä ehdoissa määrätään LEESSI LABin (이씨연구실, "Yhtiö") ylläp
 
 ## 6 artikla (Yhtiön rooli)
 Yhtiö tarjoaa alustan, jolla myyjät ja ostajat löytävät toisensa ja viestivät keskenään. **Yhtiö ei ole minkään kauppasopimuksen osapuoli.** Tuotteiden laatu, toimitus, maksu, tulli-ilmoitukset ja tulliselvitys ovat kaupan osapuolten vastuulla. Ostaja maksaa myyjälle suoraan; maksut eivät kulje Yhtiön kautta.
+
+Myyjän ja kumppanin väliset kuljetus- ja pakkaussopimukset sekä vientiilmoitusten toimeksiannot tehdään suoraan myyjän ja kumppanin välillä. Yhtiö ei ole niiden osapuoli, ei kuljeta tavaroita eikä tee vientiilmoituksia, eikä takaa kumppanin työtä. Yhtiö ei ota vastaan eikä pyydä palkkiota kumppanien yhdistämisestä, ei kumppaneilta eikä myyjiltä, eikä osallistu kumppanien saamiin palkkioihin. Menestysmaksu (artikla 6-2) määräytyy riippumatta siitä, käytetäänkö kumppaneita. Jos syntyy riita, Yhtiö voi antaa hallussaan olevat tiedot lain mukaisesti.
 
 ## Artikla 6-2 (Menestysmaksu)
 1. Ostajat käyttävät Palvelua maksutta. Myyjille rekisteröityminen, hyväksymistarkastus, tuoteilmoitusten julkaiseminen, tarjouskeskustelut ja vientitapausten hallinta ovat myös maksuttomia.
@@ -100,6 +103,8 @@ Yhtiö tarjoaa alustan, jolla myyjät ja ostajat löytävät toisensa ja viestiv
 - Kiertää pääsyrajoituksia (robots.txt, estosivut, pyyntömäärärajoitukset ja vastaavat)
 Tämä ei koske hakukoneita, jotka lukevat julkisia sivuja näyttääkseen ne hakutuloksissa, eikä jäseniä, jotka lataavat omia kauppatietojaan. (Voimassa 8. tammikuuta 2027 alkaen)
 
+6. Kumppanijäsenet käyttävät myyjää ja ostajaa koskevia tietoja, jotka he saavat tietoonsa työnäytöltä ja sen sisällöstä, vain annettuun työhön (ostajan valitseman huolitsijan yhteydenotto ostajaan kuuluu tähän työhön), eivät ota yhteyttä myyjän ostajiin myyntitarkoituksessa ja ilmoittavat myyjälle jokaisesta kustannuksesta, joka ei sisälly tarjoukseen, ennen kuin se syntyy. Kumppanijäsenet eivät anna eivätkä ota vastaan palkkiota esittelyistä tai suosituksista Yhtiön tai muiden kumppanien kanssa ja ottavat lupaa vaativia töitä (kuten tullinimikkeiden luokittelu, verojen laskenta ja tullineuvonta Korean valtuutettuja tulliasiamiehiä koskevan lain (Licensed Customs Brokers Act) 2 artiklan mukaisesti) vastaan vain, jos heillä on kyseinen lupa.
+
 ## 12 artikla (Rajoitukset ja jäsenyyden päättäminen)
 1. Jos jäsen rikkoo näitä ehtoja tai lakia, Yhtiö voi antaa varoituksen, poistaa tuotteita julkaisusta, keskeyttää käytön tai päättää jäsenyyden. Keskeytetyn myyjän tuotteet piilotetaan ostajilta.
 2. Yhtiö ilmoittaa syyn ja keston etukäteen. Kiireellisissä tapauksissa, kuten petoksissa tai laittomien tuotteiden kohdalla, se voi ensin asettaa rajoituksen ja ilmoittaa siitä viipymättä jälkikäteen.
@@ -133,3 +138,7 @@ Nämä ehdot tulevat voimaan 4. joulukuuta 2026.
 1. Artiklan 3 kohtia 2 ja 3 muutetaan niin, että ehdot tulevat voimaan julkaisupäivänä.
 2. Kaikki aiemmissa liitteissä 11. joulukuuta 2026 jälkeiselle päivälle asetetut voimaantulopäivät aikaistetaan 11. joulukuuta 2026:ksi, ja kaikkia näiden ehtojen määräyksiä sovelletaan kaikkiin jäseniin 11. joulukuuta 2026 alkaen.
 3. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.fi.md
+
+## Liite (toinen julkistus 11. joulukuuta 2026)
+1. Lisätään artiklan 2 kohta 10, artiklan 6 toinen kappale ja artiklan 11 kohta 6. Ne tulevat voimaan 11. joulukuuta 2026, julkaisupäivänä.
+2. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.fi.md

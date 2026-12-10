@@ -15,6 +15,7 @@ Tyto Podmínky stanoví podmínky a postupy pro využívání služby LEESSI LAB
 7. „Kupující získaný na platformě“: kupující, se kterým byl prodávající poprvé propojen prostřednictvím konverzace o cenové nabídce ve Službě (žádost o cenovou nabídku nebo zprávy), cenové nabídky odeslané prostřednictvím Služby nebo žádosti o cenovou nabídku předané prostřednictvím adresáře výrobců dosud nezapsaných ve Službě.
 8. „Vlastní kupující prodávajícího“: kupující, kterého prodávající již znal a se kterým obchodoval mimo Službu a pro kterého prodávající založil vývozní případ bez konverzace o cenové nabídce nebo cenové nabídky ve Službě.
 9. „Provize za úspěšný obchod“: poplatek, který prodávající platí Společnosti poté, co obdržel platbu za transakci s kupujícím získaným na platformě (článek 6-2).
+10. „Partner“: celní deklarant, speditér, exportní balič, vnitrozemský dopravce nebo poradce, anebo dodavatel materiálu, kterého prodávající pozve nebo kterému zašle odkaz na práci či e-mail s dokumenty, aby mu zadal práci na svém vývozním případu (včetně speditéra zvoleného kupujícím). Jde o podnik, který spolupracuje s prodávajícím; neznamená to, že mezi tímto podnikem a Společností existuje jakýkoli vztah partnerství, externího zajištění či záruky. Členem-partnerem je partner, který se zaregistroval prostřednictvím e-mailové pozvánky prodávajícího.
 
 ## Článek 3 (Účinnost a změny)
 1. Tyto Podmínky jsou zveřejněny na registrační obrazovce a na webových stránkách a nabývají účinnosti okamžikem, kdy s nimi člen vyjádří souhlas. Na žádost Společnost zašle jejich kopii e-mailem a vysvětlí důležitá ustanovení.
@@ -39,6 +40,8 @@ Tyto Podmínky stanoví podmínky a postupy pro využívání služby LEESSI LAB
 
 ## Článek 6 (Úloha Společnosti)
 Společnost poskytuje platformu, na které se prodávající a kupující vzájemně vyhledávají a komunikují. **Společnost není smluvní stranou žádné kupní smlouvy.** Za kvalitu výrobků, dodání, platbu, celní prohlášení a celní odbavení odpovídají obchodující strany. Kupující platí prodávajícímu přímo; platby neprocházejí přes Společnost.
+
+Smlouvy o přepravě a balení a pověření k vývozním prohlášením mezi prodávajícím a partnerem uzavírají přímo prodávající a partner. Společnost není jejich stranou, nepřepravuje zboží ani nepodává vývozní prohlášení a neručí za práci partnera. Společnost od partnerů ani od prodávajících nepřijímá ani nevyžaduje žádný poplatek za propojení partnerů a nepodílí se na poplatcích, které partneři dostávají. Provize za úspěšný obchod (článek 6-2) se stanoví bez ohledu na to, zda se partneři využívají. Vznikne-li spor, může Společnost poskytnout záznamy, které má k dispozici, v souladu se zákonem.
 
 ## Článek 6-2 (Provize za úspěšný obchod)
 1. Kupující využívají Službu bezplatně. Pro prodávající jsou bezplatné také registrace, vstupní ověření, zveřejnění výrobků, konverzace o cenových nabídkách a správa vývozních případů.
@@ -100,6 +103,8 @@ Společnost poskytuje platformu, na které se prodávající a kupující vzáje
 - Obcházet omezení přístupu (robots.txt, blokovací stránky, limity počtu požadavků a podobně)
 Toto se nevztahuje na vyhledávače, které čtou veřejné stránky za účelem jejich zobrazení ve výsledcích vyhledávání, ani na členy, kteří si stahují vlastní obchodní záznamy. (Účinné od 8. ledna 2027)
 
+6. Členové-partneři používají informace o prodávajícím a kupujícím, které se dozvědí z pracovní obrazovky a jejího obsahu, pouze pro zadanou práci (kontaktování kupujícího speditérem zvoleným kupujícím je součástí této práce), nekontaktují kupující prodávajícího pro obchodní účely a před vznikem sdělí prodávajícímu každý náklad, který není v nabídce. Členové-partneři nedávají ani nepřijímají žádný poplatek za zprostředkování či doporučení se Společností ani s jinými partnery a přebírají práci vyžadující licenci (například tarifní zařazení, výpočet daní a celní poradenství podle článku 2 korejského zákona o licencovaných celních deklarantech (Licensed Customs Brokers Act)) pouze tehdy, pokud tuto licenci mají.
+
 ## Článek 12 (Omezení a ukončení)
 1. Poruší-li člen tyto Podmínky nebo právní předpisy, může Společnost udělit varování, zrušit zveřejnění výrobků, pozastavit užívání nebo ukončit členství. Výrobky pozastaveného prodávajícího jsou před kupujícími skryty.
 2. Společnost oznámí důvod a dobu trvání předem. V naléhavých případech, jako jsou podvody nebo nezákonné výrobky, může nejprve omezit užívání a neprodleně poté to oznámit.
@@ -133,3 +138,7 @@ Tyto Podmínky nabývají účinnosti dnem 4. prosince 2026.
 1. Čl. 3 odst. 2 a 3 se mění tak, aby Podmínky nabývaly účinnosti dnem jejich zveřejnění.
 2. Každé datum účinnosti stanovené v dřívějších dodatcích na den po 11. prosinci 2026 se posouvá na 11. prosince 2026 a všechna ustanovení těchto Podmínek se na všechny členy použijí od 11. prosince 2026.
 3. Podmínky před touto změnou: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.cs.md
+
+## Dodatek (druhé oznámení dne 11. prosince 2026)
+1. Doplňuje se čl. 2 bod 10, druhý odstavec článku 6 a čl. 11 bod 6. Nabývají účinnosti dnem 11. prosince 2026, tedy dnem zveřejnění.
+2. Podmínky před touto změnou: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.cs.md

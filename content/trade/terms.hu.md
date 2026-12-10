@@ -15,6 +15,7 @@ Jelen Feltételek meghatározzák a LEESSI LAB (이씨연구실, a „Társaság
 7. „A platformon megismert vevő”: olyan vevő, akit az eladóval először a Szolgáltatáson belüli árajánlati beszélgetés (árajánlatkérés vagy üzenetek), a Szolgáltatáson keresztül küldött árajánlat, vagy a listázás előtti gyártói jegyzéken keresztül továbbított árajánlatkérés hozott kapcsolatba.
 8. „Az eladó saját vevője”: olyan vevő, akit az eladó már ismert, és akivel a Szolgáltatáson kívül kereskedett, és akinek az eladó a Szolgáltatáson belüli árajánlati beszélgetés vagy árajánlat nélkül hozott létre exportügyet.
 9. „Sikerdíj”: az a díj, amelyet az eladó a platformon megismert vevővel kötött ügylet ellenértékének kézhezvétele után fizet a Társaságnak (6-2. cikk).
+10. „Partner”: vámügynök, szállítmányozó, exportcsomagoló, belföldi fuvarozó vagy tanácsadó, illetve anyagszállító, akit az eladó meghív, vagy akinek munkalinket vagy dokumentumokat tartalmazó e-mailt küld az exportügyében végzendő munka kiadása érdekében (beleértve a vevő által választott szállítmányozót is). Az eladóval együttműködő vállalkozást jelent; nem jelenti azt, hogy a vállalkozás a Társasággal bármilyen partneri, kiszervezési vagy szavatossági viszonyban állna. A partnertag olyan partner, aki az eladó meghívó e-mailjén keresztül regisztrált.
 
 ## 3. cikk (Hatály és módosítások)
 1. Jelen Feltételek a regisztrációs képernyőn és a weboldalon kerülnek közzétételre, és a tag általi elfogadással lépnek hatályba. Kérésre a Társaság e-mailben megküldi azok egy példányát, és elmagyarázza a lényeges feltételeket.
@@ -39,6 +40,8 @@ Jelen Feltételek meghatározzák a LEESSI LAB (이씨연구실, a „Társaság
 
 ## 6. cikk (A Társaság szerepe)
 A Társaság olyan platformot biztosít, amelyen az eladók és a vevők megtalálhatják egymást és kapcsolatba léphetnek egymással. **A Társaság egyetlen adásvételi szerződésben sem szerződő fél.** A termék minőségéért, a szállításért, a fizetésért, a vámáru-nyilatkozatokért és a vámkezelésért a kereskedelmi felek felelnek. A vevő közvetlenül az eladónak fizet; a kifizetések nem a Társaságon keresztül történnek.
+
+Az eladó és a partner közötti fuvarozási és csomagolási szerződéseket, valamint az exportvámkezelésre szóló megbízásokat az eladó és a partner közvetlenül köti. A Társaság nem fél ezekben, nem szállít árut és nem nyújt be exportvámnyilatkozatot, és nem vállal garanciát a partner munkájáért. A Társaság a partnerek összekapcsolásáért sem a partnerektől, sem az eladóktól nem fogad el és nem kér díjat, és nem részesedik a partnerek által kapott díjakból. A sikerdíjat (6-2. cikk) attól függetlenül állapítják meg, hogy az eladó használ-e partnereket. Jogvita esetén a Társaság a birtokában lévő nyilvántartásokat a jogszabályoknak megfelelően átadhatja.
 
 ## 6-2. cikk (Sikerdíj)
 1. A vevők a Szolgáltatást díjmentesen használják. Az eladók számára a regisztráció, a belépési ellenőrzés, a termékek közzététele, az árajánlati beszélgetések és az exportügyek kezelése szintén díjmentes.
@@ -100,6 +103,8 @@ A Társaság olyan platformot biztosít, amelyen az eladók és a vevők megtal�
 - A hozzáférési korlátozások (robots.txt, blokkoló oldalak, lekérdezési korlátok és hasonlók) megkerülése
 Ez nem terjed ki arra, ha keresőmotorok a nyilvános oldalakat a keresési találatok között való megjelenítés céljából olvassák be, sem arra, ha a tagok saját kereskedelmi nyilvántartásaikat töltik le. (Hatályos: 2027. január 8-tól)
 
+6. A partnertagok a munkaképernyőről és annak tartalmából megismert eladói és vevői adatokat kizárólag a kiadott munkához használják fel (a vevő által választott szállítmányozónak a vevővel való kapcsolatfelvétele ennek a munkának a része), nem keresik meg az eladó vevőjét értékesítési céllal, és az árajánlatban nem szereplő költségről annak felmerülése előtt tájékoztatják az eladót. A partnertagok a Társasággal vagy más partnerekkel nem adnak és nem fogadnak el közvetítésért vagy ajánlásért járó díjat, és az engedélyhez kötött munkát (például a vámtarifa-besorolást, az adószámítást és a vámügyi tanácsadást a koreai engedélyezett vámügynökökről szóló törvény 2. cikke szerint) csak akkor vállalják, ha rendelkeznek az engedéllyel.
+
 ## 12. cikk (Korlátozások és megszüntetés)
 1. Ha egy tag megsérti jelen Feltételeket vagy a jogszabályokat, a Társaság figyelmeztetést adhat, visszavonhatja a termékek közzétételét, felfüggesztheti a használatot vagy megszüntetheti a tagságot. A felfüggesztett eladó termékei a vevők elől rejtve maradnak.
 2. A Társaság az okot és az időtartamot előre közli. Sürgős esetekben, például csalás vagy jogellenes termékek esetén, előbb korlátozhat, és utólag haladéktalanul értesít.
@@ -133,3 +138,7 @@ A 11. cikk 5. pontja (az automatizált gyűjtés tilalma; az MI tanítására va
 1. A 3. cikk (2) és (3) bekezdése úgy módosul, hogy a Feltételek a közzétételük napján lépnek hatályba.
 2. A korábbi záradékokban 2026. december 11. utáni napra megállapított valamennyi hatálybalépési időpont 2026. december 11-re módosul, és a jelen Feltételek valamennyi rendelkezése 2026. december 11-től minden tagra alkalmazandó.
 3. A jelen módosítás előtti Feltételek: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.hu.md
+
+## Záradék (második közzététel: 2026. december 11.)
+1. A 2. cikk 10. pontja, a 6. cikk második bekezdése és a 11. cikk 6. pontja beiktatásra kerül. 2026. december 11-én, a közzététel napján lépnek hatályba.
+2. A jelen módosítás előtti Feltételek: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.hu.md

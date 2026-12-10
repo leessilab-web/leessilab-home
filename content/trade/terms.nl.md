@@ -15,6 +15,7 @@ Deze Voorwaarden regelen de voorwaarden en procedures voor het gebruik van de di
 7. "Via het platform gevonden koper": een koper met wie de verkoper voor het eerst in contact is gebracht via een offertegesprek in de Dienst (offerteaanvraag of berichten), een via de Dienst verzonden offerte, of een offerteaanvraag die is doorgegeven via de gids van nog niet aangesloten fabrikanten.
 8. "Eigen koper van de verkoper": een koper die de verkoper al kende en met wie hij buiten de Dienst handel dreef, en voor wie de verkoper een exportdossier heeft aangemaakt zonder offertegesprek of offerte in de Dienst.
 9. "Succesvergoeding": de vergoeding die een verkoper aan de Onderneming betaalt na ontvangst van de betaling voor een transactie met een via het platform gevonden koper (artikel 6-2).
+10. "Partner": een douane-expediteur, expediteur, exportverpakker, binnenlandse vervoerder of adviseur, of een materiaalleverancier, die een verkoper uitnodigt of naar wie een verkoper een werklink of documentenmail stuurt om werk in zijn exportdossier op te dragen (inclusief een door de koper gekozen expediteur). Het betreft een bedrijf dat met de verkoper werkt; het betekent niet dat dat bedrijf enige samenwerkings-, uitbestedings- of garantierelatie met de Onderneming heeft. Een partnerlid is een partner die zich heeft geregistreerd via de uitnodigingsmail van een verkoper.
 
 ## Artikel 3 (Werking en wijzigingen)
 1. Deze Voorwaarden worden op het registratiescherm en op de website gepubliceerd en treden in werking zodra een lid ermee instemt. Op verzoek stuurt de Onderneming een exemplaar per e-mail en licht zij de belangrijke bepalingen toe.
@@ -39,6 +40,8 @@ Deze Voorwaarden regelen de voorwaarden en procedures voor het gebruik van de di
 
 ## Artikel 6 (Rol van de Onderneming)
 De Onderneming biedt een platform waarop verkopers en kopers elkaar vinden en met elkaar communiceren. **De Onderneming is geen partij bij enige koopovereenkomst.** Productkwaliteit, levering, betaling, douaneaangiften en inklaring vallen onder de verantwoordelijkheid van de handelende partijen. De koper betaalt rechtstreeks aan de verkoper; betalingen lopen niet via de Onderneming.
+
+Overeenkomsten voor vervoer en verpakking en volmachten voor uitvoeraangiften tussen een verkoper en een partner komen rechtstreeks tussen de verkoper en de partner tot stand. De Onderneming is daarbij geen partij, vervoert geen goederen en doet geen uitvoeraangiften, en staat niet in voor het werk van een partner. De Onderneming ontvangt of vraagt geen vergoeding voor het in contact brengen van partners, noch van partners noch van verkopers, en deelt niet in de vergoedingen die partners ontvangen. De succesvergoeding (artikel 6-2) wordt vastgesteld ongeacht of partners worden ingeschakeld. Ontstaat er een geschil, dan kan de Onderneming de gegevens die zij heeft overeenkomstig de wet verstrekken.
 
 ## Artikel 6-2 (Succesvergoeding)
 1. Kopers gebruiken de Dienst kosteloos. Voor verkopers zijn registratie, toelatingsbeoordeling, productaanbiedingen, offertegesprekken en het beheer van exportdossiers eveneens kosteloos.
@@ -100,6 +103,8 @@ De Onderneming biedt een platform waarop verkopers en kopers elkaar vinden en me
 - Toegangsbeperkingen omzeilen (robots.txt, blokkeerpagina's, snelheidslimieten en dergelijke)
 Dit geldt niet voor zoekmachines die openbare pagina's lezen om deze in zoekresultaten te tonen, noch voor leden die hun eigen handelsgegevens downloaden. (Van kracht per 8 januari 2027)
 
+6. Partnerleden gebruiken de gegevens over de verkoper en de koper die zij uit het werkscherm en de inhoud daarvan vernemen alleen voor het opgedragen werk (contact van een door de koper gekozen expediteur met de koper hoort bij dat werk), nemen niet voor verkoopdoeleinden contact op met de koper van de verkoper en melden de verkoper elke kost die niet in de offerte staat voordat die ontstaat. Partnerleden geven of ontvangen geen vergoeding voor introducties of doorverwijzingen met de Onderneming of andere partners, en nemen werk waarvoor een vergunning vereist is (zoals tariefindeling, belastingberekening en douane-advies op grond van artikel 2 van de Koreaanse wet op erkende douane-expediteurs) alleen aan als zij over die vergunning beschikken.
+
 ## Artikel 12 (Beperkingen en beëindiging)
 1. Indien een lid deze Voorwaarden of de wet schendt, kan de Onderneming een waarschuwing geven, producten offline halen, het gebruik opschorten of het lidmaatschap beëindigen. Producten van een geschorste verkoper worden voor kopers verborgen.
 2. De Onderneming deelt de reden en de duur vooraf mee. In spoedeisende gevallen, zoals fraude of illegale producten, kan zij eerst beperkingen opleggen en dit onverwijld achteraf meedelen.
@@ -133,3 +138,7 @@ Artikel 11, lid 5 (geen geautomatiseerde verzameling; geen gebruik voor AI-train
 1. Artikel 3, lid 2 en 3, wordt gewijzigd zodat de Voorwaarden in werking treden op de dag van publicatie.
 2. Elke in de eerdere addenda vastgestelde ingangsdatum die na 11 december 2026 ligt, wordt vervroegd naar 11 december 2026, en alle bepalingen van deze Voorwaarden zijn vanaf 11 december 2026 van toepassing op alle leden.
 3. Voorwaarden vóór deze wijziging: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.nl.md
+
+## Addendum (tweede bekendmaking op 11 december 2026)
+1. Artikel 2, punt 10, de tweede alinea van artikel 6 en artikel 11, punt 6, worden toegevoegd. Zij treden in werking op 11 december 2026, de dag van publicatie.
+2. Voorwaarden vóór deze wijziging: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.nl.md

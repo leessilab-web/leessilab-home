@@ -15,6 +15,7 @@ Los presentes Términos establecen las condiciones y procedimientos de uso del s
 7. "Comprador captado en la plataforma": comprador que entró en contacto por primera vez con el vendedor a través de una conversación de cotización en el Servicio (solicitud de cotización o mensajes), de una cotización enviada a través del Servicio o de una solicitud de cotización transmitida a través del directorio de fabricantes no registrados.
 8. "Comprador propio del vendedor": comprador al que el vendedor ya conocía y con el que ya comerciaba fuera del Servicio, y para el que el vendedor ha creado un expediente de exportación sin conversación de cotización ni cotización en el Servicio.
 9. "Comisión de éxito": comisión que el vendedor paga a la Empresa tras recibir el pago de una transacción con un comprador captado en la plataforma (artículo 6-2).
+10. «Socio»: un agente de aduanas, transitario, empaquetador de exportación, transportista terrestre o asesor, o un proveedor de materiales, a quien un vendedor invita o envía un enlace de trabajo o un correo con documentos para asignarle trabajo en su expediente de exportación (incluido un transitario elegido por el comprador). Designa a una empresa que trabaja con el vendedor; no significa que esa empresa tenga con la Empresa ninguna relación de asociación, subcontratación o garantía. Un miembro socio es un socio que se registró mediante el correo de invitación de un vendedor.
 
 ## Artículo 3 (Vigencia y modificaciones)
 1. Los presentes Términos se publican en la pantalla de registro y en el sitio web, y entran en vigor cuando el miembro los acepta. A solicitud del miembro, la Empresa envía una copia por correo electrónico y explica las cláusulas importantes.
@@ -39,6 +40,8 @@ Los presentes Términos establecen las condiciones y procedimientos de uso del s
 
 ## Artículo 6 (Función de la Empresa)
 La Empresa proporciona una plataforma en la que vendedores y compradores se encuentran y se comunican. **La Empresa no es parte en ningún contrato de compraventa.** La calidad de los productos, la entrega, el pago, las declaraciones aduaneras y el despacho de aduanas son responsabilidad de las partes contratantes. El comprador paga directamente al vendedor; los pagos no pasan por la Empresa.
+
+Los contratos de transporte y embalaje y los encargos de declaraciones de exportación entre un vendedor y un socio se celebran directamente entre el vendedor y el socio. La Empresa no es parte en ellos, no transporta mercancías ni presenta declaraciones de exportación, y no garantiza el trabajo de ningún socio. La Empresa no recibe ni solicita ninguna comisión por poner en contacto a socios, ni de los socios ni de los vendedores, y no participa en las comisiones que reciben los socios. La comisión de éxito (artículo 6-2) se fija con independencia de que se utilicen socios. Si surge una disputa, la Empresa podrá facilitar los registros que conserve conforme a la ley.
 
 ## Artículo 6-2 (Comisión de éxito)
 1. Los compradores utilizan el Servicio de forma gratuita. Para los vendedores, el registro, la revisión de incorporación, la publicación de productos, las conversaciones de cotización y la gestión de expedientes de exportación también son gratuitos.
@@ -100,6 +103,8 @@ La Empresa proporciona una plataforma en la que vendedores y compradores se encu
 - Eludir las restricciones de acceso (robots.txt, páginas de bloqueo, límites de frecuencia y similares)
 Lo anterior no comprende la lectura de páginas públicas por los motores de búsqueda para mostrarlas en los resultados de búsqueda, ni la descarga por los miembros de sus propios registros comerciales. (En vigor desde el 8 de enero de 2027)
 
+6. Los miembros socios utilizan la información del vendedor y del comprador que conozcan por la pantalla de trabajo y su contenido solo para el trabajo asignado (que un transitario elegido por el comprador se ponga en contacto con el comprador forma parte de ese trabajo), no se ponen en contacto con los compradores del vendedor con fines comerciales y comunican al vendedor cualquier coste que no figure en la cotización antes de que se produzca. Los miembros socios no dan ni reciben comisión alguna por presentaciones o recomendaciones con la Empresa ni con otros socios, y aceptan trabajos que requieren licencia (como la clasificación arancelaria, el cálculo de impuestos y el asesoramiento aduanero conforme al artículo 2 de la Ley coreana de Agentes de Aduanas Autorizados (Licensed Customs Brokers Act)) solo si poseen esa licencia.
+
 ## Artículo 12 (Restricciones y resolución)
 1. Si un miembro incumple los presentes Términos o la ley, la Empresa podrá emitir una advertencia, retirar la publicación de productos, suspender el uso o resolver la condición de miembro. Los productos de un vendedor suspendido se ocultan a los compradores.
 2. La Empresa notifica con antelación el motivo y el periodo. En casos urgentes, como fraude o productos ilícitos, podrá restringir primero y notificarlo sin demora a posteriori.
@@ -133,3 +138,7 @@ El artículo 11, apartado 5 (prohibición de la recopilación automatizada; proh
 1. Se modifican los apartados 2 y 3 del artículo 3 para que los Términos entren en vigor el día en que se publiquen.
 2. Toda fecha de entrada en vigor fijada en las disposiciones adicionales anteriores para un día posterior al 11 de diciembre de 2026 se adelanta al 11 de diciembre de 2026, y todas las disposiciones de estos Términos se aplican a todos los miembros desde el 11 de diciembre de 2026.
 3. Términos anteriores a esta modificación: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.es.md
+
+## Disposición adicional (segundo anuncio del 11 de diciembre de 2026)
+1. Se añaden el artículo 2, punto 10, el segundo párrafo del artículo 6 y el artículo 11, apartado 6. Entran en vigor el 11 de diciembre de 2026, el día en que se publican.
+2. Términos anteriores a esta modificación: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.es.md

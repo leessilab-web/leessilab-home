@@ -15,6 +15,7 @@ These Terms set out the conditions and procedures for using the LEESSI LAB servi
 7. "Buyer met on the platform": a buyer who was first connected with the seller through a quote conversation in the Service (quote request or messages), a quote sent through the Service, or a quote request passed on through the pre-listing manufacturer directory.
 8. "Seller's own buyer": a buyer the seller already knew and traded with outside the Service, for whom the seller created an export case without a quote conversation or quote in the Service.
 9. "Success fee": the fee a seller pays the Company after receiving payment for a transaction with a buyer met on the platform (Article 6-2).
+10. "Partner": a customs broker, forwarder, export packer, inland trucker or adviser, or a material supplier, that a seller invites or sends a work link or document email to in order to assign work on its export case (including a forwarder chosen by the buyer). It means a business that works with the seller; it does not mean that the business has any partnership, outsourcing or guarantee relationship with the Company. A partner member is a partner that signed up through a seller's invitation email.
 
 ## Article 3 (Effect and changes)
 1. These Terms are posted on the sign-up screen and the website and take effect when a member agrees to them. On request, the Company emails a copy and explains the important terms.
@@ -39,6 +40,8 @@ These Terms set out the conditions and procedures for using the LEESSI LAB servi
 
 ## Article 6 (Role of the Company)
 The Company provides a platform where sellers and buyers find and talk to each other. **The Company is not a party to any sales contract.** Product quality, delivery, payment, customs declarations and clearance are the responsibility of the trading parties. The buyer pays the seller directly; payments do not pass through the Company.
+
+Contracts for transport and packing and mandates for export declarations between a seller and a partner are made directly between the seller and the partner. The Company is not a party to them, does not carry goods or file export declarations, and does not guarantee a partner's work. The Company does not receive or ask for any fee for connecting partners from either partners or sellers, and does not share in the fees partners receive. The success fee (Article 6-2) is set regardless of whether partners are used. If a dispute arises, the Company may provide the records it holds in accordance with the law.
 
 ## Article 6-2 (Success fee)
 1. Buyers use the Service free of charge. For sellers, sign-up, onboarding review, product listing, quote conversations and export case management are also free.
@@ -100,6 +103,8 @@ The Company provides a platform where sellers and buyers find and talk to each o
 - Circumventing access restrictions (robots.txt, block pages, rate limits and the like)
 This does not cover search engines reading public pages in order to show them in search results, or members downloading their own trade records. (Effective 8 January 2027)
 
+6. Partner members use the seller and buyer information they learn from the work screen and its content only for the work assigned (a forwarder chosen by the buyer contacting the buyer is part of that work), do not contact the seller's buyer for sales purposes, and tell the seller about any cost not in the quote before it arises. Partner members do not give or receive any fee for introductions or referrals with the Company or other partners, and take on work that requires a licence (such as tariff classification, tax calculation and customs advice under Article 2 of the Korean Licensed Customs Brokers Act) only if they hold that licence.
+
 ## Article 12 (Restrictions and termination)
 1. If a member breaches these Terms or the law, the Company may issue a warning, unpublish products, suspend use or terminate the membership. Products of a suspended seller are hidden from buyers.
 2. The Company notifies the reason and period in advance. In urgent cases such as fraud or illegal products, it may restrict first and notify promptly afterwards.
@@ -133,3 +138,7 @@ Article 11, paragraph 5 (no automated collection; no use for AI training or comp
 1. Article 3, paragraphs 2 and 3 are changed so that the Terms take effect on the day they are posted.
 2. Every effective date set in the earlier addenda for a day after 11 December 2026 is brought forward to 11 December 2026, and all provisions of these Terms apply to all members from 11 December 2026.
 3. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.en.md
+
+## Addendum (second announcement of 11 December 2026)
+1. Article 2 paragraph 10, the second paragraph of Article 6 and Article 11 paragraph 6 are added. They take effect on 11 December 2026, the day they are posted.
+2. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.en.md

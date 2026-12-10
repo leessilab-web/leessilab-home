@@ -15,6 +15,7 @@ Käesolevad tingimused sätestavad LEESSI LAB-i (이씨연구실, edaspidi „Et
 7. „Platvormil kohatud ostja“: ostja, kes viidi müüjaga esmakordselt kokku Teenuse hinnapäringuvestluse (hinnapäring või sõnumid), Teenuse kaudu saadetud hinnapakkumise või eelnevalt kantud tootjate kataloogi kaudu edastatud hinnapäringu kaudu.
 8. „Müüja enda ostja“: ostja, keda müüja juba tundis ja kellega ta kauples väljaspool Teenust ning kelle jaoks müüja lõi ekspordijuhtumi ilma Teenuse hinnapäringuvestluse või hinnapakkumiseta.
 9. „Edutasu“: tasu, mille müüja maksab Ettevõttele pärast platvormil kohatud ostjaga tehtud tehingu eest makse saamist (artikkel 6-2).
+10. „Partner“: tollimaakler, ekspediitor, ekspordipakendaja, sisemaa vedaja või nõustaja või materjalitarnija, kelle müüja kutsub või kellele saadab töölingi või dokumentidega e-kirja, et määrata talle tööd oma ekspordijuhtumis (sealhulgas ostja valitud ekspediitor). See tähendab ettevõtet, mis teeb müüjaga koostööd; see ei tähenda, et sellel ettevõttel oleks Ettevõttega partnerlus-, allhanke- või garantiisuhe. Partnerliige on partner, kes registreerus müüja kutse-e-kirja kaudu.
 
 ## Artikkel 3 (Jõustumine ja muudatused)
 1. Käesolevad tingimused avaldatakse registreerimiskuval ja veebisaidil ning need jõustuvad, kui liige nendega nõustub. Taotluse korral saadab Ettevõte tingimuste koopia e-postiga ja selgitab olulisi tingimusi.
@@ -39,6 +40,8 @@ Käesolevad tingimused sätestavad LEESSI LAB-i (이씨연구실, edaspidi „Et
 
 ## Artikkel 6 (Ettevõtte roll)
 Ettevõte pakub platvormi, kus müüjad ja ostjad üksteist leiavad ja omavahel suhtlevad. **Ettevõte ei ole ühegi müügilepingu pool.** Toote kvaliteedi, tarne, maksete, tollideklaratsioonide ja tollivormistuse eest vastutavad tehingu pooled. Ostja maksab müüjale otse; maksed ei liigu läbi Ettevõtte.
+
+Müüja ja partneri vahelised veo- ja pakendamislepingud ning ekspordideklaratsioonide volitused sõlmitakse otse müüja ja partneri vahel. Ettevõte ei ole nende pool, ei vea kaupa ega esita ekspordideklaratsioone ega garanteeri partneri tööd. Ettevõte ei saa ega nõua partnerite vahendamise eest tasu ei partneritelt ega müüjatelt ning ei osale tasudes, mida partnerid saavad. Edutasu (artikkel 6-2) kehtestatakse sõltumata sellest, kas partnereid kasutatakse. Kui tekib vaidlus, võib Ettevõte esitada tema käes olevad andmed kooskõlas seadusega.
 
 ## Artikkel 6-2 (Edutasu)
 1. Ostjad kasutavad Teenust tasuta. Müüjate jaoks on registreerumine, liitumise kontroll, toodete avaldamine, hinnapäringuvestlused ja ekspordijuhtumite haldamine samuti tasuta.
@@ -100,6 +103,8 @@ Ettevõte pakub platvormi, kus müüjad ja ostjad üksteist leiavad ja omavahel 
 - Juurdepääsupiirangutest (robots.txt, blokeerimislehed, päringumahu piirangud jms) möödahiilimine
 See ei hõlma otsingumootoreid, mis loevad avalikke lehti nende kuvamiseks otsingutulemustes, ega liikmeid, kes laadivad alla omaenda tehinguandmeid. (Kehtib alates 2027-01-08)
 
+6. Partnerliikmed kasutavad müüja ja ostja teavet, mida nad töö ekraanilt ja selle sisust teada saavad, ainult määratud töö jaoks (ostja valitud ekspediitori suhtlus ostjaga kuulub selle töö hulka), ei võta müüja ostjatega müügi eesmärgil ühendust ja teavitavad müüjat igast kulust, mida hinnapakkumises ei ole, enne kui see tekib. Partnerliikmed ei anna ega võta Ettevõtte ega teiste partneritega tutvustamise või soovitamise eest tasu ning võtavad vastu litsentsi nõudvat tööd (näiteks tariifne klassifitseerimine, maksude arvutamine ja tollinõustamine Korea litsentseeritud tollimaaklerite seaduse (Licensed Customs Brokers Act) artikli 2 tähenduses) ainult siis, kui neil on see litsents.
+
 ## Artikkel 12 (Piirangud ja lõpetamine)
 1. Kui liige rikub käesolevaid tingimusi või seadust, võib Ettevõte teha hoiatuse, eemaldada tooted avaldamiselt, peatada kasutamise või lõpetada liikmesuse. Peatatud müüja tooted peidetakse ostjate eest.
 2. Ettevõte teatab põhjusest ja kestusest ette. Kiireloomulistel juhtudel, näiteks pettuse või ebaseaduslike toodete korral, võib Ettevõte esmalt piirata ja teatada sellest viivitamata tagantjärele.
@@ -133,3 +138,7 @@ Artikli 11 lõige 5 (automatiseeritud kogumise keeld; tehisintellekti treenimise
 1. Artikli 3 lõikeid 2 ja 3 muudetakse nii, et tingimused jõustuvad nende avaldamise päeval.
 2. Kõik varasemates lisades 11. detsembri 2026 järgsele päevale määratud jõustumiskuupäevad nihutatakse 11. detsembrile 2026 ning kõik käesolevate tingimuste sätted kehtivad kõigi liikmete suhtes alates 11. detsembrist 2026.
 3. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.et.md
+
+## Lisa (teine teadaanne 11. detsembril 2026)
+1. Lisatakse artikli 2 punkt 10, artikli 6 teine lõik ja artikli 11 punkt 6. Need jõustuvad 11. detsembril 2026, nende avaldamise päeval.
+2. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.et.md

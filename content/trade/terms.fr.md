@@ -15,6 +15,7 @@ Les présentes Conditions définissent les conditions et procédures d'utilisati
 7. « Acheteur rencontré sur la plateforme » : acheteur mis en relation pour la première fois avec le vendeur par un échange de devis au sein du Service (demande de devis ou messages), par un devis envoyé via le Service, ou par une demande de devis transmise via l'annuaire des fabricants non encore inscrits.
 8. « Acheteur propre du vendeur » : acheteur que le vendeur connaissait déjà et avec lequel il commerçait en dehors du Service, pour lequel le vendeur a créé un dossier d'exportation sans échange de devis ni devis au sein du Service.
 9. « Commission de succès » : commission que le vendeur verse à la Société après avoir reçu le paiement d'une transaction conclue avec un acheteur rencontré sur la plateforme (article 6-2).
+10. « Partenaire » : un commissionnaire en douane, transitaire, emballeur export, transporteur terrestre ou conseiller, ou un fournisseur de matières, qu'un vendeur invite ou à qui il envoie un lien de travail ou un courriel de documents afin de lui confier du travail sur son dossier d'exportation (y compris un transitaire choisi par l'acheteur). Il s'agit d'une entreprise qui travaille avec le vendeur ; cela ne signifie pas que cette entreprise ait un lien de partenariat, de sous-traitance ou de garantie avec la Société. Un membre partenaire est un partenaire qui s'est inscrit par le courriel d'invitation d'un vendeur.
 
 ## Article 3 (Entrée en vigueur et modifications)
 1. Les présentes Conditions sont publiées sur l'écran d'inscription et sur le site web et prennent effet lorsque le membre les accepte. Sur demande, la Société envoie une copie par courrier électronique et explique les clauses importantes.
@@ -39,6 +40,8 @@ Les présentes Conditions définissent les conditions et procédures d'utilisati
 
 ## Article 6 (Rôle de la Société)
 La Société fournit une plateforme sur laquelle vendeurs et acheteurs se trouvent et communiquent. **La Société n'est partie à aucun contrat de vente.** La qualité des produits, la livraison, le paiement, les déclarations en douane et le dédouanement relèvent de la responsabilité des parties à la transaction. L'acheteur paie directement le vendeur ; les paiements ne transitent pas par la Société.
+
+Les contrats de transport et d'emballage et les mandats de déclaration d'exportation entre un vendeur et un partenaire sont conclus directement entre le vendeur et le partenaire. La Société n'y est pas partie, ne transporte pas de marchandises, ne dépose pas de déclarations d'exportation et ne garantit pas le travail d'un partenaire. La Société ne reçoit ni ne demande aucune rémunération pour la mise en relation de partenaires, ni des partenaires ni des vendeurs, et ne partage pas les honoraires que perçoivent les partenaires. La commission de succès (article 6-2) est fixée indépendamment du recours ou non à des partenaires. En cas de litige, la Société peut fournir les enregistrements qu'elle détient conformément à la loi.
 
 ## Article 6-2 (Commission de succès)
 1. Les acheteurs utilisent le Service gratuitement. Pour les vendeurs, l'inscription, l'examen d'admission, la publication de produits, les échanges de devis et la gestion des dossiers d'exportation sont également gratuits.
@@ -100,6 +103,8 @@ La Société fournit une plateforme sur laquelle vendeurs et acheteurs se trouve
 - Contourner les restrictions d'accès (robots.txt, pages de blocage, limites de débit et autres mesures similaires)
 Ne sont pas visés la lecture de pages publiques par les moteurs de recherche en vue de les afficher dans les résultats de recherche, ni le téléchargement par les membres de leurs propres enregistrements de transactions. (En vigueur à compter du 8 janvier 2027)
 
+6. Les membres partenaires n'utilisent les informations sur le vendeur et l'acheteur qu'ils découvrent par l'écran de travail et son contenu que pour le travail confié (le fait qu'un transitaire choisi par l'acheteur contacte l'acheteur fait partie de ce travail), ne contactent pas les acheteurs du vendeur à des fins commerciales et informent le vendeur de tout coût ne figurant pas dans le devis avant qu'il ne survienne. Les membres partenaires ne donnent ni ne reçoivent aucune rémunération pour des mises en relation ou des recommandations avec la Société ou d'autres partenaires, et n'acceptent des travaux nécessitant une licence (tels que le classement tarifaire, le calcul des taxes et le conseil douanier au sens de l'article 2 de la loi coréenne sur les commissionnaires en douane agréés (Licensed Customs Brokers Act)) que s'ils détiennent cette licence.
+
 ## Article 12 (Restrictions et résiliation)
 1. Si un membre enfreint les présentes Conditions ou la loi, la Société peut émettre un avertissement, retirer des produits de la publication, suspendre l'utilisation ou résilier l'adhésion. Les produits d'un vendeur suspendu sont masqués aux acheteurs.
 2. La Société notifie au préalable le motif et la durée. En cas d'urgence, notamment de fraude ou de produits illicites, elle peut d'abord appliquer la restriction et en informer sans délai a posteriori.
@@ -133,3 +138,7 @@ L'article 11, paragraphe 5 (interdiction de la collecte automatisée ; interdict
 1. L'article 3, alinéas 2 et 3, est modifié afin que les Conditions prennent effet le jour de leur publication.
 2. Toute date d'entrée en vigueur fixée dans les dispositions complémentaires antérieures à un jour postérieur au 11 décembre 2026 est avancée au 11 décembre 2026, et toutes les dispositions des présentes Conditions s'appliquent à tous les membres à compter du 11 décembre 2026.
 3. Conditions antérieures à la présente modification : https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.fr.md
+
+## Disposition complémentaire (seconde annonce du 11 décembre 2026)
+1. Sont ajoutés l'article 2, point 10, le deuxième alinéa de l'article 6 et l'article 11, point 6. Ils prennent effet le 11 décembre 2026, jour de leur publication.
+2. Conditions antérieures à la présente modification: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.fr.md

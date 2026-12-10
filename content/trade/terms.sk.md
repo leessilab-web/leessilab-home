@@ -15,6 +15,7 @@ Tieto Podmienky upravujú podmienky a postupy používania služby LEESSI LAB (�
 7. „Kupujúci získaný cez platformu“: kupujúci, ktorý bol s predávajúcim prvýkrát spojený prostredníctvom komunikácie o cenovej ponuke v Službe (žiadosť o cenovú ponuku alebo správy), cenovej ponuky zaslanej prostredníctvom Služby alebo žiadosti o cenovú ponuku postúpenej prostredníctvom adresára výrobcov pred registráciou.
 8. „Vlastný kupujúci predávajúceho“: kupujúci, ktorého predávajúci už poznal a s ktorým obchodoval mimo Služby a pre ktorého predávajúci vytvoril vývozný prípad bez komunikácie o cenovej ponuke alebo cenovej ponuky v Službe.
 9. „Provízia za úspešný obchod“: poplatok, ktorý predávajúci platí Spoločnosti po prijatí platby za transakciu s kupujúcim získaným cez platformu (článok 6-2).
+10. „Partner“: colný deklarant, špeditér, exportný balič, vnútroštátny dopravca alebo poradca, alebo dodávateľ materiálu, ktorého predávajúci pozve alebo ktorému pošle pracovný odkaz alebo e-mail s dokumentmi, aby mu zadal prácu v rámci svojho vývozného prípadu (vrátane špeditéra vybraného kupujúcim). Ide o podnik, ktorý spolupracuje s predávajúcim; neznamená to, že tento podnik má so Spoločnosťou akýkoľvek vzťah partnerstva, externého zabezpečenia alebo záruky. Partnerom ako členom je partner, ktorý sa zaregistroval prostredníctvom pozývacieho e-mailu predávajúceho.
 
 ## Článok 3 (Účinnosť a zmeny)
 1. Tieto Podmienky sú zverejnené na registračnej obrazovke a na webovej stránke a nadobúdajú účinnosť, keď s nimi člen vyjadrí súhlas. Na žiadosť Spoločnosť zašle ich kópiu e-mailom a vysvetlí dôležité ustanovenia.
@@ -39,6 +40,8 @@ Tieto Podmienky upravujú podmienky a postupy používania služby LEESSI LAB (�
 
 ## Článok 6 (Úloha Spoločnosti)
 Spoločnosť poskytuje platformu, na ktorej sa predávajúci a kupujúci navzájom vyhľadávajú a komunikujú. **Spoločnosť nie je zmluvnou stranou žiadnej kúpnej zmluvy.** Za kvalitu výrobkov, dodanie, platbu, colné vyhlásenia a colné konanie zodpovedajú obchodujúce strany. Kupujúci platí predávajúcemu priamo; platby neprechádzajú cez Spoločnosť.
+
+Zmluvy o preprave a balení a poverenia na vývozné vyhlásenia medzi predávajúcim a partnerom sa uzatvárajú priamo medzi predávajúcim a partnerom. Spoločnosť nie je ich stranou, neprepravuje tovar ani nepodáva vývozné vyhlásenia a neručí za prácu partnera. Spoločnosť neprijíma ani nežiada žiadny poplatok za sprostredkovanie partnerov ani od partnerov, ani od predávajúcich a nepodieľa sa na poplatkoch, ktoré partneri dostávajú. Provízia za úspešný obchod (článok 6-2) sa určuje bez ohľadu na to, či sa partneri využívajú. Ak vznikne spor, Spoločnosť môže poskytnúť záznamy, ktoré má, v súlade so zákonom.
 
 ## Článok 6-2 (Provízia za úspešný obchod)
 1. Kupujúci používajú Službu bezplatne. Pre predávajúcich je bezplatná aj registrácia, preverenie pri registrácii, uverejňovanie výrobkov, komunikácia o cenových ponukách a správa vývozných prípadov.
@@ -100,6 +103,8 @@ Spoločnosť poskytuje platformu, na ktorej sa predávajúci a kupujúci navzáj
 - Obchádzať obmedzenia prístupu (robots.txt, blokovacie stránky, limity počtu požiadaviek a podobne)
 Toto sa nevzťahuje na vyhľadávače, ktoré čítajú verejné stránky s cieľom zobraziť ich vo výsledkoch vyhľadávania, ani na členov, ktorí si sťahujú vlastné obchodné záznamy. (Účinné od 8. januára 2027)
 
+6. Partneri ako členovia používajú informácie o predávajúcom a kupujúcom, ktoré sa dozvedia z pracovnej obrazovky a jej obsahu, len na zadanú prácu (kontaktovanie kupujúceho špeditérom vybraným kupujúcim je súčasťou tejto práce), nekontaktujú kupujúceho predávajúceho na predajné účely a pred vznikom nákladu, ktorý nie je v cenovej ponuke, o ňom informujú predávajúceho. Partneri ako členovia nedávajú ani neprijímajú so Spoločnosťou ani s inými partnermi žiadny poplatok za odporúčanie alebo sprostredkovanie a prácu vyžadujúcu licenciu (napríklad tarifné zaradenie, výpočet daní a colné poradenstvo podľa článku 2 kórejského zákona o licencovaných colných deklarantoch) prijímajú, len ak túto licenciu majú.
+
 ## Článok 12 (Obmedzenia a ukončenie)
 1. Ak člen poruší tieto Podmienky alebo právne predpisy, Spoločnosť môže udeliť upozornenie, zrušiť zverejnenie výrobkov, pozastaviť používanie alebo ukončiť členstvo. Výrobky predávajúceho s pozastaveným používaním sú pred kupujúcimi skryté.
 2. Spoločnosť vopred oznámi dôvod a dobu trvania. V naliehavých prípadoch, ako sú podvody alebo nezákonné výrobky, môže najprv obmedziť používanie a bezodkladne to dodatočne oznámiť.
@@ -133,3 +138,7 @@ Tieto Podmienky nadobúdajú účinnosť dňa 4. decembra 2026.
 1. Čl. 3 ods. 2 a 3 sa menia tak, aby Podmienky nadobúdali účinnosť dňom ich zverejnenia.
 2. Každý dátum účinnosti určený v skorších dodatkoch na deň po 11. decembri 2026 sa posúva na 11. decembra 2026 a všetky ustanovenia týchto Podmienok sa na všetkých členov uplatňujú od 11. decembra 2026.
 3. Podmienky pred touto zmenou: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.sk.md
+
+## Dodatok (druhé oznámenie z 11. decembra 2026)
+1. Dopĺňajú sa čl. 2 bod 10, druhý odsek čl. 6 a čl. 11 bod 6. Nadobúdajú účinnosť 11. decembra 2026, v deň ich zverejnenia.
+2. Podmienky pred touto zmenou: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.sk.md

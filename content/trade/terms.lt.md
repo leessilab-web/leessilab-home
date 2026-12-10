@@ -15,6 +15,7 @@ Tai korėjiečių kalba parengtų Naudojimosi sąlygų vertimas į lietuvių kal
 7. „Platformoje rastas pirkėjas“ – pirkėjas, su kuriuo pardavėjas pirmą kartą susisiekė per pasiūlymo pokalbį Paslaugoje (pasiūlymo užklausą ar žinutes), per Paslaugoje išsiųstą pasiūlymą arba per pasiūlymo užklausą, perduotą per dar neprisijungusių gamintojų katalogą.
 8. „Pardavėjo nuosavas pirkėjas“ – pirkėjas, kurį pardavėjas jau pažinojo ir su kuriuo prekiavo už Paslaugos ribų ir kuriam pardavėjas sukūrė eksporto bylą be pasiūlymo pokalbio ar pasiūlymo Paslaugoje.
 9. „Sėkmės mokestis“ – mokestis, kurį pardavėjas sumoka Bendrovei, gavęs apmokėjimą už sandorį su platformoje rastu pirkėju (6-2 straipsnis).
+10. „Partneris“ – muitinės tarpininkas, ekspeditorius, eksporto pakuotojas, vidaus vežėjas ar patarėjas arba medžiagų tiekėjas, kurį pardavėjas pakviečia arba kuriam išsiunčia darbo nuorodą ar dokumentų el. laišką, kad pavestų darbą savo eksporto byloje (įskaitant pirkėjo pasirinktą ekspeditorių). Tai reiškia verslą, dirbantį su pardavėju; tai nereiškia, kad tas verslas turi su Bendrove bet kokius partnerystės, užsakomųjų paslaugų ar garantijos santykius. Partneris narys – partneris, užsiregistravęs per pardavėjo kvietimo el. laišką.
 
 ## 3 straipsnis (Galiojimas ir pakeitimai)
 1. Šios Sąlygos skelbiamos registracijos ekrane ir interneto svetainėje ir įsigalioja, kai narys su jomis sutinka. Paprašius Bendrovė el. paštu atsiunčia jų kopiją ir paaiškina svarbias sąlygas.
@@ -39,6 +40,8 @@ Tai korėjiečių kalba parengtų Naudojimosi sąlygų vertimas į lietuvių kal
 
 ## 6 straipsnis (Bendrovės vaidmuo)
 Bendrovė teikia platformą, kurioje pardavėjai ir pirkėjai susiranda vieni kitus ir bendrauja. **Bendrovė nėra jokios pirkimo–pardavimo sutarties šalis.** Už produktų kokybę, pristatymą, mokėjimą, muitinės deklaracijas ir muitinės formalumus atsako prekybos šalys. Pirkėjas moka tiesiogiai pardavėjui; mokėjimai neina per Bendrovę.
+
+Pardavėjo ir partnerio vežimo ir pakavimo sutartis bei eksporto deklaravimo įgaliojimus pardavėjas ir partneris sudaro tiesiogiai. Bendrovė nėra jų šalis, nevežioja krovinių ir nepateikia eksporto deklaracijų, taip pat negarantuoja partnerio darbo. Bendrovė nei iš partnerių, nei iš pardavėjų negauna ir neprašo jokio atlyginimo už partnerių sujungimą ir nedalyvauja dalijantis partnerių gaunamais atlyginimais. Sėkmės mokestis (6-2 straipsnis) nustatomas nepriklausomai nuo to, ar naudojami partneriai. Kilus ginčui, Bendrovė gali pateikti turimus įrašus pagal teisės aktus.
 
 ## 6-2 straipsnis (Sėkmės mokestis)
 1. Pirkėjai Paslauga naudojasi nemokamai. Pardavėjams registracija, prisijungimo patikra, produktų skelbimas, pasiūlymų pokalbiai ir eksporto bylų valdymas taip pat nemokami.
@@ -100,6 +103,8 @@ Bendrovė teikia platformą, kurioje pardavėjai ir pirkėjai susiranda vieni ki
 - Apeiti prieigos apribojimus (robots.txt, blokavimo puslapius, užklausų dažnio apribojimus ir pan.)
 Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rodytų paieškos rezultatuose, ir nariams, atsisiunčiantiems savo pačių prekybos įrašus. (Galioja nuo 2027-01-08)
 
+6. Partneriai nariai iš darbo ekrano ir jo turinio sužinotą pardavėjo ir pirkėjo informaciją naudoja tik pavestam darbui (pirkėjo pasirinkto ekspeditoriaus ryšys su pirkėju yra to darbo dalis), nesikreipia į pardavėjo pirkėją pardavimo tikslais ir apie bet kokias į pasiūlymą neįtrauktas sąnaudas informuoja pardavėją, prieš joms atsirandant. Partneriai nariai nei duoda, nei gauna jokio atlyginimo už pristatymą ar rekomendaciją su Bendrove ar kitais partneriais ir imasi darbų, kuriems reikalinga licencija (pavyzdžiui, tarifinis klasifikavimas, mokesčių skaičiavimas ir muitinės konsultacijos pagal Korėjos licencijuotų muitinės tarpininkų įstatymo 2 straipsnį), tik jei turi tą licenciją.
+
 ## 12 straipsnis (Apribojimai ir nutraukimas)
 1. Jei narys pažeidžia šias Sąlygas ar įstatymus, Bendrovė gali pareikšti įspėjimą, atšaukti produktų paskelbimą, sustabdyti naudojimąsi arba nutraukti narystę. Sustabdyto pardavėjo produktai slepiami nuo pirkėjų.
 2. Bendrovė iš anksto praneša priežastį ir laikotarpį. Skubiais atvejais, pavyzdžiui, sukčiavimo ar neteisėtų produktų atveju, ji gali pirmiau taikyti apribojimą ir nedelsdama pranešti vėliau.
@@ -133,3 +138,7 @@ Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rod
 1. 3 straipsnio 2 ir 3 dalys keičiamos taip, kad Sąlygos įsigaliotų jų paskelbimo dieną.
 2. Visos ankstesniuose prieduose nustatytos įsigaliojimo dienos, vėlesnės nei 2026-12-11, perkeliamos į 2026-12-11, o visos šių Sąlygų nuostatos visiems nariams taikomos nuo 2026-12-11.
 3. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.lt.md
+
+## Priedas (antras paskelbimas 2026-12-11)
+1. Įtraukiami 2 straipsnio 10 punktas, 6 straipsnio antra pastraipa ir 11 straipsnio 6 punktas. Jie įsigalioja 2026-12-11, paskelbimo dieną.
+2. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.lt.md

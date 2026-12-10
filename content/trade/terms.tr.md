@@ -15,6 +15,7 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 7. "Platformda tanışılan alıcı": Satıcıyla ilk kez Hizmet içindeki bir fiyat teklifi yazışması (fiyat teklifi talebi veya mesajlar), Hizmet üzerinden gönderilen bir fiyat teklifi ya da listelenmemiş üretici rehberi aracılığıyla iletilen bir fiyat teklifi talebi yoluyla bağlantı kuran alıcı.
 8. "Satıcının kendi alıcısı": Satıcının Hizmet dışında zaten tanıdığı ve ticaret yaptığı, Hizmet içinde fiyat teklifi yazışması veya fiyat teklifi olmaksızın satıcının ihracat dosyası oluşturduğu alıcı.
 9. "Başarı ücreti": Satıcının, platformda tanışılan bir alıcıyla yaptığı işlemin ödemesini aldıktan sonra Şirket'e ödediği ücret (Madde 6-2).
+10. "İş ortağı": bir satıcının, kendi ihracat dosyasındaki işi vermek için davet ettiği veya iş bağlantısı ya da belge e-postası gönderdiği gümrük müşaviri, taşıma işleri organizatörü, ihracat paketleyicisi, yurt içi nakliyeci veya danışman ya da malzeme tedarikçisi (alıcının seçtiği taşıma işleri organizatörü dâhil). Satıcıyla birlikte çalışan bir işletmeyi ifade eder; o işletmenin Şirket ile ortaklık, taşeronluk veya garanti ilişkisi olduğu anlamına gelmez. İş ortağı üye, bir satıcının davet e-postası aracılığıyla kaydolan iş ortağıdır.
 
 ## Madde 3 (Yürürlük ve değişiklikler)
 1. Bu Şartlar kayıt ekranında ve web sitesinde yayımlanır ve üye tarafından kabul edildiğinde yürürlüğe girer. Talep hâlinde Şirket, Şartların bir örneğini e-posta ile gönderir ve önemli hükümleri açıklar.
@@ -39,6 +40,8 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 
 ## Madde 6 (Şirket'in rolü)
 Şirket, satıcıların ve alıcıların birbirini bulduğu ve birbiriyle iletişim kurduğu bir platform sağlar. **Şirket, hiçbir satış sözleşmesinin tarafı değildir.** Ürün kalitesi, teslimat, ödeme, gümrük beyannameleri ve gümrük işlemleri ticaret yapan tarafların sorumluluğundadır. Alıcı ödemeyi doğrudan satıcıya yapar; ödemeler Şirket üzerinden geçmez.
+
+Bir satıcı ile bir iş ortağı arasındaki taşıma ve paketleme sözleşmeleri ile ihracat beyanı vekâletleri doğrudan satıcı ile iş ortağı arasında yapılır. Şirket bunların tarafı değildir, mal taşımaz, ihracat beyannamesi vermez ve iş ortağının işini garanti etmez. Şirket, iş ortaklarının bağlanması için ne iş ortaklarından ne de satıcılardan herhangi bir ücret almaz veya talep etmez ve iş ortaklarının aldığı ücretlerden pay almaz. Başarı ücreti (Madde 6-2), iş ortağı kullanılıp kullanılmadığından bağımsız olarak belirlenir. Uyuşmazlık çıkarsa Şirket, elindeki kayıtları kanuna uygun olarak sağlayabilir.
 
 ## Madde 6-2 (Başarı ücreti)
 1. Alıcılar Hizmet'i ücretsiz kullanır. Satıcılar için de kayıt, katılım incelemesi, ürün listeleme, fiyat teklifi yazışmaları ve ihracat dosyası yönetimi ücretsizdir.
@@ -100,6 +103,8 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 - Erişim kısıtlamalarını (robots.txt, engelleme sayfaları, istek hızı sınırları ve benzerleri) dolanmak
 Arama motorlarının kamuya açık sayfaları arama sonuçlarında göstermek amacıyla okuması ve üyelerin kendi ticaret kayıtlarını indirmesi bu kapsamda değildir. (2027-01-08 tarihinden itibaren geçerlidir)
 
+6. İş ortağı üyeler, çalışma ekranından ve içeriğinden öğrendikleri satıcı ve alıcı bilgilerini yalnızca verilen iş için kullanır (alıcının seçtiği taşıma işleri organizatörünün alıcıyla iletişime geçmesi o işin parçasıdır), satıcının alıcısıyla satış amacıyla iletişime geçmez ve teklifte olmayan bir maliyeti ortaya çıkmadan önce satıcıya bildirir. İş ortağı üyeler Şirket veya diğer iş ortaklarıyla tanıtım ya da yönlendirme karşılığında ücret vermez ve almaz, ruhsat gerektiren işleri (Kore Ruhsatlı Gümrük Müşavirleri Kanunu Madde 2 kapsamındaki tarife sınıflandırması, vergi hesaplaması ve gümrük danışmanlığı gibi) yalnızca o ruhsata sahiplerse üstlenir.
+
 ## Madde 12 (Kısıtlamalar ve fesih)
 1. Bir üye bu Şartları veya mevzuatı ihlal ederse Şirket uyarı verebilir, ürünleri yayından kaldırabilir, kullanımı askıya alabilir veya üyeliği sona erdirebilir. Askıya alınan satıcının ürünleri alıcılardan gizlenir.
 2. Şirket, gerekçeyi ve süreyi önceden bildirir. Dolandırıcılık veya yasa dışı ürünler gibi acil durumlarda önce kısıtlama uygulayabilir ve sonradan gecikmeksizin bildirimde bulunabilir.
@@ -133,3 +138,7 @@ Madde 11'in 5. fıkrası (otomatik toplama yasağı; yapay zekâ eğitimi veya r
 1. Şartların yayımlandığı gün yürürlüğe girmesi için 3. maddenin ikinci ve üçüncü fıkraları değiştirilmiştir.
 2. Önceki eklerde 11 Aralık 2026'dan sonraki bir gün olarak belirlenen tüm yürürlük tarihleri 11 Aralık 2026'ya çekilmiştir ve bu Şartların tüm hükümleri 11 Aralık 2026'dan itibaren tüm üyeler için geçerlidir.
 3. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.tr.md
+
+## Ek (2026-12-11 tarihli ikinci duyuru)
+1. Madde 2'ye 10. bent, Madde 6'ya ikinci fıkra ve Madde 11'e 6. fıkra eklenir. Yayımlandıkları gün olan 2026-12-11 tarihinde yürürlüğe girer.
+2. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.tr.md

@@ -15,6 +15,7 @@ I presenti Termini stabiliscono le condizioni e le procedure di utilizzo del ser
 7. "Acquirente conosciuto tramite la piattaforma": acquirente messo in contatto per la prima volta con il venditore tramite una conversazione relativa a un preventivo nel Servizio (richiesta di preventivo o messaggi), un preventivo inviato tramite il Servizio o una richiesta di preventivo trasmessa tramite l'elenco dei produttori non ancora iscritti.
 8. "Acquirente proprio del venditore": acquirente che il venditore già conosceva e con cui intratteneva rapporti commerciali al di fuori del Servizio, per il quale il venditore ha creato una pratica di esportazione senza una conversazione relativa a un preventivo o un preventivo nel Servizio.
 9. "Commissione di successo": la commissione che il venditore paga alla Società dopo aver ricevuto il pagamento per una transazione con un acquirente conosciuto tramite la piattaforma (articolo 6-2).
+10. "Partner": uno spedizioniere doganale, uno spedizioniere, un imballatore per l'esportazione, un autotrasportatore interno o un consulente, oppure un fornitore di materiali, che un venditore invita o a cui invia un link di lavoro o un'e-mail con documenti per affidargli un'attività della propria pratica di esportazione (compreso uno spedizioniere scelto dall'acquirente). Indica un'impresa che lavora con il venditore; non significa che tale impresa abbia con la Società alcun rapporto di partnership, di esternalizzazione o di garanzia. Un membro partner è un partner che si è registrato tramite l'e-mail di invito di un venditore.
 
 ## Articolo 3 (Efficacia e modifiche)
 1. I presenti Termini sono pubblicati nella schermata di registrazione e sul sito web e acquistano efficacia quando il membro li accetta. Su richiesta, la Società invia una copia via e-mail e illustra le clausole rilevanti.
@@ -39,6 +40,8 @@ I presenti Termini stabiliscono le condizioni e le procedure di utilizzo del ser
 
 ## Articolo 6 (Ruolo della Società)
 La Società fornisce una piattaforma in cui venditori e acquirenti si incontrano e comunicano. **La Società non è parte di alcun contratto di compravendita.** La qualità dei prodotti, la consegna, il pagamento, le dichiarazioni doganali e lo sdoganamento sono di responsabilità delle parti contraenti. L'acquirente paga direttamente il venditore; i pagamenti non transitano attraverso la Società.
+
+I contratti di trasporto e di imballaggio e i mandati per le dichiarazioni di esportazione tra un venditore e un partner sono conclusi direttamente tra il venditore e il partner. La Società non ne è parte, non trasporta merci né presenta dichiarazioni di esportazione e non garantisce l'attività di un partner. La Società non riceve né chiede alcun compenso per la messa in contatto dei partner, né dai partner né dai venditori, e non partecipa ai compensi che i partner ricevono. La commissione di successo (articolo 6-2) è stabilita indipendentemente dal fatto che si utilizzino partner. In caso di controversia, la Società può fornire le registrazioni che detiene in conformità alla legge.
 
 ## Articolo 6-2 (Commissione di successo)
 1. Gli acquirenti utilizzano il Servizio gratuitamente. Per i venditori sono altresì gratuite la registrazione, la verifica di ammissione, la pubblicazione dei prodotti, le conversazioni relative ai preventivi e la gestione delle pratiche di esportazione.
@@ -100,6 +103,8 @@ La Società fornisce una piattaforma in cui venditori e acquirenti si incontrano
 - Eludere le restrizioni di accesso (robots.txt, pagine di blocco, limiti di frequenza e simili)
 Quanto sopra non riguarda i motori di ricerca che leggono le pagine pubbliche per mostrarle nei risultati di ricerca, né i membri che scaricano i propri registri commerciali. (In vigore dall'8 gennaio 2027)
 
+6. I membri partner utilizzano le informazioni sul venditore e sull'acquirente di cui vengono a conoscenza dalla schermata di lavoro e dal suo contenuto solo per l'attività affidata (il contatto con l'acquirente da parte di uno spedizioniere scelto dall'acquirente rientra in tale attività), non contattano l'acquirente del venditore a fini commerciali e informano il venditore di qualsiasi costo non incluso nel preventivo prima che si verifichi. I membri partner non danno né ricevono alcun compenso per presentazioni o segnalazioni con la Società o con altri partner, e svolgono attività che richiedono un'abilitazione (come la classificazione tariffaria, il calcolo delle imposte e la consulenza doganale ai sensi dell'articolo 2 della legge coreana sugli spedizionieri doganali abilitati) solo se in possesso di tale abilitazione.
+
 ## Articolo 12 (Restrizioni e risoluzione)
 1. Se un membro viola i presenti Termini o la legge, la Società può emettere un avvertimento, ritirare la pubblicazione dei prodotti, sospendere l'utilizzo o risolvere l'iscrizione. I prodotti di un venditore sospeso sono nascosti agli acquirenti.
 2. La Società comunica preventivamente il motivo e la durata. Nei casi urgenti, quali frodi o prodotti illeciti, può applicare prima la restrizione e darne comunicazione tempestivamente a posteriori.
@@ -133,3 +138,7 @@ L'articolo 11, comma 5 (divieto di raccolta automatizzata; divieto di utilizzo p
 1. L'articolo 3, commi 2 e 3, è modificato in modo che i Termini entrino in vigore il giorno della loro pubblicazione.
 2. Ogni data di entrata in vigore fissata nelle precedenti disposizioni aggiuntive per un giorno successivo all'11 dicembre 2026 è anticipata all'11 dicembre 2026, e tutte le disposizioni dei presenti Termini si applicano a tutti i membri dall'11 dicembre 2026.
 3. Termini precedenti alla presente modifica: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.it.md
+
+## Disposizione aggiuntiva (seconda comunicazione dell'11 dicembre 2026)
+1. Sono aggiunti l'articolo 2, punto 10, il secondo paragrafo dell'articolo 6 e l'articolo 11, punto 6. Entrano in vigore l'11 dicembre 2026, giorno della loro pubblicazione.
+2. Termini precedenti alla presente modifica: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.it.md

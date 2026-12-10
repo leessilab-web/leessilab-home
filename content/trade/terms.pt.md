@@ -15,6 +15,7 @@ Os presentes Termos estabelecem as condições e os procedimentos de utilizaçã
 7. "Comprador conhecido na plataforma": comprador que foi posto em contacto com o vendedor pela primeira vez através de uma conversa de orçamento no Serviço (pedido de orçamento ou mensagens), de um orçamento enviado através do Serviço ou de um pedido de orçamento transmitido através do diretório de fabricantes pré-registo.
 8. "Comprador próprio do vendedor": comprador que o vendedor já conhecia e com quem já negociava fora do Serviço, para o qual o vendedor criou um processo de exportação sem conversa de orçamento nem orçamento no Serviço.
 9. "Comissão de sucesso": a comissão que o vendedor paga à Empresa depois de receber o pagamento de uma transação com um comprador conhecido na plataforma (artigo 6.º-2).
+10. "Parceiro": um despachante aduaneiro, transitário, embalador de exportação, transportador interno ou consultor, ou um fornecedor de materiais, que um vendedor convida ou a quem envia uma ligação de trabalho ou um correio eletrónico com documentos para lhe atribuir trabalho no seu processo de exportação (incluindo um transitário escolhido pelo comprador). Designa uma empresa que trabalha com o vendedor; não significa que essa empresa tenha com a Empresa qualquer relação de parceria, subcontratação ou garantia. Um membro parceiro é um parceiro que se registou através do correio eletrónico de convite de um vendedor.
 
 ## Artigo 3.º (Vigência e alterações)
 1. Os presentes Termos são publicados no ecrã de registo e no sítio web e produzem efeitos quando o membro os aceita. Mediante pedido, a Empresa envia uma cópia por correio eletrónico e explica as cláusulas importantes.
@@ -39,6 +40,8 @@ Os presentes Termos estabelecem as condições e os procedimentos de utilizaçã
 
 ## Artigo 6.º (Papel da Empresa)
 A Empresa disponibiliza uma plataforma onde vendedores e compradores se encontram e comunicam. **A Empresa não é parte em nenhum contrato de compra e venda.** A qualidade dos produtos, a entrega, o pagamento, as declarações aduaneiras e o desalfandegamento são da responsabilidade das partes contratantes. O comprador paga diretamente ao vendedor; os pagamentos não passam pela Empresa.
+
+Os contratos de transporte e de embalagem e os mandatos para declarações de exportação entre um vendedor e um parceiro são celebrados diretamente entre o vendedor e o parceiro. A Empresa não é parte nos mesmos, não transporta mercadorias nem apresenta declarações de exportação e não garante o trabalho de um parceiro. A Empresa não recebe nem pede qualquer remuneração pela ligação de parceiros, nem dos parceiros nem dos vendedores, e não participa nas remunerações que os parceiros recebem. A comissão de sucesso (artigo 6.º-2) é fixada independentemente de serem utilizados parceiros. Em caso de litígio, a Empresa pode fornecer os registos que detém em conformidade com a lei.
 
 ## Artigo 6.º-2 (Comissão de sucesso)
 1. Os compradores utilizam o Serviço gratuitamente. Para os vendedores, o registo, a análise de admissão, a publicação de produtos, as conversas de orçamento e a gestão de processos de exportação são igualmente gratuitos.
@@ -100,6 +103,8 @@ A Empresa disponibiliza uma plataforma onde vendedores e compradores se encontra
 - Contornar as restrições de acesso (robots.txt, páginas de bloqueio, limites de frequência e similares)
 O disposto não abrange os motores de pesquisa que leem páginas públicas para as apresentar nos resultados de pesquisa, nem os membros que descarregam os seus próprios registos comerciais. (Em vigor a partir de 8 de janeiro de 2027)
 
+6. Os membros parceiros utilizam as informações do vendedor e do comprador que conhecem a partir do ecrã de trabalho e do seu conteúdo apenas para o trabalho atribuído (o contacto de um transitário escolhido pelo comprador com o comprador faz parte desse trabalho), não contactam o comprador do vendedor para fins comerciais e informam o vendedor de qualquer custo não constante do orçamento antes de este surgir. Os membros parceiros não dão nem recebem qualquer remuneração por apresentações ou recomendações com a Empresa ou outros parceiros e só aceitam trabalhos que exijam licença (como a classificação pautal, o cálculo de impostos e o aconselhamento aduaneiro nos termos do artigo 2.º da lei coreana dos despachantes aduaneiros licenciados) se possuírem essa licença.
+
 ## Artigo 12.º (Restrições e cessação)
 1. Se um membro violar os presentes Termos ou a lei, a Empresa pode emitir uma advertência, retirar produtos de publicação, suspender a utilização ou fazer cessar a qualidade de membro. Os produtos de um vendedor suspenso ficam ocultos para os compradores.
 2. A Empresa notifica previamente o motivo e o período. Em casos urgentes, como fraude ou produtos ilícitos, pode restringir primeiro e notificar prontamente após o facto.
@@ -133,3 +138,7 @@ O artigo 11.º, n.º 5 (proibição de recolha automatizada; proibição de util
 1. O artigo 3.º, n.os 2 e 3, é alterado para que os Termos entrem em vigor no dia da sua publicação.
 2. Todas as datas de entrada em vigor fixadas nas disposições adicionais anteriores para um dia posterior a 11 de dezembro de 2026 são antecipadas para 11 de dezembro de 2026, e todas as disposições dos presentes Termos aplicam-se a todos os membros a partir de 11 de dezembro de 2026.
 3. Termos anteriores a esta alteração: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.pt.md
+
+## Disposição adicional (segundo anúncio de 11 de dezembro de 2026)
+1. São aditados o artigo 2.º, ponto 10, o segundo parágrafo do artigo 6.º e o artigo 11.º, ponto 6. Entram em vigor em 11 de dezembro de 2026, dia da sua publicação.
+2. Termos anteriores a esta alteração: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.pt.md

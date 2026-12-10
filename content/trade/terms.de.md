@@ -15,6 +15,7 @@ Diese Bedingungen regeln die Voraussetzungen und Verfahren für die Nutzung des 
 7. „Über die Plattform gewonnener Käufer“: ein Käufer, mit dem der Verkäufer erstmals über eine Angebotskonversation im Dienst (Angebotsanfrage oder Nachrichten), ein über den Dienst versandtes Angebot oder eine über das Verzeichnis noch nicht registrierter Hersteller weitergeleitete Angebotsanfrage in Verbindung gebracht wurde.
 8. „Eigener Käufer des Verkäufers“: ein Käufer, den der Verkäufer bereits kannte und mit dem er außerhalb des Dienstes Handel getrieben hat und für den der Verkäufer ohne Angebotskonversation oder Angebot im Dienst einen Exportvorgang angelegt hat.
 9. „Erfolgsprovision“: die Vergütung, die ein Verkäufer dem Unternehmen nach Erhalt der Zahlung für eine Transaktion mit einem über die Plattform gewonnenen Käufer zahlt (Artikel 6-2).
+10. „Partner“: ein Zollagent, Spediteur, Exportverpacker, Binnentransporteur oder Berater oder ein Materiallieferant, den ein Verkäufer einlädt oder dem er einen Arbeitslink oder eine Dokumenten-E-Mail sendet, um Arbeit an seinem Exportvorgang zuzuweisen (einschließlich eines vom Käufer gewählten Spediteurs). Gemeint ist ein Unternehmen, das mit dem Verkäufer zusammenarbeitet; es bedeutet nicht, dass dieses Unternehmen mit dem Unternehmen in einer Partnerschafts-, Auslagerungs- oder Garantiebeziehung steht. Ein Partnermitglied ist ein Partner, der sich über die Einladungs-E-Mail eines Verkäufers registriert hat.
 
 ## Artikel 3 (Wirksamkeit und Änderungen)
 1. Diese Bedingungen werden auf dem Registrierungsbildschirm und auf der Website veröffentlicht und werden wirksam, sobald ein Mitglied ihnen zustimmt. Auf Anfrage sendet das Unternehmen eine Kopie per E-Mail und erläutert die wesentlichen Bestimmungen.
@@ -39,6 +40,8 @@ Diese Bedingungen regeln die Voraussetzungen und Verfahren für die Nutzung des 
 
 ## Artikel 6 (Rolle des Unternehmens)
 Das Unternehmen stellt eine Plattform bereit, auf der Verkäufer und Käufer einander finden und miteinander kommunizieren. **Das Unternehmen ist nicht Partei eines Kaufvertrags.** Produktqualität, Lieferung, Zahlung, Zollanmeldungen und Zollabfertigung liegen in der Verantwortung der Handelsparteien. Der Käufer zahlt direkt an den Verkäufer; Zahlungen laufen nicht über das Unternehmen.
+
+Transport- und Verpackungsverträge sowie Aufträge zur Ausfuhranmeldung zwischen einem Verkäufer und einem Partner werden unmittelbar zwischen dem Verkäufer und dem Partner geschlossen. Das Unternehmen ist nicht deren Partei, befördert keine Waren und gibt keine Ausfuhranmeldungen ab und übernimmt keine Gewähr für die Arbeit eines Partners. Das Unternehmen erhält und verlangt weder von Partnern noch von Verkäufern eine Gebühr für die Vermittlung von Partnern und beteiligt sich nicht an den Gebühren, die Partner erhalten. Die Erfolgsprovision (Artikel 6-2) wird unabhängig davon festgelegt, ob Partner eingesetzt werden. Entsteht ein Streit, kann das Unternehmen die bei ihm vorhandenen Aufzeichnungen im Einklang mit dem Gesetz zur Verfügung stellen.
 
 ## Artikel 6-2 (Erfolgsprovision)
 1. Käufer nutzen den Dienst unentgeltlich. Für Verkäufer sind Registrierung, Aufnahmeprüfung, Produkteinstellung, Angebotskonversationen und die Verwaltung von Exportvorgängen ebenfalls unentgeltlich.
@@ -100,6 +103,8 @@ Das Unternehmen stellt eine Plattform bereit, auf der Verkäufer und Käufer ein
 - Umgehung von Zugriffsbeschränkungen (robots.txt, Sperrseiten, Ratenbegrenzungen und dergleichen)
 Dies gilt nicht für Suchmaschinen, die öffentliche Seiten lesen, um sie in Suchergebnissen anzuzeigen, und nicht für Mitglieder, die ihre eigenen Handelsaufzeichnungen herunterladen. (Gültig ab 8. Januar 2027)
 
+6. Partnermitglieder verwenden die Verkäufer- und Käuferinformationen, die sie über den Arbeitsbildschirm und dessen Inhalt erfahren, nur für die zugewiesene Arbeit (dass ein vom Käufer gewählter Spediteur den Käufer kontaktiert, gehört zu dieser Arbeit), kontaktieren die Käufer des Verkäufers nicht zu Vertriebszwecken und teilen dem Verkäufer jede nicht im Angebot enthaltene Kostenposition mit, bevor sie entsteht. Partnermitglieder geben oder erhalten weder mit dem Unternehmen noch mit anderen Partnern Gebühren für Vermittlungen oder Empfehlungen und übernehmen lizenzpflichtige Arbeiten (wie Zolltarifeinreihung, Steuerberechnung und Zollberatung nach Artikel 2 des koreanischen Gesetzes über zugelassene Zollagenten (Licensed Customs Brokers Act)) nur, wenn sie diese Lizenz besitzen.
+
 ## Artikel 12 (Beschränkungen und Kündigung)
 1. Verstößt ein Mitglied gegen diese Bedingungen oder das Gesetz, kann das Unternehmen eine Verwarnung aussprechen, Produkte von der Veröffentlichung zurückziehen, die Nutzung sperren oder die Mitgliedschaft kündigen. Produkte eines gesperrten Verkäufers werden für Käufer ausgeblendet.
 2. Das Unternehmen teilt den Grund und die Dauer im Voraus mit. In dringenden Fällen wie Betrug oder illegalen Produkten kann es zunächst Beschränkungen verhängen und dies unverzüglich im Nachhinein mitteilen.
@@ -133,3 +138,7 @@ Artikel 11 Absatz 5 (keine automatisierte Erfassung; keine Verwendung für KI-Tr
 1. Artikel 3 Absätze 2 und 3 werden dahin geändert, dass die Bedingungen an dem Tag in Kraft treten, an dem sie veröffentlicht werden.
 2. Jedes in den früheren Nachträgen festgelegte Datum des Inkrafttretens, das nach dem 11. Dezember 2026 liegt, wird auf den 11. Dezember 2026 vorgezogen, und alle Bestimmungen dieser Bedingungen gelten ab dem 11. Dezember 2026 für alle Mitglieder.
 3. Bedingungen vor dieser Änderung: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.de.md
+
+## Nachtrag (zweite Bekanntgabe vom 11. Dezember 2026)
+1. Artikel 2 Nr. 10, der zweite Absatz von Artikel 6 und Artikel 11 Nr. 6 werden hinzugefügt. Sie treten am 11. Dezember 2026, dem Tag ihrer Veröffentlichung, in Kraft.
+2. Bedingungen vor dieser Änderung: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.de.md

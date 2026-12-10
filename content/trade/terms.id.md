@@ -15,6 +15,7 @@ Ketentuan ini mengatur syarat dan prosedur penggunaan layanan LEESSI LAB ("Layan
 7. "Pembeli yang ditemui di platform": pembeli yang pertama kali terhubung dengan penjual melalui percakapan penawaran harga di dalam Layanan (permintaan penawaran harga atau pesan), penawaran harga yang dikirim melalui Layanan, atau permintaan penawaran harga yang diteruskan melalui direktori produsen pra-pendaftaran.
 8. "Pembeli milik penjual sendiri": pembeli yang sudah dikenal penjual dan pernah bertransaksi dengannya di luar Layanan, yang untuknya penjual membuat kasus ekspor tanpa percakapan penawaran harga atau penawaran harga di dalam Layanan.
 9. "Biaya keberhasilan": biaya yang dibayar penjual kepada Perusahaan setelah menerima pembayaran atas transaksi dengan pembeli yang ditemui di platform (Pasal 6-2).
+10. "Mitra": agen bea cukai, forwarder, pengemas ekspor, pengangkut darat atau penasihat, atau pemasok bahan, yang diundang penjual atau kepadanya penjual mengirim tautan kerja atau email dokumen untuk menugaskan pekerjaan pada kasus ekspornya (termasuk forwarder yang dipilih pembeli). Istilah ini berarti usaha yang bekerja dengan penjual; tidak berarti usaha tersebut memiliki hubungan kemitraan, alih daya, atau jaminan dengan Perusahaan. Anggota mitra adalah mitra yang mendaftar melalui email undangan penjual.
 
 ## Pasal 3 (Keberlakuan dan perubahan)
 1. Ketentuan ini dimuat pada layar pendaftaran dan situs web serta mulai berlaku pada saat anggota menyetujuinya. Atas permintaan, Perusahaan mengirimkan salinannya melalui email dan menjelaskan ketentuan-ketentuan penting.
@@ -39,6 +40,8 @@ Ketentuan ini mengatur syarat dan prosedur penggunaan layanan LEESSI LAB ("Layan
 
 ## Pasal 6 (Peran Perusahaan)
 Perusahaan menyediakan platform tempat penjual dan pembeli saling menemukan dan berkomunikasi. **Perusahaan bukan merupakan pihak dalam perjanjian jual beli apa pun.** Kualitas produk, pengiriman, pembayaran, pemberitahuan pabean, dan pengurusan kepabeanan merupakan tanggung jawab para pihak yang bertransaksi. Pembeli membayar langsung kepada penjual; pembayaran tidak melalui Perusahaan.
+
+Kontrak pengangkutan dan pengemasan serta pemberian kuasa untuk pemberitahuan ekspor antara penjual dan mitra dibuat langsung antara penjual dan mitra. Perusahaan bukan pihak di dalamnya, tidak mengangkut barang atau mengajukan pemberitahuan ekspor, dan tidak menjamin pekerjaan mitra. Perusahaan tidak menerima atau meminta biaya apa pun untuk menghubungkan mitra, baik dari mitra maupun dari penjual, dan tidak ikut membagi biaya yang diterima mitra. Biaya keberhasilan (Pasal 6-2) ditetapkan terlepas dari apakah mitra digunakan. Jika terjadi sengketa, Perusahaan dapat memberikan catatan yang dimilikinya sesuai dengan hukum.
 
 ## Pasal 6-2 (Biaya keberhasilan)
 1. Pembeli menggunakan Layanan tanpa biaya. Bagi penjual, pendaftaran akun, peninjauan pendaftaran, pencantuman produk, percakapan penawaran harga, dan pengelolaan kasus ekspor juga tidak dikenakan biaya.
@@ -100,6 +103,8 @@ Perusahaan menyediakan platform tempat penjual dan pembeli saling menemukan dan 
 - Mengakali pembatasan akses (robots.txt, halaman pemblokiran, batas laju permintaan, dan sejenisnya)
 Ketentuan ini tidak mencakup mesin pencari yang membaca halaman publik untuk menampilkannya dalam hasil pencarian, atau anggota yang mengunduh catatan transaksi miliknya sendiri. (Berlaku mulai 2027-01-08)
 
+6. Anggota mitra menggunakan informasi penjual dan pembeli yang mereka ketahui dari layar kerja dan isinya hanya untuk pekerjaan yang ditugaskan (forwarder pilihan pembeli yang menghubungi pembeli termasuk dalam pekerjaan itu), tidak menghubungi pembeli penjual untuk tujuan penjualan, dan memberi tahu penjual tentang biaya apa pun yang tidak ada dalam penawaran sebelum biaya itu timbul. Anggota mitra tidak memberi atau menerima biaya apa pun untuk perkenalan atau rujukan dengan Perusahaan atau mitra lain, dan menerima pekerjaan yang memerlukan izin (seperti klasifikasi tarif, penghitungan pajak, dan konsultasi kepabeanan menurut Pasal 2 Undang-Undang Agen Bea Cukai Berlisensi Korea) hanya jika memiliki izin tersebut.
+
 ## Pasal 12 (Pembatasan dan pengakhiran)
 1. Apabila anggota melanggar Ketentuan ini atau hukum, Perusahaan dapat memberikan peringatan, membatalkan publikasi produk, menangguhkan penggunaan, atau mengakhiri keanggotaan. Produk penjual yang ditangguhkan disembunyikan dari pembeli.
 2. Perusahaan memberitahukan alasan dan jangka waktunya terlebih dahulu. Dalam keadaan mendesak seperti penipuan atau produk ilegal, Perusahaan dapat melakukan pembatasan terlebih dahulu dan memberitahukannya segera setelahnya.
@@ -133,3 +138,7 @@ Pasal 11 angka 5 (larangan pengumpulan otomatis; larangan penggunaan untuk pelat
 1. Pasal 3 ayat 2 dan 3 diubah sehingga Ketentuan mulai berlaku pada hari dimuatnya.
 2. Setiap tanggal berlaku yang ditetapkan dalam adendum sebelumnya untuk hari setelah 2026-12-11 dimajukan menjadi 2026-12-11, dan seluruh ketentuan dalam Ketentuan ini berlaku bagi semua anggota mulai 2026-12-11.
 3. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.id.md
+
+## Adendum (pengumuman kedua pada 2026-12-11)
+1. Pasal 2 ayat 10, paragraf kedua Pasal 6, dan Pasal 11 ayat 6 ditambahkan. Ketentuan tersebut berlaku mulai 2026-12-11, hari dimuatnya.
+2. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.id.md

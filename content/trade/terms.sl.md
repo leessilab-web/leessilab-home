@@ -15,6 +15,7 @@ Ti pogoji določajo pogoje in postopke za uporabo storitve LEESSI LAB (»storite
 7. »Kupec, pridobljen na platformi«: kupec, ki je bil s prodajalcem prvič povezan prek pogovora o ponudbi v storitvi (zahteva za ponudbo ali sporočila), prek ponudbe, poslane prek storitve, ali prek zahteve za ponudbo, posredovane prek imenika proizvajalcev pred vključitvijo.
 8. »Lastni kupec prodajalca«: kupec, ki ga je prodajalec že poznal in z njim posloval zunaj storitve ter za katerega je prodajalec ustvaril izvozni primer brez pogovora o ponudbi ali ponudbe v storitvi.
 9. »Provizija ob uspehu«: pristojbina, ki jo prodajalec plača družbi po prejemu plačila za posel s kupcem, pridobljenim na platformi (člen 6-2).
+10. »Partner«: carinski posrednik, špediter, izvozni pakirnik, notranji prevoznik ali svetovalec ali dobavitelj materiala, ki ga prodajalec povabi ali mu pošlje delovno povezavo ali e-pošto z dokumenti, da mu zaupi delo pri svojem izvoznem primeru (vključno s špediterjem, ki ga je izbral kupec). Pomeni podjetje, ki sodeluje s prodajalcem; ne pomeni, da ima to podjetje z družbo kakršen koli odnos partnerstva, zunanjega izvajanja ali jamstva. Član partner je partner, ki se je registriral prek vabilne e-pošte prodajalca.
 
 ## Člen 3 (Veljavnost in spremembe)
 1. Ti pogoji so objavljeni na zaslonu za registracijo in na spletnem mestu ter začnejo veljati, ko jih član sprejme. Na zahtevo družba pošlje izvod po e-pošti in pojasni pomembne pogoje.
@@ -39,6 +40,8 @@ Ti pogoji določajo pogoje in postopke za uporabo storitve LEESSI LAB (»storite
 
 ## Člen 6 (Vloga družbe)
 Družba zagotavlja platformo, na kateri se prodajalci in kupci najdejo in se sporazumevajo. **Družba ni stranka nobene prodajne pogodbe.** Za kakovost izdelkov, dobavo, plačilo, carinske deklaracije in carinjenje so odgovorne trgovinske stranke. Kupec plača prodajalcu neposredno; plačila ne gredo prek družbe.
+
+Pogodbe o prevozu in pakiranju ter pooblastila za izvozne deklaracije med prodajalcem in partnerjem se sklepajo neposredno med prodajalcem in partnerjem. Družba ni njihova stranka, ne prevaža blaga in ne vlaga izvoznih deklaracij ter ne jamči za delo partnerja. Družba za povezovanje partnerjev ne prejema in ne zahteva nobene pristojbine niti od partnerjev niti od prodajalcev in ne sodeluje pri nadomestilih, ki jih prejemajo partnerji. Provizija ob uspehu (člen 6-2) je določena ne glede na to, ali se partnerji uporabljajo. Če pride do spora, lahko družba v skladu z zakonom posreduje evidence, s katerimi razpolaga.
 
 ## Člen 6-2 (Provizija ob uspehu)
 1. Kupci storitev uporabljajo brezplačno. Za prodajalce so registracija, pregled ob vključitvi, objava izdelkov, pogovori o ponudbah in vodenje izvoznih primerov prav tako brezplačni.
@@ -100,6 +103,8 @@ Družba zagotavlja platformo, na kateri se prodajalci in kupci najdejo in se spo
 - Izogibanje omejitvam dostopa (robots.txt, strani z blokado, omejitve števila zahtev in podobno)
 To ne zajema iskalnikov, ki berejo javne strani, da jih prikažejo med rezultati iskanja, niti članov, ki prenašajo lastne trgovinske evidence. (Velja od 8. januarja 2027)
 
+6. Člani partnerji podatke o prodajalcu in kupcu, ki jih izvedo z delovnega zaslona in iz njegove vsebine, uporabljajo samo za zaupano delo (stik špediterja, ki ga je izbral kupec, s kupcem je del tega dela), ne kontaktirajo kupca prodajalca za prodajne namene in prodajalca obvestijo o vsakem strošku, ki ni v ponudbi, preden nastane. Člani partnerji z družbo ali drugimi partnerji ne dajejo in ne prejemajo nobene pristojbine za priporočila ali napotitve ter prevzemajo dela, ki zahtevajo licenco (kot so tarifna uvrstitev, izračun davkov in carinsko svetovanje po členu 2 korejskega zakona o licenciranih carinskih posrednikih), le, če imajo to licenco.
+
 ## Člen 12 (Omejitve in prenehanje)
 1. Če član krši te pogoje ali zakon, lahko družba izreče opozorilo, umakne objavo izdelkov, začasno ustavi uporabo ali prekine članstvo. Izdelki začasno izključenega prodajalca so kupcem skriti.
 2. Družba razlog in trajanje sporoči vnaprej. V nujnih primerih, kot so goljufije ali nezakoniti izdelki, lahko najprej omeji uporabo in o tem nemudoma obvesti po tem.
@@ -133,3 +138,7 @@ Ti pogoji začnejo veljati 4. decembra 2026.
 1. 2. in 3. odstavek 3. člena se spremenita tako, da pogoji začnejo veljati na dan objave.
 2. Vsi datumi začetka veljavnosti, ki so bili v prejšnjih dodatkih določeni na dan po 11. decembru 2026, se premaknejo na 11. december 2026, vse določbe teh pogojev pa za vse člane veljajo od 11. decembra 2026.
 3. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.sl.md
+
+## Dodatek (drugo obvestilo z dne 11. decembra 2026)
+1. Dodajo se 10. točka 2. člena, drugi odstavek 6. člena in 6. točka 11. člena. Začnejo veljati 11. decembra 2026, na dan objave.
+2. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.sl.md

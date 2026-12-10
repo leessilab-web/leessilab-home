@@ -15,6 +15,7 @@ Dessa villkor anger förutsättningarna och förfarandena för användningen av 
 7. "Köpare som påträffats via plattformen": en köpare som säljaren först kom i kontakt med genom en offertkonversation i Tjänsten (offertförfrågan eller meddelanden), en offert som skickats via Tjänsten eller en offertförfrågan som förmedlats via katalogen över ännu inte anslutna tillverkare.
 8. "Säljarens egen köpare": en köpare som säljaren redan kände och handlade med utanför Tjänsten, och för vilken säljaren har skapat ett exportärende utan offertkonversation eller offert i Tjänsten.
 9. "Framgångsavgift": den avgift som en säljare betalar till Bolaget efter att ha mottagit betalning för en transaktion med en köpare som påträffats via plattformen (artikel 6-2).
+10. ”Partner”: ett tullombud, en speditör, en exportförpackare, en inrikestransportör eller en rådgivare, eller en materialleverantör, som en säljare bjuder in eller skickar en arbetslänk eller ett dokumentmejl till för att ge den ett arbete i sitt exportärende (inklusive en speditör som köparen valt). Det avser ett företag som arbetar med säljaren; det betyder inte att företaget har något partnerskaps-, utlagt- eller garantiförhållande till Bolaget. En partnermedlem är en partner som registrerat sig via en säljares inbjudningsmejl.
 
 ## Artikel 3 (Giltighet och ändringar)
 1. Dessa villkor publiceras på registreringsskärmen och på webbplatsen och träder i kraft när en medlem godkänner dem. På begäran skickar Bolaget en kopia via e-post och förklarar de viktiga villkoren.
@@ -39,6 +40,8 @@ Dessa villkor anger förutsättningarna och förfarandena för användningen av 
 
 ## Artikel 6 (Bolagets roll)
 Bolaget tillhandahåller en plattform där säljare och köpare hittar och kommunicerar med varandra. **Bolaget är inte part i något köpeavtal.** Produktkvalitet, leverans, betalning, tulldeklarationer och tullklarering är handelsparternas ansvar. Köparen betalar direkt till säljaren; betalningar går inte via Bolaget.
+
+Avtal om transport och förpackning och uppdrag att göra exportdeklarationer mellan en säljare och en partner ingås direkt mellan säljaren och partnern. Bolaget är inte part i dem, transporterar inte gods, lämnar inte in exportdeklarationer och garanterar inte en partners arbete. Bolaget tar inte emot eller begär någon avgift för att förmedla partner, varken från partner eller från säljare, och delar inte i de avgifter som partner får. Framgångsavgiften (artikel 6-2) fastställs oavsett om partner används. Om en tvist uppstår kan Bolaget lämna ut de uppgifter det har i enlighet med lagen.
 
 ## Artikel 6-2 (Framgångsavgift)
 1. Köpare använder Tjänsten kostnadsfritt. För säljare är även registrering, antagningsgranskning, produktannonser, offertkonversationer och hantering av exportärenden kostnadsfria.
@@ -100,6 +103,8 @@ Bolaget tillhandahåller en plattform där säljare och köpare hittar och kommu
 - Kringgå åtkomstbegränsningar (robots.txt, blockeringssidor, begränsningar av antalet förfrågningar och liknande)
 Detta omfattar inte sökmotorer som läser offentliga sidor för att visa dem i sökresultat, eller medlemmar som laddar ner sina egna handelsuppgifter. (Gäller från den 8 januari 2027)
 
+6. Partnermedlemmar använder de uppgifter om säljaren och köparen som de får del av på arbetsskärmen och dess innehåll endast för det uppdragna arbetet (att en speditör som köparen valt kontaktar köparen ingår i det arbetet), kontaktar inte säljarens köpare i försäljningssyfte och meddelar säljaren om kostnader som inte ingår i offerten innan de uppstår. Partnermedlemmar ger eller tar inte emot någon avgift för förmedling eller hänvisning med Bolaget eller andra partner, och tar sig an arbete som kräver tillstånd (som tulltaxeklassificering, skatteberäkning och tullrådgivning enligt artikel 2 i den koreanska lagen om auktoriserade tullombud) endast om de har det tillståndet.
+
 ## Artikel 12 (Begränsningar och uppsägning)
 1. Om en medlem bryter mot dessa villkor eller mot lag kan Bolaget utfärda en varning, avpublicera produkter, stänga av användningen eller säga upp medlemskapet. Produkter från en avstängd säljare döljs för köpare.
 2. Bolaget meddelar skälet och perioden i förväg. I brådskande fall, såsom bedrägeri eller olagliga produkter, kan Bolaget först införa begränsningar och skyndsamt meddela detta i efterhand.
@@ -133,3 +138,7 @@ Artikel 11, punkt 5 (ingen automatiserad insamling; ingen användning för AI-tr
 1. Artikel 3 andra och tredje stycket ändras så att villkoren träder i kraft den dag de publiceras.
 2. Varje ikraftträdandedatum som i de tidigare tilläggen anges till en dag efter den 11 december 2026 flyttas fram till den 11 december 2026, och alla bestämmelser i dessa villkor gäller för alla medlemmar från och med den 11 december 2026.
 3. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.sv.md
+
+## Tillägg (andra kungörelsen den 11 december 2026)
+1. Artikel 2 punkt 10, artikel 6 andra stycket och artikel 11 punkt 6 läggs till. De träder i kraft den 11 december 2026, den dag de publiceras.
+2. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.sv.md

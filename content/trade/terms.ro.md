@@ -15,6 +15,7 @@ Prezenții Termeni stabilesc condițiile și procedurile de utilizare a serviciu
 7. „Cumpărător întâlnit pe platformă”: un cumpărător care a fost pus pentru prima dată în legătură cu vânzătorul printr-o conversație privind o ofertă în cadrul Serviciului (solicitare de ofertă sau mesaje), printr-o ofertă trimisă prin Serviciu sau printr-o solicitare de ofertă transmisă prin intermediul registrului producătorilor neînscriși.
 8. „Cumpărător propriu al vânzătorului”: un cumpărător pe care vânzătorul îl cunoștea deja și cu care a efectuat tranzacții în afara Serviciului, pentru care vânzătorul a creat un dosar de export fără o conversație privind o ofertă sau o ofertă în cadrul Serviciului.
 9. „Comision de succes”: comisionul pe care un vânzător îl plătește Companiei după încasarea plății pentru o tranzacție cu un cumpărător întâlnit pe platformă (articolul 6-2).
+10. „Partener”: un comisionar vamal, o casă de expediții, un ambalator pentru export, un transportator intern sau un consultant, ori un furnizor de materiale, pe care un vânzător îl invită sau căruia îi trimite un link de lucru ori un e-mail cu documente pentru a-i încredința o activitate privind dosarul său de export (inclusiv o casă de expediții aleasă de cumpărător). Înseamnă o întreprindere care lucrează cu vânzătorul; nu înseamnă că întreprinderea respectivă are vreo relație de parteneriat, de externalizare sau de garanție cu Compania. Un membru partener este un partener care s-a înregistrat prin e-mailul de invitație al unui vânzător.
 
 ## Articolul 3 (Intrarea în vigoare și modificări)
 1. Prezenții Termeni sunt publicați pe ecranul de înregistrare și pe site-ul web și produc efecte în momentul în care membrul îi acceptă. La cerere, Compania trimite o copie prin e-mail și explică clauzele importante.
@@ -39,6 +40,8 @@ Prezenții Termeni stabilesc condițiile și procedurile de utilizare a serviciu
 
 ## Articolul 6 (Rolul Companiei)
 Compania pune la dispoziție o platformă prin care vânzătorii și cumpărătorii se găsesc și comunică. **Compania nu este parte la niciun contract de vânzare.** Calitatea produselor, livrarea, plata, declarațiile vamale și vămuirea intră în responsabilitatea părților la tranzacție. Cumpărătorul plătește direct vânzătorului; plățile nu trec prin Companie.
+
+Contractele de transport și de ambalare și mandatele pentru declarațiile de export dintre un vânzător și un partener se încheie direct între vânzător și partener. Compania nu este parte la ele, nu transportă mărfuri și nu depune declarații de export și nu garantează activitatea unui partener. Compania nu primește și nu solicită niciun comision pentru punerea în legătură a partenerilor, nici de la parteneri, nici de la vânzători, și nu participă la onorariile pe care le primesc partenerii. Comisionul de succes (articolul 6-2) se stabilește indiferent dacă se folosesc sau nu parteneri. Dacă apare un litigiu, Compania poate furniza evidențele pe care le deține, în conformitate cu legea.
 
 ## Articolul 6-2 (Comisionul de succes)
 1. Cumpărătorii utilizează Serviciul gratuit. Pentru vânzători, înregistrarea, verificarea de admitere, listarea produselor, conversațiile privind ofertele și gestionarea dosarelor de export sunt, de asemenea, gratuite.
@@ -100,6 +103,8 @@ Compania pune la dispoziție o platformă prin care vânzătorii și cumpărăto
 - Eludarea restricțiilor de acces (robots.txt, pagini de blocare, limite de frecvență a solicitărilor și altele asemenea)
 Cele de mai sus nu privesc motoarele de căutare care citesc pagini publice pentru a le afișa în rezultatele căutării și nici membrii care își descarcă propriile evidențe comerciale. (În vigoare de la 8 ianuarie 2027)
 
+6. Membrii parteneri folosesc informațiile despre vânzător și cumpărător pe care le află de pe ecranul de lucru și din conținutul acestuia numai pentru activitatea încredințată (contactarea cumpărătorului de către o casă de expediții aleasă de cumpărător face parte din acea activitate), nu iau legătura cu cumpărătorul vânzătorului în scopuri de vânzare și îl anunță pe vânzător despre orice cost care nu este în ofertă înainte ca acesta să apară. Membrii parteneri nu dau și nu primesc niciun comision pentru recomandări sau trimiteri către Companie sau către alți parteneri și preiau activități care necesită licență (precum clasificarea tarifară, calculul impozitelor și consultanța vamală în sensul articolului 2 din Legea coreeană privind comisionarii vamali autorizați) numai dacă dețin acea licență.
+
 ## Articolul 12 (Restricții și încetare)
 1. Dacă un membru încalcă prezenții Termeni sau legea, Compania poate emite un avertisment, poate retrage produsele de la publicare, poate suspenda utilizarea sau poate înceta calitatea de membru. Produsele unui vânzător suspendat sunt ascunse cumpărătorilor.
 2. Compania notifică în prealabil motivul și durata. În cazuri urgente, cum ar fi frauda sau produsele ilegale, poate aplica mai întâi restricția și notifica fără întârziere ulterior.
@@ -133,3 +138,7 @@ Articolul 11 alineatul 5 (interzicerea colectării automatizate; interzicerea ut
 1. Articolul 3 alineatele (2) și (3) se modifică astfel încât Termenii să intre în vigoare în ziua publicării lor.
 2. Orice dată a intrării în vigoare stabilită în dispozițiile suplimentare anterioare pentru o zi ulterioară datei de 11 decembrie 2026 este devansată la 11 decembrie 2026, iar toate dispozițiile prezenților Termeni se aplică tuturor membrilor începând cu 11 decembrie 2026.
 3. Termenii anteriori acestei modificări: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.ro.md
+
+## Dispoziție suplimentară (a doua anunțare din 11 decembrie 2026)
+1. Se adaugă articolul 2 punctul 10, al doilea alineat al articolului 6 și articolul 11 punctul 6. Acestea intră în vigoare la 11 decembrie 2026, ziua publicării lor.
+2. Termenii anteriori acestei modificări: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.ro.md

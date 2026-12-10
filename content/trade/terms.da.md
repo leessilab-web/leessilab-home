@@ -15,6 +15,7 @@ Disse vilkår fastsætter betingelserne og procedurerne for brug af tjenesten LE
 7. "Køber fundet på platformen": en køber, der første gang blev sat i forbindelse med sælgeren gennem en tilbudssamtale i Tjenesten (tilbudsanmodning eller beskeder), et tilbud sendt gennem Tjenesten eller en tilbudsanmodning videresendt via producentfortegnelsen før optagelse.
 8. "Sælgers egen køber": en køber, som sælgeren allerede kendte og handlede med uden for Tjenesten, og for hvem sælgeren oprettede en eksportsag uden en tilbudssamtale eller et tilbud i Tjenesten.
 9. "Succesgebyr": det gebyr, en sælger betaler til Virksomheden, efter at sælgeren har modtaget betaling for en transaktion med en køber fundet på platformen (artikel 6-2).
+10. „Partner“: en toldklarerer, speditør, eksportemballør, indenlandsk vognmand eller rådgiver eller en materialeleverandør, som en sælger inviterer eller sender et arbejdslink eller en dokument-e-mail til for at tildele arbejde på sin eksportsag (herunder en speditør valgt af køberen). Det betyder en virksomhed, der arbejder sammen med sælgeren; det betyder ikke, at virksomheden har noget partnerskabs-, outsourcing- eller garantiforhold til Virksomheden. Et partnermedlem er en partner, der har tilmeldt sig via en sælgers invitations-e-mail.
 
 ## Artikel 3 (Gyldighed og ændringer)
 1. Disse vilkår offentliggøres på tilmeldingsskærmen og på webstedet og træder i kraft, når et medlem accepterer dem. På anmodning sender Virksomheden en kopi pr. e-mail og forklarer de væsentlige vilkår.
@@ -39,6 +40,8 @@ Disse vilkår fastsætter betingelserne og procedurerne for brug af tjenesten LE
 
 ## Artikel 6 (Virksomhedens rolle)
 Virksomheden stiller en platform til rådighed, hvor sælgere og købere finder og kommunikerer med hinanden. **Virksomheden er ikke part i nogen salgsaftale.** Produktkvalitet, levering, betaling, toldangivelser og toldbehandling er handelsparternes ansvar. Køberen betaler sælgeren direkte; betalinger går ikke gennem Virksomheden.
+
+Transport- og emballeringsaftaler og fuldmagter til eksportangivelser mellem en sælger og en partner indgås direkte mellem sælgeren og partneren. Virksomheden er ikke part i dem, transporterer ikke varer, indgiver ikke eksportangivelser og garanterer ikke en partners arbejde. Virksomheden modtager eller kræver ikke noget gebyr for at formidle partnere, hverken fra partnere eller sælgere, og deler ikke i de gebyrer, partnerne modtager. Succesgebyret (artikel 6-2) fastsættes uanset, om partnere bruges. Hvis der opstår en tvist, kan Virksomheden udlevere de optegnelser, den har, i overensstemmelse med loven.
 
 ## Artikel 6-2 (Succesgebyr)
 1. Købere bruger Tjenesten gratis. For sælgere er tilmelding, gennemgang ved optagelse, produktopslag, tilbudssamtaler og styring af eksportsager også gratis.
@@ -100,6 +103,8 @@ Virksomheden stiller en platform til rådighed, hvor sælgere og købere finder 
 - Omgå adgangsbegrænsninger (robots.txt, blokeringssider, hastighedsbegrænsninger og lignende)
 Dette omfatter ikke søgemaskiner, der læser offentlige sider for at vise dem i søgeresultater, eller medlemmer, der downloader deres egne handelsoptegnelser. (Gælder fra den 8. januar 2027)
 
+6. Partnermedlemmer bruger de sælger- og køberoplysninger, de får kendskab til fra arbejdsskærmen og dens indhold, kun til det tildelte arbejde (at en speditør valgt af køberen kontakter køberen, er en del af arbejdet), kontakter ikke sælgerens købere i salgsøjemed og oplyser sælgeren om enhver omkostning, der ikke er i tilbuddet, før den opstår. Partnermedlemmer giver eller modtager ikke gebyrer for introduktioner eller henvisninger med Virksomheden eller andre partnere og påtager sig arbejde, der kræver en licens (såsom toldklassificering, skatteberegning og toldrådgivning efter artikel 2 i den koreanske lov om autoriserede toldklarerere (Licensed Customs Brokers Act)), kun hvis de har den pågældende licens.
+
 ## Artikel 12 (Begrænsninger og opsigelse)
 1. Hvis et medlem overtræder disse vilkår eller loven, kan Virksomheden give en advarsel, afpublicere produkter, suspendere brugen eller opsige medlemskabet. Produkter fra en suspenderet sælger skjules for købere.
 2. Virksomheden meddeler årsagen og perioden på forhånd. I hastende tilfælde, såsom svig eller ulovlige produkter, kan Virksomheden først indføre begrænsninger og straks efterfølgende give meddelelse.
@@ -133,3 +138,7 @@ Artikel 11, stk. 5 (ingen automatiseret indsamling; ingen brug til AI-træning e
 1. Artikel 3, stk. 2 og 3, er ændret, så vilkårene træder i kraft på den dag, de offentliggøres.
 2. Enhver ikrafttrædelsesdato, der i de tidligere tillæg er fastsat til en dag efter den 11. december 2026, fremrykkes til den 11. december 2026, og alle bestemmelser i disse vilkår gælder for alle medlemmer fra den 11. december 2026.
 3. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.da.md
+
+## Tillæg (anden bekendtgørelse den 11. december 2026)
+1. Artikel 2, nr. 10, andet afsnit af artikel 6 og artikel 11, nr. 6, tilføjes. De træder i kraft den 11. december 2026, den dag de offentliggøres.
+2. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.da.md

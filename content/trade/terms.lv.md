@@ -15,6 +15,7 @@
 7. “Platformā satikts pircējs” – pircējs, ar kuru pārdevējs pirmo reizi tika savests kopā ar cenu piedāvājuma sarunas Pakalpojumā (cenu piedāvājuma pieprasījuma vai ziņojumu), ar Pakalpojuma starpniecību nosūtīta cenu piedāvājuma vai ar pirmsreģistrācijas ražotāju kataloga starpniecību nodota cenu piedāvājuma pieprasījuma palīdzību.
 8. “Pārdevēja paša pircējs” – pircējs, kuru pārdevējs jau pazina un ar kuru tirgojās ārpus Pakalpojuma un kuram pārdevējs izveidoja eksporta lietu bez cenu piedāvājuma sarunas vai cenu piedāvājuma Pakalpojumā.
 9. “Komisijas maksa par darījumu” – maksa, ko pārdevējs maksā Uzņēmumam pēc samaksas saņemšanas par darījumu ar platformā satiktu pircēju (6-2. pants).
+10. “Partneris” – muitas brokeris, ekspeditors, eksporta iepakotājs, iekšzemes pārvadātājs vai konsultants, vai materiālu piegādātājs, ko pārdevējs uzaicina vai kuram nosūta darba saiti vai dokumentu e-pastu, lai uzticētu darbu savā eksporta lietā (tostarp pircēja izvēlēts ekspeditors). Tas nozīmē uzņēmumu, kas strādā ar pārdevēju; tas nenozīmē, ka šim uzņēmumam ar Uzņēmumu ir jebkādas partnerības, ārpakalpojuma vai garantijas attiecības. Partneris dalībnieks ir partneris, kas reģistrējies ar pārdevēja uzaicinājuma e-pasta starpniecību.
 
 ## 3. pants (Spēkā esamība un grozījumi)
 1. Šie Noteikumi tiek publicēti reģistrācijas ekrānā un tīmekļa vietnē un stājas spēkā, kad dalībnieks tiem piekrīt. Pēc pieprasījuma Uzņēmums nosūta to kopiju pa e-pastu un izskaidro svarīgākos noteikumus.
@@ -39,6 +40,8 @@
 
 ## 6. pants (Uzņēmuma loma)
 Uzņēmums nodrošina platformu, kurā pārdevēji un pircēji atrod viens otru un sazinās. **Uzņēmums nav neviena pirkuma līguma puse.** Par produktu kvalitāti, piegādi, samaksu, muitas deklarācijām un muitošanu atbild tirdzniecības puses. Pircējs maksā pārdevējam tieši; maksājumi neiet caur Uzņēmumu.
+
+Pārvadājumu un iepakošanas līgumus un eksporta deklarēšanas pilnvarojumus starp pārdevēju un partneri slēdz tieši pārdevējs un partneris. Uzņēmums nav to puse, neved kravas un neiesniedz eksporta deklarācijas, kā arī negarantē partnera darbu. Uzņēmums par partneru savešanu nesaņem un neprasa nekādu maksu ne no partneriem, ne no pārdevējiem un nepiedalās partneru saņemto maksu sadalē. Komisijas maksa par darījumu (6-2. pants) tiek noteikta neatkarīgi no tā, vai tiek izmantoti partneri. Strīda gadījumā Uzņēmums var sniegt savā rīcībā esošos ierakstus saskaņā ar tiesību aktiem.
 
 ## 6-2. pants (Komisijas maksa par darījumu)
 1. Pircēji Pakalpojumu izmanto bez maksas. Arī pārdevējiem reģistrācija, pievienošanās pārbaude, produktu publicēšana, cenu piedāvājumu sarunas un eksporta lietu pārvaldība ir bez maksas.
@@ -100,6 +103,8 @@ Uzņēmums nodrošina platformu, kurā pārdevēji un pircēji atrod viens otru 
 - Apiet piekļuves ierobežojumus (robots.txt, bloķēšanas lapas, pieprasījumu biežuma ierobežojumus u. tml.)
 Tas neattiecas uz meklētājprogrammām, kas nolasa publiskas lapas, lai tās parādītu meklēšanas rezultātos, un uz dalībniekiem, kas lejupielādē paši savus tirdzniecības ierakstus. (Spēkā no 2027-01-08)
 
+6. Partneri dalībnieki darba ekrānā un tā saturā uzzināto pārdevēja un pircēja informāciju izmanto tikai uzticētajam darbam (pircēja izvēlēta ekspeditora sazināšanās ar pircēju ir daļa no šī darba), nesazinās ar pārdevēja pircēju pārdošanas nolūkos un pirms izmaksu rašanās informē pārdevēju par jebkurām izmaksām, kas nav iekļautas piedāvājumā. Partneri dalībnieki nedod un nesaņem nekādu atlīdzību par iepazīstināšanu vai ieteikšanu ar Uzņēmumu vai citiem partneriem un uzņemas darbus, kuriem nepieciešama licence (piemēram, tarifu klasifikācija, nodokļu aprēķins un muitas konsultācijas saskaņā ar Korejas licencēto muitas brokeru likuma 2. pantu), tikai tad, ja viņiem ir šī licence.
+
 ## 12. pants (Ierobežojumi un izbeigšana)
 1. Ja dalībnieks pārkāpj šos Noteikumus vai likumu, Uzņēmums var izteikt brīdinājumu, atcelt produktu publicēšanu, apturēt lietošanu vai izbeigt dalību. Apturēta pārdevēja produkti tiek paslēpti no pircējiem.
 2. Uzņēmums iepriekš paziņo iemeslu un termiņu. Steidzamos gadījumos, piemēram, krāpšanas vai nelikumīgu produktu gadījumā, tas var vispirms piemērot ierobežojumu un nekavējoties paziņot pēc tam.
@@ -133,3 +138,7 @@ Tas neattiecas uz meklētājprogrammām, kas nolasa publiskas lapas, lai tās pa
 1. Noteikumu 3. panta 2. un 3. daļa tiek grozīta tā, lai Noteikumi stātos spēkā to publicēšanas dienā.
 2. Visi iepriekšējos papildinājumos noteiktie spēkā stāšanās datumi, kas ir vēlāki par 2026-12-11, tiek pārcelti uz 2026-12-11, un visi šo Noteikumu noteikumi attiecas uz visiem dalībniekiem no 2026-12-11.
 3. Noteikumi pirms šiem grozījumiem: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.lv.md
+
+## Papildinājums (otrais paziņojums 2026-12-11)
+1. Tiek pievienots 2. panta 10. punkts, 6. panta otrā daļa un 11. panta 6. punkts. Tie stājas spēkā 2026-12-11, to publicēšanas dienā.
+2. Noteikumi pirms šiem grozījumiem: https://github.com/leessilab-web/leessilab-home/blob/57a08b5/content/trade/terms.lv.md
