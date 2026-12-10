@@ -18,8 +18,8 @@ Diese Bedingungen regeln die Voraussetzungen und Verfahren für die Nutzung des 
 
 ## Artikel 3 (Wirksamkeit und Änderungen)
 1. Diese Bedingungen werden auf dem Registrierungsbildschirm und auf der Website veröffentlicht und werden wirksam, sobald ein Mitglied ihnen zustimmt. Auf Anfrage sendet das Unternehmen eine Kopie per E-Mail und erläutert die wesentlichen Bestimmungen.
-2. Bei Änderungen der Bedingungen gibt das Unternehmen die Änderungen und das Datum des Inkrafttretens 7 Tage im Voraus bekannt (30 Tage, wenn die Änderung für Mitglieder nachteilig ist). Nachteilige Änderungen werden zusätzlich per E-Mail mitgeteilt.
-3. Ein Mitglied, das den geänderten Bedingungen nicht zustimmt, kann sein Konto vor dem Datum des Inkrafttretens schließen.
+2. Bei Änderungen der Bedingungen treten die geänderten Bedingungen an dem Tag in Kraft, an dem sie in der App und auf der Website veröffentlicht werden, und das Unternehmen informiert die Mitglieder per E-Mail über die Änderungen.
+3. Ein Mitglied, das den geänderten Bedingungen nicht zustimmt, kann sein Konto jederzeit schließen.
 4. Das Unternehmen speichert die Fassung (Datum der Bekanntgabe) der Bedingungen, denen ein Mitglied bei der Registrierung zugestimmt hat, und der Datenschutzerklärung, die ihm dabei angezeigt wurde, sowie den Zeitpunkt.
 
 ## Artikel 4 (Registrierung)
@@ -128,3 +128,8 @@ Artikel 11 Absatz 5 (keine automatisierte Erfassung; keine Verwendung für KI-Tr
 2. Für Verkäufer, die sich vor dem in Absatz 1 genannten Datum des Inkrafttretens registriert haben, wird für Transaktionen, bei denen die vollständige Zahlung des Käufers vor diesem Datum eingegangen ist, keine Erfolgsprovision erhoben. Für Käufer, mit denen die erste Verbindung vor diesem Datum zustande kam, werden die 12 Monate nach Artikel 6-3 ab diesem Datum berechnet.
 3. Die übrigen diesmal geänderten Bestimmungen (Artikel 3 Absatz 4, Artikel 4 Absätze 2 und 4, Artikel 5, Artikel 6, Artikel 9-2, Artikel 10 und Artikel 12 Absatz 4) treten am 17. Dezember 2026 in Kraft.
 4. Bedingungen vor dieser Änderung: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.de.md
+
+## Nachtrag (bekannt gegeben am 11. Dezember 2026)
+1. Artikel 3 Absätze 2 und 3 werden dahin geändert, dass die Bedingungen an dem Tag in Kraft treten, an dem sie veröffentlicht werden.
+2. Jedes in den früheren Nachträgen festgelegte Datum des Inkrafttretens, das nach dem 11. Dezember 2026 liegt, wird auf den 11. Dezember 2026 vorgezogen, und alle Bestimmungen dieser Bedingungen gelten ab dem 11. Dezember 2026 für alle Mitglieder.
+3. Bedingungen vor dieser Änderung: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.de.md

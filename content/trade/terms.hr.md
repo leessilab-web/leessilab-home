@@ -18,8 +18,8 @@ Ovim se Uvjetima utvrđuju uvjeti i postupci korištenja usluge LEESSI LAB („U
 
 ## Članak 3. (Učinak i izmjene)
 1. Ovi su Uvjeti objavljeni na zaslonu za registraciju i na internetskoj stranici te stupaju na snagu kada ih član prihvati. Na zahtjev Društvo e-poštom šalje primjerak i objašnjava važne odredbe.
-2. Pri izmjeni Uvjeta Društvo objavljuje izmjene i datum stupanja na snagu 7 dana unaprijed (30 dana ako je izmjena nepovoljna za članove). Nepovoljne izmjene šalju se i e-poštom.
-3. Član koji ne prihvaća izmijenjene Uvjete može zatvoriti svoj račun prije datuma stupanja na snagu.
+2. Pri izmjeni Uvjeta izmijenjeni Uvjeti stupaju na snagu na dan objave u aplikaciji i na internetskoj stranici, a Društvo e-poštom obavještava članove o izmjenama.
+3. Član koji ne prihvaća izmijenjene Uvjete može zatvoriti svoj račun u bilo kojem trenutku.
 4. Društvo evidentira verziju (datum objave) Uvjeta koje je član prihvatio i Politike privatnosti koja mu je prikazana pri registraciji te vrijeme prihvaćanja.
 
 ## Članak 4. (Registracija)
@@ -128,3 +128,8 @@ Ovi Uvjeti stupaju na snagu 4. prosinca 2026.
 2. Za prodavatelje koji su se registrirali prije datuma stupanja na snagu iz stavka 1. naknada za uspjeh ne naplaćuje se za transakcije za koje je puni iznos plaćanja od kupca primljen prije tog datuma. Za kupce s kojima je prvo povezivanje ostvareno prije tog datuma, razdoblje od 12 mjeseci iz članka 6-3. računa se od tog datuma.
 3. Ostale odredbe izmijenjene ovom prilikom (članak 3. stavak 4., članak 4. stavci 2. i 4., članak 5., članak 6., članak 9-2., članak 10. i članak 12. stavak 4.) stupaju na snagu 17. prosinca 2026.
 4. Uvjeti prije ove izmjene: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.hr.md
+
+## Dodatak (objavljen 11. prosinca 2026.)
+1. Članak 3. stavci 2. i 3. mijenjaju se tako da Uvjeti stupaju na snagu na dan objave.
+2. Svaki datum stupanja na snagu određen u ranijim dodacima za dan nakon 11. prosinca 2026. pomiče se na 11. prosinca 2026., a sve odredbe ovih Uvjeta primjenjuju se na sve članove od 11. prosinca 2026.
+3. Uvjeti prije ove izmjene: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.hr.md

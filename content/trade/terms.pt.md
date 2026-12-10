@@ -18,8 +18,8 @@ Os presentes Termos estabelecem as condições e os procedimentos de utilizaçã
 
 ## Artigo 3.º (Vigência e alterações)
 1. Os presentes Termos são publicados no ecrã de registo e no sítio web e produzem efeitos quando o membro os aceita. Mediante pedido, a Empresa envia uma cópia por correio eletrónico e explica as cláusulas importantes.
-2. Quando os Termos forem alterados, a Empresa anuncia as alterações e a data de entrada em vigor com 7 dias de antecedência (30 dias se a alteração for desfavorável aos membros). As alterações desfavoráveis são também enviadas por correio eletrónico.
-3. O membro que não aceite os Termos alterados pode encerrar a sua conta antes da data de entrada em vigor.
+2. Quando os Termos forem alterados, os Termos alterados entram em vigor no dia em que forem publicados na aplicação e no sítio web, e a Empresa informa os membros das alterações por correio eletrónico.
+3. O membro que não aceite os Termos alterados pode encerrar a sua conta a qualquer momento.
 4. A Empresa regista a versão (data de anúncio) dos Termos que o membro aceitou e da Política de Privacidade que lhe foi apresentada no registo, bem como o momento em que tal ocorreu.
 
 ## Artigo 4.º (Registo)
@@ -128,3 +128,8 @@ O artigo 11.º, n.º 5 (proibição de recolha automatizada; proibição de util
 2. Para os vendedores registados antes da data de entrada em vigor referida no n.º 1, não é cobrada comissão de sucesso sobre as transações cujo pagamento integral pelo comprador tenha sido recebido antes dessa data. Para os compradores com quem o primeiro contacto ocorreu antes dessa data, os 12 meses previstos no artigo 6.º-3 contam-se a partir dessa data.
 3. As restantes disposições alteradas nesta ocasião (artigo 3.º, n.º 4, artigo 4.º, n.os 2 e 4, artigo 5.º, artigo 6.º, artigo 9.º-2, artigo 10.º e artigo 12.º, n.º 4) entram em vigor em 17 de dezembro de 2026.
 4. Termos anteriores a esta alteração: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.pt.md
+
+## Disposição adicional (anunciada em 11 de dezembro de 2026)
+1. O artigo 3.º, n.os 2 e 3, é alterado para que os Termos entrem em vigor no dia da sua publicação.
+2. Todas as datas de entrada em vigor fixadas nas disposições adicionais anteriores para um dia posterior a 11 de dezembro de 2026 são antecipadas para 11 de dezembro de 2026, e todas as disposições dos presentes Termos aplicam-se a todos os membros a partir de 11 de dezembro de 2026.
+3. Termos anteriores a esta alteração: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.pt.md

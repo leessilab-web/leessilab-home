@@ -18,8 +18,8 @@ Deze Voorwaarden regelen de voorwaarden en procedures voor het gebruik van de di
 
 ## Artikel 3 (Werking en wijzigingen)
 1. Deze Voorwaarden worden op het registratiescherm en op de website gepubliceerd en treden in werking zodra een lid ermee instemt. Op verzoek stuurt de Onderneming een exemplaar per e-mail en licht zij de belangrijke bepalingen toe.
-2. Bij wijziging van de Voorwaarden maakt de Onderneming de wijzigingen en de ingangsdatum 7 dagen van tevoren bekend (30 dagen indien de wijziging nadelig is voor leden). Nadelige wijzigingen worden tevens per e-mail meegedeeld.
-3. Een lid dat niet instemt met de gewijzigde Voorwaarden, kan zijn account vóór de ingangsdatum opheffen.
+2. Bij wijziging van de Voorwaarden treden de gewijzigde Voorwaarden in werking op de dag waarop zij in de app en op de website worden gepubliceerd, en de Onderneming informeert de leden per e-mail over de wijzigingen.
+3. Een lid dat niet instemt met de gewijzigde Voorwaarden, kan zijn account op elk moment opheffen.
 4. De Onderneming legt vast welke versie (datum van bekendmaking) van de Voorwaarden een lid heeft aanvaard en welke versie van het Privacybeleid hem bij de registratie is getoond, alsmede het tijdstip.
 
 ## Artikel 4 (Registratie)
@@ -128,3 +128,8 @@ Artikel 11, lid 5 (geen geautomatiseerde verzameling; geen gebruik voor AI-train
 2. Voor verkopers die zich vóór de in lid 1 genoemde ingangsdatum hebben geregistreerd, wordt geen succesvergoeding in rekening gebracht voor transacties waarvoor de volledige betaling van de koper vóór die datum is ontvangen. Voor kopers met wie vóór die datum voor het eerst contact is gelegd, worden de 12 maanden van artikel 6-3 vanaf die datum gerekend.
 3. De overige bij deze wijziging gewijzigde bepalingen (artikel 3, lid 4, artikel 4, leden 2 en 4, artikel 5, artikel 6, artikel 9-2, artikel 10 en artikel 12, lid 4) treden in werking op 17 december 2026.
 4. Voorwaarden vóór deze wijziging: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.nl.md
+
+## Addendum (bekendgemaakt op 11 december 2026)
+1. Artikel 3, lid 2 en 3, wordt gewijzigd zodat de Voorwaarden in werking treden op de dag van publicatie.
+2. Elke in de eerdere addenda vastgestelde ingangsdatum die na 11 december 2026 ligt, wordt vervroegd naar 11 december 2026, en alle bepalingen van deze Voorwaarden zijn vanaf 11 december 2026 van toepassing op alle leden.
+3. Voorwaarden vóór deze wijziging: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.nl.md

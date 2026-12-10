@@ -18,8 +18,8 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 
 ## Madde 3 (Yürürlük ve değişiklikler)
 1. Bu Şartlar kayıt ekranında ve web sitesinde yayımlanır ve üye tarafından kabul edildiğinde yürürlüğe girer. Talep hâlinde Şirket, Şartların bir örneğini e-posta ile gönderir ve önemli hükümleri açıklar.
-2. Şartlar değiştiğinde Şirket, değişiklikleri ve yürürlük tarihini 7 gün önceden (değişiklik üyelerin aleyhine ise 30 gün önceden) duyurur. Aleyhe değişiklikler ayrıca e-posta ile de bildirilir.
-3. Değişen Şartları kabul etmeyen üye, yürürlük tarihinden önce hesabını kapatabilir.
+2. Şartlar değiştiğinde değişen Şartlar, uygulamada ve web sitesinde yayımlandıkları gün yürürlüğe girer ve Şirket, değişiklikleri üyelere e-posta ile bildirir.
+3. Değişen Şartları kabul etmeyen üye, hesabını istediği zaman kapatabilir.
 4. Şirket, üyenin kayıt sırasında kabul ettiği Şartların ve kendisine gösterilen Gizlilik Politikası'nın sürümünü (duyuru tarihi) ve zamanını kaydeder.
 
 ## Madde 4 (Kayıt)
@@ -128,3 +128,8 @@ Madde 11'in 5. fıkrası (otomatik toplama yasağı; yapay zekâ eğitimi veya r
 2. 1. fıkradaki yürürlük tarihinden önce kaydolan satıcılar için, alıcıdan tam ödemenin bu tarihten önce alındığı işlemlerden başarı ücreti alınmaz. Bu tarihten önce ilk bağlantı kurulan alıcılar için Madde 6-3'teki 12 ay bu tarihten itibaren hesaplanır.
 3. Bu kez değiştirilen diğer hükümler (Madde 3(4), Madde 4(2) ve (4), Madde 5, Madde 6, Madde 9-2, Madde 10 ve Madde 12(4)) 2026-12-17 tarihinde yürürlüğe girer.
 4. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.tr.md
+
+## Ek (2026-12-11 tarihinde duyurulmuştur)
+1. Şartların yayımlandığı gün yürürlüğe girmesi için 3. maddenin ikinci ve üçüncü fıkraları değiştirilmiştir.
+2. Önceki eklerde 11 Aralık 2026'dan sonraki bir gün olarak belirlenen tüm yürürlük tarihleri 11 Aralık 2026'ya çekilmiştir ve bu Şartların tüm hükümleri 11 Aralık 2026'dan itibaren tüm üyeler için geçerlidir.
+3. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.tr.md

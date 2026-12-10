@@ -18,8 +18,8 @@ Los presentes Términos establecen las condiciones y procedimientos de uso del s
 
 ## Artículo 3 (Vigencia y modificaciones)
 1. Los presentes Términos se publican en la pantalla de registro y en el sitio web, y entran en vigor cuando el miembro los acepta. A solicitud del miembro, la Empresa envía una copia por correo electrónico y explica las cláusulas importantes.
-2. Cuando se modifiquen los Términos, la Empresa anunciará las modificaciones y su fecha de entrada en vigor con 7 días de antelación (30 días si la modificación es desfavorable para los miembros). Las modificaciones desfavorables se comunican también por correo electrónico.
-3. El miembro que no acepte los Términos modificados podrá cerrar su cuenta antes de la fecha de entrada en vigor.
+2. Cuando se modifiquen los Términos, los Términos modificados entrarán en vigor el día en que se publiquen en la aplicación y en el sitio web, y la Empresa comunicará las modificaciones a los miembros por correo electrónico.
+3. El miembro que no acepte los Términos modificados podrá cerrar su cuenta en cualquier momento.
 4. La Empresa registra la versión (fecha de anuncio) de los Términos que el miembro aceptó y de la Política de Privacidad que se le mostró al registrarse, así como la fecha y hora.
 
 ## Artículo 4 (Registro)
@@ -128,3 +128,8 @@ El artículo 11, apartado 5 (prohibición de la recopilación automatizada; proh
 2. A los vendedores registrados antes de la fecha de entrada en vigor del apartado 1 no se les cobra comisión de éxito por las transacciones cuyo pago íntegro por parte del comprador se haya recibido antes de dicha fecha. Para los compradores con los que se entró en contacto por primera vez antes de dicha fecha, los 12 meses del artículo 6-3 se computan a partir de dicha fecha.
 3. Las demás disposiciones modificadas en esta ocasión (artículo 3, apartado 4; artículo 4, apartados 2 y 4; artículo 5; artículo 6; artículo 9-2; artículo 10 y artículo 12, apartado 4) entran en vigor el 17 de diciembre de 2026.
 4. Términos anteriores a esta modificación: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md
+
+## Disposición adicional (anunciada el 11 de diciembre de 2026)
+1. Se modifican los apartados 2 y 3 del artículo 3 para que los Términos entren en vigor el día en que se publiquen.
+2. Toda fecha de entrada en vigor fijada en las disposiciones adicionales anteriores para un día posterior al 11 de diciembre de 2026 se adelanta al 11 de diciembre de 2026, y todas las disposiciones de estos Términos se aplican a todos los miembros desde el 11 de diciembre de 2026.
+3. Términos anteriores a esta modificación: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.es.md

@@ -18,8 +18,8 @@ Ketentuan ini mengatur syarat dan prosedur penggunaan layanan LEESSI LAB ("Layan
 
 ## Pasal 3 (Keberlakuan dan perubahan)
 1. Ketentuan ini dimuat pada layar pendaftaran dan situs web serta mulai berlaku pada saat anggota menyetujuinya. Atas permintaan, Perusahaan mengirimkan salinannya melalui email dan menjelaskan ketentuan-ketentuan penting.
-2. Apabila Ketentuan berubah, Perusahaan mengumumkan perubahan dan tanggal berlakunya 7 hari sebelumnya (30 hari sebelumnya apabila perubahan merugikan anggota). Perubahan yang merugikan juga dikirimkan melalui email.
-3. Anggota yang tidak menyetujui Ketentuan yang telah diubah dapat menutup akunnya sebelum tanggal berlakunya.
+2. Apabila Ketentuan berubah, Ketentuan yang diubah mulai berlaku pada hari Ketentuan tersebut dimuat di aplikasi dan situs web, dan Perusahaan memberi tahu anggota mengenai perubahan tersebut melalui email.
+3. Anggota yang tidak menyetujui Ketentuan yang telah diubah dapat menutup akunnya kapan saja.
 4. Perusahaan mencatat versi (tanggal pengumuman) Ketentuan yang disetujui anggota dan Kebijakan Privasi yang ditunjukkan kepadanya saat pendaftaran, beserta waktunya.
 
 ## Pasal 4 (Pendaftaran)
@@ -128,3 +128,8 @@ Pasal 11 angka 5 (larangan pengumpulan otomatis; larangan penggunaan untuk pelat
 2. Bagi penjual yang mendaftar sebelum tanggal berlaku dalam angka 1, biaya keberhasilan tidak dikenakan atas transaksi yang pembayaran penuhnya dari pembeli telah diterima sebelum tanggal tersebut. Bagi pembeli yang pertama kali terhubung sebelum tanggal tersebut, jangka waktu 12 bulan dalam Pasal 6-3 dihitung sejak tanggal tersebut.
 3. Ketentuan lain yang diubah kali ini (Pasal 3 angka 4, Pasal 4 angka 2 dan 4, Pasal 5, Pasal 6, Pasal 9-2, Pasal 10, dan Pasal 12 angka 4) mulai berlaku pada 2026-12-17.
 4. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.id.md
+
+## Adendum (diumumkan pada 2026-12-11)
+1. Pasal 3 ayat 2 dan 3 diubah sehingga Ketentuan mulai berlaku pada hari dimuatnya.
+2. Setiap tanggal berlaku yang ditetapkan dalam adendum sebelumnya untuk hari setelah 2026-12-11 dimajukan menjadi 2026-12-11, dan seluruh ketentuan dalam Ketentuan ini berlaku bagi semua anggota mulai 2026-12-11.
+3. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.id.md

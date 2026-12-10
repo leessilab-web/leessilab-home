@@ -18,8 +18,8 @@ Tieto Podmienky upravujú podmienky a postupy používania služby LEESSI LAB (�
 
 ## Článok 3 (Účinnosť a zmeny)
 1. Tieto Podmienky sú zverejnené na registračnej obrazovke a na webovej stránke a nadobúdajú účinnosť, keď s nimi člen vyjadrí súhlas. Na žiadosť Spoločnosť zašle ich kópiu e-mailom a vysvetlí dôležité ustanovenia.
-2. Pri zmene Podmienok Spoločnosť oznámi zmeny a dátum ich účinnosti 7 dní vopred (30 dní, ak je zmena pre členov nevýhodná). Nevýhodné zmeny sa zasielajú aj e-mailom.
-3. Člen, ktorý so zmenenými Podmienkami nesúhlasí, môže pred dátumom ich účinnosti zrušiť svoj účet.
+2. Pri zmene Podmienok nadobúdajú zmenené Podmienky účinnosť dňom ich zverejnenia v aplikácii a na webovej stránke a Spoločnosť informuje členov o zmenách e-mailom.
+3. Člen, ktorý so zmenenými Podmienkami nesúhlasí, môže svoj účet zrušiť kedykoľvek.
 4. Spoločnosť zaznamenáva verziu (dátum oznámenia) Podmienok, s ktorými člen pri registrácii súhlasil, a Zásad ochrany osobných údajov, ktoré mu boli zobrazené, ako aj čas.
 
 ## Článok 4 (Registrácia)
@@ -128,3 +128,8 @@ Tieto Podmienky nadobúdajú účinnosť dňa 4. decembra 2026.
 2. Predávajúcim, ktorí sa zaregistrovali pred dátumom účinnosti podľa odseku 1, sa provízia za úspešný obchod neúčtuje za transakcie, za ktoré bola úplná platba od kupujúceho prijatá pred týmto dátumom. Pri kupujúcich, s ktorými došlo k prvému spojeniu pred týmto dátumom, sa 12 mesiacov podľa článku 6-3 počíta od tohto dátumu.
 3. Ostatné ustanovenia zmenené touto zmenou (článok 3 ods. 4, článok 4 ods. 2 a 4, článok 5, článok 6, článok 9-2, článok 10 a článok 12 ods. 4) nadobúdajú účinnosť dňa 17. decembra 2026.
 4. Podmienky pred touto zmenou: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sk.md
+
+## Dodatok (oznámené dňa 11. decembra 2026)
+1. Čl. 3 ods. 2 a 3 sa menia tak, aby Podmienky nadobúdali účinnosť dňom ich zverejnenia.
+2. Každý dátum účinnosti určený v skorších dodatkoch na deň po 11. decembri 2026 sa posúva na 11. decembra 2026 a všetky ustanovenia týchto Podmienok sa na všetkých členov uplatňujú od 11. decembra 2026.
+3. Podmienky pred touto zmenou: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.sk.md

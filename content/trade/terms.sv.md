@@ -18,8 +18,8 @@ Dessa villkor anger förutsättningarna och förfarandena för användningen av 
 
 ## Artikel 3 (Giltighet och ändringar)
 1. Dessa villkor publiceras på registreringsskärmen och på webbplatsen och träder i kraft när en medlem godkänner dem. På begäran skickar Bolaget en kopia via e-post och förklarar de viktiga villkoren.
-2. När villkoren ändras meddelar Bolaget ändringarna och ikraftträdandedagen 7 dagar i förväg (30 dagar om ändringen är till nackdel för medlemmarna). Ändringar till nackdel skickas även via e-post.
-3. En medlem som inte godkänner de ändrade villkoren kan avsluta sitt konto före ikraftträdandedagen.
+2. När villkoren ändras träder de ändrade villkoren i kraft den dag de publiceras i appen och på webbplatsen, och Bolaget meddelar medlemmarna om ändringarna via e-post.
+3. En medlem som inte godkänner de ändrade villkoren kan avsluta sitt konto när som helst.
 4. Bolaget registrerar vilken version (kungörelsedatum) av villkoren en medlem har godkänt och vilken version av integritetspolicyn som visades för medlemmen vid registreringen, samt tidpunkten.
 
 ## Artikel 4 (Registrering)
@@ -128,3 +128,8 @@ Artikel 11, punkt 5 (ingen automatiserad insamling; ingen användning för AI-tr
 2. För säljare som registrerade sig före ikraftträdandedagen enligt punkt 1 tas ingen framgångsavgift ut för transaktioner för vilka full betalning från köparen mottogs före den dagen. För köpare som säljaren först kom i kontakt med före den dagen räknas de 12 månaderna i artikel 6-3 från den dagen.
 3. Övriga bestämmelser som ändrats denna gång (artikel 3 punkt 4, artikel 4 punkt 2 och 4, artikel 5, artikel 6, artikel 9-2, artikel 10 och artikel 12 punkt 4) träder i kraft den 17 december 2026.
 4. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sv.md
+
+## Tillägg (kungjort den 11 december 2026)
+1. Artikel 3 andra och tredje stycket ändras så att villkoren träder i kraft den dag de publiceras.
+2. Varje ikraftträdandedatum som i de tidigare tilläggen anges till en dag efter den 11 december 2026 flyttas fram till den 11 december 2026, och alla bestämmelser i dessa villkor gäller för alla medlemmar från och med den 11 december 2026.
+3. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.sv.md

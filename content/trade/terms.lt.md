@@ -18,8 +18,8 @@ Tai korėjiečių kalba parengtų Naudojimosi sąlygų vertimas į lietuvių kal
 
 ## 3 straipsnis (Galiojimas ir pakeitimai)
 1. Šios Sąlygos skelbiamos registracijos ekrane ir interneto svetainėje ir įsigalioja, kai narys su jomis sutinka. Paprašius Bendrovė el. paštu atsiunčia jų kopiją ir paaiškina svarbias sąlygas.
-2. Keičiant Sąlygas, Bendrovė apie pakeitimus ir jų įsigaliojimo dieną paskelbia prieš 7 dienas (prieš 30 dienų, jei pakeitimas nariams nepalankus). Apie nepalankius pakeitimus taip pat pranešama el. paštu.
-3. Narys, nesutinkantis su pakeistomis Sąlygomis, gali uždaryti savo paskyrą iki jų įsigaliojimo dienos.
+2. Keičiant Sąlygas, pakeistos Sąlygos įsigalioja jų paskelbimo programėlėje ir interneto svetainėje dieną, o Bendrovė apie pakeitimus praneša nariams el. paštu.
+3. Narys, nesutinkantis su pakeistomis Sąlygomis, gali uždaryti savo paskyrą bet kuriuo metu.
 4. Bendrovė registruoja Sąlygų, su kuriomis narys sutiko, ir registruojantis jam parodytos Privatumo politikos versiją (paskelbimo datą) bei laiką.
 
 ## 4 straipsnis (Registracija)
@@ -128,3 +128,8 @@ Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rod
 2. Pardavėjams, užsiregistravusiems iki 1 dalyje nurodytos įsigaliojimo dienos, sėkmės mokestis neimamas už sandorius, už kuriuos visas pirkėjo apmokėjimas gautas iki tos dienos. Pirkėjams, su kuriais pirmą kartą susisiekta iki tos dienos, 6-3 straipsnyje nurodyti 12 mėnesių skaičiuojami nuo tos dienos.
 3. Kitos šį kartą pakeistos nuostatos (3 straipsnio 4 dalis, 4 straipsnio 2 ir 4 dalys, 5 straipsnis, 6 straipsnis, 9-2 straipsnis, 10 straipsnis ir 12 straipsnio 4 dalis) įsigalioja 2026-12-17.
 4. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md
+
+## Priedas (paskelbta 2026-12-11)
+1. 3 straipsnio 2 ir 3 dalys keičiamos taip, kad Sąlygos įsigaliotų jų paskelbimo dieną.
+2. Visos ankstesniuose prieduose nustatytos įsigaliojimo dienos, vėlesnės nei 2026-12-11, perkeliamos į 2026-12-11, o visos šių Sąlygų nuostatos visiems nariams taikomos nuo 2026-12-11.
+3. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.lt.md

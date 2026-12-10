@@ -18,8 +18,8 @@
 
 ## Điều 3 (Hiệu lực và sửa đổi)
 1. Điều khoản này được đăng trên màn hình đăng ký và trang web, và có hiệu lực khi thành viên đồng ý. Khi có yêu cầu, Công ty gửi bản sao qua email và giải thích các điều khoản quan trọng.
-2. Khi Điều khoản thay đổi, Công ty thông báo nội dung thay đổi và ngày có hiệu lực trước 7 ngày (trước 30 ngày nếu thay đổi bất lợi cho thành viên). Các thay đổi bất lợi cũng được gửi qua email.
-3. Thành viên không đồng ý với Điều khoản đã sửa đổi có thể đóng tài khoản trước ngày có hiệu lực.
+2. Khi Điều khoản thay đổi, Điều khoản đã thay đổi có hiệu lực vào ngày được đăng trên ứng dụng và trang web, và Công ty thông báo cho thành viên về các thay đổi qua email.
+3. Thành viên không đồng ý với Điều khoản đã sửa đổi có thể đóng tài khoản bất cứ lúc nào.
 4. Công ty ghi lại phiên bản (ngày công bố) của Điều khoản mà thành viên đã đồng ý và của Chính sách quyền riêng tư đã được hiển thị cho thành viên khi đăng ký, cùng với thời điểm.
 
 ## Điều 4 (Đăng ký)
@@ -128,3 +128,8 @@ Khoản 5 Điều 11 (cấm thu thập tự động; cấm sử dụng để hu�
 2. Đối với người bán đã đăng ký trước ngày có hiệu lực nêu tại khoản 1, không thu phí thành công đối với các giao dịch mà khoản thanh toán đầy đủ từ người mua đã được nhận trước ngày đó. Đối với người mua được kết nối lần đầu trước ngày đó, thời hạn 12 tháng tại Điều 6-3 được tính từ ngày đó.
 3. Các quy định khác được thay đổi lần này (khoản 4 Điều 3, khoản 2 và khoản 4 Điều 4, Điều 5, Điều 6, Điều 9-2, Điều 10 và khoản 4 Điều 12) có hiệu lực từ ngày 2026-12-17.
 4. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md
+
+## Phụ lục (công bố ngày 2026-12-11)
+1. Khoản 2 và khoản 3 Điều 3 được sửa đổi để Điều khoản có hiệu lực vào ngày được đăng.
+2. Mọi ngày có hiệu lực được ấn định trong các phụ lục trước đó vào một ngày sau 2026-12-11 được đưa lên thành 2026-12-11, và mọi quy định của Điều khoản này áp dụng cho tất cả thành viên từ 2026-12-11.
+3. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.vi.md

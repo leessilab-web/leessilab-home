@@ -18,8 +18,8 @@ These Terms set out the conditions and procedures for using the LEESSI LAB servi
 
 ## Article 3 (Effect and changes)
 1. These Terms are posted on the sign-up screen and the website and take effect when a member agrees to them. On request, the Company emails a copy and explains the important terms.
-2. When the Terms change, the Company announces the changes and the effective date 7 days in advance (30 days if the change is unfavourable to members). Unfavourable changes are also sent by email.
-3. A member who does not agree to the changed Terms may close their account before the effective date.
+2. When the Terms change, the changed Terms take effect on the day they are posted in the app and on the website, and the Company tells members about the changes by email.
+3. A member who does not agree to the changed Terms may close their account at any time.
 4. The Company records the version (announcement date) of the Terms a member agreed to and of the Privacy Policy they were shown at sign-up, and the time.
 
 ## Article 4 (Sign-up)
@@ -128,3 +128,8 @@ Article 11, paragraph 5 (no automated collection; no use for AI training or comp
 2. For sellers who signed up before the effective date in paragraph 1, no success fee is charged on transactions for which full payment from the buyer was received before that date. For buyers first connected before that date, the 12 months in Article 6-3 are counted from that date.
 3. The other provisions changed this time (Article 3(4), Article 4(2) and (4), Article 5, Article 6, Article 9-2, Article 10 and Article 12(4)) take effect on 17 December 2026.
 4. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md
+
+## Addendum (announced 11 December 2026)
+1. Article 3, paragraphs 2 and 3 are changed so that the Terms take effect on the day they are posted.
+2. Every effective date set in the earlier addenda for a day after 11 December 2026 is brought forward to 11 December 2026, and all provisions of these Terms apply to all members from 11 December 2026.
+3. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.en.md

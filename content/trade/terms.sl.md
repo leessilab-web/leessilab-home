@@ -18,8 +18,8 @@ Ti pogoji določajo pogoje in postopke za uporabo storitve LEESSI LAB (»storite
 
 ## Člen 3 (Veljavnost in spremembe)
 1. Ti pogoji so objavljeni na zaslonu za registracijo in na spletnem mestu ter začnejo veljati, ko jih član sprejme. Na zahtevo družba pošlje izvod po e-pošti in pojasni pomembne pogoje.
-2. Ob spremembi pogojev družba spremembe in datum začetka veljavnosti objavi 7 dni vnaprej (30 dni, če je sprememba za člane neugodna). Neugodne spremembe se pošljejo tudi po e-pošti.
-3. Član, ki se s spremenjenimi pogoji ne strinja, lahko svoj račun zapre pred datumom začetka veljavnosti.
+2. Ob spremembi pogojev spremenjeni pogoji začnejo veljati na dan objave v aplikaciji in na spletnem mestu, družba pa člane o spremembah obvesti po e-pošti.
+3. Član, ki se s spremenjenimi pogoji ne strinja, lahko svoj račun zapre kadar koli.
 4. Družba evidentira različico (datum objave) pogojev, ki jih je član sprejel, in Politike zasebnosti, ki mu je bila prikazana ob registraciji, ter čas.
 
 ## Člen 4 (Registracija)
@@ -128,3 +128,8 @@ Ti pogoji začnejo veljati 4. decembra 2026.
 2. Za prodajalce, ki so se registrirali pred datumom začetka veljavnosti iz odstavka 1, se provizija ob uspehu ne zaračuna za posle, pri katerih je bilo celotno plačilo kupca prejeto pred tem datumom. Za kupce, ki so bili prvič povezani pred tem datumom, se 12 mesecev iz člena 6-3 šteje od tega datuma.
 3. Druge določbe, spremenjene tokrat (člen 3(4), člen 4(2) in (4), člen 5, člen 6, člen 9-2, člen 10 in člen 12(4)), začnejo veljati 17. decembra 2026.
 4. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.sl.md
+
+## Dodatek (objavljeno 11. decembra 2026)
+1. 2. in 3. odstavek 3. člena se spremenita tako, da pogoji začnejo veljati na dan objave.
+2. Vsi datumi začetka veljavnosti, ki so bili v prejšnjih dodatkih določeni na dan po 11. decembru 2026, se premaknejo na 11. december 2026, vse določbe teh pogojev pa za vse člane veljajo od 11. decembra 2026.
+3. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.sl.md

@@ -18,8 +18,8 @@ I presenti Termini stabiliscono le condizioni e le procedure di utilizzo del ser
 
 ## Articolo 3 (Efficacia e modifiche)
 1. I presenti Termini sono pubblicati nella schermata di registrazione e sul sito web e acquistano efficacia quando il membro li accetta. Su richiesta, la Società invia una copia via e-mail e illustra le clausole rilevanti.
-2. In caso di modifica dei Termini, la Società annuncia le modifiche e la data di entrata in vigore con 7 giorni di preavviso (30 giorni se la modifica è sfavorevole ai membri). Le modifiche sfavorevoli sono comunicate anche via e-mail.
-3. Il membro che non accetta i Termini modificati può chiudere il proprio account prima della data di entrata in vigore.
+2. In caso di modifica dei Termini, i Termini modificati entrano in vigore il giorno in cui sono pubblicati nell'app e sul sito web, e la Società comunica le modifiche ai membri via e-mail.
+3. Il membro che non accetta i Termini modificati può chiudere il proprio account in qualsiasi momento.
 4. La Società registra la versione (data di annuncio) dei Termini accettati dal membro e dell'Informativa sulla Privacy che gli è stata mostrata al momento della registrazione, nonché l'ora.
 
 ## Articolo 4 (Registrazione)
@@ -128,3 +128,8 @@ L'articolo 11, comma 5 (divieto di raccolta automatizzata; divieto di utilizzo p
 2. Per i venditori registrati prima della data di entrata in vigore di cui al comma 1, non è addebitata alcuna commissione di successo sulle transazioni per le quali il pagamento integrale dell'acquirente è stato ricevuto prima di tale data. Per gli acquirenti con cui il primo contatto è avvenuto prima di tale data, i 12 mesi di cui all'articolo 6-3 decorrono da tale data.
 3. Le altre disposizioni modificate in questa occasione (articolo 3, comma 4, articolo 4, commi 2 e 4, articolo 5, articolo 6, articolo 9-2, articolo 10 e articolo 12, comma 4) entrano in vigore il 17 dicembre 2026.
 4. Termini precedenti alla presente modifica: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md
+
+## Disposizione aggiuntiva (annunciata il 11 dicembre 2026)
+1. L'articolo 3, commi 2 e 3, è modificato in modo che i Termini entrino in vigore il giorno della loro pubblicazione.
+2. Ogni data di entrata in vigore fissata nelle precedenti disposizioni aggiuntive per un giorno successivo all'11 dicembre 2026 è anticipata all'11 dicembre 2026, e tutte le disposizioni dei presenti Termini si applicano a tutti i membri dall'11 dicembre 2026.
+3. Termini precedenti alla presente modifica: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.it.md

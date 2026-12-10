@@ -18,8 +18,8 @@ Disse vilkår fastsætter betingelserne og procedurerne for brug af tjenesten LE
 
 ## Artikel 3 (Gyldighed og ændringer)
 1. Disse vilkår offentliggøres på tilmeldingsskærmen og på webstedet og træder i kraft, når et medlem accepterer dem. På anmodning sender Virksomheden en kopi pr. e-mail og forklarer de væsentlige vilkår.
-2. Når vilkårene ændres, bekendtgør Virksomheden ændringerne og ikrafttrædelsesdatoen 7 dage i forvejen (30 dage, hvis ændringen er til ugunst for medlemmerne). Ændringer til ugunst sendes desuden pr. e-mail.
-3. Et medlem, der ikke accepterer de ændrede vilkår, kan lukke sin konto inden ikrafttrædelsesdatoen.
+2. Når vilkårene ændres, træder de ændrede vilkår i kraft på den dag, de offentliggøres i appen og på webstedet, og Virksomheden underretter medlemmerne om ændringerne pr. e-mail.
+3. Et medlem, der ikke accepterer de ændrede vilkår, kan til enhver tid lukke sin konto.
 4. Virksomheden registrerer den version (bekendtgørelsesdato) af vilkårene, som et medlem har accepteret, og af den privatlivspolitik, som medlemmet fik vist ved tilmeldingen, samt tidspunktet.
 
 ## Artikel 4 (Tilmelding)
@@ -128,3 +128,8 @@ Artikel 11, stk. 5 (ingen automatiseret indsamling; ingen brug til AI-træning e
 2. For sælgere, der tilmeldte sig før ikrafttrædelsesdatoen i stk. 1, opkræves intet succesgebyr for transaktioner, hvor den fulde betaling fra køberen blev modtaget før denne dato. For købere, der første gang blev sat i forbindelse før denne dato, regnes de 12 måneder i artikel 6-3 fra denne dato.
 3. De øvrige bestemmelser, der er ændret denne gang (artikel 3, stk. 4, artikel 4, stk. 2 og 4, artikel 5, artikel 6, artikel 9-2, artikel 10 og artikel 12, stk. 4), træder i kraft den 17. december 2026.
 4. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.da.md
+
+## Tillæg (bekendtgjort den 11. december 2026)
+1. Artikel 3, stk. 2 og 3, er ændret, så vilkårene træder i kraft på den dag, de offentliggøres.
+2. Enhver ikrafttrædelsesdato, der i de tidligere tillæg er fastsat til en dag efter den 11. december 2026, fremrykkes til den 11. december 2026, og alle bestemmelser i disse vilkår gælder for alle medlemmer fra den 11. december 2026.
+3. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.da.md

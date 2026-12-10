@@ -18,8 +18,8 @@ Jelen Feltételek meghatározzák a LEESSI LAB (이씨연구실, a „Társaság
 
 ## 3. cikk (Hatály és módosítások)
 1. Jelen Feltételek a regisztrációs képernyőn és a weboldalon kerülnek közzétételre, és a tag általi elfogadással lépnek hatályba. Kérésre a Társaság e-mailben megküldi azok egy példányát, és elmagyarázza a lényeges feltételeket.
-2. A Feltételek módosítása esetén a Társaság a módosításokat és a hatálybalépés napját 7 nappal előre (a tagokra hátrányos módosítás esetén 30 nappal előre) közzéteszi. A hátrányos módosításokat e-mailben is megküldi.
-3. Az a tag, aki nem fogadja el a módosított Feltételeket, a hatálybalépés napja előtt megszüntetheti fiókját.
+2. A Feltételek módosítása esetén a módosított Feltételek az alkalmazásban és a weboldalon történő közzétételük napján lépnek hatályba, és a Társaság a módosításokról e-mailben tájékoztatja a tagokat.
+3. Az a tag, aki nem fogadja el a módosított Feltételeket, bármikor megszüntetheti fiókját.
 4. A Társaság nyilvántartja, hogy a tag a regisztrációkor a Feltételek melyik verzióját (közzétételi dátum) fogadta el és az Adatvédelmi Tájékoztató melyik verzióját mutatták meg neki, valamint ennek időpontját.
 
 ## 4. cikk (Regisztráció)
@@ -128,3 +128,8 @@ A 11. cikk 5. pontja (az automatizált gyűjtés tilalma; az MI tanítására va
 2. Azoknál az eladóknál, akik az 1. pont szerinti hatálybalépés előtt regisztráltak, nem számítanak fel sikerdíjat azokra az ügyletekre, amelyek teljes ellenértékét a vevőtől e dátum előtt megkapták. Azoknál a vevőknél, akikkel az első kapcsolatfelvétel e dátum előtt történt, a 6-3. cikkben szereplő 12 hónapot e dátumtól számítják.
 3. A jelen alkalommal módosított többi rendelkezés (a 3. cikk (4), a 4. cikk (2) és (4), az 5. cikk, a 6. cikk, a 9-2. cikk, a 10. cikk és a 12. cikk (4)) 2026. december 17-án lép hatályba.
 4. A jelen módosítás előtti Feltételek: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.hu.md
+
+## Záradék (közzétéve: 2026. december 11.)
+1. A 3. cikk (2) és (3) bekezdése úgy módosul, hogy a Feltételek a közzétételük napján lépnek hatályba.
+2. A korábbi záradékokban 2026. december 11. utáni napra megállapított valamennyi hatálybalépési időpont 2026. december 11-re módosul, és a jelen Feltételek valamennyi rendelkezése 2026. december 11-től minden tagra alkalmazandó.
+3. A jelen módosítás előtti Feltételek: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.hu.md

@@ -18,8 +18,8 @@ Näissä ehdoissa määrätään LEESSI LABin (이씨연구실, "Yhtiö") ylläp
 
 ## 3 artikla (Voimassaolo ja muutokset)
 1. Nämä ehdot julkaistaan rekisteröitymisnäkymässä ja verkkosivustolla, ja ne tulevat voimaan, kun jäsen hyväksyy ne. Pyynnöstä Yhtiö lähettää jäljennöksen sähköpostitse ja selittää keskeiset ehdot.
-2. Kun ehtoja muutetaan, Yhtiö ilmoittaa muutoksista ja voimaantulopäivästä 7 päivää etukäteen (30 päivää, jos muutos on jäsenille epäedullinen). Epäedullisista muutoksista ilmoitetaan lisäksi sähköpostitse.
-3. Jäsen, joka ei hyväksy muutettuja ehtoja, voi sulkea tilinsä ennen voimaantulopäivää.
+2. Kun ehtoja muutetaan, muutetut ehdot tulevat voimaan sinä päivänä, jona ne julkaistaan sovelluksessa ja verkkosivustolla, ja Yhtiö ilmoittaa muutoksista jäsenille sähköpostitse.
+3. Jäsen, joka ei hyväksy muutettuja ehtoja, voi sulkea tilinsä milloin tahansa.
 4. Yhtiö tallentaa sen Ehtojen version (julkistamispäivä), jonka jäsen hyväksyi, ja sen Tietosuojaselosteen version, joka hänelle näytettiin rekisteröitymisen yhteydessä, sekä ajankohdan.
 
 ## 4 artikla (Rekisteröityminen)
@@ -128,3 +128,8 @@ Nämä ehdot tulevat voimaan 4. joulukuuta 2026.
 2. Myyjiltä, jotka rekisteröityivät ennen 1 kohdan voimaantulopäivää, ei peritä menestysmaksua kaupoista, joissa ostajan täysi maksu saatiin ennen kyseistä päivää. Ostajien osalta, jotka saatettiin yhteyteen ennen kyseistä päivää, artiklan 6-3 12 kuukautta lasketaan kyseisestä päivästä.
 3. Muut tällä kertaa muutetut määräykset (artiklan 3 4 kohta, artiklan 4 2 ja 4 kohta, artikla 5, artikla 6, artikla 9-2, artikla 10 ja artiklan 12 4 kohta) tulevat voimaan 17. joulukuuta 2026.
 4. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.fi.md
+
+## Liite (julkistettu 11. joulukuuta 2026)
+1. Artiklan 3 kohtia 2 ja 3 muutetaan niin, että ehdot tulevat voimaan julkaisupäivänä.
+2. Kaikki aiemmissa liitteissä 11. joulukuuta 2026 jälkeiselle päivälle asetetut voimaantulopäivät aikaistetaan 11. joulukuuta 2026:ksi, ja kaikkia näiden ehtojen määräyksiä sovelletaan kaikkiin jäseniin 11. joulukuuta 2026 alkaen.
+3. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.fi.md

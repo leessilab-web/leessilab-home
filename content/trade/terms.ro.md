@@ -18,8 +18,8 @@ Prezenții Termeni stabilesc condițiile și procedurile de utilizare a serviciu
 
 ## Articolul 3 (Intrarea în vigoare și modificări)
 1. Prezenții Termeni sunt publicați pe ecranul de înregistrare și pe site-ul web și produc efecte în momentul în care membrul îi acceptă. La cerere, Compania trimite o copie prin e-mail și explică clauzele importante.
-2. În cazul modificării Termenilor, Compania anunță modificările și data intrării în vigoare cu 7 zile înainte (30 de zile dacă modificarea este defavorabilă membrilor). Modificările defavorabile sunt transmise și prin e-mail.
-3. Membrul care nu acceptă Termenii modificați își poate închide contul înainte de data intrării în vigoare.
+2. În cazul modificării Termenilor, Termenii modificați intră în vigoare în ziua în care sunt publicați în aplicație și pe site-ul web, iar Compania informează membrii despre modificări prin e-mail.
+3. Membrul care nu acceptă Termenii modificați își poate închide contul în orice moment.
 4. Compania înregistrează versiunea (data anunțării) Termenilor pe care membrul i-a acceptat și a Politicii de confidențialitate care i-a fost prezentată la înregistrare, precum și momentul acestora.
 
 ## Articolul 4 (Înregistrarea)
@@ -128,3 +128,8 @@ Articolul 11 alineatul 5 (interzicerea colectării automatizate; interzicerea ut
 2. Pentru vânzătorii înregistrați înainte de data intrării în vigoare prevăzute la alineatul 1, nu se percepe comision de succes pentru tranzacțiile a căror plată integrală de la cumpărător a fost încasată înainte de această dată. Pentru cumpărătorii puși pentru prima dată în legătură înainte de această dată, cele 12 luni prevăzute la articolul 6-3 se calculează de la această dată.
 3. Celelalte dispoziții modificate cu această ocazie (articolul 3 alineatul 4, articolul 4 alineatele 2 și 4, articolul 5, articolul 6, articolul 9-2, articolul 10 și articolul 12 alineatul 4) intră în vigoare la 17 decembrie 2026.
 4. Termenii anteriori acestei modificări: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md
+
+## Dispoziție suplimentară (anunțată la 11 decembrie 2026)
+1. Articolul 3 alineatele (2) și (3) se modifică astfel încât Termenii să intre în vigoare în ziua publicării lor.
+2. Orice dată a intrării în vigoare stabilită în dispozițiile suplimentare anterioare pentru o zi ulterioară datei de 11 decembrie 2026 este devansată la 11 decembrie 2026, iar toate dispozițiile prezenților Termeni se aplică tuturor membrilor începând cu 11 decembrie 2026.
+3. Termenii anteriori acestei modificări: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.ro.md

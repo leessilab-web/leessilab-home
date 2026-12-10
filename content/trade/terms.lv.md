@@ -18,8 +18,8 @@
 
 ## 3. pants (Spēkā esamība un grozījumi)
 1. Šie Noteikumi tiek publicēti reģistrācijas ekrānā un tīmekļa vietnē un stājas spēkā, kad dalībnieks tiem piekrīt. Pēc pieprasījuma Uzņēmums nosūta to kopiju pa e-pastu un izskaidro svarīgākos noteikumus.
-2. Grozot Noteikumus, Uzņēmums par grozījumiem un to spēkā stāšanās dienu paziņo 7 dienas iepriekš (30 dienas iepriekš, ja grozījumi ir dalībniekiem nelabvēlīgi). Par nelabvēlīgiem grozījumiem paziņo arī pa e-pastu.
-3. Dalībnieks, kas nepiekrīt grozītajiem Noteikumiem, var slēgt savu kontu pirms to spēkā stāšanās dienas.
+2. Grozot Noteikumus, grozītie Noteikumi stājas spēkā dienā, kad tie publicēti lietotnē un tīmekļa vietnē, un Uzņēmums par grozījumiem paziņo dalībniekiem pa e-pastu.
+3. Dalībnieks, kas nepiekrīt grozītajiem Noteikumiem, var slēgt savu kontu jebkurā laikā.
 4. Uzņēmums reģistrē to Noteikumu versiju (izziņošanas datumu), kurai dalībnieks piekrita, un tās Privātuma politikas versiju, kas viņam tika parādīta reģistrējoties, kā arī laiku.
 
 ## 4. pants (Reģistrācija)
@@ -128,3 +128,8 @@ Tas neattiecas uz meklētājprogrammām, kas nolasa publiskas lapas, lai tās pa
 2. Pārdevējiem, kuri reģistrējušies pirms 1. punktā minētās spēkā stāšanās dienas, komisijas maksa par darījumu netiek iekasēta par darījumiem, par kuriem pilna samaksa no pircēja saņemta pirms šīs dienas. Attiecībā uz pircējiem, ar kuriem pirmais kontakts notika pirms šīs dienas, 6-3. pantā minētos 12 mēnešus skaita no šīs dienas.
 3. Pārējie šoreiz grozītie noteikumi (3. panta 4. punkts, 4. panta 2. un 4. punkts, 5. pants, 6. pants, 9-2. pants, 10. pants un 12. panta 4. punkts) stājas spēkā 2026-12-17.
 4. Noteikumi pirms šiem grozījumiem: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.en.md
+
+## Papildinājums (izziņots 2026-12-11)
+1. Noteikumu 3. panta 2. un 3. daļa tiek grozīta tā, lai Noteikumi stātos spēkā to publicēšanas dienā.
+2. Visi iepriekšējos papildinājumos noteiktie spēkā stāšanās datumi, kas ir vēlāki par 2026-12-11, tiek pārcelti uz 2026-12-11, un visi šo Noteikumu noteikumi attiecas uz visiem dalībniekiem no 2026-12-11.
+3. Noteikumi pirms šiem grozījumiem: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.lv.md

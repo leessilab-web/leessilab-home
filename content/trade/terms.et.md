@@ -18,8 +18,8 @@ Käesolevad tingimused sätestavad LEESSI LAB-i (이씨연구실, edaspidi „Et
 
 ## Artikkel 3 (Jõustumine ja muudatused)
 1. Käesolevad tingimused avaldatakse registreerimiskuval ja veebisaidil ning need jõustuvad, kui liige nendega nõustub. Taotluse korral saadab Ettevõte tingimuste koopia e-postiga ja selgitab olulisi tingimusi.
-2. Tingimuste muutmisel teatab Ettevõte muudatustest ja jõustumiskuupäevast 7 päeva ette (30 päeva ette, kui muudatus on liikmetele ebasoodne). Ebasoodsatest muudatustest teatatakse ka e-postiga.
-3. Liige, kes muudetud tingimustega ei nõustu, võib oma konto enne jõustumiskuupäeva sulgeda.
+2. Tingimuste muutmisel jõustuvad muudetud tingimused päeval, mil need rakenduses ja veebisaidil avaldatakse, ning Ettevõte teatab liikmetele muudatustest e-postiga.
+3. Liige, kes muudetud tingimustega ei nõustu, võib oma konto igal ajal sulgeda.
 4. Ettevõte registreerib Tingimuste versiooni (teatavakstegemise kuupäev), millega liige nõustus, ja Privaatsuspoliitika versiooni, mida talle registreerumisel näidati, ning aja.
 
 ## Artikkel 4 (Registreerumine)
@@ -128,3 +128,8 @@ Artikli 11 lõige 5 (automatiseeritud kogumise keeld; tehisintellekti treenimise
 2. Müüjate puhul, kes registreerusid enne lõikes 1 nimetatud jõustumiskuupäeva, ei võeta edutasu tehingute eest, mille puhul ostja täielik makse saadi enne seda kuupäeva. Ostjate puhul, kes viidi kokku enne seda kuupäeva, arvestatakse artiklis 6-3 nimetatud 12 kuud sellest kuupäevast.
 3. Teised sel korral muudetud sätted (artikli 3 lõige 4, artikli 4 lõiked 2 ja 4, artikkel 5, artikkel 6, artikkel 9-2, artikkel 10 ja artikli 12 lõige 4) jõustuvad 17. detsembril 2026.
 4. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.et.md
+
+## Lisa (teatavaks tehtud 11. detsembril 2026)
+1. Artikli 3 lõikeid 2 ja 3 muudetakse nii, et tingimused jõustuvad nende avaldamise päeval.
+2. Kõik varasemates lisades 11. detsembri 2026 järgsele päevale määratud jõustumiskuupäevad nihutatakse 11. detsembrile 2026 ning kõik käesolevate tingimuste sätted kehtivad kõigi liikmete suhtes alates 11. detsembrist 2026.
+3. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.et.md

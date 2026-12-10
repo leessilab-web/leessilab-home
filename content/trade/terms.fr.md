@@ -18,8 +18,8 @@ Les présentes Conditions définissent les conditions et procédures d'utilisati
 
 ## Article 3 (Entrée en vigueur et modifications)
 1. Les présentes Conditions sont publiées sur l'écran d'inscription et sur le site web et prennent effet lorsque le membre les accepte. Sur demande, la Société envoie une copie par courrier électronique et explique les clauses importantes.
-2. En cas de modification des Conditions, la Société annonce les modifications et leur date d'entrée en vigueur 7 jours à l'avance (30 jours si la modification est défavorable aux membres). Les modifications défavorables sont également envoyées par courrier électronique.
-3. Le membre qui n'accepte pas les Conditions modifiées peut clôturer son compte avant la date d'entrée en vigueur.
+2. En cas de modification des Conditions, les Conditions modifiées prennent effet le jour de leur publication dans l'application et sur le site web, et la Société informe les membres des modifications par courrier électronique.
+3. Le membre qui n'accepte pas les Conditions modifiées peut clôturer son compte à tout moment.
 4. La Société enregistre la version (date d'annonce) des Conditions acceptées par le membre et de la Politique de confidentialité qui lui a été présentée lors de l'inscription, ainsi que l'heure.
 
 ## Article 4 (Inscription)
@@ -128,3 +128,8 @@ L'article 11, paragraphe 5 (interdiction de la collecte automatisée ; interdict
 2. Pour les vendeurs inscrits avant la date d'entrée en vigueur prévue au paragraphe 1, aucune commission de succès n'est facturée sur les transactions pour lesquelles le paiement intégral de l'acheteur a été reçu avant cette date. Pour les acheteurs mis en relation pour la première fois avant cette date, le délai de 12 mois prévu à l'article 6-3 court à compter de cette date.
 3. Les autres dispositions modifiées à cette occasion (article 3(4), article 4(2) et (4), article 5, article 6, article 9-2, article 10 et article 12(4)) entrent en vigueur le 17 décembre 2026.
 4. Conditions antérieures à la présente modification : https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.fr.md
+
+## Disposition complémentaire (annoncée le 11 décembre 2026)
+1. L'article 3, alinéas 2 et 3, est modifié afin que les Conditions prennent effet le jour de leur publication.
+2. Toute date d'entrée en vigueur fixée dans les dispositions complémentaires antérieures à un jour postérieur au 11 décembre 2026 est avancée au 11 décembre 2026, et toutes les dispositions des présentes Conditions s'appliquent à tous les membres à compter du 11 décembre 2026.
+3. Conditions antérieures à la présente modification : https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.fr.md

@@ -18,8 +18,8 @@ Niniejszy Regulamin określa warunki i zasady korzystania z usługi LEESSI LAB (
 
 ## Artykuł 3 (Obowiązywanie i zmiany)
 1. Niniejszy Regulamin jest publikowany na ekranie rejestracji oraz na stronie internetowej i staje się wiążący z chwilą jego zaakceptowania przez członka. Na żądanie Spółka przesyła kopię pocztą elektroniczną i wyjaśnia istotne postanowienia.
-2. W przypadku zmiany Regulaminu Spółka ogłasza zmiany i datę ich wejścia w życie z 7-dniowym wyprzedzeniem (30-dniowym, jeżeli zmiana jest niekorzystna dla członków). Zmiany niekorzystne są dodatkowo przesyłane pocztą elektroniczną.
-3. Członek, który nie akceptuje zmienionego Regulaminu, może zamknąć konto przed datą wejścia zmian w życie.
+2. W przypadku zmiany Regulaminu zmieniony Regulamin wchodzi w życie w dniu jego opublikowania w aplikacji i na stronie internetowej, a Spółka informuje członków o zmianach pocztą elektroniczną.
+3. Członek, który nie akceptuje zmienionego Regulaminu, może zamknąć konto w dowolnym momencie.
 4. Spółka rejestruje wersję (datę ogłoszenia) Regulaminu zaakceptowanego przez członka oraz Polityki prywatności, która została mu przedstawiona przy rejestracji, a także czas akceptacji.
 
 ## Artykuł 4 (Rejestracja)
@@ -128,3 +128,8 @@ Artykuł 11 ust. 5 (zakaz zautomatyzowanego gromadzenia; zakaz wykorzystywania d
 2. W odniesieniu do sprzedawców, którzy zarejestrowali się przed dniem wejścia w życie określonym w ust. 1, prowizja od sukcesu nie jest pobierana od transakcji, za które pełną zapłatę od kupującego otrzymano przed tym dniem. W odniesieniu do kupujących, z którymi pierwszy kontakt nawiązano przed tym dniem, okres 12 miesięcy, o którym mowa w Artykule 6-3, liczy się od tego dnia.
 3. Pozostałe postanowienia zmienione obecnie (Artykuł 3 ust. 4, Artykuł 4 ust. 2 i 4, Artykuł 5, Artykuł 6, Artykuł 9-2, Artykuł 10 oraz Artykuł 12 ust. 4) wchodzą w życie z dniem 17 grudnia 2026 r.
 4. Regulamin sprzed niniejszej zmiany: https://github.com/leessilab-web/leessilab-home/blob/f893a84/content/trade/terms.pl.md
+
+## Postanowienia końcowe (ogłoszone dnia 11 grudnia 2026 r.)
+1. Art. 3 ust. 2 i 3 zmienia się w ten sposób, że Regulamin wchodzi w życie w dniu opublikowania.
+2. Każda data wejścia w życie określona we wcześniejszych postanowieniach na dzień późniejszy niż 11 grudnia 2026 r. zostaje przyspieszona do 11 grudnia 2026 r., a wszystkie postanowienia niniejszego Regulaminu obowiązują wszystkich członków od 11 grudnia 2026 r.
+3. Regulamin sprzed niniejszej zmiany: https://github.com/leessilab-web/leessilab-home/blob/724a84b/content/trade/terms.pl.md
