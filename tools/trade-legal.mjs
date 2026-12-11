@@ -42,4 +42,4 @@ export function mdToHtml(md) {
   return out.join("\n");
 }
 
-export const tradeDoc = (name) => mdToHtml(readFileSync(join(DIR, name), "utf8"));
+export const tradeDoc = (name, dir = DIR) => mdToHtml(readFileSync(join(dir, name), "utf8"));

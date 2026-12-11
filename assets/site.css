@@ -614,3 +614,5 @@ html:not(:lang(ko)) .item-chips span { white-space: normal; }
 
 /* 긴 나라 이름 단추(베트남어 등)가 휴대폰 폭을 넘지 않게 (2026-12-08) */
 @media (max-width: 560px) { .c-card .btn.sm { white-space: normal; max-width: 100%; text-align: center; height: auto; min-height: 36px; padding-top: 6px; padding-bottom: 6px; } }
+.doc.startup .table-scroll table { min-width: 0; }
+.doc.startup th, .doc.startup td { padding-right: 8px; word-break: keep-all; overflow-wrap: break-word; font-size: 14px; }

@@ -345,7 +345,7 @@ ${L ? buyerFoot(L, code) : `<footer class="site-footer">
       <a class="brand" href="/">${brandMark}</a>
       <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/about/">자료</a><a href="/contact/">문의</a></nav>
     </div>
-    <p class="f-family">무역해봄(app.leessilab.com)는 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
+    <p class="f-family">무역해봄(app.leessilab.com)은 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
     <div class="f-info">
       <p>상호 ${INFO.name} <i class="sep"></i> 대표 ${INFO.ceo} <i class="sep"></i> 사업자등록번호 ${INFO.bizNo} <i class="sep"></i> 무역업고유번호 ${INFO.tradeNo}</p>
       ${INFO.mailOrderNo ? `<p>통신판매업신고 ${INFO.mailOrderNo} <a class="u" href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener">사업자정보 확인</a></p>` : ""}
@@ -1018,6 +1018,29 @@ ${pageHead(title, sub)}
 </section>`,
     });
   }
+}
+
+// 창업해봄 약관·방침 — content/startup/{terms,privacy}.ko.md (한국어만). 주소: /startup/terms/, /startup/privacy/
+const STARTUP_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "content", "startup");
+const STARTUP = {
+  terms: { title: "창업해봄 이용약관", sub: "3D 창업 시뮬레이터 창업해봄의 이용 조건입니다.", effective: "2026-12-11" },
+  privacy: { title: "창업해봄 개인정보처리방침", sub: "창업해봄이 이용자의 정보를 어떻게 다루는지 알려 드립니다.", effective: "2026-12-11" },
+};
+for (const doc of ["terms", "privacy"]) {
+  const s = STARTUP[doc], path = `/startup/${doc}/`;
+  const other = doc === "terms" ? ["privacy", "개인정보처리방침"] : ["terms", "이용약관"];
+  const foot = `<p class="meta" style="margin:56px 0 0">${INFO.name} (${INFO.en}) · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo} · ${INFO.address} · ${INFO.email}</p>`;
+  pages[path] = layout({
+    path, title: s.title, description: s.sub, current: "",
+    body: `
+${pageHead(s.title, s.sub)}
+<section class="section">
+  <div class="wrap split">
+    <div class="label"><h2>창업해봄</h2><p>${INFO.name} · ${INFO.en}</p></div>
+    <article class="doc startup"><p class="meta">시행일 ${s.effective}<br><a href="/startup/${other[0]}/">${other[1]}</a></p>${tradeDoc(`${doc}.ko.md`, STARTUP_DIR) + foot}</article>
+  </div>
+</section>`,
+  });
 }
 
 // ---------------------------------------------------------------- 만든 계기 (대표 편지)
