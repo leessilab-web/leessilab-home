@@ -980,7 +980,7 @@ for (const code of BUYER_ORDER) {
 const TRADE_EFFECTIVE = { terms: "2026-12-04", privacy: "2026-12-13" };   // 방침 2026-12-13 개정: 방문 통계(Cloudflare) 추가
 const TRADE_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "content", "trade");
 const TRADE_META = {
-  ko: { termsTitle: "LEESSI LAB 이용약관", termsSub: "수출입 플랫폼 LEESSI LAB의 이용 조건입니다.", privacyTitle: "LEESSI LAB 개인정보처리방침",
+  ko: { termsTitle: "무역해봄 이용약관", termsSub: "수출입 플랫폼 무역해봄(LEESSI LAB)의 이용 조건입니다.", privacyTitle: "무역해봄 개인정보처리방침",
     privacySub: "LEESSI LAB에 입력하신 정보를 어떻게 다루는지 알려 드립니다.", effective: "시행일", rep: "대표", bizNo: "사업자등록번호", section: "무역 서비스", langName: "한국어" },
   en: { termsTitle: "LEESSI LAB Terms of Service", termsSub: "Terms for using the LEESSI LAB trade platform.", privacyTitle: "LEESSI LAB Privacy Policy",
     privacySub: "How LEESSI LAB handles the information you provide.", effective: "Effective", rep: "Representative", bizNo: "Business reg. no.", section: "Trade service", langName: "English" },
