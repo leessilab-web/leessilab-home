@@ -80,7 +80,7 @@
     ["Zahraniční kupujúci", "Bezplatne", "Registrácia, výpočet nákladov na dovoz aj žiadosti o ponuku sú bezplatné."],
     ["Registrácia dodávateľa a zverejnenie produktov", "Bezplatne", "Žiadny vstupný poplatok, poplatok za zverejnenie ani za reklamu."],
     ["Prvé obchody dodávateľa", "{free} bez poplatku", "Žiadny dodávateľ neplatí poplatok zo svojich prvých {free} dokončených obchodov."],
-    ["Obchody s kupujúcimi získanými tu", "{rateNew} → {rate}", "Dodávateľ platí {rateNew} z prvého obchodu s novým kupujúcim a {rate} z opakovaných obchodov s tým istým kupujúcim, z hodnoty tovaru na obchodnej faktúre. Minimálne {min} a maximálne {max} za obchod, ročný strop {cap} na firmu. Obchody s kupujúcimi, ktorých si dodávateľ privedie sám, sú bezplatné."]
+    ["Obchody s kupujúcimi získanými tu", "{rateNew} → {rate}", "Dodávateľ platí {rateNew} z prvej objednávky, ktorú potvrdí s novým kupujúcim, a {rate} z každej ďalšej objednávky od toho istého kupujúceho bez ohľadu na poradie prijatia platieb, z hodnoty tovaru na obchodnej faktúre. Minimálne {min} a maximálne {max} za obchod, ročný strop {cap} na firmu. Obchody s kupujúcimi, ktorých si dodávateľ privedie sám, sú bezplatné."]
   ],
   "priceNote": "Poplatok účtujeme dodávateľovi až po tom, čo od vás dostal celú platbu. LEESSI LAB k vašej cene nič nepripočítava.",
   "whyH": "Prečo ju budujeme",

@@ -80,7 +80,7 @@
     ["Kupujący z zagranicy", "Bezpłatnie", "Rejestracja, obliczenie kosztu dostawy i zapytania ofertowe są bezpłatne."],
     ["Rejestracja dostawcy i publikacja produktów", "Bezpłatnie", "Bez opłaty wpisowej, opłaty za publikację i opłat reklamowych."],
     ["Pierwsze transakcje dostawcy", "{free} bez prowizji", "Żaden dostawca nie płaci prowizji od pierwszych {free} zakończonych transakcji."],
-    ["Transakcje z kupującymi poznanymi tutaj", "{rateNew} → {rate}", "Dostawca płaci {rateNew} od pierwszej transakcji z nowym kupującym i {rate} od kolejnych transakcji z tym samym kupującym, od wartości towaru na fakturze handlowej. Minimum {min} i maksimum {max} za transakcję, limit {cap} rocznie na firmę. Transakcje z kupującymi, których dostawca pozyskał sam, są bezpłatne."]
+    ["Transakcje z kupującymi poznanymi tutaj", "{rateNew} → {rate}", "Dostawca płaci {rateNew} od pierwszego potwierdzonego przez siebie zamówienia nowego kupującego i {rate} od każdego kolejnego zamówienia tego samego kupującego, niezależnie od kolejności otrzymywania płatności, od wartości towaru na fakturze handlowej. Minimum {min} i maksimum {max} za transakcję, limit {cap} rocznie na firmę. Transakcje z kupującymi, których dostawca pozyskał sam, są bezpłatne."]
   ],
   "priceNote": "Prowizję pobieramy od dostawcy dopiero wtedy, gdy otrzyma on od Ciebie pełną płatność. LEESSI LAB niczego nie dolicza do Twojej ceny.",
   "whyH": "Dlaczego to budujemy",

@@ -80,7 +80,7 @@
     ["Người mua nước ngoài", "Miễn phí", "Đăng ký, tính giá về đến nơi và yêu cầu báo giá đều miễn phí."],
     ["Nhà cung cấp đăng ký và đăng sản phẩm", "Miễn phí", "Không có phí gia nhập, phí đăng sản phẩm hay phí quảng cáo."],
     ["Các giao dịch đầu tiên của nhà cung cấp", "Miễn phí {free} giao dịch", "Mỗi nhà cung cấp không phải trả phí cho {free} giao dịch hoàn tất đầu tiên."],
-    ["Giao dịch với người mua gặp tại đây", "{rateNew} → {rate}", "Nhà cung cấp trả {rateNew} cho giao dịch đầu tiên với người mua mới và {rate} cho các giao dịch lặp lại với cùng người mua, tính trên giá trị hàng hóa trên hóa đơn thương mại. Tối thiểu {min}, tối đa {max} mỗi giao dịch, trần {cap} mỗi năm cho một công ty. Giao dịch với người mua do nhà cung cấp tự đưa đến được miễn phí."]
+    ["Giao dịch với người mua gặp tại đây", "{rateNew} → {rate}", "Nhà cung cấp trả {rateNew} cho đơn hàng đầu tiên mà họ xác nhận với người mua mới và {rate} cho mỗi đơn hàng sau đó của cùng người mua, bất kể thứ tự nhận thanh toán, tính trên giá trị hàng hóa trên hóa đơn thương mại. Tối thiểu {min}, tối đa {max} mỗi giao dịch, trần {cap} mỗi năm cho một công ty. Giao dịch với người mua do nhà cung cấp tự đưa đến được miễn phí."]
   ],
   "priceNote": "Phí chỉ thu từ nhà cung cấp sau khi họ đã nhận đủ tiền thanh toán của bạn. LEESSI LAB không cộng thêm khoản nào vào giá của bạn.",
   "whyH": "Vì sao chúng tôi xây dựng dịch vụ này",

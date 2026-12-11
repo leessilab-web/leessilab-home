@@ -80,7 +80,7 @@
     ["Pembeli luar negeri", "Gratis", "Pendaftaran, perhitungan biaya sampai tujuan, dan permintaan penawaran semuanya gratis."],
     ["Pendaftaran pemasok dan pemasangan produk", "Gratis", "Tanpa biaya bergabung, biaya pemasangan produk, atau biaya iklan."],
     ["Transaksi pertama pemasok", "{free} transaksi gratis", "Setiap pemasok tidak dikenai biaya untuk {free} transaksi pertamanya yang selesai."],
-    ["Transaksi dengan pembeli yang ditemukan di sini", "{rateNew} → {rate}", "Pemasok membayar {rateNew} untuk transaksi pertama dengan pembeli baru dan {rate} untuk transaksi ulang dengan pembeli yang sama, dari nilai barang pada commercial invoice. Minimum {min} dan maksimum {max} per transaksi, dengan batas {cap} per tahun per perusahaan. Transaksi dengan pembeli yang dibawa sendiri oleh pemasok gratis."]
+    ["Transaksi dengan pembeli yang ditemukan di sini", "{rateNew} → {rate}", "Pemasok membayar {rateNew} untuk pesanan pertama yang dikonfirmasinya dari pembeli baru dan {rate} untuk setiap pesanan berikutnya dari pembeli yang sama, tanpa memandang urutan penerimaan pembayaran, dari nilai barang pada commercial invoice. Minimum {min} dan maksimum {max} per transaksi, dengan batas {cap} per tahun per perusahaan. Transaksi dengan pembeli yang dibawa sendiri oleh pemasok gratis."]
   ],
   "priceNote": "Biaya ini baru dikenakan kepada pemasok setelah pemasok menerima pembayaran Anda secara penuh. LEESSI LAB tidak menambahkan apa pun ke harga Anda.",
   "whyH": "Alasan kami membangunnya",

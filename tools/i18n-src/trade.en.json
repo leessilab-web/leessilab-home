@@ -80,7 +80,7 @@
     ["Overseas buyers", "Free", "Sign-up, landed-cost calculation and quote requests are all free."],
     ["Supplier sign-up and listing", "Free", "No joining fee, listing fee or advertising fee."],
     ["A supplier's first deals", "{free} free", "Each supplier pays no fee on its first {free} completed deals."],
-    ["Deals with buyers met here", "{rateNew} → {rate}", "The supplier pays {rateNew} on its first deal with a new buyer and {rate} on repeat deals with the same buyer, on the commercial-invoice value of the goods. Minimum {min} and maximum {max} per deal, capped at {cap} a year per company. Deals with buyers the supplier brings itself are free."]
+    ["Deals with buyers met here", "{rateNew} → {rate}", "The supplier pays {rateNew} on the first order it confirms with a new buyer, and {rate} on every later order from the same buyer regardless of the order in which payments are received, on the commercial-invoice value of the goods. Minimum {min} and maximum {max} per deal, capped at {cap} a year per company. Deals with buyers the supplier brings itself are free."]
   ],
   "priceNote": "The fee is charged to the supplier only after it has received your full payment. Nothing is added to your price by LEESSI LAB.",
   "whyH": "Why we are building it",

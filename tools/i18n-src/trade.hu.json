@@ -80,7 +80,7 @@
     ["Külföldi vevők", "Ingyenes", "A regisztráció, a beérkezési költség kiszámítása és az ajánlatkérés egyaránt ingyenes."],
     ["Beszállítói regisztráció és termékfeltöltés", "Ingyenes", "Nincs csatlakozási, megjelenítési vagy hirdetési díj."],
     ["A beszállító első ügyletei", "{free} díjmentes", "Egyetlen beszállító sem fizet díjat az első {free} lezárt ügylete után."],
-    ["Ügyletek az itt megismert vevőkkel", "{rateNew} → {rate}", "A beszállító az új vevővel kötött első ügylet után {rateNew}, az ugyanazzal a vevővel ismételt ügyletek után {rate} díjat fizet az áru kereskedelmi számla szerinti értéke alapján. Ügyletenként legalább {min}, legfeljebb {max}, cégenként évi {cap} felső határral. A beszállító által hozott vevőkkel kötött ügyletek díjmentesek."]
+    ["Ügyletek az itt megismert vevőkkel", "{rateNew} → {rate}", "A beszállító az új vevőtől származó, általa először visszaigazolt megrendelés után {rateNew}, az ugyanattól a vevőtől érkező későbbi megrendelések után {rate} díjat fizet, a kifizetések beérkezésének sorrendjétől függetlenül, az áru kereskedelmi számla szerinti értéke alapján. Ügyletenként legalább {min}, legfeljebb {max}, cégenként évi {cap} felső határral. A beszállító által hozott vevőkkel kötött ügyletek díjmentesek."]
   ],
   "priceNote": "A díjat csak azután számítjuk fel a beszállítónak, hogy az megkapta Öntől a teljes vételárat. A LEESSI LAB semmit sem tesz hozzá az Ön által fizetett árhoz.",
   "whyH": "Miért építjük",

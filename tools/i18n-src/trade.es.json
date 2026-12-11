@@ -80,7 +80,7 @@
     ["Compradores del extranjero", "Gratis", "El registro, el cálculo del costo puesto y las solicitudes de cotización son gratis."],
     ["Registro y publicación del proveedor", "Gratis", "Sin cuota de inscripción, de publicación ni de publicidad."],
     ["Primeras operaciones de un proveedor", "{free} gratis", "Cada proveedor no paga comisión en sus primeras {free} operaciones concretadas."],
-    ["Operaciones con compradores conocidos aquí", "{rateNew} → {rate}", "El proveedor paga el {rateNew} en la primera operación con un comprador nuevo y el {rate} en las siguientes con el mismo comprador, sobre el valor de la mercancía en la factura comercial. Mínimo {min} y máximo {max} por operación, con un tope de {cap} al año por empresa. Las operaciones con compradores que trae el propio proveedor son gratis."]
+    ["Operaciones con compradores conocidos aquí", "{rateNew} → {rate}", "El proveedor paga el {rateNew} en el primer pedido que confirme con un comprador nuevo y el {rate} en cada pedido posterior del mismo comprador, sin importar el orden en que se reciban los pagos, sobre el valor de la mercancía en la factura comercial. Mínimo {min} y máximo {max} por operación, con un tope de {cap} al año por empresa. Las operaciones con compradores que trae el propio proveedor son gratis."]
   ],
   "priceNote": "La comisión se cobra al proveedor solo después de que haya recibido el pago completo de usted. LEESSI LAB no agrega nada a su precio.",
   "whyH": "Por qué lo estamos creando",
