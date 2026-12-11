@@ -25,14 +25,14 @@ export const PROFILE_EN = {
   "사업자등록번호": "Business reg. no.", "무역업고유번호": "KITA trade no.", "통신판매업신고": "Mail-order sales reg.", "제2026-수원권선-1289호": "No. 2026-Suwon Gwonseon-1289", "주소": "Address",
   "경기도 수원시 권선구 칠보로129번길 7, 지하1층 (호매실동)": "B1, 7 Chilbo-ro 129beon-gil, Gwonseon-gu, Suwon-si, Gyeonggi-do, Republic of Korea",
   "대표번호": "Phone", "메일": "Email", "홈페이지": "Website", "프로젝트": "Projects", "서비스": "Service",
-  "01 LEESSI LAB 무역 서비스 (시험 중)": "01 LEESSI LAB Trade Service (testing)",
+  "01 무역해봄 (시험 중)": "01 LEESSI LAB Trade Service (testing)",
   "02 제조사 지원사업 도우미 (기획 중)": "02 Support-program helper for manufacturers (planning)",
   // 3 만드는 것
   "이씨연구실이 만드는 것": "What LEESSI LAB is building",
   "두 프로젝트 모두 담당자가 따로 없는 작은 제조사가 혼자서도 할 수 있게 만드는 것이 목표입니다.":
     "Both projects aim to let small manufacturers without dedicated staff do the work on their own.",
   "Project 01 · 테스트 마무리 단계": "Project 01 · In testing",
-  "LEESSI LAB 무역 서비스": "LEESSI LAB Trade Service",
+  "무역해봄": "LEESSI LAB Trade Service",
   "한국 제조사와 해외 바이어를 잇고, 도착 원가부터 서류와 통관까지 한 화면에서.":
     "Connecting Korean makers and overseas buyers, from landed cost to documents and customs on one screen.",
   "Project 02 · 기획 중 (가칭)": "Project 02 · In planning (working title)",
@@ -87,7 +87,7 @@ export const PROFILE_EN = {
   "대금은 바이어가 공급사 계좌로 직접 보냅니다. 회사 명의인지 확인한 계좌만 견적서에 들어가고, 바뀌면 바이어에게 알립니다.":
     "Buyers pay the supplier’s account directly. Only an account confirmed to be in the company’s name appears on quotations, and buyers are warned if it changes.",
   "기능별 실제 화면, 신뢰 · 보안 장치, 데이터 출처, 시작하는 방법은": "Real screens for each feature, trust and security, data sources and how to start are described in the",
-  "LEESSI LAB 무역 웹앱 소개서": "LEESSI LAB trade service brochure",
+  "무역해봄 소개서": "LEESSI LAB trade service brochure",
   "에 자세히 적었습니다. www.leessilab.com/about/ 에서 받을 수 있습니다.": " (in Korean), available at www.leessilab.com/en/about/.",
   // 7 비교
   "buyKOREA, 알리바바와 무엇이 다른가요": "How we differ from buyKOREA and Alibaba",
@@ -172,4 +172,13 @@ export const PROFILE_EN = {
   "무역 서비스 가입과 입점은 app.leessilab.com에서 바로 할 수 있습니다. 등록하다 막히면 연락 주세요. 화면을 같이 보며 도와 드립니다. 다음 프로젝트에 대한 의견도 환영합니다. 미리 연락 주시면 연구실에서 방문 상담도 가능합니다.":
     "You can sign up for the trade service right away at app.leessilab.com. If you get stuck, contact us and we will go through the screen with you. Feedback on our next project is welcome too. Let us know in advance and you can visit the lab. We are in Korea (UTC+9); feel free to write in your own language.",
   "776-49-01255 · 대표 이준연": "776-49-01255 · CEO Lee Junyeon",
+  "사업자 확인을 거친 공급사": "Suppliers with a verified business status",
+  "사진이나 설명을 넣으면 AI가 등록 칸을 채우고, 바이어가 올린 구매 요청에는 공급사가 값과 납기를 제안합니다. 입점 전 제조사 명부에서도 견적을 요청할 수 있습니다.": "Add photos or a description and AI fills in the listing fields. Suppliers answer buyers' purchase requests with a price and lead time. Buyers can also request quotes from a directory of manufacturers that have not joined yet.",
+  "수출 서류 · 원산지": "Export documents · Origin",
+  "한 번 입력한 정보로 상업송장과 포장명세서를 만들고, 올린 서류는 AI가 읽어 칸을 채웁니다. FTA 원산지 기준은 원재료 명세로 계산합니다.": "Enter deal details once to produce the commercial invoice and packing list. AI reads uploaded documents and fills the fields. FTA origin criteria are calculated from the bill of materials.",
+  "받은 포워더 견적을 같은 통화로 비교해 도착 원가에 반영하고, 포워더 · 관세사 · 포장 · 운송 업체는 작업 링크로 결과를 바로 적습니다.": "Freight quotes you receive are compared in one currency and reflected in landed cost. Forwarders, customs brokers, packers and truckers enter results through a work link.",
+  "가입 · 등록 무료, 처음 3건 무료, 이곳에서 만난 바이어만 1%(같은 바이어의 그 뒤 주문 0.5%)": "Free to join and list, first 3 deals free, 1% only for buyers met here (0.5% on later orders from the same buyer)",
+  "같은 바이어와 먼저 주문을 확정한 건 1%, 그 뒤 주문은 대금 받은 순서와 상관없이 0.5% (상업송장 물품 금액 기준). 건당 최소 20달러, 최대 2,000달러, 회사당 연 3,000달러 상한. 직접 데려온 바이어와의 거래는 무료입니다.": "1% on the first order confirmed with a buyer, 0.5% on that buyer's later orders regardless of payment order (based on the commercial invoice goods value). Minimum $20 and maximum $2,000 per deal, capped at $3,000 per company per year. Deals with buyers you bring yourself are free.",
+  "입금 계좌 확인": "Payment account check",
+  "대금은 바이어가 공급사 계좌로 직접 보냅니다. 예금주가 회사 명의와 같은지 확인한 계좌만 견적서에 들어가고, 바뀌면 바이어에게 알립니다.": "The buyer pays the supplier's account directly. Only accounts whose holder matches the company name go into quotes, and buyers are notified if it changes.",
 };

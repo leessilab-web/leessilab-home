@@ -94,7 +94,7 @@ const SVC = {
   countries: 42, // 도착 원가를 계산하는 나라
   langs: 30, // 바이어 화면 언어 (한국어 제외)
   freeDeals: 3, // 회사당 수수료 없는 처음 거래 수
-  rateNew: "1%", rate: "0.5%", // 이곳에서 만난 바이어: 첫 거래 · 같은 바이어 재거래 (상업송장 물품 금액 기준, 직접 데려온 바이어는 무료)
+  rateNew: "1%", rate: "0.5%", // 이곳에서 만난 바이어: 먼저 확정한 주문 · 같은 바이어의 그 뒤 주문 (2026-12-10 대표 결정) (상업송장 물품 금액 기준, 직접 데려온 바이어는 무료)
   min: "20달러", max: "2,000달러", cap: "3,000달러", // 건당 최소 · 최대, 회사당 연간 상한
 };
 
@@ -253,7 +253,7 @@ const P2 = {
 const PROJECTS = [
   {
     slug: "trade",
-    title: "LEESSI LAB 무역 서비스",
+    title: "무역해봄",
     kind: "수출입 플랫폼",
     tagline: "한국 제조사와 해외 바이어를 잇고, 도착 원가부터 서류와 통관까지 한 화면에서.",
     stage: 3,
@@ -345,7 +345,7 @@ ${L ? buyerFoot(L, code) : `<footer class="site-footer">
       <a class="brand" href="/">${brandMark}</a>
       <nav aria-label="바닥 메뉴"><a href="/lab/">연구실</a><a href="/projects/">프로젝트</a><a href="/about/">자료</a><a href="/contact/">문의</a></nav>
     </div>
-    <p class="f-family">LEESSI LAB 무역 서비스(app.leessilab.com)는 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
+    <p class="f-family">무역해봄(app.leessilab.com)는 ${INFO.name}이 개발하고 운영하는 서비스입니다.</p>
     <div class="f-info">
       <p>상호 ${INFO.name} <i class="sep"></i> 대표 ${INFO.ceo} <i class="sep"></i> 사업자등록번호 ${INFO.bizNo} <i class="sep"></i> 무역업고유번호 ${INFO.tradeNo}</p>
       ${INFO.mailOrderNo ? `<p>통신판매업신고 ${INFO.mailOrderNo} <a class="u" href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener">사업자정보 확인</a></p>` : ""}
@@ -478,7 +478,7 @@ const whoCards = `
       <li>국세청 확인과 사업자등록증 확인을 마치면 상품을 등록하고 견적서를 보낼 수 있습니다.</li>
       <li>제품 사진이나 카탈로그를 올리거나 말로 설명하면 AI가 품명, HS 코드 후보, 사양을 채웁니다.</li>
       <li>바이어 문의와 구매 요청, 견적, 수출 건을 한 화면에서 관리하고 견적서는 앱 안에서 서명합니다.</li>
-      <li>상업송장과 포장명세서를 자동으로 만들고, 포워더·관세사는 작업 링크로 결과를 바로 적어 줍니다.</li>
+      <li>상업송장과 포장명세서를 자동으로 만들고, FTA 원산지 기준을 계산합니다. 포워더·관세사는 작업 링크로 결과를 바로 적어 줍니다.</li>
     </ul>
     <p class="who-note">화면은 한국어로 열립니다.</p>
   </article>
@@ -489,7 +489,7 @@ const whoCards = `
     <ul>
       <li>${SVC.countries}개국 기준으로 관세, 부가세, 운임, 환율을 더한 도착 원가를 봅니다.</li>
       <li>사업자 확인과 상품 검토를 거친 공급사만 공개됩니다.</li>
-      <li>맞는 상품이 없으면 구매 요청을 올리고, 받은 견적을 도착 원가 기준으로 비교합니다.</li>
+      <li>맞는 상품이 없으면 구매 요청을 올리거나, 입점 전 한국 제조사 명부에서 찾아 견적을 요청합니다. 받은 견적은 도착 원가 기준으로 비교합니다.</li>
       <li>대금은 확인된 공급사 계좌로 직접 보내고, 계좌가 바뀌면 알려 줍니다. 이용료는 없습니다.</li>
     </ul>
     <p class="who-note">화면은 브라우저 언어로 열리고, ${SVC.langs}개 언어 중에서 바꿀 수 있습니다.</p>
@@ -497,15 +497,18 @@ const whoCards = `
 </div>`;
 
 const FEATURES = [
-  ["검증된 공급사", "국세청 사업자 상태를 자동으로 확인하고, 공장등록·나라장터·수출신고 기록과 서류를 대조한 뒤 운영자가 상품을 검토해 공개합니다."],
+  ["사업자 확인을 거친 공급사", "국세청 사업자 상태를 자동으로 확인하고, 공장등록·나라장터·수출신고 기록과 서류를 대조한 뒤 운영자가 상품을 검토해 공개합니다."],
   ["AI로 상품 등록", "‘상품 등록’ 한 화면에서 제품 사진이나 카탈로그를 올리거나 말로 설명하면 AI가 품명, HS 코드 후보, 재질, 사양을 채웁니다. 가격처럼 자료에 없는 값은 지어내지 않고 비워 둡니다."],
   ["도착 원가 계산", "관세, 추가 관세, 부가세, 운임, 환율을 공식 출처에서 받아 계산하고 기준일과 출처를 함께 표시합니다."],
-  ["구매 요청 연결", "바이어가 찾는 상품을 구매 요청으로 올리면 만들 수 있는 공급사에게 알림이 가고, 공급사가 값과 납기를 제안합니다."],
+  ["구매 요청 · 제조사 찾기", "바이어가 찾는 상품을 구매 요청으로 올리면 만들 수 있는 공급사가 값과 납기를 제안합니다. 입점 전 한국 제조사의 공개 자료를 모은 명부에서 찾아 견적을 요청할 수도 있습니다. 명부 회사는 입점하거나 제휴한 회사가 아닙니다."],
   ["수출 서류 작성", "한 번 입력한 거래 정보로 상업송장과 포장명세서를 만듭니다. 서류를 올리면 AI가 읽어 칸을 채우고, 꼭 필요한 값이 빠지면 다음 단계로 넘어가지 않습니다."],
+  ["FTA 원산지 판정", "원재료 명세로 협정별 기준을 계산하고, 기준을 충족한 판정은 5년 보관합니다. 판정은 신고 준비를 돕는 참고 자료입니다."],
   ["운송 추적 · 통관 조회", "출항 뒤 해상 · 항공 화물 추적과 관세청 UNI-PASS 통관 진행을 확인합니다. 선사 직접 추적은 연동 예정입니다."],
-  ["운임 견적 · 작업 링크", "여러 포워더에게 견적 요청을 한 번에 보내 같은 통화로 비교하고, 포워더·관세사는 작업 링크로 부킹·신고 결과를 바로 적습니다."],
-  ["검증된 입금 계좌", "대금은 바이어가 공급사 계좌로 직접 보냅니다. 계좌가 회사 명의인지 확인하고, 계좌가 바뀌면 바이어에게 알립니다."],
-  ["AI 도우미", "어느 화면에서나 세율, 운임, 환율, 상품을 물을 수 있습니다. 숫자에는 출처와 기준일이 붙습니다."],
+  ["협력사 작업 링크", "거래하는 포워더, 관세사, 포장·내륙 운송 업체에게 링크를 보내면 로그인 없이 견적, 부킹, 신고 결과를 바로 적습니다. 업체에는 맡은 일에 필요한 정보만 보입니다."],
+  ["입금 계좌 확인", "대금은 바이어가 공급사 계좌로 직접 보냅니다. 예금주가 회사 명의와 같은지 확인한 계좌만 견적서에 넣고, 계좌가 바뀌면 바이어에게 알립니다."],
+  ["도면 비밀유지 · 팀 계정", "도면 파일은 바이어가 비밀유지에 동의하기 전에는 열 수 없고, 연 기록이 남습니다. 회사 계정에 직원을 초대해 함께 쓸 수 있습니다."],
+  ["도착 뒤 문제 신고 · 재주문", "받은 물건에 문제가 있으면 신고하고 합의 내용을 기록합니다. 판정이나 중재는 하지 않습니다. 같은 조건, 같은 금형으로 다시 주문할 수 있습니다."],
+  ["AI 도우미 · 시장 정보", "어느 화면에서나 세율, 운임, 환율, 수출 통계를 물을 수 있고 숫자에는 출처와 기준일이 붙습니다. 수출 건은 사내 결재용 한 장 보고서로 만들 수 있습니다."],
 ];
 const featureGrid = (list = FEATURES) => `
 <ol class="cards3 reveal">
@@ -550,7 +553,7 @@ const pricing = `
   <li><p class="k">가입 · 상품 등록</p><p class="v">무료</p><p>입점비, 등록비, 광고비가 없습니다.</p></li>
   <li><p class="k">해외 바이어</p><p class="v">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></li>
   <li><p class="k">처음 거래</p><p class="v">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></li>
-  <li class="hi"><p class="k">이곳에서 만난 바이어</p><p class="v">${SVC.rateNew} → ${SVC.rate}</p><p>새 바이어와 첫 거래 ${SVC.rateNew}, 같은 바이어와 재거래 ${SVC.rate} (상업송장 물품 금액 기준). 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한. 직접 데려온 바이어와의 거래는 무료입니다.</p></li>
+  <li class="hi"><p class="k">이곳에서 만난 바이어</p><p class="v">${SVC.rateNew} → ${SVC.rate}</p><p>같은 바이어와 먼저 주문을 확정한 건 ${SVC.rateNew}, 그 뒤 주문은 대금 받은 순서와 상관없이 ${SVC.rate} (상업송장 물품 금액 기준). 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한. 직접 데려온 바이어와의 거래는 무료입니다.</p></li>
 </ul>
 <p class="fine reveal">수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다.</p>`;
 
@@ -647,7 +650,7 @@ ${pageHead("연구실", "수원에 있는 작은 앱 · 웹 서비스 스튜디�
     <p class="statement reveal">앱과 웹 서비스를 <em>직접 기획하고 만드는</em> 작은 스튜디오입니다.</p>
     <div class="lab-cols reveal">
       <p>아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다.</p>
-      <p>지금은 작은 제조사를 위한 프로젝트 두 개, ‘LEESSI LAB 무역 서비스’와 ‘제조사 지원사업 도우미’를 진행하고 있습니다.</p>
+      <p>지금은 작은 제조사를 위한 프로젝트 두 개, ‘무역해봄’와 ‘제조사 지원사업 도우미’를 진행하고 있습니다.</p>
     </div>
   </div>
 </section>
@@ -683,7 +686,7 @@ ${spaceBand()}`,
 pages["/projects/"] = layout({
   path: "/projects/",
   title: "프로젝트",
-  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — LEESSI LAB 무역 서비스, 제조사 지원사업 도우미.",
+  description: "이씨연구실에서 지금 만들고 있는 프로젝트 — 무역해봄, 제조사 지원사업 도우미.",
   current: "projects",
   body: `
 ${pageHead("프로젝트", "이씨연구실에서 지금 만들고 있는 것입니다.", "Projects")}
@@ -738,7 +741,7 @@ ${contactBox}`,
 const FAQ = [
   ["누가 만들고 운영하나요?", `수원에 있는 ${INFO.name}(${INFO.en})이 직접 기획하고 개발해 운영합니다. 사업자등록번호는 ${INFO.bizNo}, 무역업고유번호는 ${INFO.tradeNo}입니다.`],
   ["바이어도 비용을 내나요?", "아니요. 해외 바이어는 가입, 도착 원가 확인, 견적 요청 모두 무료입니다."],
-  ["수수료는 언제, 어떻게 내나요?", `회사마다 처음 ${SVC.freeDeals}건은 무료이고, 그 뒤 이곳에서 만난 바이어와의 거래에만 받습니다. 첫 거래는 상업송장 물품 금액의 ${SVC.rateNew}, 같은 바이어와의 재거래는 ${SVC.rate}이고, 직접 데려온 바이어와의 거래는 무료입니다. 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하며, 계좌이체로 냅니다.`],
+  ["수수료는 언제, 어떻게 내나요?", `회사마다 처음 ${SVC.freeDeals}건은 무료이고, 그 뒤 이곳에서 만난 바이어와의 거래에만 받습니다. 같은 바이어와 먼저 주문을 확정한 건은 상업송장 물품 금액의 ${SVC.rateNew}, 그 뒤 주문은 대금을 받은 순서와 상관없이 ${SVC.rate}이고, 직접 데려온 바이어와의 거래는 무료입니다. 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하며, 계좌이체로 냅니다.`],
   ["제조사 연락처가 바이어에게 공개되나요?", "아니요. 바이어와는 앱 안의 견적 요청과 메시지로 연락하고, 새 문의는 이메일로도 알려 드립니다."],
   ["어떤 회사가 입점할 수 있나요?", "국세청 기록상 계속사업자인 한국 제조사입니다. 휴업이나 폐업 상태인 사업자는 가입할 수 없습니다."],
   ["도착 원가는 어떤 기준으로 계산하나요?", `${SVC.countries}개국의 관세율, 부가세, 운임 지수, 환율을 공식 출처에서 받아 계산합니다. 계산 결과에는 기준일과 출처가 함께 표시됩니다. 그 밖의 나라 바이어도 가입, 견적 요청, 주문은 할 수 있지만 도착 원가는 아직 계산하지 않습니다.`],
@@ -762,12 +765,12 @@ pages["/projects/trade/"] = layout({
         <p class="sub">${T.tagline}</p>
       </div>
       <div>
-        <p class="intro">이씨연구실이 직접 기획하고 만드는 수출입 플랫폼입니다. 검증된 한국 공급사의 금형 · 공구 · 배관 부품을 해외 바이어가 자기 나라 도착 원가로 보고, 제조사는 견적부터 서류, 통관까지 같은 화면에서 처리합니다.</p>
+        <p class="intro">이씨연구실이 직접 기획하고 만드는 수출입 플랫폼입니다. 사업자 확인을 거친 한국 제조사의 금형 · 공구 · 배관 부품을 해외 바이어가 자기 나라 도착 원가로 보고, 제조사는 견적부터 서류, 통관까지 같은 화면에서 처리합니다. 영문 이름은 LEESSI LAB입니다. 지금은 서비스를 열기 전 마무리 시험 단계이고, 가입은 열려 있습니다.</p>
         ${stageBar(T.stage)}
         <div class="acts">${startBtn("서비스 바로 가기", "btn white")}<a class="h-link" href="${PDF_TRADE}" download>소개서 PDF</a></div>
       </div>
     </div>
-    <div class="visual">${browser("/assets/trade/app-ko.png", "LEESSI LAB 무역 서비스 첫 화면", false)}</div>
+    <div class="visual">${browser("/assets/trade/app-ko.png", "무역해봄 첫 화면", false)}</div>
   </div>
 </section>
 ${tradeNav("/projects/trade/")}
@@ -974,7 +977,7 @@ for (const code of BUYER_ORDER) {
   });
 }
 
-// LEESSI LAB 무역 서비스(셀러·바이어 앱) 약관·방침 — 원본 leessilab/docs/legal, 시행일은 문서 안에 있음
+// 무역해봄(셀러·바이어 앱) 약관·방침 — 원본 leessilab/docs/legal, 시행일은 문서 안에 있음
 // 한국어(원본) · 영어 + 바이어 언어 번역본(content/trade/{terms,privacy}.{code}.md, 이름표 meta.{code}.json). 번역본은 "한국어가 우선" 문구를 맨 위에 둠
 // 주소: /trade/terms/ (한국어), /trade/en/terms/, /trade/{code 소문자}/terms/ (예: /trade/zh-cn/terms/)
 const TRADE_EFFECTIVE = { terms: "2026-12-04", privacy: "2026-12-13" };   // 방침 2026-12-13 개정: 방문 통계(Cloudflare) 추가
@@ -1026,7 +1029,7 @@ const STORY = [
   "먼저 알리바바 교육을 직접 찾아가 들으며 연회비가 얼마인지, 그 비용으로 무엇을 얻는지 하나씩 따져 봤습니다. 그다음은 회사의 결정을 받는 일이었습니다. 해마다 적지 않은 비용을 들일 만한지, 누가 맡을지에 대한 답을 자료로 만들어 보고하는 것까지 담당자인 제 몫이었습니다.",
   "결정이 나도 일은 끝나지 않습니다. 영어로 오는 문의에 답하고, 운임과 관세를 따져 견적을 내고, 거래가 되면 인보이스와 통관 서류를 챙겨야 합니다. 큰 회사라면 해외영업팀이 나눠 맡을 일을, 작은 회사에서는 한 사람이 본업과 함께 떠안습니다.",
   "그 과정에서 분명히 알게 됐습니다. 좋은 제품을 가진 회사가 해외 판매를 미루는 이유는 제품이 아니라, 판매를 시작하기까지 거쳐야 하는 절차와 비용인 경우가 많다는 것입니다.",
-  "LEESSI LAB 무역 서비스는 그 절차를 줄이려고 만들었습니다. 도착 가격은 각국 정부의 공식 관세표와 중앙은행 환율로 계산하고, 공급사는 국세청·관세청 같은 공공 기록으로 확인합니다. 짐작이 아니라 다시 확인할 수 있는 숫자로 일하는 것, 그것이 이 서비스를 운영하는 첫 번째 원칙입니다.",
+  "무역해봄은 그 절차를 줄이려고 만들었습니다. 도착 가격은 각국 정부의 공식 관세표와 중앙은행 환율로 계산하고, 공급사는 국세청·관세청 같은 공공 기록으로 확인합니다. 짐작이 아니라 다시 확인할 수 있는 숫자로 일하는 것, 그것이 이 서비스를 운영하는 첫 번째 원칙입니다.",
 ];
 const STORY_FIX = [
   ["연회비 없이", `가입과 상품 등록은 무료이고, 회사마다 처음 ${SVC.freeDeals}건은 수수료도 없습니다. 교육을 들으러 가지 않아도 되게 사용 가이드를 만들었고, 등록은 제가 직접 도와 드립니다.`],
@@ -1042,10 +1045,10 @@ const STORY_END = [
 pages["/story/"] = layout({
   path: "/story/",
   title: "만든 계기",
-  description: "LEESSI LAB 무역 서비스를 만든 계기 — 커피머신 제조 회사에서 알리바바 해외 판매를 준비하며 겪은 일에서 시작했습니다. 이씨연구실 대표 이준연.",
+  description: "무역해봄을 만든 계기 — 커피머신 제조 회사에서 알리바바 해외 판매를 준비하며 겪은 일에서 시작했습니다. 이씨연구실 대표 이준연.",
   current: "projects",
   body: `
-${pageHead("작은 회사도 수출할 수 있게", "커피머신 제조 회사에서 해외 판매를 준비하며 겪은 일에서 시작했습니다.", "LEESSI LAB 무역 서비스 · 만든 계기")}
+${pageHead("작은 회사도 수출할 수 있게", "커피머신 제조 회사에서 해외 판매를 준비하며 겪은 일에서 시작했습니다.", "무역해봄 · 만든 계기")}
 ${tradeNav("/story/")}
 
 <section class="section first">
@@ -1130,17 +1133,17 @@ const GUIDE = [
   {
     id: "inquiry", t: "바이어 문의 · 거래", shot: "14-messages", alt: "바이어 메시지 화면", more: [["15-deals", "거래 화면: 수출 건 목록과 바이어 구매 요청"]],
     lead: "바이어가 견적을 요청하면 ‘홈’에 알려 주고 이메일도 보냅니다. 견적 대화는 ‘메시지’에서 이어지고, 연락처는 서로 공개되지 않습니다.",
-    list: ["대화에서 ‘견적서 쓰기’로 견적서를 보냅니다. 바이어가 서명하면 주문이 되고, ‘수출 건 만들기’를 누르면 견적 내용이 그대로 넘어갑니다.", "‘거래’ → ‘바이어 구매 요청’에서는 해외 바이어가 찾는 물건에 우리 상품이나 주문 생산으로 값과 납기를 제안합니다.", "‘거래’ 화면 아래의 ‘판매 성과’에서 문의, 견적, 거래, 대금이 얼마나 이어졌는지 봅니다."],
+    list: ["대화에서 ‘견적서 쓰기’로 견적서를 보냅니다. 바이어가 서명하면 주문이 되고, ‘수출 건 만들기’를 누르면 견적 내용이 그대로 넘어갑니다.", "‘거래’ → ‘바이어 구매 요청’에서는 해외 바이어가 찾는 물건에 우리 상품이나 주문 생산으로 값과 납기를 제안합니다.", "‘거래’ 화면 아래의 ‘판매 성과’에서 문의, 견적, 거래, 대금이 얼마나 이어졌는지 봅니다.", "도면 파일은 바이어가 비밀유지에 동의하기 전에는 열리지 않고, 연 기록이 남습니다."],
   },
   {
     id: "case", t: "수출 건 진행", shot: "18-case", alt: "수출 건 화면: 7단계와 지금 할 일",
     lead: "수출 건은 거래 조건 → 생산 → 수출 요건 → 서류 → 수출신고 → 선적 → 대금, 7단계입니다. 맨 위의 ‘지금 할 일’부터 하면 됩니다.",
-    list: ["상업송장과 포장명세서는 입력한 거래 정보로 만들어집니다.", "서류 사진이나 PDF를 ‘AI 도우미’에 올리면 읽은 값을 보여 줍니다. 확인한 것만 칸에 들어가고 되돌릴 수 있습니다.", "꼭 있어야 하는 서류와 값이 빠지면 서류 확정, 수리 완료, 부킹 완료, 출항으로 넘어가지 않습니다.", "출항 뒤에는 해상·항공 화물을 추적합니다. 지도 위치는 예상 위치입니다. 선사 직접 추적은 연동 예정입니다.", "수출신고와 적하보험은 앱에서 보내거나 가입하지 않습니다. 관세사, 보험사에 맡기고 결과를 적습니다."],
+    list: ["상업송장과 포장명세서는 입력한 거래 정보로 만들어집니다.", "서류 사진이나 PDF를 ‘AI 도우미’에 올리면 읽은 값을 보여 줍니다. 확인한 것만 칸에 들어가고 되돌릴 수 있습니다.", "꼭 있어야 하는 서류와 값이 빠지면 서류 확정, 수리 완료, 부킹 완료, 출항으로 넘어가지 않습니다.", "FTA를 쓰는 건은 서류 단계의 ‘원산지 증빙’에서 원재료 명세로 협정별 기준을 계산합니다. 기준을 충족한 판정은 5년 보관하고, 참고 자료로 씁니다.", "출항 뒤에는 해상·항공 화물을 추적합니다. 지도 위치는 예상 위치입니다. 선사 직접 추적은 연동 예정입니다.", "수출신고와 적하보험은 앱에서 보내거나 가입하지 않습니다. 관세사, 보험사에 맡기고 결과를 적습니다."],
   },
   {
     id: "tools", t: "AI 도우미와 더보기", shot: "03-intake", alt: "AI 도우미 대화 화면",
     lead: "어느 화면에서나 왼쪽 아래 ‘AI 도우미’를 누르면 세율, 운임, 환율, 수출 통계를 물을 수 있습니다. 답에는 출처와 기준일이 붙습니다.",
-    list: ["‘더보기’에는 회사 인증, 입금 계좌, 협력사, 수수료·청구서, 시장 정보가 있습니다.", "‘시장 정보’에서 관세청 월별 수출 통계, 해상 운임, 환율, 세율 변경을 봅니다.", "‘결재 보고서’는 수출 건과 상품 화면의 버튼으로 만듭니다."],
+    list: ["‘더보기’에는 회사 인증, 입금 계좌, 협력사, 수수료·청구서, 시장 정보가 있습니다.", "‘시장 정보’에서 관세청 월별 수출 통계, 해상 운임, 환율, 세율 변경을 봅니다.", "‘결재 보고서’는 수출 건과 상품 화면의 버튼으로 만듭니다.", "물건이 도착한 뒤 바이어가 문제를 알리면 합의 내용을 기록하고, 같은 조건으로 다시 주문받을 수 있습니다. 직원은 초대해서 함께 쓸 수 있습니다."],
   },
   {
     id: "bank", t: "입금 계좌", shot: "16-bank", alt: "입금 계좌 화면",
@@ -1150,12 +1153,12 @@ const GUIDE = [
   {
     id: "partner", t: "협력사", shot: "17-partner", alt: "협력사 초대 화면",
     lead: "‘더보기’ → ‘협력사’에서 거래하는 관세사, 포워더, 포장·내륙 운송 업체, 자문가를 이메일로 초대합니다. 협력사는 자기 계정으로 들어와 맡긴 일의 결과를 바로 적고 서류를 올립니다.",
-    list: ["수출 건의 ‘수출신고’ 단계에서는 관세사 작업 링크, ‘선적’ 단계에서는 포워더 작업 링크로 일을 맡깁니다.", "작업 링크는 상대가 로그인 없이 쓸 수 있고, 신고번호나 부킹 결과가 그 수출 건에 바로 들어옵니다.", "협력사는 맡긴 건에 필요한 내용만 봅니다."],
+    list: ["수출 건의 ‘수출신고’ 단계에서는 관세사 작업 링크, ‘선적’ 단계에서는 포워더 작업 링크로 일을 맡깁니다.", "작업 링크는 상대가 로그인 없이 쓸 수 있고, 신고번호나 부킹 결과가 그 수출 건에 바로 들어옵니다.", "포장·내륙 운송 업체도 같은 방식입니다. 협력사는 맡은 일에 필요한 내용만 보고, 금액과 바이어 정보는 업체 종류에 따라 가립니다."],
   },
   {
     id: "fees", t: "수수료", shot: "13-fees", alt: "수수료·청구서 화면",
     lead: `가입, 상품 등록, 바이어 이용은 무료입니다. 회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.`,
-    list: [`그 뒤 이곳에서 만난 바이어와 첫 거래는 상업송장 물품 금액의 ${SVC.rateNew}, 같은 바이어와의 재거래는 ${SVC.rate}입니다. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한이 있습니다.`, "직접 데려온 바이어와의 거래는 수수료가 없습니다.", "바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하고, 계좌이체로 냅니다.", `${INFO.name}은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.`],
+    list: [`그 뒤 이곳에서 만난 바이어와 먼저 주문을 확정한 건은 상업송장 물품 금액의 ${SVC.rateNew}, 같은 바이어의 그 뒤 주문은 대금·청구 순서와 상관없이 ${SVC.rate}입니다. 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한이 있습니다.`, "직접 데려온 바이어와의 거래는 수수료가 없습니다.", "바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구하고, 계좌이체로 냅니다.", `${INFO.name}은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.`],
   },
 ];
 const gShot = (n, alt, lazy = true) =>
@@ -1164,10 +1167,10 @@ const gShot = (n, alt, lazy = true) =>
 pages["/guide/"] = layout({
   path: "/guide/",
   title: "제조사 사용 가이드",
-  description: "LEESSI LAB 무역 서비스 제조사 사용 가이드 — 가입부터 사업자 확인, 상품 등록, 바이어 문의, 수수료까지 실제 화면으로 설명합니다.",
+  description: "무역해봄 제조사 사용 가이드 — 가입부터 사업자 확인, 상품 등록, 바이어 문의, 수수료까지 실제 화면으로 설명합니다.",
   current: "projects",
   body: `
-${pageHead("제조사 사용 가이드", "가입부터 첫 바이어 문의까지, 실제 화면으로 따라 합니다.", "LEESSI LAB 무역 서비스 · 사용자 가이드")}
+${pageHead("제조사 사용 가이드", "가입부터 첫 바이어 문의까지, 실제 화면으로 따라 합니다.", "무역해봄 · 사용자 가이드")}
 ${tradeNav("/guide/")}
 
 <section class="section first">
@@ -1176,7 +1179,7 @@ ${tradeNav("/guide/")}
       ${GUIDE.map((s, i) => `<li><a href="#${s.id}"><span>${String(i + 1).padStart(2, "0")}</span>${s.t}</a></li>`).join("\n      ")}
     </ol>
     <div class="g-side reveal">
-      <p>LEESSI LAB 무역 서비스는 ${INFO.name}이 만들고 운영합니다. 화면 예시의 회사와 상품 정보(예시정밀)는 설명을 위한 가상의 값입니다.</p>
+      <p>무역해봄은 ${INFO.name}이 만들고 운영합니다. 화면 예시의 회사와 상품 정보(예시정밀)는 설명을 위한 가상의 값입니다.</p>
       <div class="acts"><a class="btn black sm" href="${PDF_GUIDE}" download>제조사용 가이드 PDF</a><a class="btn sm" href="/en/guide/">바이어용 가이드 (14개 언어)</a><a class="btn sm" href="${APP}" target="_blank" rel="noopener">서비스 바로 가기</a></div>
     </div>
   </div>
@@ -1217,7 +1220,7 @@ const bpCard = (title, desc, tag, pageLang) => `<div class="c-card wide bp revea
 pages["/about/"] = layout({
   path: "/about/",
   title: "소개서 · 가이드",
-  description: "이씨연구실 회사 소개서, LEESSI LAB 무역 웹앱 소개서, 제조사 입점 제안서, 사용자 가이드(제조사용 · 바이어용 영문) PDF 받기.",
+  description: "이씨연구실 회사 소개서, 무역해봄 소개서, 제조사 입점 제안서, 사용자 가이드(제조사용 · 바이어용 영문) PDF 받기.",
   current: "about",
   body: `
 ${pageHead("소개서 · 가이드", "회사 소개서, 무역 웹앱 소개서, 제조사 입점 제안서, 나라별 바이어 제안서, 사용자 가이드(제조사용 · 바이어용)를 받을 수 있습니다.", "Downloads")}
@@ -1602,18 +1605,18 @@ const yymm = "2026년 12월";
   // 2026-12-05 개편: 연구실 중심 (Project 01 무역 서비스 + Project 02 기획) · 무역 서비스 비교표 · 핵심 기능 9개
   const stageMini = (n, dark = false) => `<div style="display:flex;gap:6px;margin-top:14px">${STAGES.map((s, i) => `<span style="flex:1;padding-top:7px;border-top:2px solid ${i < n ? "#1450ff" : dark ? "#3a332c" : "#e5e7eb"};font-size:10px;color:${i === n - 1 ? (dark ? "#fff" : "#111") : "#9ca3af"};font-weight:${i === n - 1 ? 700 : 400}">${s}</span>`).join("")}</div>`;
   const FEAT9 = [
-    ["검증된 공급사", "국세청 사업자 상태를 자동으로 확인하고, 서류와 상품을 운영자가 검토한 뒤 공개합니다."],
+    ["사업자 확인을 거친 공급사", "국세청 사업자 상태를 자동으로 확인하고, 서류와 상품을 운영자가 검토한 뒤 공개합니다."],
     ["도착 원가", `${SVC.countries}개국 관세, 부가세, 운임, 환율을 공식 출처에서 받아 바이어 나라 도착 가격으로 보여 줍니다. 세율이 바뀌면 알려 줍니다.`],
-    ["AI 상품 등록 · 구매 요청", "사진이나 설명을 넣으면 AI가 등록 칸을 채우고, 바이어가 올린 구매 요청에는 공급사가 값과 납기를 제안합니다."],
+    ["AI 상품 등록 · 구매 요청", "사진이나 설명을 넣으면 AI가 등록 칸을 채우고, 바이어가 올린 구매 요청에는 공급사가 값과 납기를 제안합니다. 입점 전 제조사 명부에서도 견적을 요청할 수 있습니다."],
     [`${SVC.langs}개 언어`, "제조사 화면은 한국어, 바이어 화면은 브라우저 언어로 열립니다. 상품과 회사 소개도 번역해 보여 줍니다."],
-    ["수출 서류 · 요건", "한 번 입력한 정보로 상업송장과 포장명세서를 만들고, 올린 서류는 AI가 읽어 칸을 채웁니다. 나라별 수출 요건도 확인합니다."],
-    ["운임 견적 · 작업 링크", "여러 포워더의 견적을 같은 통화로 비교해 도착 원가에 반영하고, 포워더 · 관세사는 작업 링크로 결과를 바로 적습니다."],
+    ["수출 서류 · 원산지", "한 번 입력한 정보로 상업송장과 포장명세서를 만들고, 올린 서류는 AI가 읽어 칸을 채웁니다. FTA 원산지 기준은 원재료 명세로 계산합니다."],
+    ["운임 견적 · 작업 링크", "받은 포워더 견적을 같은 통화로 비교해 도착 원가에 반영하고, 포워더 · 관세사 · 포장 · 운송 업체는 작업 링크로 결과를 바로 적습니다."],
     ["운송 추적 · 통관 조회", "출항 뒤 해상 · 항공 화물 추적과 관세청 UNI-PASS 통관 진행을 확인합니다. 선사 직접 추적은 연동 예정입니다."],
     ["결재 보고서 · 시장 정보", "시장, 관세, 원가를 담은 수출 검토 보고서를 만들고, 관세청 월별 수출 통계와 해상 운임, 환율을 보여 줍니다."],
-    ["검증된 입금 계좌", "대금은 바이어가 공급사 계좌로 직접 보냅니다. 회사 명의인지 확인한 계좌만 견적서에 들어가고, 바뀌면 바이어에게 알립니다."],
+    ["입금 계좌 확인", "대금은 바이어가 공급사 계좌로 직접 보냅니다. 예금주가 회사 명의와 같은지 확인한 계좌만 견적서에 들어가고, 바뀌면 바이어에게 알립니다."],
   ];
   const CMP = [
-    ["비용", "무료", "유료 회원 연회비", `가입 · 등록 무료, 처음 ${SVC.freeDeals}건 무료, 이곳에서 만난 바이어만 ${SVC.rateNew}(재거래 ${SVC.rate})`],
+    ["비용", "무료", "유료 회원 연회비", `가입 · 등록 무료, 처음 ${SVC.freeDeals}건 무료, 이곳에서 만난 바이어만 ${SVC.rateNew}(같은 바이어의 그 뒤 주문 ${SVC.rate})`],
     ["공급사 검증", "등록 상품 별도 검증 없음 (2018 국정감사)", "업체 인증은 유료 등급", "국세청 사업자 확인 + 서류 · 상품 운영자 검토 후 공개"],
     ["품목", "전 품목 종합", "전 세계 공급사가 같은 품목으로 경쟁", "한국 금형 · 정밀가공 · 공구 · 배관 부품 특화"],
     ["바이어가 보는 가격", "도착 원가 계산 확인 안 됨 (공개 안내 기준)", "출고가 · FOB 중심", `관세 · 부가세 · 운임 · 환율을 더한 ${SVC.countries}개국 도착 원가`],
@@ -1662,11 +1665,11 @@ const yymm = "2026년 12월";
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:48px;margin-top:40px">
         <div style="font-size:13.5px;line-height:1.9;color:#374151"><p style="margin:0">아이디어가 생기면 먼저 써 볼 수 있는 버전을 만들고, 실제 사용자 반응을 보고 계속할지 정합니다. 기획, 개발, 운영, 고객 응대까지 이씨연구실이 직접 맡습니다.</p><p style="margin:14px 0 0">우리가 만드는 서비스에는 공통된 질문이 있습니다. 사람과 시간이 부족한 작은 회사도 큰 회사처럼 일할 수 있게 하려면 무엇을 대신해 줘야 할까.</p>
           <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:28px">${[["빨리 만든다", "써 볼 수 있는 버전을 먼저 내놓습니다."], ["진행을 공개한다", "프로젝트 단계를 사이트에 그대로 적습니다."], ["숫자로 판단한다", "사용자 반응과 수치로 다음 단계를 정합니다."]].map(([t, d]) => `<div class="line"><b style="font-size:14px">${t}</b><span>${d}</span></div>`).join("")}</div></div>
-        <dl class="dl"><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd><dt>대표</dt><dd>${INFO.ceo}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd><dt>무역업고유번호</dt><dd>${INFO.tradeNo}</dd><dt>통신판매업신고</dt><dd>${INFO.mailOrderNo}</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>프로젝트</dt><dd>01 LEESSI LAB 무역 서비스 (${STAGES[T.stage - 1]})<br>02 ${P2.name} (기획 중)</dd></dl>
+        <dl class="dl"><dt>상호</dt><dd>${INFO.name} (${INFO.en})</dd><dt>대표</dt><dd>${INFO.ceo}</dd><dt>사업자등록번호</dt><dd>${INFO.bizNo}</dd><dt>무역업고유번호</dt><dd>${INFO.tradeNo}</dd><dt>통신판매업신고</dt><dd>${INFO.mailOrderNo}</dd><dt>주소</dt><dd>${INFO.address}</dd><dt>대표번호</dt><dd>${INFO.tel}</dd><dt>메일</dt><dd>${INFO.email}</dd><dt>홈페이지</dt><dd>www.leessilab.com</dd><dt>프로젝트</dt><dd>01 무역해봄 (${STAGES[T.stage - 1]})<br>02 ${P2.name} (기획 중)</dd></dl>
       </div>`),
     P(`${head("Projects", "이씨연구실이 만드는 것", "두 프로젝트 모두 담당자가 따로 없는 작은 제조사가 혼자서도 할 수 있게 만드는 것이 목표입니다.")}
       <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px;margin-top:34px">
-        <div class="card" style="padding:30px;background:#111;color:#fff"><p class="tag" style="color:#9aa4b8"><i></i>Project 01 · 테스트 마무리 단계</p><h3 style="font-size:24px;margin:18px 0 10px;color:#fff">LEESSI LAB 무역 서비스</h3><p style="color:#c7cad1;font-size:13px">${T.tagline}</p>${stageMini(T.stage, true)}<p style="margin-top:18px;font-size:11.5px;color:#9aa4b8">app.leessilab.com</p></div>
+        <div class="card" style="padding:30px;background:#111;color:#fff"><p class="tag" style="color:#9aa4b8"><i></i>Project 01 · 테스트 마무리 단계</p><h3 style="font-size:24px;margin:18px 0 10px;color:#fff">무역해봄</h3><p style="color:#c7cad1;font-size:13px">${T.tagline}</p>${stageMini(T.stage, true)}<p style="margin-top:18px;font-size:11.5px;color:#9aa4b8">app.leessilab.com</p></div>
         <div class="card" style="padding:30px"><p class="tag"><i></i>${P2.tag}</p><h3 style="font-size:24px;margin:18px 0 10px">${P2.name}</h3><p style="font-size:13px">${P2.lead}</p>${stageMini(1)}<p style="margin-top:18px;font-size:11.5px;color:#6b7280">무역 서비스와 같은 고객, 같은 회사 정보로 이어집니다.</p></div>
       </div>`),
     P(`${head("Project 01 · Why", "무역 서비스를 만드는 이유")}
@@ -1676,7 +1679,7 @@ const yymm = "2026년 12월";
       </div>
       <div style="margin:28px 0 0;padding:22px 0 0;border-top:1.5px solid #111;display:grid;grid-template-columns:180px 1fr;gap:28px"><p class="tag"><i></i>대표 ${INFO.ceo}</p><p style="margin:0;font-size:14px;line-height:1.85;color:#111">커피머신 제조 회사에서 일할 때, 회사 제품을 알리바바로 해외에 팔아 보려 했습니다. 직접 교육을 들으러 가고, 연회비를 이해하고, 회사를 설득하는 것부터가 일이었습니다. 규모가 작거나 맡을 사람이 없는 회사는 그 문턱을 넘기 어렵다는 걸 그때 알았습니다. 수출 담당자가 없는 회사도 해외에 팔 수 있게, 그 사이의 일을 서비스가 맡도록 만들었습니다.</p></div>`),
     P(`<div class="grid" style="grid-template-columns:.9fr 1.3fr;gap:40px;align-items:center;height:100%;padding-bottom:20px">
-        <div>${head("Project 01", "LEESSI LAB 무역 서비스", T.tagline)}
+        <div>${head("Project 01", "무역해봄", T.tagline)}
           <div class="grid" style="grid-template-columns:1fr 1fr;gap:22px 18px;margin-top:30px">${TRADE_STATS.map(([b, s]) => `<div class="line"><b>${b}</b><span>${s}</span></div>`).join("")}</div>
           <p style="margin:24px 0 0;font-size:11px;color:#6b7280">app.leessilab.com · 이씨연구실이 만들고 운영합니다</p></div>
         <div>${pShot("../assets/trade/app-ko.png", "무역 서비스 첫 화면")}<p class="cap">실제 화면 · 한국 제조사는 한국어로, 해외 바이어는 브라우저 언어로 같은 앱을 씁니다.</p></div>
@@ -1696,7 +1699,7 @@ const yymm = "2026년 12월";
       [`${SVC.countries}개국`, "미국 · 캐나다 · 멕시코, EU 27개국, 영국, 튀르키예, 중국, 일본, 대만, 인도, 베트남, 태국, 인도네시아, 사우디아라비아, 아랍에미리트, 싱가포르."],
       ["FTA 협정세율", "한-미 FTA처럼 협정세율이 적용되면 일반 세율보다 얼마나 줄었는지 보여 줍니다."],
       ["출처와 기준일", "금액마다 어느 기관 자료인지와 기준일을 함께 적고, 추정한 값은 ‘추정’으로 표시합니다."],
-      ["확정 운임 반영", "제조사가 포워더 견적을 고르면 추정 운임 대신 그 금액으로 바뀝니다."],
+      ["확정 운임 반영", "제조사가 받은 포워더 견적을 골라 적으면 추정 운임 대신 그 금액으로 바뀝니다."],
       ["세율 변경 알림", "관세율이 바뀌면 화면과 알림으로 알려 줍니다."],
     ], ["b-product", "바이어 상품 화면: 미국 도착 원가"], ["b-landed", "도착 원가 항목별 내역과 출처"]),
     featPage("Feature 02 · 견적 요청과 메시지", "영어 메일 없이 견적까지", "바이어의 견적 요청부터 제조사의 견적서까지 앱 안의 메시지에서 이어집니다. 제조사는 한국어로 읽고 한국어로 답합니다.", [
@@ -1720,15 +1723,16 @@ const yymm = "2026년 12월";
       ["서류 자동 작성", "상업송장(CI)과 포장명세서(PL)를 상품과 거래 정보로 채웁니다. 고칠 때마다 이전 버전이 남습니다."],
       ["견적서 · PI 인쇄", "견적서와 견적 송장(PI)을 바로 인쇄하거나 PDF로 저장해 보냅니다."],
       ["나라별 수출 요건", "미국 ISF · 원산지 표시, EU CBAM · CE · EORI, 중국 CCC, 일본 RCEP 원산지처럼 나라별로 챙길 것을 규정 원문 출처와 함께 보여 줍니다."],
+      ["FTA 원산지 판정", "원재료 명세로 협정별 기준을 계산합니다. 기준을 충족한 판정은 5년 보관하고, 참고 자료로 씁니다."],
       ["AI 서류 읽기 · 필수 항목", "서류를 올리면 AI가 읽은 값을 보여 주고 확인한 것만 넣습니다. 꼭 필요한 값이 빠지면 다음 단계로 넘어가지 않습니다."],
     ], ["s-case", "수출 건 7단계 화면"], ["s-invoice", "상업송장 자동 작성과 미국 수출 서류 목록"]),
-    featPage("Feature 05 · 운임 견적과 통관", "운임 견적과 통관 진행을 한곳에서", "포워더 여러 곳에서 견적을 받아 비교하고, 선적한 뒤에는 관세청 진행 상황을 앱에서 확인합니다.", [
-      ["앱에서 견적 요청", "해상 · 항공 운임 견적을 포워더 여러 곳에 요청하면, 포워더가 작업 화면에서 항목별 금액을 적어 보냅니다."],
+    featPage("Feature 05 · 운임 견적과 통관", "운임 견적과 통관 진행을 한곳에서", "포워더에게 받은 견적을 한곳에 적어 비교하고, 선적한 뒤에는 관세청 진행 상황을 앱에서 확인합니다.", [
+      ["견적 받기", "거래하는 포워더에게 작업 링크를 보내면 포워더가 작업 화면에서 항목별 금액을 적어 보냅니다. 메일이나 전화로 받은 견적을 직접 적어 둘 수도 있습니다. 순위나 추천은 하지 않습니다."],
       ["같은 통화로 비교", "받은 견적을 달러로 맞춰 비교하고, KCCI 주간 운임 지수와 견줘 높은지 낮은지 보여 줍니다."],
       ["바이어 가격에 반영", "고른 견적은 바이어 도착 원가에 ‘확정’ 운임으로 들어갑니다."],
       ["선적 정보 기록", "포워더, 부킹 번호, 출항 · 도착 예정일, 선박명, B/L 번호를 수출 건에 남깁니다."],
-      ["작업 링크", "포워더와 관세사는 로그인 없이 작업 링크로 부킹 결과, 수출신고번호, 수리일을 적고 서류를 올립니다. 결과가 수출 건에 바로 들어옵니다."],
-      ["운송 추적", "출항 뒤 해상 · 항공 화물을 추적합니다. 지도 위치는 예상 위치입니다. 선사 직접 추적은 연동 예정입니다."],
+      ["작업 링크", "포워더, 관세사, 포장 · 내륙 운송 업체는 로그인 없이 작업 링크로 부킹 결과, 수출신고번호, 수리일을 적고 서류를 올립니다. 결과가 수출 건에 바로 들어옵니다. 금액과 바이어 정보는 업체 종류에 따라 가립니다."],
+      ["운송 추적", "출항 뒤 해상 · 항공 화물을 추적합니다. 샘플은 특송으로 보낼 수 있습니다. 지도 위치는 예상 위치입니다. 선사 직접 추적은 연동 예정입니다."],
       ["통관 조회", "수출신고번호로 관세청 UNI-PASS 공식 Open API를 조회해 수리, 선적, 출항 여부를 보여 줍니다."],
     ], ["s-freight", "포워더 운임 견적"], ["s-customs", "관세사 작업 링크와 관세청 통관 조회"]),
     featPage("Feature 06 · 보고서와 숫자", "회사에 올릴 보고서까지 만들어 줍니다", "수출을 할지 말지 회사에서 정하려면 근거가 필요합니다. 공식 통계로 채운 결재 보고서와, 진행 결과를 숫자로 보여 주는 화면을 함께 드립니다.", [
@@ -1748,6 +1752,7 @@ const yymm = "2026년 12월";
         ].map(([t, d]) => `<li><b>${t}</b> · ${d}</li>`).join("")}</ul></div>
         <div><p class="tag"><i></i>제조사가 안심할 수 있게</p><ul class="chk">${[
           ["연락처 비공개", "앱 안에서는 서로의 전화번호와 메일이 보이지 않습니다."],
+          ["도면 비밀유지", "도면 파일은 바이어가 비밀유지에 동의하기 전에는 열 수 없고, 연 기록이 남습니다."],
           ["서류는 운영자만", "사업자등록증 같은 제출 서류는 운영자만 열어 봅니다."],
           ["바이어 회사 확인", "EU VAT 번호(VIES)와 법인 식별번호 LEI(GLEIF)로 바이어 회사를 확인합니다."],
           ["입금 계좌 확인", "대금 받을 계좌가 회사 명의인지 확인하고, 계좌가 바뀌면 진행 중인 바이어에게 알림과 메일이 갑니다."],
@@ -1771,7 +1776,7 @@ const yymm = "2026년 12월";
       `),
     P(`${head("Project 01 · Why us", "buyKOREA, 알리바바와 무엇이 다른가요", "다른 곳은 상품을 올려 두는 곳이고, 우리는 거래가 되기까지의 일을 대신합니다.")}
       <table style="width:100%;margin-top:22px;border-collapse:collapse;font-size:10.8px;line-height:1.5">
-        <thead><tr>${["", "KOTRA buyKOREA", "알리바바", "LEESSI LAB 무역 서비스"].map((h, i) => `<th style="text-align:left;padding:9px 10px;border-bottom:1.5px solid #111;font-size:11.5px;${i === 3 ? "background:#111;color:#fff;border-radius:8px 8px 0 0" : ""}">${h}</th>`).join("")}</tr></thead>
+        <thead><tr>${["", "KOTRA buyKOREA", "알리바바", "무역해봄"].map((h, i) => `<th style="text-align:left;padding:9px 10px;border-bottom:1.5px solid #111;font-size:11.5px;${i === 3 ? "background:#111;color:#fff;border-radius:8px 8px 0 0" : ""}">${h}</th>`).join("")}</tr></thead>
         <tbody>${CMP.map((r) => `<tr>${r.map((c, i) => `<td style="padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;${i === 0 ? "font-weight:600;width:110px" : i === 3 ? "font-weight:600;background:#f3f6ff;color:#111" : "color:#4b5563"}">${c}</td>`).join("")}</tr>`).join("")}</tbody>
       </table>
       <p style="margin:12px 0 0;font-size:9.5px;color:#6b7280;line-height:1.6">buyKOREA는 무료이고 등록된 바이어가 많습니다. 우리는 이제 시작한 서비스라 바이어 수로 경쟁하지 않고, 처음 ${SVC.freeDeals}건 수수료 면제와 품목 특화로 바이어를 모읍니다. 출처: 2018 국정감사(전자신문 2018-10-29), 2020 국정감사(더퍼블릭), KOTRA buyKOREA 안내 자료. 알리바바 항목은 공개된 서비스 안내 기준이며 회원 등급에 따라 다를 수 있습니다.</p>`),
@@ -1782,7 +1787,7 @@ const yymm = "2026년 12월";
         <div class="card"><p class="tag" style="margin-bottom:18px">가입 · 상품 등록</p><p class="big">무료</p><p>입점비, 등록비, 광고비, 연회비가 없습니다.</p></div>
         <div class="card"><p class="tag" style="margin-bottom:18px">해외 바이어</p><p class="big">무료</p><p>도착 원가 확인과 견적 요청 모두 무료입니다.</p></div>
         <div class="card"><p class="tag" style="margin-bottom:18px">처음 거래</p><p class="big">${SVC.freeDeals}건 무료</p><p>회사마다 처음 ${SVC.freeDeals}건은 수수료가 없습니다.</p></div>
-        <div class="card hi"><p class="tag" style="margin-bottom:18px;color:#9aa4b8">이곳에서 만난 바이어</p><p class="big">${SVC.rateNew} → ${SVC.rate}</p><p>새 바이어와 첫 거래 ${SVC.rateNew}, 같은 바이어와 재거래 ${SVC.rate} (상업송장 물품 금액 기준). 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한. 직접 데려온 바이어와의 거래는 무료입니다.</p></div>
+        <div class="card hi"><p class="tag" style="margin-bottom:18px;color:#9aa4b8">이곳에서 만난 바이어</p><p class="big">${SVC.rateNew} → ${SVC.rate}</p><p>같은 바이어와 먼저 주문을 확정한 건 ${SVC.rateNew}, 그 뒤 주문은 대금 받은 순서와 상관없이 ${SVC.rate} (상업송장 물품 금액 기준). 건당 최소 ${SVC.min}, 최대 ${SVC.max}, 회사당 연 ${SVC.cap} 상한. 직접 데려온 바이어와의 거래는 무료입니다.</p></div>
       </div>
       <p style="margin:12px 0 0;font-size:10px;color:#6b7280">수수료는 바이어 대금을 모두 받은 뒤 부가세 포함 원화 금액으로 청구합니다. ${INFO.name}은 간이과세자라서 세금계산서 대신 영수증을 발행합니다.</p>`),
     P(`${head("Project 01 · Getting started", "시작하는 방법")}
@@ -1816,7 +1821,7 @@ const yymm = "2026년 12월";
   ];
   // 2026-12-05: 문서 넷으로 분리 — 회사 소개서(요약) · 무역 웹앱 소개서(상세) · 사용자 가이드(제조사용 · 바이어용)
   const doc = (list, lab) => list.map((p, i) => pg(i + 1, p.body, p.dark, lab)).join("");
-  const MORE = `<p style="margin:18px 0 0;padding-top:12px;border-top:1px solid #e5e7eb;font-size:11.5px;color:#4b5563">기능별 실제 화면, 신뢰 · 보안 장치, 데이터 출처, 시작하는 방법은 <b style="color:#111">LEESSI LAB 무역 웹앱 소개서</b>에 자세히 적었습니다. www.leessilab.com/about/ 에서 받을 수 있습니다.</p>`;
+  const MORE = `<p style="margin:18px 0 0;padding-top:12px;border-top:1px solid #e5e7eb;font-size:11.5px;color:#4b5563">기능별 실제 화면, 신뢰 · 보안 장치, 데이터 출처, 시작하는 방법은 <b style="color:#111">무역해봄 소개서</b>에 자세히 적었습니다. www.leessilab.com/about/ 에서 받을 수 있습니다.</p>`;
   const prof = [0, 1, 2, 3, 4, 6, 15, 16, 18, 19, 20].map((i) => all[i]);
   prof[5] = { ...prof[5], body: prof[5].body + MORE };
   const tCover = P(`<div class="cv">${lock}<div><p class="tag"><i></i>Service brochure · ${yymm}</p><h1 style="margin-top:22px">LEESSI LAB<br><em>무역 웹앱 소개서</em></h1><p style="margin:20px 0 0;font-size:14px;color:#b8b0a5;line-height:1.8;max-width:600px">한국 금형 · 정밀가공 · 공구 · 배관 부품 제조사와 해외 바이어를 잇는 무역 서비스입니다. 바이어는 자기 나라 도착 원가를 보고 견적을 요청하고, 제조사는 한국어 화면에서 견적, 서류, 운임, 통관까지 처리합니다.</p></div><p style="margin:0;font-size:11px;color:#8b847b">app.leessilab.com · 운영 ${INFO.name} · ${INFO.tel} · ${INFO.email}</p></div>`, true);
@@ -1841,13 +1846,13 @@ const yymm = "2026년 12월";
     if (miss.size) console.warn("영문 소개서: 영문 없음 " + miss.size + "개: " + [...miss].join(" | "));
     writeFileSync(join(ROOT, "_print", "profile-en.html"), en);
   }
-  writeFileSync(join(ROOT, "_print", "trade.html"), printDoc("LEESSI LAB 무역 웹앱 소개서", "297mm 210mm", "16mm", `<style>${css}${css2}</style>${doc(trade, `LEESSI LAB 무역 웹앱 소개서 · ${INFO.name}`)}`));
+  writeFileSync(join(ROOT, "_print", "trade.html"), printDoc("무역해봄 소개서", "297mm 210mm", "16mm", `<style>${css}${css2}</style>${doc(trade, `무역해봄 소개서 · ${INFO.name}`)}`));
 }
 
 // ---- 제조사 사용 가이드 (A4 세로)
 {
   const W = "210mm", H = "297mm";
-  const pg = (n, body, dark = false) => `<section class="pg${dark ? " dk" : ""}" style="width:${W};height:${H}">${body}<div class="ft"><span>LEESSI LAB 무역 서비스 · 제조사 사용 가이드 · ${INFO.name}</span><span>${String(n).padStart(2, "0")}</span></div></section>`;
+  const pg = (n, body, dark = false) => `<section class="pg${dark ? " dk" : ""}" style="width:${W};height:${H}">${body}<div class="ft"><span>무역해봄 · 제조사 사용 가이드 · ${INFO.name}</span><span>${String(n).padStart(2, "0")}</span></div></section>`;
   const css = `
 .st h2{font-size:24px;margin-top:12px}.st .lead{margin:10px 0 0;font-size:13px;line-height:1.8}
 .st ul{margin:16px 0 0;padding:0;list-style:none}.st li{position:relative;padding:8px 0 8px 14px;border-top:1px solid #e5e7eb;font-size:11.5px;color:#4b5563;line-height:1.7}
@@ -1856,7 +1861,7 @@ const yymm = "2026년 12월";
 .toc{margin:30px 0 0;padding:0;list-style:none;columns:2;column-gap:28px}.toc li{display:flex;gap:10px;padding:9px 0;border-top:1px solid #2a2622;font-size:13px;break-inside:avoid}.toc span{color:#6f8cff;font-size:11px;letter-spacing:.06em;padding-top:2px}
 `;
   let n = 1;
-  const out = [pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%">${lock}<div><p class="tag"><i></i>이씨연구실 Project 01 · Guide · ${yymm}</p><h1 style="margin-top:20px;font-size:40px;line-height:1.25">LEESSI LAB 무역 서비스<br>제조사 사용 가이드</h1><p style="margin:16px 0 0;font-size:13.5px;color:#b8b0a5;line-height:1.8">가입부터 첫 바이어 문의까지, 실제 화면으로 따라 합니다.<br>화면 예시의 회사와 상품 정보(예시정밀)는 설명을 위한 가상의 값입니다.</p>
+  const out = [pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%">${lock}<div><p class="tag"><i></i>이씨연구실 Project 01 · Guide · ${yymm}</p><h1 style="margin-top:20px;font-size:40px;line-height:1.25">무역해봄<br>제조사 사용 가이드</h1><p style="margin:16px 0 0;font-size:13.5px;color:#b8b0a5;line-height:1.8">가입부터 첫 바이어 문의까지, 실제 화면으로 따라 합니다.<br>화면 예시의 회사와 상품 정보(예시정밀)는 설명을 위한 가상의 값입니다.</p>
     <ol class="toc">${GUIDE.map((s, i) => `<li><span>${String(i + 1).padStart(2, "0")}</span>${s.t}</li>`).join("")}</ol></div><p style="margin:0;font-size:11px;color:#8b847b">app.leessilab.com · 문의 ${INFO.tel} · ${INFO.email}</p></div>`, true)];
   const figs = (s) => [s.shot ? [s.shot, s.live ? "실제 화면 · app.leessilab.com" : "화면 예시 · 회사와 상품 정보는 예시"] : null, ...(s.more || [])].filter(Boolean);
   GUIDE.forEach((s, i) => {
@@ -1868,7 +1873,7 @@ const yymm = "2026년 12월";
   });
   out.push(pg(n++, `<div style="display:flex;flex-direction:column;justify-content:space-between;height:100%">${lock}<div><p class="tag"><i></i>Help</p><h2 style="margin-top:16px;font-size:30px;line-height:1.3">막히는 곳이 있으면<br>연락 주세요.</h2><p style="margin:14px 0 0;font-size:13px;color:#b8b0a5;line-height:1.8">화면을 같이 보면서 안내해 드립니다. 품목과 목표 국가를 알려 주시면 상품 등록도 도와 드립니다.</p>
     <dl style="margin:28px 0 0;display:grid;grid-template-columns:110px 1fr">${[["대표번호", INFO.tel], ["메일", INFO.email], ["서비스", "app.leessilab.com"], ["웹 가이드", "www.leessilab.com/guide/"], ["운영", `${INFO.name} · 대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo} · 무역업고유번호 ${INFO.tradeNo}`]].map(([a, b]) => `<dt style="padding:10px 0;border-top:1px solid #2a2622;font-size:12px;color:#8b847b">${a}</dt><dd style="margin:0;padding:10px 0;border-top:1px solid #2a2622;font-size:12px">${b}</dd>`).join("")}</dl></div><span></span></div>`, true));
-  writeFileSync(join(ROOT, "_print", "guide.html"), printDoc("LEESSI LAB 무역 서비스 제조사 사용 가이드", "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`));
+  writeFileSync(join(ROOT, "_print", "guide.html"), printDoc("무역해봄 제조사 사용 가이드", "210mm 297mm", "16mm", `<style>${css}</style>${out.join("")}`));
 }
 // ---- 바이어 사용 가이드 (A4 세로) — 14개 언어. 문구는 tools/i18n-guide.mjs, 화면 속 버튼 이름은 tools/guide-labels.json (데모 앱에서 뽑음).
 // 화면: en = assets/guide-buyer/*.jpg, 그 밖 = assets/guide-buyer/<code>/*.jpg
