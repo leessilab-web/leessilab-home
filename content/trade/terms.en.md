@@ -19,7 +19,7 @@ These Terms set out the conditions and procedures for using the LEESSI LAB servi
 
 ## Article 3 (Effect and changes)
 1. These Terms are posted on the sign-up screen and the website and take effect when a member agrees to them. On request, the Company emails a copy and explains the important terms.
-2. When the Terms change, the changed Terms take effect on the day they are posted in the app and on the website, and the Company tells members about the changes by email.
+2. When the Terms change, the changed Terms take effect on the day they are posted in the app and on the website, and the Company tells members about the changes by email. However, changes unfavourable to members are posted and announced by email at least 30 days before they take effect.
 3. A member who does not agree to the changed Terms may close their account at any time.
 4. The Company records the version (announcement date) of the Terms a member agreed to and of the Privacy Policy they were shown at sign-up, and the time.
 
@@ -86,7 +86,7 @@ Contracts for transport and packing and mandates for export declarations between
 
 ## Article 9-2 (Pre-listing manufacturer directory)
 1. The pre-listing manufacturer directory is a list of Korean manufacturers built from data published by public agencies (Korea Industrial Complex Corporation factory registration data and National Pension Service workplace data). Companies in it are not members of the Service and are not companies the Company has verified or partnered with. The Company does not guarantee the accuracy of the directory or the quality or creditworthiness of those companies.
-2. When a buyer requests a quote from a directory company, an operator passes the request on to that company one by one, by phone, the company's website enquiry form or similar. The company may answer late or not at all. A buyer may send up to 10 requests a day, and one request to the same company every 30 days.
+2. When a buyer requests a quote from a directory company, an operator passes the request on to that company one by one, by phone, the company's website enquiry form or similar. The company may answer late or not at all. A buyer may send up to 10 requests a day. While a request to a company is in progress, the same request cannot be sent to that company again; requests for other items can be sent, up to 3 requests in progress with that company in total. Once a request has ended, or 30 days after it was sent, the buyer may request again.
 3. If a directory company asks to be removed, the Company removes it at once. How to ask is set out in Article 1-2 of the Privacy Policy.
 
 ## Article 10 (AI features)
@@ -149,3 +149,7 @@ Article 11, paragraph 5 (no automated collection; no use for AI training or comp
 ## Addendum (third announcement of 11 December 2026)
 1. The last sentence of Article 2 paragraph 10 is changed, and the second sentence of Article 4 paragraph 1, Article 4 paragraph 5, the last sentence of the second paragraph of Article 6 and Article 11 paragraph 7 are added. They take effect on 11 December 2026, the day they are posted.
 2. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.en.md
+
+## Addendum (fourth announcement of 11 December 2026)
+1. A sentence on 30 days' notice of unfavourable changes is added to Article 3 paragraph 2, and the number of requests in Article 9-2 paragraph 2 is corrected to match how the Service actually works. These changes take effect on 11 December 2026, the day they are posted.
+2. Terms before this change: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.en.md

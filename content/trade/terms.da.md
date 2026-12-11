@@ -19,7 +19,7 @@ Disse vilkår fastsætter betingelserne og procedurerne for brug af tjenesten LE
 
 ## Artikel 3 (Gyldighed og ændringer)
 1. Disse vilkår offentliggøres på tilmeldingsskærmen og på webstedet og træder i kraft, når et medlem accepterer dem. På anmodning sender Virksomheden en kopi pr. e-mail og forklarer de væsentlige vilkår.
-2. Når vilkårene ændres, træder de ændrede vilkår i kraft på den dag, de offentliggøres i appen og på webstedet, og Virksomheden underretter medlemmerne om ændringerne pr. e-mail.
+2. Når vilkårene ændres, træder de ændrede vilkår i kraft på den dag, de offentliggøres i appen og på webstedet, og Virksomheden underretter medlemmerne om ændringerne pr. e-mail. Ændringer, der er til ulempe for medlemmerne, offentliggøres dog og meddeles pr. e-mail mindst 30 dage, før de træder i kraft.
 3. Et medlem, der ikke accepterer de ændrede vilkår, kan til enhver tid lukke sin konto.
 4. Virksomheden registrerer den version (bekendtgørelsesdato) af vilkårene, som et medlem har accepteret, og af den privatlivspolitik, som medlemmet fik vist ved tilmeldingen, samt tidspunktet.
 
@@ -86,7 +86,7 @@ Transport- og emballeringsaftaler og fuldmagter til eksportangivelser mellem en 
 
 ## Artikel 9-2 (Producentfortegnelse før optagelse)
 1. Producentfortegnelsen før optagelse er en liste over koreanske producenter, der er opbygget på grundlag af data offentliggjort af offentlige myndigheder (Korea Industrial Complex Corporations data om fabriksregistrering og National Pension Services data om arbejdspladser). Virksomhederne i den er ikke medlemmer af Tjenesten og er ikke virksomheder, som Virksomheden har verificeret eller indgået partnerskab med. Virksomheden garanterer ikke fortegnelsens rigtighed eller disse virksomheders kvalitet eller kreditværdighed.
-2. Når en køber anmoder om et tilbud fra en virksomhed i fortegnelsen, videresender en operatør anmodningen til den pågældende virksomhed én ad gangen, pr. telefon, via virksomhedens henvendelsesformular på webstedet eller lignende. Virksomheden kan svare sent eller slet ikke. En køber kan sende op til 10 anmodninger om dagen og én anmodning til den samme virksomhed hver 30. dag.
+2. Når en køber anmoder om et tilbud fra en virksomhed i fortegnelsen, videresender en operatør anmodningen til den pågældende virksomhed én ad gangen, pr. telefon, via virksomhedens henvendelsesformular på webstedet eller lignende. Virksomheden kan svare sent eller slet ikke. En køber kan sende op til 10 anmodninger om dagen. Så længe en anmodning til en virksomhed er i gang, kan den samme anmodning ikke sendes til den virksomhed igen; anmodninger om andre varer kan sendes, op til i alt 3 igangværende anmodninger hos den virksomhed. Når en anmodning er afsluttet, eller 30 dage efter at den blev sendt, kan køberen anmode igen.
 3. Hvis en virksomhed i fortegnelsen anmoder om at blive fjernet, fjerner Virksomheden den straks. Hvordan man anmoder herom, fremgår af artikel 1-2 i privatlivspolitikken.
 
 ## Artikel 10 (AI-funktioner)
@@ -149,3 +149,7 @@ Artikel 11, stk. 5 (ingen automatiseret indsamling; ingen brug til AI-træning e
 ## Tillæg (tredje bekendtgørelse den 11. december 2026)
 1. Den sidste sætning i artikel 2, nr. 10, ændres, og den anden sætning i artikel 4, nr. 1, artikel 4, nr. 5, den sidste sætning i andet afsnit af artikel 6 og artikel 11, nr. 7, tilføjes. De træder i kraft den 11. december 2026, den dag de offentliggøres.
 2. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.da.md
+
+## Tillæg (fjerde bekendtgørelse den 11. december 2026)
+1. I artikel 3, stk. 2, tilføjes en sætning om, at ændringer til ulempe varsles 30 dage før ikrafttrædelsen, og antallet af anmodninger i artikel 9-2, stk. 2, rettes, så det svarer til tjenestens faktiske funktion. De træder i kraft den 11. december 2026, den dag de offentliggøres.
+2. Vilkår før denne ændring: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.da.md

@@ -19,7 +19,7 @@ Ovim se Uvjetima utvrđuju uvjeti i postupci korištenja usluge LEESSI LAB („U
 
 ## Članak 3. (Učinak i izmjene)
 1. Ovi su Uvjeti objavljeni na zaslonu za registraciju i na internetskoj stranici te stupaju na snagu kada ih član prihvati. Na zahtjev Društvo e-poštom šalje primjerak i objašnjava važne odredbe.
-2. Pri izmjeni Uvjeta izmijenjeni Uvjeti stupaju na snagu na dan objave u aplikaciji i na internetskoj stranici, a Društvo e-poštom obavještava članove o izmjenama.
+2. Pri izmjeni Uvjeta izmijenjeni Uvjeti stupaju na snagu na dan objave u aplikaciji i na internetskoj stranici, a Društvo e-poštom obavještava članove o izmjenama. Izmjene koje su nepovoljne za članove ipak se objavljuju i najavljuju e-poštom najmanje 30 dana prije stupanja na snagu.
 3. Član koji ne prihvaća izmijenjene Uvjete može zatvoriti svoj račun u bilo kojem trenutku.
 4. Društvo evidentira verziju (datum objave) Uvjeta koje je član prihvatio i Politike privatnosti koja mu je prikazana pri registraciji te vrijeme prihvaćanja.
 
@@ -86,7 +86,7 @@ Ugovore o prijevozu i pakiranju te ovlasti za izvozne carinske prijave između p
 
 ## Članak 9-2. (Imenik proizvođača koji još nisu uvršteni)
 1. Imenik proizvođača koji još nisu uvršteni popis je korejskih proizvođača sastavljen iz podataka koje objavljuju javna tijela (podaci o registraciji tvornica Korejske korporacije za industrijske zone i podaci o radnim mjestima Nacionalne službe za mirovinsko osiguranje). Društva u imeniku nisu članovi Usluge niti su društva koja je Društvo provjerilo ili s kojima je sklopilo partnerstvo. Društvo ne jamči točnost imenika ni kvalitetu ili kreditnu sposobnost tih društava.
-2. Kada kupac zatraži ponudu od društva iz imenika, operater taj zahtjev prosljeđuje tom društvu pojedinačno, telefonom, putem obrasca za upite na internetskoj stranici društva ili na sličan način. Društvo može odgovoriti sa zakašnjenjem ili uopće ne odgovoriti. Kupac može poslati najviše 10 zahtjeva dnevno i jedan zahtjev istom društvu svakih 30 dana.
+2. Kada kupac zatraži ponudu od društva iz imenika, operater taj zahtjev prosljeđuje tom društvu pojedinačno, telefonom, putem obrasca za upite na internetskoj stranici društva ili na sličan način. Društvo može odgovoriti sa zakašnjenjem ili uopće ne odgovoriti. Kupac može poslati najviše 10 zahtjeva dnevno. Dok je zahtjev poslan društvu u tijeku, istom društvu ne može se ponovno poslati isti zahtjev; zahtjevi za druge artikle mogu se slati, ukupno najviše 3 zahtjeva u tijeku kod tog društva. Kad je zahtjev završen ili 30 dana nakon slanja, kupac može ponovno poslati zahtjev.
 3. Ako društvo iz imenika zatraži uklanjanje, Društvo ga odmah uklanja. Način podnošenja zahtjeva utvrđen je u članku 1-2. Politike privatnosti.
 
 ## Članak 10. (AI funkcije)
@@ -149,3 +149,7 @@ Ovi Uvjeti stupaju na snagu 4. prosinca 2026.
 ## Dodatak (treća objava 11. prosinca 2026.)
 1. Mijenja se zadnja rečenica članka 2. stavka 10., a dodaju se druga rečenica članka 4. stavka 1., članak 4. stavak 5., zadnja rečenica drugog odlomka članka 6. i članak 11. stavak 7. Stupaju na snagu 11. prosinca 2026., na dan objave.
 2. Uvjeti prije ove izmjene: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.hr.md
+
+## Dodatak (četvrta objava 11. prosinca 2026.)
+1. Članku 3. stavku 2. dodaje se rečenica o objavi nepovoljnih izmjena 30 dana prije stupanja na snagu, a broj zahtjeva u članku 9-2. stavku 2. ispravlja se tako da odgovara stvarnom radu. Stupaju na snagu 11. prosinca 2026., na dan objave.
+2. Uvjeti prije ove izmjene: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.hr.md

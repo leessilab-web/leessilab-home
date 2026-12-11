@@ -19,7 +19,7 @@ Näissä ehdoissa määrätään LEESSI LABin (이씨연구실, "Yhtiö") ylläp
 
 ## 3 artikla (Voimassaolo ja muutokset)
 1. Nämä ehdot julkaistaan rekisteröitymisnäkymässä ja verkkosivustolla, ja ne tulevat voimaan, kun jäsen hyväksyy ne. Pyynnöstä Yhtiö lähettää jäljennöksen sähköpostitse ja selittää keskeiset ehdot.
-2. Kun ehtoja muutetaan, muutetut ehdot tulevat voimaan sinä päivänä, jona ne julkaistaan sovelluksessa ja verkkosivustolla, ja Yhtiö ilmoittaa muutoksista jäsenille sähköpostitse.
+2. Kun ehtoja muutetaan, muutetut ehdot tulevat voimaan sinä päivänä, jona ne julkaistaan sovelluksessa ja verkkosivustolla, ja Yhtiö ilmoittaa muutoksista jäsenille sähköpostitse. Jäsenille epäedulliset muutokset julkaistaan ja ilmoitetaan sähköpostitse kuitenkin vähintään 30 päivää ennen niiden voimaantuloa.
 3. Jäsen, joka ei hyväksy muutettuja ehtoja, voi sulkea tilinsä milloin tahansa.
 4. Yhtiö tallentaa sen Ehtojen version (julkistamispäivä), jonka jäsen hyväksyi, ja sen Tietosuojaselosteen version, joka hänelle näytettiin rekisteröitymisen yhteydessä, sekä ajankohdan.
 
@@ -86,7 +86,7 @@ Myyjän ja kumppanin väliset kuljetus- ja pakkaussopimukset sekä vientiilmoitu
 
 ## Artikla 9-2 (Esiluettelon valmistajahakemisto)
 1. Esiluettelon valmistajahakemisto on luettelo korealaisista valmistajista, joka on koottu viranomaisten julkaisemista tiedoista (Korea Industrial Complex Corporationin tehtaiden rekisteröintitiedot ja National Pension Servicen työpaikkatiedot). Hakemistossa olevat yritykset eivät ole Palvelun jäseniä eivätkä yrityksiä, jotka Yhtiö on todentanut tai joiden kanssa se on yhteistyössä. Yhtiö ei takaa hakemiston tietojen oikeellisuutta eikä näiden yritysten laatua tai luottokelpoisuutta.
-2. Kun ostaja pyytää tarjousta hakemistossa olevalta yritykseltä, ylläpitäjä välittää pyynnön kyseiselle yritykselle yksi kerrallaan puhelimitse, yrityksen verkkosivuston yhteydenottolomakkeella tai vastaavalla tavalla. Yritys voi vastata myöhään tai ei lainkaan. Ostaja voi lähettää enintään 10 pyyntöä päivässä ja yhden pyynnön samalle yritykselle 30 päivän välein.
+2. Kun ostaja pyytää tarjousta hakemistossa olevalta yritykseltä, ylläpitäjä välittää pyynnön kyseiselle yritykselle yksi kerrallaan puhelimitse, yrityksen verkkosivuston yhteydenottolomakkeella tai vastaavalla tavalla. Yritys voi vastata myöhään tai ei lainkaan. Ostaja voi lähettää enintään 10 pyyntöä päivässä. Kun yritykselle lähetetty pyyntö on kesken, samaa pyyntöä ei voi lähettää kyseiselle yritykselle uudelleen; pyyntöjä muista tuotteista voi lähettää, yhteensä enintään 3 kesken olevaa pyyntöä kyseisen yrityksen kanssa. Kun pyyntö on päättynyt tai kun sen lähettämisestä on kulunut 30 päivää, ostaja voi pyytää uudelleen.
 3. Jos hakemistossa oleva yritys pyytää poistamaan itsensä, Yhtiö poistaa sen välittömästi. Pyytämisen tapa on kuvattu Tietosuojaselosteen artiklassa 1-2.
 
 ## 10 artikla (Tekoälytoiminnot)
@@ -149,3 +149,7 @@ Nämä ehdot tulevat voimaan 4. joulukuuta 2026.
 ## Liite (kolmas julkistus 11. joulukuuta 2026)
 1. Artiklan 2 kohdan 10 viimeistä virkettä muutetaan, ja lisätään artiklan 4 kohdan 1 toinen virke, artiklan 4 kohta 5, artiklan 6 toisen kappaleen viimeinen virke ja artiklan 11 kohta 7. Ne tulevat voimaan 11. joulukuuta 2026, julkaisupäivänä.
 2. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.fi.md
+
+## Liite (neljäs julkistus 11. joulukuuta 2026)
+1. Artiklan 3 kohtaan 2 lisätään virke, jonka mukaan epäedullisista muutoksista ilmoitetaan 30 päivää ennen voimaantuloa, ja artiklan 9-2 kohdan 2 pyyntöjen määrä korjataan vastaamaan palvelun todellista toimintaa. Ne tulevat voimaan 11. joulukuuta 2026, julkaisupäivänä.
+2. Ehdot ennen tätä muutosta: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.fi.md

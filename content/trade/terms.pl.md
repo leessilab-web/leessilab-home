@@ -19,7 +19,7 @@ Niniejszy Regulamin określa warunki i zasady korzystania z usługi LEESSI LAB (
 
 ## Artykuł 3 (Obowiązywanie i zmiany)
 1. Niniejszy Regulamin jest publikowany na ekranie rejestracji oraz na stronie internetowej i staje się wiążący z chwilą jego zaakceptowania przez członka. Na żądanie Spółka przesyła kopię pocztą elektroniczną i wyjaśnia istotne postanowienia.
-2. W przypadku zmiany Regulaminu zmieniony Regulamin wchodzi w życie w dniu jego opublikowania w aplikacji i na stronie internetowej, a Spółka informuje członków o zmianach pocztą elektroniczną.
+2. W przypadku zmiany Regulaminu zmieniony Regulamin wchodzi w życie w dniu jego opublikowania w aplikacji i na stronie internetowej, a Spółka informuje członków o zmianach pocztą elektroniczną. Zmiany niekorzystne dla członków są jednak publikowane i ogłaszane pocztą elektroniczną co najmniej 30 dni przed wejściem w życie.
 3. Członek, który nie akceptuje zmienionego Regulaminu, może zamknąć konto w dowolnym momencie.
 4. Spółka rejestruje wersję (datę ogłoszenia) Regulaminu zaakceptowanego przez członka oraz Polityki prywatności, która została mu przedstawiona przy rejestracji, a także czas akceptacji.
 
@@ -86,7 +86,7 @@ Umowy przewozu i pakowania oraz pełnomocnictwa do zgłoszeń eksportowych międ
 
 ## Artykuł 9-2 (Katalog producentów niezarejestrowanych w Usłudze)
 1. Katalog producentów niezarejestrowanych w Usłudze to wykaz koreańskich producentów sporządzony na podstawie danych publikowanych przez organy publiczne (dane rejestracyjne zakładów produkcyjnych Korea Industrial Complex Corporation oraz dane o zakładach pracy National Pension Service). Ujęte w nim firmy nie są członkami Usługi ani firmami zweryfikowanymi przez Spółkę lub z nią współpracującymi. Spółka nie gwarantuje poprawności katalogu ani jakości lub wiarygodności kredytowej tych firm.
-2. Gdy kupujący składa zapytanie ofertowe do firmy z katalogu, operator przekazuje je tej firmie indywidualnie, telefonicznie, za pośrednictwem formularza kontaktowego na stronie internetowej firmy lub w podobny sposób. Firma może odpowiedzieć z opóźnieniem lub nie odpowiedzieć wcale. Kupujący może wysłać do 10 zapytań dziennie oraz jedno zapytanie do tej samej firmy na 30 dni.
+2. Gdy kupujący składa zapytanie ofertowe do firmy z katalogu, operator przekazuje je tej firmie indywidualnie, telefonicznie, za pośrednictwem formularza kontaktowego na stronie internetowej firmy lub w podobny sposób. Firma może odpowiedzieć z opóźnieniem lub nie odpowiedzieć wcale. Kupujący może wysłać do 10 zapytań dziennie. Dopóki zapytanie do danej firmy jest w toku, nie można ponownie wysłać do niej tego samego zapytania; zapytania dotyczące innych pozycji można wysyłać, łącznie do 3 zapytań w toku do tej firmy. Po zakończeniu zapytania lub po upływie 30 dni od jego wysłania kupujący może zapytać ponownie.
 3. Jeżeli firma z katalogu zażąda usunięcia, Spółka niezwłocznie ją usuwa. Sposób składania żądania określa Artykuł 1-2 Polityki prywatności.
 
 ## Artykuł 10 (Funkcje AI)
@@ -149,3 +149,7 @@ Artykuł 11 ust. 5 (zakaz zautomatyzowanego gromadzenia; zakaz wykorzystywania d
 ## Postanowienia końcowe (trzecie ogłoszenie z dnia 11 grudnia 2026 r.)
 1. Zmienia się ostatnie zdanie art. 2 pkt 10 oraz dodaje się drugie zdanie art. 4 pkt 1, art. 4 pkt 5, ostatnie zdanie drugiego akapitu art. 6 oraz art. 11 pkt 7. Wchodzą w życie 11 grudnia 2026 r., w dniu opublikowania.
 2. Regulamin sprzed niniejszej zmiany: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.pl.md
+
+## Postanowienia końcowe (czwarte ogłoszenie z dnia 11 grudnia 2026 r.)
+1. Do art. 3 pkt 2 dodaje się zdanie o ogłaszaniu zmian niekorzystnych na 30 dni przed wejściem w życie, a liczbę zapytań w art. 9-2 pkt 2 poprawia się tak, aby odpowiadała rzeczywistemu działaniu. Wchodzą w życie 11 grudnia 2026 r., w dniu opublikowania.
+2. Regulamin sprzed niniejszej zmiany: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.pl.md

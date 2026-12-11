@@ -19,7 +19,7 @@ Dessa villkor anger förutsättningarna och förfarandena för användningen av 
 
 ## Artikel 3 (Giltighet och ändringar)
 1. Dessa villkor publiceras på registreringsskärmen och på webbplatsen och träder i kraft när en medlem godkänner dem. På begäran skickar Bolaget en kopia via e-post och förklarar de viktiga villkoren.
-2. När villkoren ändras träder de ändrade villkoren i kraft den dag de publiceras i appen och på webbplatsen, och Bolaget meddelar medlemmarna om ändringarna via e-post.
+2. När villkoren ändras träder de ändrade villkoren i kraft den dag de publiceras i appen och på webbplatsen, och Bolaget meddelar medlemmarna om ändringarna via e-post. Ändringar som är till nackdel för medlemmarna publiceras dock och meddelas via e-post minst 30 dagar innan de träder i kraft.
 3. En medlem som inte godkänner de ändrade villkoren kan avsluta sitt konto när som helst.
 4. Bolaget registrerar vilken version (kungörelsedatum) av villkoren en medlem har godkänt och vilken version av integritetspolicyn som visades för medlemmen vid registreringen, samt tidpunkten.
 
@@ -86,7 +86,7 @@ Avtal om transport och förpackning och uppdrag att göra exportdeklarationer me
 
 ## Artikel 9-2 (Katalogen över ännu inte anslutna tillverkare)
 1. Katalogen över ännu inte anslutna tillverkare är en förteckning över koreanska tillverkare som sammanställts ur uppgifter som offentliggjorts av myndigheter (fabriksregistreringsuppgifter från Korea Industrial Complex Corporation och arbetsställeuppgifter från National Pension Service). Företagen i katalogen är inte medlemmar i Tjänsten och är inte företag som Bolaget har verifierat eller samarbetar med. Bolaget garanterar inte katalogens riktighet eller dessa företags kvalitet eller kreditvärdighet.
-2. När en köpare begär en offert från ett företag i katalogen förmedlar en operatör förfrågan till det företaget en i taget, per telefon, via företagets kontaktformulär på webbplatsen eller på liknande sätt. Företaget kan svara sent eller inte alls. En köpare får skicka högst 10 förfrågningar per dag och en förfrågan till samma företag var 30:e dag.
+2. När en köpare begär en offert från ett företag i katalogen förmedlar en operatör förfrågan till det företaget en i taget, per telefon, via företagets kontaktformulär på webbplatsen eller på liknande sätt. Företaget kan svara sent eller inte alls. En köpare får skicka högst 10 förfrågningar per dag. Så länge en förfrågan till ett företag pågår kan samma förfrågan inte skickas till det företaget igen; förfrågningar om andra artiklar kan skickas, upp till sammanlagt 3 pågående förfrågningar hos det företaget. När en förfrågan har avslutats, eller 30 dagar efter att den skickades, kan köparen förfråga igen.
 3. Om ett företag i katalogen begär att bli borttaget tar Bolaget omedelbart bort det. Hur en sådan begäran görs anges i artikel 1-2 i integritetspolicyn.
 
 ## Artikel 10 (AI-funktioner)
@@ -149,3 +149,7 @@ Artikel 11, punkt 5 (ingen automatiserad insamling; ingen användning för AI-tr
 ## Tillägg (tredje kungörelsen den 11 december 2026)
 1. Artikel 2 punkt 10 sista meningen ändras, och artikel 4 punkt 1 andra meningen, artikel 4 punkt 5, artikel 6 andra stycket sista meningen och artikel 11 punkt 7 läggs till. De träder i kraft den 11 december 2026, den dag de publiceras.
 2. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.sv.md
+
+## Tillägg (fjärde kungörelsen den 11 december 2026)
+1. I artikel 3 andra stycket läggs en mening till om att ändringar till nackdel meddelas 30 dagar före ikraftträdandet, och antalet förfrågningar i artikel 9-2 andra stycket rättas så att det stämmer med hur tjänsten faktiskt fungerar. De träder i kraft den 11 december 2026, den dag de publiceras.
+2. Villkoren före denna ändring: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.sv.md

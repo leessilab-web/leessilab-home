@@ -19,7 +19,7 @@ Ti pogoji določajo pogoje in postopke za uporabo storitve LEESSI LAB (»storite
 
 ## Člen 3 (Veljavnost in spremembe)
 1. Ti pogoji so objavljeni na zaslonu za registracijo in na spletnem mestu ter začnejo veljati, ko jih član sprejme. Na zahtevo družba pošlje izvod po e-pošti in pojasni pomembne pogoje.
-2. Ob spremembi pogojev spremenjeni pogoji začnejo veljati na dan objave v aplikaciji in na spletnem mestu, družba pa člane o spremembah obvesti po e-pošti.
+2. Ob spremembi pogojev spremenjeni pogoji začnejo veljati na dan objave v aplikaciji in na spletnem mestu, družba pa člane o spremembah obvesti po e-pošti. Spremembe, ki so za člane neugodne, pa objavimo in sporočimo po e-pošti vsaj 30 dni pred začetkom veljavnosti.
 3. Član, ki se s spremenjenimi pogoji ne strinja, lahko svoj račun zapre kadar koli.
 4. Družba evidentira različico (datum objave) pogojev, ki jih je član sprejel, in Politike zasebnosti, ki mu je bila prikazana ob registraciji, ter čas.
 
@@ -86,7 +86,7 @@ Pogodbe o prevozu in pakiranju ter pooblastila za izvozne deklaracije med prodaj
 
 ## Člen 9-2 (Imenik proizvajalcev pred vključitvijo)
 1. Imenik proizvajalcev pred vključitvijo je seznam korejskih proizvajalcev, sestavljen iz podatkov, ki jih objavljajo javni organi (podatki o registraciji tovarn Korejske korporacije za industrijske komplekse (Korea Industrial Complex Corporation) in podatki o delodajalcih Državne pokojninske službe (National Pension Service)). Podjetja v njem niso člani storitve in niso podjetja, ki bi jih družba preverila ali bi z njimi sodelovala. Družba ne jamči za točnost imenika ali za kakovost ali kreditno sposobnost teh podjetij.
-2. Ko kupec zahteva ponudbo od podjetja iz imenika, upravljavec zahtevo posreduje temu podjetju posamično, po telefonu, prek obrazca za povpraševanje na spletnem mestu podjetja ali na podoben način. Podjetje lahko odgovori pozno ali sploh ne. Kupec lahko pošlje največ 10 zahtev na dan in eno zahtevo istemu podjetju vsakih 30 dni.
+2. Ko kupec zahteva ponudbo od podjetja iz imenika, upravljavec zahtevo posreduje temu podjetju posamično, po telefonu, prek obrazca za povpraševanje na spletnem mestu podjetja ali na podoben način. Podjetje lahko odgovori pozno ali sploh ne. Kupec lahko pošlje največ 10 zahtev na dan. Dokler zahteva, poslana podjetju, poteka, istemu podjetju ni mogoče znova poslati enake zahteve; zahteve za druge izdelke je mogoče poslati, skupaj največ 3 zahteve v teku pri tem podjetju. Ko je zahteva zaključena ali 30 dni po njenem pošiljanju, lahko kupec zahtevo pošlje znova.
 3. Če podjetje iz imenika zahteva odstranitev, ga družba takoj odstrani. Način podaje zahteve je določen v členu 1-2 Politike zasebnosti.
 
 ## Člen 10 (Funkcije UI)
@@ -149,3 +149,7 @@ Ti pogoji začnejo veljati 4. decembra 2026.
 ## Dodatek (tretje obvestilo z dne 11. decembra 2026)
 1. Spremeni se zadnji stavek 10. točke 2. člena, dodajo pa se drugi stavek 1. točke 4. člena, 5. točka 4. člena, zadnji stavek drugega odstavka 6. člena in 7. točka 11. člena. Začnejo veljati 11. decembra 2026, na dan objave.
 2. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.sl.md
+
+## Dodatek (četrto obvestilo z dne 11. decembra 2026)
+1. V 2. točko 3. člena se doda stavek o objavi neugodnih sprememb 30 dni pred začetkom veljavnosti, število zahtev v 2. točki 9-2. člena pa se popravi, da ustreza dejanskemu delovanju. Začnejo veljati 11. decembra 2026, na dan objave.
+2. Pogoji pred to spremembo: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.sl.md

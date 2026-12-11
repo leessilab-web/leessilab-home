@@ -19,7 +19,7 @@ Tai korėjiečių kalba parengtų Naudojimosi sąlygų vertimas į lietuvių kal
 
 ## 3 straipsnis (Galiojimas ir pakeitimai)
 1. Šios Sąlygos skelbiamos registracijos ekrane ir interneto svetainėje ir įsigalioja, kai narys su jomis sutinka. Paprašius Bendrovė el. paštu atsiunčia jų kopiją ir paaiškina svarbias sąlygas.
-2. Keičiant Sąlygas, pakeistos Sąlygos įsigalioja jų paskelbimo programėlėje ir interneto svetainėje dieną, o Bendrovė apie pakeitimus praneša nariams el. paštu.
+2. Keičiant Sąlygas, pakeistos Sąlygos įsigalioja jų paskelbimo programėlėje ir interneto svetainėje dieną, o Bendrovė apie pakeitimus praneša nariams el. paštu. Tačiau nariams nepalankūs pakeitimai paskelbiami ir el. paštu pranešami likus ne mažiau kaip 30 dienų iki jų įsigaliojimo.
 3. Narys, nesutinkantis su pakeistomis Sąlygomis, gali uždaryti savo paskyrą bet kuriuo metu.
 4. Bendrovė registruoja Sąlygų, su kuriomis narys sutiko, ir registruojantis jam parodytos Privatumo politikos versiją (paskelbimo datą) bei laiką.
 
@@ -86,7 +86,7 @@ Pardavėjo ir partnerio vežimo ir pakavimo sutartis bei eksporto deklaravimo į
 
 ## 9-2 straipsnis (Dar neprisijungusių gamintojų katalogas)
 1. Dar neprisijungusių gamintojų katalogas – tai Korėjos gamintojų sąrašas, sudarytas iš viešųjų institucijų paskelbtų duomenų (Korėjos pramoninių kompleksų korporacijos gamyklų registracijos duomenų ir Nacionalinės pensijų tarnybos darbovietių duomenų). Jame esančios įmonės nėra Paslaugos narės ir nėra Bendrovės patikrintos ar su ja bendradarbiaujančios įmonės. Bendrovė negarantuoja katalogo tikslumo ar tų įmonių kokybės ar patikimumo.
-2. Kai pirkėjas prašo pasiūlymo iš katalogo įmonės, operatorius perduoda užklausą tai įmonei atskirai telefonu, per įmonės interneto svetainės užklausų formą ar panašiu būdu. Įmonė gali atsakyti pavėluotai arba visai neatsakyti. Pirkėjas gali išsiųsti ne daugiau kaip 10 užklausų per dieną ir vieną užklausą tai pačiai įmonei kas 30 dienų.
+2. Kai pirkėjas prašo pasiūlymo iš katalogo įmonės, operatorius perduoda užklausą tai įmonei atskirai telefonu, per įmonės interneto svetainės užklausų formą ar panašiu būdu. Įmonė gali atsakyti pavėluotai arba visai neatsakyti. Pirkėjas gali išsiųsti ne daugiau kaip 10 užklausų per dieną. Kol įmonei išsiųsta užklausa nebaigta, tai pačiai įmonei tos pačios užklausos siųsti dar kartą negalima; užklausas dėl kitų prekių siųsti galima, iš viso ne daugiau kaip 3 nebaigtos užklausos tai įmonei. Užklausai pasibaigus arba praėjus 30 dienų nuo jos išsiuntimo, pirkėjas gali užklausti dar kartą.
 3. Jei katalogo įmonė paprašo ją pašalinti, Bendrovė ją nedelsdama pašalina. Kaip to paprašyti, nustatyta Privatumo politikos 1-2 straipsnyje.
 
 ## 10 straipsnis (DI funkcijos)
@@ -149,3 +149,7 @@ Tai netaikoma paieškos sistemoms, skaitančioms viešus puslapius, kad juos rod
 ## Priedas (trečias paskelbimas 2026-12-11)
 1. Pakeičiamas paskutinis 2 straipsnio 10 punkto sakinys ir įtraukiamas antrasis 4 straipsnio 1 punkto sakinys, 4 straipsnio 5 punktas, paskutinis 6 straipsnio antros pastraipos sakinys ir 11 straipsnio 7 punktas. Jie įsigalioja 2026-12-11, paskelbimo dieną.
 2. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.lt.md
+
+## Priedas (ketvirtas paskelbimas 2026-12-11)
+1. 3 straipsnio 2 punktas papildomas sakiniu apie nepalankių pakeitimų paskelbimą likus 30 dienų iki įsigaliojimo, o užklausų skaičius 9-2 straipsnio 2 punkte patikslinamas, kad atitiktų faktinį veikimą. Jie įsigalioja 2026-12-11, paskelbimo dieną.
+2. Sąlygos iki šio pakeitimo: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.lt.md

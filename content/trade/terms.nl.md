@@ -19,7 +19,7 @@ Deze Voorwaarden regelen de voorwaarden en procedures voor het gebruik van de di
 
 ## Artikel 3 (Werking en wijzigingen)
 1. Deze Voorwaarden worden op het registratiescherm en op de website gepubliceerd en treden in werking zodra een lid ermee instemt. Op verzoek stuurt de Onderneming een exemplaar per e-mail en licht zij de belangrijke bepalingen toe.
-2. Bij wijziging van de Voorwaarden treden de gewijzigde Voorwaarden in werking op de dag waarop zij in de app en op de website worden gepubliceerd, en de Onderneming informeert de leden per e-mail over de wijzigingen.
+2. Bij wijziging van de Voorwaarden treden de gewijzigde Voorwaarden in werking op de dag waarop zij in de app en op de website worden gepubliceerd, en de Onderneming informeert de leden per e-mail over de wijzigingen. Wijzigingen die nadelig zijn voor leden worden echter ten minste 30 dagen voor de inwerkingtreding gepubliceerd en per e-mail meegedeeld.
 3. Een lid dat niet instemt met de gewijzigde Voorwaarden, kan zijn account op elk moment opheffen.
 4. De Onderneming legt vast welke versie (datum van bekendmaking) van de Voorwaarden een lid heeft aanvaard en welke versie van het Privacybeleid hem bij de registratie is getoond, alsmede het tijdstip.
 
@@ -86,7 +86,7 @@ Overeenkomsten voor vervoer en verpakking en volmachten voor uitvoeraangiften tu
 
 ## Artikel 9-2 (Gids van nog niet aangesloten fabrikanten)
 1. De gids van nog niet aangesloten fabrikanten is een lijst van Koreaanse fabrikanten die is samengesteld uit door overheidsinstanties gepubliceerde gegevens (fabrieksregistratiegegevens van de Korea Industrial Complex Corporation en werkgeversgegevens van de National Pension Service). De daarin opgenomen bedrijven zijn geen leden van de Dienst en zijn geen bedrijven die de Onderneming heeft geverifieerd of waarmee zij samenwerkt. De Onderneming staat niet in voor de juistheid van de gids, noch voor de kwaliteit of kredietwaardigheid van die bedrijven.
-2. Wanneer een koper een offerte aanvraagt bij een bedrijf uit de gids, geeft een beheerder het verzoek één voor één aan dat bedrijf door, per telefoon, via het contactformulier op de website van het bedrijf of op vergelijkbare wijze. Het bedrijf kan laat of in het geheel niet antwoorden. Een koper kan ten hoogste 10 verzoeken per dag versturen, en één verzoek per 30 dagen aan hetzelfde bedrijf.
+2. Wanneer een koper een offerte aanvraagt bij een bedrijf uit de gids, geeft een beheerder het verzoek één voor één aan dat bedrijf door, per telefoon, via het contactformulier op de website van het bedrijf of op vergelijkbare wijze. Het bedrijf kan laat of in het geheel niet antwoorden. Een koper kan ten hoogste 10 verzoeken per dag versturen. Zolang een verzoek aan een bedrijf loopt, kan hetzelfde verzoek niet opnieuw naar dat bedrijf worden gestuurd; verzoeken voor andere artikelen kunnen wel worden verstuurd, tot in totaal 3 lopende verzoeken bij dat bedrijf. Wanneer een verzoek is beëindigd, of 30 dagen nadat het is verstuurd, kan de koper opnieuw een verzoek doen.
 3. Indien een bedrijf uit de gids om verwijdering verzoekt, verwijdert de Onderneming het onmiddellijk. Hoe hierom kan worden verzocht, is beschreven in artikel 1-2 van het Privacybeleid.
 
 ## Artikel 10 (AI-functies)
@@ -149,3 +149,7 @@ Artikel 11, lid 5 (geen geautomatiseerde verzameling; geen gebruik voor AI-train
 ## Addendum (derde bekendmaking op 11 december 2026)
 1. De laatste zin van artikel 2, punt 10, wordt gewijzigd en de tweede zin van artikel 4, punt 1, artikel 4, punt 5, de laatste zin van de tweede alinea van artikel 6 en artikel 11, punt 7, worden toegevoegd. Zij treden in werking op 11 december 2026, de dag van publicatie.
 2. Voorwaarden vóór deze wijziging: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.nl.md
+
+## Addendum (vierde bekendmaking op 11 december 2026)
+1. Aan artikel 3, lid 2, wordt een zin toegevoegd over het 30 dagen vooraf meedelen van nadelige wijzigingen, en het aantal verzoeken in artikel 9-2, lid 2, wordt in overeenstemming gebracht met de feitelijke werking van de Dienst. Zij treden in werking op 11 december 2026, de dag van publicatie.
+2. Voorwaarden vóór deze wijziging: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.nl.md

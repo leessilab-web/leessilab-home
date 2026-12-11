@@ -19,7 +19,7 @@ Diese Bedingungen regeln die Voraussetzungen und Verfahren für die Nutzung des 
 
 ## Artikel 3 (Wirksamkeit und Änderungen)
 1. Diese Bedingungen werden auf dem Registrierungsbildschirm und auf der Website veröffentlicht und werden wirksam, sobald ein Mitglied ihnen zustimmt. Auf Anfrage sendet das Unternehmen eine Kopie per E-Mail und erläutert die wesentlichen Bestimmungen.
-2. Bei Änderungen der Bedingungen treten die geänderten Bedingungen an dem Tag in Kraft, an dem sie in der App und auf der Website veröffentlicht werden, und das Unternehmen informiert die Mitglieder per E-Mail über die Änderungen.
+2. Bei Änderungen der Bedingungen treten die geänderten Bedingungen an dem Tag in Kraft, an dem sie in der App und auf der Website veröffentlicht werden, und das Unternehmen informiert die Mitglieder per E-Mail über die Änderungen. Für Mitglieder nachteilige Änderungen werden jedoch mindestens 30 Tage vor ihrem Inkrafttreten veröffentlicht und per E-Mail mitgeteilt.
 3. Ein Mitglied, das den geänderten Bedingungen nicht zustimmt, kann sein Konto jederzeit schließen.
 4. Das Unternehmen speichert die Fassung (Datum der Bekanntgabe) der Bedingungen, denen ein Mitglied bei der Registrierung zugestimmt hat, und der Datenschutzerklärung, die ihm dabei angezeigt wurde, sowie den Zeitpunkt.
 
@@ -86,7 +86,7 @@ Transport- und Verpackungsverträge sowie Aufträge zur Ausfuhranmeldung zwische
 
 ## Artikel 9-2 (Verzeichnis noch nicht registrierter Hersteller)
 1. Das Verzeichnis noch nicht registrierter Hersteller ist eine Liste koreanischer Hersteller, die aus von öffentlichen Stellen veröffentlichten Daten erstellt wird (Fabrikregistrierungsdaten der Korea Industrial Complex Corporation und Betriebsstättendaten des National Pension Service). Die darin aufgeführten Unternehmen sind keine Mitglieder des Dienstes und keine vom Unternehmen verifizierten oder mit ihm partnerschaftlich verbundenen Unternehmen. Das Unternehmen übernimmt keine Gewähr für die Richtigkeit des Verzeichnisses oder für die Qualität oder Kreditwürdigkeit dieser Unternehmen.
-2. Fordert ein Käufer ein Angebot bei einem Unternehmen aus dem Verzeichnis an, leitet ein Betreiber die Anfrage einzeln an dieses Unternehmen weiter, telefonisch, über das Anfrageformular auf der Website des Unternehmens oder auf ähnliche Weise. Das Unternehmen antwortet möglicherweise verspätet oder gar nicht. Ein Käufer kann bis zu 10 Anfragen pro Tag senden und an dasselbe Unternehmen eine Anfrage alle 30 Tage.
+2. Fordert ein Käufer ein Angebot bei einem Unternehmen aus dem Verzeichnis an, leitet ein Betreiber die Anfrage einzeln an dieses Unternehmen weiter, telefonisch, über das Anfrageformular auf der Website des Unternehmens oder auf ähnliche Weise. Das Unternehmen antwortet möglicherweise verspätet oder gar nicht. Ein Käufer kann bis zu 10 Anfragen pro Tag senden. Solange eine Anfrage an ein Unternehmen läuft, kann dieselbe Anfrage nicht erneut an dieses Unternehmen gesendet werden; Anfragen zu anderen Artikeln können gesendet werden, insgesamt bis zu 3 laufende Anfragen an dieses Unternehmen. Ist eine Anfrage beendet oder sind seit dem Versand 30 Tage vergangen, kann der Käufer erneut anfragen.
 3. Verlangt ein Unternehmen aus dem Verzeichnis seine Entfernung, entfernt das Unternehmen es unverzüglich. Wie dies verlangt werden kann, ist in Artikel 1-2 der Datenschutzerklärung geregelt.
 
 ## Artikel 10 (KI-Funktionen)
@@ -149,3 +149,7 @@ Artikel 11 Absatz 5 (keine automatisierte Erfassung; keine Verwendung für KI-Tr
 ## Nachtrag (dritte Bekanntgabe vom 11. Dezember 2026)
 1. Der letzte Satz von Artikel 2 Nr. 10 wird geändert, und der zweite Satz von Artikel 4 Nr. 1, Artikel 4 Nr. 5, der letzte Satz des zweiten Absatzes von Artikel 6 und Artikel 11 Nr. 7 werden hinzugefügt. Sie treten am 11. Dezember 2026, dem Tag ihrer Veröffentlichung, in Kraft.
 2. Bedingungen vor dieser Änderung: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.de.md
+
+## Nachtrag (vierte Bekanntgabe vom 11. Dezember 2026)
+1. In Artikel 3 Absatz 2 wird ein Satz über die Bekanntgabe nachteiliger Änderungen 30 Tage vor ihrem Inkrafttreten hinzugefügt, und die Zahl der Anfragen in Artikel 9-2 Absatz 2 wird an die tatsächliche Funktionsweise angepasst. Sie treten am 11. Dezember 2026, dem Tag ihrer Veröffentlichung, in Kraft.
+2. Bedingungen vor dieser Änderung: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.de.md

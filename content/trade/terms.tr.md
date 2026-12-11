@@ -19,7 +19,7 @@ Bu Şartlar, LEESSI LAB (이씨연구실, "Şirket") tarafından işletilen LEES
 
 ## Madde 3 (Yürürlük ve değişiklikler)
 1. Bu Şartlar kayıt ekranında ve web sitesinde yayımlanır ve üye tarafından kabul edildiğinde yürürlüğe girer. Talep hâlinde Şirket, Şartların bir örneğini e-posta ile gönderir ve önemli hükümleri açıklar.
-2. Şartlar değiştiğinde değişen Şartlar, uygulamada ve web sitesinde yayımlandıkları gün yürürlüğe girer ve Şirket, değişiklikleri üyelere e-posta ile bildirir.
+2. Şartlar değiştiğinde değişen Şartlar, uygulamada ve web sitesinde yayımlandıkları gün yürürlüğe girer ve Şirket, değişiklikleri üyelere e-posta ile bildirir. Ancak üyeler aleyhine olan değişiklikler, yürürlüğe girmelerinden en az 30 gün önce yayımlanır ve e-posta ile bildirilir.
 3. Değişen Şartları kabul etmeyen üye, hesabını istediği zaman kapatabilir.
 4. Şirket, üyenin kayıt sırasında kabul ettiği Şartların ve kendisine gösterilen Gizlilik Politikası'nın sürümünü (duyuru tarihi) ve zamanını kaydeder.
 
@@ -86,7 +86,7 @@ Bir satıcı ile bir iş ortağı arasındaki taşıma ve paketleme sözleşmele
 
 ## Madde 9-2 (Listelenmemiş üretici rehberi)
 1. Listelenmemiş üretici rehberi, kamu kurumlarının yayımladığı verilerden (Kore Sanayi Siteleri Kurumu fabrika sicil verileri ve Ulusal Emeklilik Kurumu işyeri verileri) oluşturulan bir Kore üreticileri listesidir. Rehberdeki şirketler Hizmet'in üyesi değildir ve Şirket'in doğruladığı veya iş birliği yaptığı şirketler değildir. Şirket, rehberin doğruluğunu veya bu şirketlerin kalitesini ya da kredi değerliliğini garanti etmez.
-2. Bir alıcı rehberdeki bir şirketten fiyat teklifi talep ettiğinde, bir yönetici talebi o şirkete tek tek telefonla, şirketin web sitesindeki iletişim formuyla veya benzeri bir yolla iletir. Şirket geç yanıt verebilir veya hiç yanıt vermeyebilir. Bir alıcı günde en fazla 10 talep ve aynı şirkete 30 günde bir talep gönderebilir.
+2. Bir alıcı rehberdeki bir şirketten fiyat teklifi talep ettiğinde, bir yönetici talebi o şirkete tek tek telefonla, şirketin web sitesindeki iletişim formuyla veya benzeri bir yolla iletir. Şirket geç yanıt verebilir veya hiç yanıt vermeyebilir. Bir alıcı günde en fazla 10 talep gönderebilir. Bir şirkete gönderilen talep devam ederken aynı talep o şirkete tekrar gönderilemez; başka ürünler için talep gönderilebilir, ancak o şirketle devam eden talepler toplamda en fazla 3 olabilir. Talep sona erdiğinde veya gönderildikten 30 gün sonra alıcı yeniden talepte bulunabilir.
 3. Rehberdeki bir şirket kaldırılmayı talep ederse Şirket onu derhâl kaldırır. Talebin nasıl yapılacağı Gizlilik Politikası'nın 1-2. maddesinde belirtilmiştir.
 
 ## Madde 10 (Yapay zekâ özellikleri)
@@ -149,3 +149,7 @@ Madde 11'in 5. fıkrası (otomatik toplama yasağı; yapay zekâ eğitimi veya r
 ## Ek (2026-12-11 tarihli üçüncü duyuru)
 1. Madde 2'nin 10. bendinin son cümlesi değiştirilir; Madde 4'ün 1. fıkrasına ikinci cümle, Madde 4'e 5. fıkra, Madde 6'nın ikinci fıkrasına son cümle ve Madde 11'e 7. fıkra eklenir. Yayımlandıkları gün olan 2026-12-11 tarihinde yürürlüğe girer.
 2. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.tr.md
+
+## Ek (2026-12-11 tarihli dördüncü duyuru)
+1. Madde 3'ün 2. fıkrasına, üyeler aleyhine olan değişikliklerin yürürlüğe girmeden 30 gün önce bildirileceğine dair bir cümle eklenir ve Madde 9-2'nin 2. fıkrasındaki talep sayısı Hizmetin fiilen işleyişine uygun olacak şekilde düzeltilir. Yayımlandıkları gün olan 2026-12-11 tarihinde yürürlüğe girer.
+2. Bu değişiklikten önceki Şartlar: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.tr.md

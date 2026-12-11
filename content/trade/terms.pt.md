@@ -19,7 +19,7 @@ Os presentes Termos estabelecem as condições e os procedimentos de utilizaçã
 
 ## Artigo 3.º (Vigência e alterações)
 1. Os presentes Termos são publicados no ecrã de registo e no sítio web e produzem efeitos quando o membro os aceita. Mediante pedido, a Empresa envia uma cópia por correio eletrónico e explica as cláusulas importantes.
-2. Quando os Termos forem alterados, os Termos alterados entram em vigor no dia em que forem publicados na aplicação e no sítio web, e a Empresa informa os membros das alterações por correio eletrónico.
+2. Quando os Termos forem alterados, os Termos alterados entram em vigor no dia em que forem publicados na aplicação e no sítio web, e a Empresa informa os membros das alterações por correio eletrónico. No entanto, as alterações desfavoráveis aos membros são publicadas e comunicadas por correio eletrónico pelo menos 30 dias antes de entrarem em vigor.
 3. O membro que não aceite os Termos alterados pode encerrar a sua conta a qualquer momento.
 4. A Empresa regista a versão (data de anúncio) dos Termos que o membro aceitou e da Política de Privacidade que lhe foi apresentada no registo, bem como o momento em que tal ocorreu.
 
@@ -86,7 +86,7 @@ Os contratos de transporte e de embalagem e os mandatos para declarações de ex
 
 ## Artigo 9.º-2 (Diretório de fabricantes pré-registo)
 1. O diretório de fabricantes pré-registo é uma lista de fabricantes coreanos elaborada a partir de dados publicados por entidades públicas (dados de registo de fábricas da Korea Industrial Complex Corporation e dados de locais de trabalho do Serviço Nacional de Pensões). As empresas nele incluídas não são membros do Serviço nem empresas verificadas pela Empresa ou suas parceiras. A Empresa não garante a exatidão do diretório nem a qualidade ou a solvabilidade dessas empresas.
-2. Quando um comprador solicita um orçamento a uma empresa do diretório, um operador transmite o pedido a essa empresa, um a um, por telefone, através do formulário de contacto do sítio web da empresa ou por meio semelhante. A empresa pode responder tarde ou não responder. O comprador pode enviar até 10 pedidos por dia e um pedido à mesma empresa a cada 30 dias.
+2. Quando um comprador solicita um orçamento a uma empresa do diretório, um operador transmite o pedido a essa empresa, um a um, por telefone, através do formulário de contacto do sítio web da empresa ou por meio semelhante. A empresa pode responder tarde ou não responder. O comprador pode enviar até 10 pedidos por dia. Enquanto um pedido a uma empresa estiver em curso, o mesmo pedido não pode ser enviado de novo a essa empresa; podem ser enviados pedidos de outros artigos, até um total de 3 pedidos em curso com essa empresa. Quando um pedido tiver terminado, ou 30 dias após o seu envio, o comprador pode voltar a pedir.
 3. Se uma empresa do diretório pedir para ser removida, a Empresa remove-a de imediato. A forma de o pedir consta do artigo 1.º-2 da Política de Privacidade.
 
 ## Artigo 10.º (Funcionalidades de IA)
@@ -149,3 +149,7 @@ O artigo 11.º, n.º 5 (proibição de recolha automatizada; proibição de util
 ## Disposição adicional (terceiro anúncio de 11 de dezembro de 2026)
 1. É alterada a última frase do artigo 2.º, ponto 10, e são aditados a segunda frase do artigo 4.º, ponto 1, o artigo 4.º, ponto 5, a última frase do segundo parágrafo do artigo 6.º e o artigo 11.º, ponto 7. Entram em vigor em 11 de dezembro de 2026, dia da sua publicação.
 2. Termos anteriores a esta alteração: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.pt.md
+
+## Disposição adicional (quarto anúncio de 11 de dezembro de 2026)
+1. É aditada ao artigo 3.º, n.º 2, uma frase sobre o aviso com 30 dias de antecedência das alterações desfavoráveis, e o número de pedidos do artigo 9.º-2, n.º 2, é corrigido para corresponder ao funcionamento real do Serviço. Entram em vigor em 11 de dezembro de 2026, dia da sua publicação.
+2. Termos anteriores a esta alteração: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.pt.md

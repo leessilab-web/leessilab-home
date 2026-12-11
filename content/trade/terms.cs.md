@@ -19,7 +19,7 @@ Tyto Podmínky stanoví podmínky a postupy pro využívání služby LEESSI LAB
 
 ## Článek 3 (Účinnost a změny)
 1. Tyto Podmínky jsou zveřejněny na registrační obrazovce a na webových stránkách a nabývají účinnosti okamžikem, kdy s nimi člen vyjádří souhlas. Na žádost Společnost zašle jejich kopii e-mailem a vysvětlí důležitá ustanovení.
-2. Při změně Podmínek nabývají změněné Podmínky účinnosti dnem jejich zveřejnění v aplikaci a na webových stránkách a Společnost členy o změnách informuje e-mailem.
+2. Při změně Podmínek nabývají změněné Podmínky účinnosti dnem jejich zveřejnění v aplikaci a na webových stránkách a Společnost členy o změnách informuje e-mailem. Změny, které jsou pro členy nevýhodné, však zveřejníme a oznámíme e-mailem nejméně 30 dní před nabytím jejich účinnosti.
 3. Člen, který se změněnými Podmínkami nesouhlasí, může svůj účet zrušit kdykoli.
 4. Společnost zaznamenává verzi (datum oznámení) Podmínek, se kterými člen vyjádřil souhlas, a Zásad ochrany osobních údajů, které mu byly zobrazeny při registraci, a čas.
 
@@ -86,7 +86,7 @@ Smlouvy o přepravě a balení a pověření k vývozním prohlášením mezi pr
 
 ## Článek 9-2 (Adresář výrobců dosud nezapsaných ve Službě)
 1. Adresář výrobců dosud nezapsaných ve Službě je seznam korejských výrobců sestavený z údajů zveřejněných veřejnými orgány (údaje o registraci továren Korea Industrial Complex Corporation a údaje o pracovištích Národní penzijní služby (National Pension Service)). Společnosti v něm uvedené nejsou členy Služby a nejde o společnosti, které Společnost ověřila nebo se kterými spolupracuje. Společnost neručí za přesnost adresáře ani za kvalitu či úvěruschopnost těchto společností.
-2. Když kupující požádá společnost z adresáře o cenovou nabídku, operátor tuto žádost předá dané společnosti jednotlivě, telefonicky, prostřednictvím kontaktního formuláře na webových stránkách společnosti nebo podobně. Společnost může odpovědět pozdě nebo vůbec. Kupující může odeslat nejvýše 10 žádostí denně a téže společnosti jednu žádost za 30 dní.
+2. Když kupující požádá společnost z adresáře o cenovou nabídku, operátor tuto žádost předá dané společnosti jednotlivě, telefonicky, prostřednictvím kontaktního formuláře na webových stránkách společnosti nebo podobně. Společnost může odpovědět pozdě nebo vůbec. Kupující může odeslat nejvýše 10 žádostí denně. Dokud probíhá žádost zaslaná společnosti, nelze jí znovu odeslat stejnou žádost; žádosti o jiné položky odeslat lze, celkem nejvýše 3 probíhající žádosti u této společnosti. Po skončení žádosti nebo po 30 dnech od jejího odeslání může kupující požádat znovu.
 3. Požádá-li společnost z adresáře o odstranění, Společnost ji neprodleně odstraní. Způsob podání žádosti stanoví článek 1-2 Zásad ochrany osobních údajů.
 
 ## Článek 10 (Funkce AI)
@@ -149,3 +149,7 @@ Tyto Podmínky nabývají účinnosti dnem 4. prosince 2026.
 ## Dodatek (třetí oznámení dne 11. prosince 2026)
 1. Mění se poslední věta článku 2 bodu 10 a doplňují se druhá věta článku 4 bodu 1, článek 4 bod 5, poslední věta druhého odstavce článku 6 a článek 11 bod 7. Nabývají účinnosti dne 11. prosince 2026, tedy dnem zveřejnění.
 2. Podmínky před touto změnou: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.cs.md
+
+## Dodatek (čtvrté oznámení dne 11. prosince 2026)
+1. Do článku 3 bodu 2 se doplňuje věta o oznamování nevýhodných změn 30 dní před nabytím účinnosti a počet žádostí v článku 9-2 bodu 2 se opravuje tak, aby odpovídal skutečnému fungování. Nabývají účinnosti dne 11. prosince 2026, tedy dnem zveřejnění.
+2. Podmínky před touto změnou: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.cs.md

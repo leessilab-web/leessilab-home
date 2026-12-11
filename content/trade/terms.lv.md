@@ -19,7 +19,7 @@
 
 ## 3. pants (Spēkā esamība un grozījumi)
 1. Šie Noteikumi tiek publicēti reģistrācijas ekrānā un tīmekļa vietnē un stājas spēkā, kad dalībnieks tiem piekrīt. Pēc pieprasījuma Uzņēmums nosūta to kopiju pa e-pastu un izskaidro svarīgākos noteikumus.
-2. Grozot Noteikumus, grozītie Noteikumi stājas spēkā dienā, kad tie publicēti lietotnē un tīmekļa vietnē, un Uzņēmums par grozījumiem paziņo dalībniekiem pa e-pastu.
+2. Grozot Noteikumus, grozītie Noteikumi stājas spēkā dienā, kad tie publicēti lietotnē un tīmekļa vietnē, un Uzņēmums par grozījumiem paziņo dalībniekiem pa e-pastu. Tomēr dalībniekiem nelabvēlīgi grozījumi tiek publicēti un paziņoti pa e-pastu vismaz 30 dienas pirms to spēkā stāšanās.
 3. Dalībnieks, kas nepiekrīt grozītajiem Noteikumiem, var slēgt savu kontu jebkurā laikā.
 4. Uzņēmums reģistrē to Noteikumu versiju (izziņošanas datumu), kurai dalībnieks piekrita, un tās Privātuma politikas versiju, kas viņam tika parādīta reģistrējoties, kā arī laiku.
 
@@ -86,7 +86,7 @@ Pārvadājumu un iepakošanas līgumus un eksporta deklarēšanas pilnvarojumus 
 
 ## 9-2. pants (Pirmsreģistrācijas ražotāju katalogs)
 1. Pirmsreģistrācijas ražotāju katalogs ir Korejas ražotāju saraksts, kas izveidots no publisko iestāžu publicētiem datiem (Korejas Rūpniecisko kompleksu korporācijas rūpnīcu reģistrācijas dati un Valsts pensiju dienesta darbavietu dati). Tajā iekļautie uzņēmumi nav Pakalpojuma dalībnieki un nav uzņēmumi, kurus Uzņēmums būtu pārbaudījis vai ar kuriem tas sadarbotos. Uzņēmums negarantē kataloga precizitāti ne arī šo uzņēmumu kvalitāti vai kredītspēju.
-2. Kad pircējs pieprasa cenu piedāvājumu no kataloga uzņēmuma, operators pieprasījumu nodod šim uzņēmumam katru atsevišķi – pa tālruni, ar uzņēmuma tīmekļa vietnes pieprasījuma veidlapu vai līdzīgi. Uzņēmums var atbildēt novēloti vai neatbildēt nemaz. Pircējs var nosūtīt līdz 10 pieprasījumiem dienā un vienu pieprasījumu tam pašam uzņēmumam ik pēc 30 dienām.
+2. Kad pircējs pieprasa cenu piedāvājumu no kataloga uzņēmuma, operators pieprasījumu nodod šim uzņēmumam katru atsevišķi – pa tālruni, ar uzņēmuma tīmekļa vietnes pieprasījuma veidlapu vai līdzīgi. Uzņēmums var atbildēt novēloti vai neatbildēt nemaz. Pircējs var nosūtīt līdz 10 pieprasījumiem dienā. Kamēr uzņēmumam nosūtītais pieprasījums ir izskatīšanā, tam pašam uzņēmumam to pašu pieprasījumu atkārtoti sūtīt nevar; pieprasījumus par citām precēm sūtīt var, kopā ne vairāk kā 3 izskatīšanā esoši pieprasījumi šim uzņēmumam. Kad pieprasījums ir beidzies vai 30 dienas pēc tā nosūtīšanas, pircējs var pieprasīt vēlreiz.
 3. Ja kataloga uzņēmums lūdz to izņemt, Uzņēmums to izņem nekavējoties. Kā to lūgt, noteikts Privātuma politikas 1-2. pantā.
 
 ## 10. pants (MI funkcijas)
@@ -149,3 +149,7 @@ Tas neattiecas uz meklētājprogrammām, kas nolasa publiskas lapas, lai tās pa
 ## Papildinājums (trešais paziņojums 2026-12-11)
 1. Tiek mainīts 2. panta 10. punkta pēdējais teikums un pievienots 4. panta 1. punkta otrais teikums, 4. panta 5. punkts, 6. panta otrās daļas pēdējais teikums un 11. panta 7. punkts. Tie stājas spēkā 2026-12-11, to publicēšanas dienā.
 2. Noteikumi pirms šiem grozījumiem: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.lv.md
+
+## Papildinājums (ceturtais paziņojums 2026-12-11)
+1. 3. panta 2. punktam tiek pievienots teikums par nelabvēlīgu grozījumu paziņošanu 30 dienas pirms to spēkā stāšanās, un pieprasījumu skaits 9-2. panta 2. punktā tiek labots, lai tas atbilstu faktiskajai darbībai. Tie stājas spēkā 2026-12-11, to publicēšanas dienā.
+2. Noteikumi pirms šiem grozījumiem: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.lv.md

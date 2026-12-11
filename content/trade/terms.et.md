@@ -19,7 +19,7 @@ Käesolevad tingimused sätestavad LEESSI LAB-i (이씨연구실, edaspidi „Et
 
 ## Artikkel 3 (Jõustumine ja muudatused)
 1. Käesolevad tingimused avaldatakse registreerimiskuval ja veebisaidil ning need jõustuvad, kui liige nendega nõustub. Taotluse korral saadab Ettevõte tingimuste koopia e-postiga ja selgitab olulisi tingimusi.
-2. Tingimuste muutmisel jõustuvad muudetud tingimused päeval, mil need rakenduses ja veebisaidil avaldatakse, ning Ettevõte teatab liikmetele muudatustest e-postiga.
+2. Tingimuste muutmisel jõustuvad muudetud tingimused päeval, mil need rakenduses ja veebisaidil avaldatakse, ning Ettevõte teatab liikmetele muudatustest e-postiga. Liikmetele ebasoodsad muudatused avaldatakse ja neist teatatakse e-postiga siiski vähemalt 30 päeva enne nende jõustumist.
 3. Liige, kes muudetud tingimustega ei nõustu, võib oma konto igal ajal sulgeda.
 4. Ettevõte registreerib Tingimuste versiooni (teatavakstegemise kuupäev), millega liige nõustus, ja Privaatsuspoliitika versiooni, mida talle registreerumisel näidati, ning aja.
 
@@ -86,7 +86,7 @@ Müüja ja partneri vahelised veo- ja pakendamislepingud ning ekspordideklaratsi
 
 ## Artikkel 9-2 (Eelnevalt kantud tootjate kataloog)
 1. Eelnevalt kantud tootjate kataloog on avalike asutuste avaldatud andmete põhjal koostatud Korea tootjate loend (Korea Industrial Complex Corporationi tehaseregistri andmed ja National Pension Service'i töökohaandmed). Selles olevad ettevõtted ei ole Teenuse liikmed ega ettevõtted, mida Ettevõte on kontrollinud või millega ta on partnerlussuhtes. Ettevõte ei taga kataloogi õigsust ega nende ettevõtete kvaliteeti ega krediidivõimet.
-2. Kui ostja palub kataloogis olevalt ettevõttelt hinnapakkumist, edastab haldur päringu sellele ettevõttele ükshaaval, telefoni teel, ettevõtte veebisaidi päringuvormi kaudu või muul sarnasel viisil. Ettevõte võib vastata hilja või mitte üldse. Ostja võib saata kuni 10 päringut päevas ja ühe päringu samale ettevõttele iga 30 päeva järel.
+2. Kui ostja palub kataloogis olevalt ettevõttelt hinnapakkumist, edastab haldur päringu sellele ettevõttele ükshaaval, telefoni teel, ettevõtte veebisaidi päringuvormi kaudu või muul sarnasel viisil. Ettevõte võib vastata hilja või mitte üldse. Ostja võib saata kuni 10 päringut päevas. Kuni ettevõttele saadetud päring on pooleli, ei saa sama päringut sellele ettevõttele uuesti saata; muude toodete päringuid võib saata, kokku kuni 3 pooleliolevat päringut selle ettevõttega. Kui päring on lõppenud või kui selle saatmisest on möödunud 30 päeva, võib ostja uuesti päringu esitada.
 3. Kui kataloogis olev ettevõte palub end eemaldada, eemaldab Ettevõte ta kohe. Kuidas seda paluda, on sätestatud Privaatsuspoliitika artiklis 1-2.
 
 ## Artikkel 10 (Tehisintellekti funktsioonid)
@@ -149,3 +149,7 @@ Artikli 11 lõige 5 (automatiseeritud kogumise keeld; tehisintellekti treenimise
 ## Lisa (kolmas teadaanne 11. detsembril 2026)
 1. Muudetakse artikli 2 punkti 10 viimast lauset ning lisatakse artikli 4 punkti 1 teine lause, artikli 4 punkt 5, artikli 6 teise lõigu viimane lause ja artikli 11 punkt 7. Need jõustuvad 11. detsembril 2026, nende avaldamise päeval.
 2. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.et.md
+
+## Lisa (neljas teadaanne 11. detsembril 2026)
+1. Artikli 3 lõikesse 2 lisatakse lause ebasoodsatest muudatustest teatamise kohta 30 päeva enne jõustumist ning artikli 9-2 lõike 2 päringute arv parandatakse vastavaks teenuse tegelikule toimimisele. Need jõustuvad 11. detsembril 2026, nende avaldamise päeval.
+2. Tingimused enne seda muudatust: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.et.md

@@ -19,7 +19,7 @@ Les présentes Conditions définissent les conditions et procédures d'utilisati
 
 ## Article 3 (Entrée en vigueur et modifications)
 1. Les présentes Conditions sont publiées sur l'écran d'inscription et sur le site web et prennent effet lorsque le membre les accepte. Sur demande, la Société envoie une copie par courrier électronique et explique les clauses importantes.
-2. En cas de modification des Conditions, les Conditions modifiées prennent effet le jour de leur publication dans l'application et sur le site web, et la Société informe les membres des modifications par courrier électronique.
+2. En cas de modification des Conditions, les Conditions modifiées prennent effet le jour de leur publication dans l'application et sur le site web, et la Société informe les membres des modifications par courrier électronique. Toutefois, les modifications défavorables aux membres sont publiées et annoncées par courrier électronique au moins 30 jours avant leur entrée en vigueur.
 3. Le membre qui n'accepte pas les Conditions modifiées peut clôturer son compte à tout moment.
 4. La Société enregistre la version (date d'annonce) des Conditions acceptées par le membre et de la Politique de confidentialité qui lui a été présentée lors de l'inscription, ainsi que l'heure.
 
@@ -86,7 +86,7 @@ Les contrats de transport et d'emballage et les mandats de déclaration d'export
 
 ## Article 9-2 (Annuaire des fabricants non encore inscrits)
 1. L'annuaire des fabricants non encore inscrits est une liste de fabricants coréens établie à partir de données publiées par des organismes publics (données d'enregistrement des usines de la Korea Industrial Complex Corporation et données des lieux de travail du National Pension Service). Les entreprises qui y figurent ne sont pas membres du Service et ne sont pas des entreprises vérifiées par la Société ou partenaires de celle-ci. La Société ne garantit ni l'exactitude de l'annuaire ni la qualité ou la solvabilité de ces entreprises.
-2. Lorsqu'un acheteur demande un devis à une entreprise de l'annuaire, un opérateur transmet la demande à cette entreprise au cas par cas, par téléphone, par le formulaire de contact du site web de l'entreprise ou par un moyen similaire. L'entreprise peut répondre tardivement ou ne pas répondre du tout. Un acheteur peut envoyer jusqu'à 10 demandes par jour, et une demande à la même entreprise tous les 30 jours.
+2. Lorsqu'un acheteur demande un devis à une entreprise de l'annuaire, un opérateur transmet la demande à cette entreprise au cas par cas, par téléphone, par le formulaire de contact du site web de l'entreprise ou par un moyen similaire. L'entreprise peut répondre tardivement ou ne pas répondre du tout. Un acheteur peut envoyer jusqu'à 10 demandes par jour. Tant qu'une demande adressée à une entreprise est en cours, la même demande ne peut pas lui être renvoyée ; des demandes portant sur d'autres articles peuvent être envoyées, dans la limite de 3 demandes en cours au total auprès de cette entreprise. Lorsqu'une demande est terminée, ou 30 jours après son envoi, l'acheteur peut la renouveler.
 3. Si une entreprise de l'annuaire demande à en être retirée, la Société la retire immédiatement. Les modalités de cette demande sont précisées à l'article 1-2 de la Politique de confidentialité.
 
 ## Article 10 (Fonctionnalités d'IA)
@@ -149,3 +149,7 @@ L'article 11, paragraphe 5 (interdiction de la collecte automatisée ; interdict
 ## Disposition complémentaire (troisième annonce du 11 décembre 2026)
 1. Est modifiée la dernière phrase de l'article 2, point 10 ; sont ajoutés la deuxième phrase de l'article 4, point 1, l'article 4, point 5, la dernière phrase du deuxième alinéa de l'article 6 et l'article 11, point 7. Ils prennent effet le 11 décembre 2026, jour de leur publication.
 2. Conditions antérieures à la présente modification: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.fr.md
+
+## Disposition complémentaire (quatrième annonce du 11 décembre 2026)
+1. Est ajoutée à l'article 3, alinéa 2, une phrase prévoyant que les modifications défavorables sont annoncées 30 jours avant leur entrée en vigueur, et le nombre de demandes prévu à l'article 9-2, alinéa 2, est corrigé pour correspondre au fonctionnement réel du Service. Ces modifications prennent effet le 11 décembre 2026, jour de leur publication.
+2. Conditions antérieures à la présente modification: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.fr.md

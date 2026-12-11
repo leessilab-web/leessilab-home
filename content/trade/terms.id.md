@@ -19,7 +19,7 @@ Ketentuan ini mengatur syarat dan prosedur penggunaan layanan LEESSI LAB ("Layan
 
 ## Pasal 3 (Keberlakuan dan perubahan)
 1. Ketentuan ini dimuat pada layar pendaftaran dan situs web serta mulai berlaku pada saat anggota menyetujuinya. Atas permintaan, Perusahaan mengirimkan salinannya melalui email dan menjelaskan ketentuan-ketentuan penting.
-2. Apabila Ketentuan berubah, Ketentuan yang diubah mulai berlaku pada hari Ketentuan tersebut dimuat di aplikasi dan situs web, dan Perusahaan memberi tahu anggota mengenai perubahan tersebut melalui email.
+2. Apabila Ketentuan berubah, Ketentuan yang diubah mulai berlaku pada hari Ketentuan tersebut dimuat di aplikasi dan situs web, dan Perusahaan memberi tahu anggota mengenai perubahan tersebut melalui email. Namun, perubahan yang merugikan anggota dimuat dan diberitahukan melalui email paling lambat 30 hari sebelum berlaku.
 3. Anggota yang tidak menyetujui Ketentuan yang telah diubah dapat menutup akunnya kapan saja.
 4. Perusahaan mencatat versi (tanggal pengumuman) Ketentuan yang disetujui anggota dan Kebijakan Privasi yang ditunjukkan kepadanya saat pendaftaran, beserta waktunya.
 
@@ -86,7 +86,7 @@ Kontrak pengangkutan dan pengemasan serta pemberian kuasa untuk pemberitahuan ek
 
 ## Pasal 9-2 (Direktori produsen pra-pendaftaran)
 1. Direktori produsen pra-pendaftaran adalah daftar produsen Korea yang disusun dari data yang dipublikasikan oleh instansi publik (data registrasi pabrik Korea Industrial Complex Corporation dan data tempat kerja National Pension Service). Perusahaan yang tercantum di dalamnya bukan anggota Layanan dan bukan perusahaan yang telah diverifikasi oleh atau bermitra dengan Perusahaan. Perusahaan tidak menjamin keakuratan direktori ini maupun kualitas atau kelayakan kredit perusahaan-perusahaan tersebut.
-2. Apabila pembeli meminta penawaran harga dari perusahaan dalam direktori, operator meneruskan permintaan tersebut kepada perusahaan itu satu per satu melalui telepon, formulir pertanyaan di situs web perusahaan, atau cara serupa. Perusahaan tersebut dapat menjawab terlambat atau tidak menjawab sama sekali. Pembeli dapat mengirim paling banyak 10 permintaan per hari, dan satu permintaan kepada perusahaan yang sama setiap 30 hari.
+2. Apabila pembeli meminta penawaran harga dari perusahaan dalam direktori, operator meneruskan permintaan tersebut kepada perusahaan itu satu per satu melalui telepon, formulir pertanyaan di situs web perusahaan, atau cara serupa. Perusahaan tersebut dapat menjawab terlambat atau tidak menjawab sama sekali. Pembeli dapat mengirim paling banyak 10 permintaan per hari. Selama suatu permintaan kepada suatu perusahaan masih berlangsung, permintaan yang sama tidak dapat dikirim lagi kepada perusahaan itu; permintaan untuk barang lain dapat dikirim, dengan total paling banyak 3 permintaan yang sedang berlangsung kepada perusahaan tersebut. Setelah suatu permintaan berakhir, atau 30 hari setelah dikirim, pembeli dapat mengajukan permintaan lagi.
 3. Apabila perusahaan dalam direktori meminta untuk dihapus, Perusahaan segera menghapusnya. Cara mengajukan permintaan diatur dalam Pasal 1-2 Kebijakan Privasi.
 
 ## Pasal 10 (Fitur AI)
@@ -149,3 +149,7 @@ Pasal 11 angka 5 (larangan pengumpulan otomatis; larangan penggunaan untuk pelat
 ## Adendum (pengumuman ketiga pada 2026-12-11)
 1. Kalimat terakhir Pasal 2 ayat 10 diubah, dan kalimat kedua Pasal 4 ayat 1, Pasal 4 ayat 5, kalimat terakhir paragraf kedua Pasal 6, dan Pasal 11 ayat 7 ditambahkan. Ketentuan tersebut berlaku mulai 2026-12-11, hari dimuatnya.
 2. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.id.md
+
+## Adendum (pengumuman keempat pada 2026-12-11)
+1. Kalimat tentang pemberitahuan 30 hari sebelumnya untuk perubahan yang merugikan ditambahkan pada Pasal 3 ayat 2, dan jumlah permintaan pada Pasal 9-2 ayat 2 diperbaiki agar sesuai dengan cara kerja Layanan yang sebenarnya. Ketentuan tersebut berlaku mulai 2026-12-11, hari dimuatnya.
+2. Ketentuan sebelum perubahan ini: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.id.md

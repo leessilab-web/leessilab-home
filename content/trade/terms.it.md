@@ -19,7 +19,7 @@ I presenti Termini stabiliscono le condizioni e le procedure di utilizzo del ser
 
 ## Articolo 3 (Efficacia e modifiche)
 1. I presenti Termini sono pubblicati nella schermata di registrazione e sul sito web e acquistano efficacia quando il membro li accetta. Su richiesta, la Società invia una copia via e-mail e illustra le clausole rilevanti.
-2. In caso di modifica dei Termini, i Termini modificati entrano in vigore il giorno in cui sono pubblicati nell'app e sul sito web, e la Società comunica le modifiche ai membri via e-mail.
+2. In caso di modifica dei Termini, i Termini modificati entrano in vigore il giorno in cui sono pubblicati nell'app e sul sito web, e la Società comunica le modifiche ai membri via e-mail. Tuttavia, le modifiche sfavorevoli ai membri sono pubblicate e comunicate via e-mail almeno 30 giorni prima della loro entrata in vigore.
 3. Il membro che non accetta i Termini modificati può chiudere il proprio account in qualsiasi momento.
 4. La Società registra la versione (data di annuncio) dei Termini accettati dal membro e dell'Informativa sulla Privacy che gli è stata mostrata al momento della registrazione, nonché l'ora.
 
@@ -86,7 +86,7 @@ I contratti di trasporto e di imballaggio e i mandati per le dichiarazioni di es
 
 ## Articolo 9-2 (Elenco dei produttori non ancora iscritti)
 1. L'elenco dei produttori non ancora iscritti è un elenco di produttori coreani costruito a partire da dati pubblicati da enti pubblici (dati di registrazione delle fabbriche della Korea Industrial Complex Corporation e dati sui luoghi di lavoro del National Pension Service). Le imprese che vi figurano non sono membri del Servizio né imprese verificate dalla Società o sue partner. La Società non garantisce l'esattezza dell'elenco né la qualità o l'affidabilità creditizia di tali imprese.
-2. Quando un acquirente richiede un preventivo a un'impresa dell'elenco, un operatore trasmette la richiesta a tale impresa singolarmente, per telefono, tramite il modulo di contatto del sito web dell'impresa o mezzi analoghi. L'impresa può rispondere in ritardo o non rispondere affatto. Un acquirente può inviare fino a 10 richieste al giorno e una richiesta alla stessa impresa ogni 30 giorni.
+2. Quando un acquirente richiede un preventivo a un'impresa dell'elenco, un operatore trasmette la richiesta a tale impresa singolarmente, per telefono, tramite il modulo di contatto del sito web dell'impresa o mezzi analoghi. L'impresa può rispondere in ritardo o non rispondere affatto. Un acquirente può inviare fino a 10 richieste al giorno. Finché una richiesta a un'impresa è in corso, la stessa richiesta non può essere inviata di nuovo a quell'impresa; possono essere inviate richieste per altri articoli, fino a un totale di 3 richieste in corso con quell'impresa. Quando una richiesta è conclusa, o dopo 30 giorni dal suo invio, l'acquirente può richiedere di nuovo.
 3. Se un'impresa dell'elenco chiede di essere rimossa, la Società la rimuove immediatamente. Le modalità della richiesta sono indicate all'articolo 1-2 dell'Informativa sulla Privacy.
 
 ## Articolo 10 (Funzionalità IA)
@@ -149,3 +149,7 @@ L'articolo 11, comma 5 (divieto di raccolta automatizzata; divieto di utilizzo p
 ## Disposizione aggiuntiva (terza comunicazione dell'11 dicembre 2026)
 1. L'ultima frase dell'articolo 2, punto 10, è modificata e sono aggiunti la seconda frase dell'articolo 4, punto 1, l'articolo 4, punto 5, l'ultima frase del secondo paragrafo dell'articolo 6 e l'articolo 11, punto 7. Entrano in vigore l'11 dicembre 2026, giorno della loro pubblicazione.
 2. Termini precedenti alla presente modifica: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.it.md
+
+## Disposizione aggiuntiva (quarta comunicazione dell'11 dicembre 2026)
+1. All'articolo 3, paragrafo 2, è aggiunta una frase sul preavviso di 30 giorni per le modifiche sfavorevoli, e il numero di richieste di cui all'articolo 9-2, paragrafo 2, è corretto in modo da corrispondere all'effettivo funzionamento del Servizio. Entrano in vigore l'11 dicembre 2026, giorno della loro pubblicazione.
+2. Termini precedenti alla presente modifica: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.it.md

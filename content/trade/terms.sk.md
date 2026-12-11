@@ -19,7 +19,7 @@ Tieto Podmienky upravujú podmienky a postupy používania služby LEESSI LAB (�
 
 ## Článok 3 (Účinnosť a zmeny)
 1. Tieto Podmienky sú zverejnené na registračnej obrazovke a na webovej stránke a nadobúdajú účinnosť, keď s nimi člen vyjadrí súhlas. Na žiadosť Spoločnosť zašle ich kópiu e-mailom a vysvetlí dôležité ustanovenia.
-2. Pri zmene Podmienok nadobúdajú zmenené Podmienky účinnosť dňom ich zverejnenia v aplikácii a na webovej stránke a Spoločnosť informuje členov o zmenách e-mailom.
+2. Pri zmene Podmienok nadobúdajú zmenené Podmienky účinnosť dňom ich zverejnenia v aplikácii a na webovej stránke a Spoločnosť informuje členov o zmenách e-mailom. Zmeny, ktoré sú pre členov nevýhodné, však zverejníme a oznámime e-mailom najmenej 30 dní pred nadobudnutím ich účinnosti.
 3. Člen, ktorý so zmenenými Podmienkami nesúhlasí, môže svoj účet zrušiť kedykoľvek.
 4. Spoločnosť zaznamenáva verziu (dátum oznámenia) Podmienok, s ktorými člen pri registrácii súhlasil, a Zásad ochrany osobných údajov, ktoré mu boli zobrazené, ako aj čas.
 
@@ -86,7 +86,7 @@ Zmluvy o preprave a balení a poverenia na vývozné vyhlásenia medzi predávaj
 
 ## Článok 9-2 (Adresár výrobcov pred registráciou)
 1. Adresár výrobcov pred registráciou je zoznam kórejských výrobcov zostavený z údajov zverejnených verejnými orgánmi (údaje o registrácii tovární Kórejskej korporácie priemyselných komplexov (Korea Industrial Complex Corporation) a údaje o pracoviskách Národnej dôchodkovej služby (National Pension Service)). Spoločnosti v ňom uvedené nie sú členmi Služby a nie sú to spoločnosti, ktoré Spoločnosť overila alebo s ktorými spolupracuje. Spoločnosť neručí za presnosť adresára ani za kvalitu či dôveryhodnosť týchto spoločností.
-2. Keď kupujúci požiada spoločnosť z adresára o cenovú ponuku, operátor postúpi žiadosť tejto spoločnosti jednotlivo, telefonicky, prostredníctvom formulára na otázky na webovej stránke spoločnosti alebo podobne. Spoločnosť môže odpovedať neskoro alebo vôbec. Kupujúci môže poslať najviac 10 žiadostí denne a tej istej spoločnosti jednu žiadosť každých 30 dní.
+2. Keď kupujúci požiada spoločnosť z adresára o cenovú ponuku, operátor postúpi žiadosť tejto spoločnosti jednotlivo, telefonicky, prostredníctvom formulára na otázky na webovej stránke spoločnosti alebo podobne. Spoločnosť môže odpovedať neskoro alebo vôbec. Kupujúci môže poslať najviac 10 žiadostí denne. Kým prebieha žiadosť zaslaná spoločnosti, nemožno jej znova poslať rovnakú žiadosť; žiadosti o iné položky poslať možno, spolu najviac 3 prebiehajúce žiadosti pre túto spoločnosť. Po skončení žiadosti alebo po 30 dňoch od jej odoslania môže kupujúci požiadať znova.
 3. Ak spoločnosť z adresára požiada o odstránenie, Spoločnosť ju okamžite odstráni. Spôsob podania žiadosti upravuje článok 1-2 Zásad ochrany osobných údajov.
 
 ## Článok 10 (Funkcie AI)
@@ -149,3 +149,7 @@ Tieto Podmienky nadobúdajú účinnosť dňa 4. decembra 2026.
 ## Dodatok (tretie oznámenie z 11. decembra 2026)
 1. Mení sa posledná veta čl. 2 bodu 10 a dopĺňajú sa druhá veta čl. 4 ods. 1, čl. 4 ods. 5, posledná veta druhého odseku čl. 6 a čl. 11 bod 7. Nadobúdajú účinnosť 11. decembra 2026, v deň ich zverejnenia.
 2. Podmienky pred touto zmenou: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.sk.md
+
+## Dodatok (štvrté oznámenie z 11. decembra 2026)
+1. Do čl. 3 ods. 2 sa dopĺňa veta o oznamovaní nevýhodných zmien 30 dní pred nadobudnutím účinnosti a počet žiadostí v čl. 9-2 ods. 2 sa opravuje tak, aby zodpovedal skutočnému fungovaniu. Nadobúdajú účinnosť 11. decembra 2026, v deň zverejnenia.
+2. Podmienky pred touto zmenou: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.sk.md

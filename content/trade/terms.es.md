@@ -19,7 +19,7 @@ Los presentes Términos establecen las condiciones y procedimientos de uso del s
 
 ## Artículo 3 (Vigencia y modificaciones)
 1. Los presentes Términos se publican en la pantalla de registro y en el sitio web, y entran en vigor cuando el miembro los acepta. A solicitud del miembro, la Empresa envía una copia por correo electrónico y explica las cláusulas importantes.
-2. Cuando se modifiquen los Términos, los Términos modificados entrarán en vigor el día en que se publiquen en la aplicación y en el sitio web, y la Empresa comunicará las modificaciones a los miembros por correo electrónico.
+2. Cuando se modifiquen los Términos, los Términos modificados entrarán en vigor el día en que se publiquen en la aplicación y en el sitio web, y la Empresa comunicará las modificaciones a los miembros por correo electrónico. No obstante, los cambios desfavorables para los miembros se publican y se comunican por correo electrónico al menos 30 días antes de su entrada en vigor.
 3. El miembro que no acepte los Términos modificados podrá cerrar su cuenta en cualquier momento.
 4. La Empresa registra la versión (fecha de anuncio) de los Términos que el miembro aceptó y de la Política de Privacidad que se le mostró al registrarse, así como la fecha y hora.
 
@@ -86,7 +86,7 @@ Los contratos de transporte y embalaje y los encargos de declaraciones de export
 
 ## Artículo 9-2 (Directorio de fabricantes no registrados)
 1. El directorio de fabricantes no registrados es una lista de fabricantes coreanos elaborada a partir de datos publicados por organismos públicos (datos de registro de fábricas de la Korea Industrial Complex Corporation y datos de centros de trabajo del Servicio Nacional de Pensiones). Las empresas que figuran en él no son miembros del Servicio ni empresas verificadas por la Empresa o asociadas con ella. La Empresa no garantiza la exactitud del directorio ni la calidad o solvencia de dichas empresas.
-2. Cuando un comprador solicita una cotización a una empresa del directorio, un operador transmite la solicitud a dicha empresa de forma individual, por teléfono, mediante el formulario de consulta del sitio web de la empresa o por medios similares. La empresa puede responder con retraso o no responder. Un comprador puede enviar hasta 10 solicitudes al día y una solicitud a la misma empresa cada 30 días.
+2. Cuando un comprador solicita una cotización a una empresa del directorio, un operador transmite la solicitud a dicha empresa de forma individual, por teléfono, mediante el formulario de consulta del sitio web de la empresa o por medios similares. La empresa puede responder con retraso o no responder. Un comprador puede enviar hasta 10 solicitudes al día. Mientras una solicitud a una empresa esté en curso, no se puede volver a enviar la misma solicitud a esa empresa; se pueden enviar solicitudes de otros artículos, hasta un total de 3 solicitudes en curso con esa empresa. Cuando una solicitud haya terminado, o a los 30 días de haberse enviado, el comprador puede volver a solicitar.
 3. Si una empresa del directorio solicita su eliminación, la Empresa la elimina de inmediato. La forma de solicitarlo se establece en el artículo 1-2 de la Política de Privacidad.
 
 ## Artículo 10 (Funciones de IA)
@@ -149,3 +149,7 @@ El artículo 11, apartado 5 (prohibición de la recopilación automatizada; proh
 ## Disposición adicional (tercer anuncio del 11 de diciembre de 2026)
 1. Se modifica la última frase del artículo 2, apartado 10, y se añaden la segunda frase del artículo 4, apartado 1, el artículo 4, apartado 5, la última frase del segundo párrafo del artículo 6 y el artículo 11, apartado 7. Entran en vigor el 11 de diciembre de 2026, el día de su publicación.
 2. Condiciones anteriores a este cambio: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.es.md
+
+## Disposición adicional (cuarto anuncio del 11 de diciembre de 2026)
+1. Se añade al artículo 3, apartado 2, una frase sobre el aviso con 30 días de antelación de los cambios desfavorables, y se corrige el número de solicitudes del artículo 9-2, apartado 2, para que coincida con el funcionamiento real del Servicio. Entran en vigor el 11 de diciembre de 2026, el día de su publicación.
+2. Condiciones anteriores a este cambio: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.es.md

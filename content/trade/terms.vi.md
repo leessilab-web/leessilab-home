@@ -19,7 +19,7 @@
 
 ## Điều 3 (Hiệu lực và sửa đổi)
 1. Điều khoản này được đăng trên màn hình đăng ký và trang web, và có hiệu lực khi thành viên đồng ý. Khi có yêu cầu, Công ty gửi bản sao qua email và giải thích các điều khoản quan trọng.
-2. Khi Điều khoản thay đổi, Điều khoản đã thay đổi có hiệu lực vào ngày được đăng trên ứng dụng và trang web, và Công ty thông báo cho thành viên về các thay đổi qua email.
+2. Khi Điều khoản thay đổi, Điều khoản đã thay đổi có hiệu lực vào ngày được đăng trên ứng dụng và trang web, và Công ty thông báo cho thành viên về các thay đổi qua email. Tuy nhiên, các thay đổi bất lợi cho thành viên được đăng và thông báo qua email ít nhất 30 ngày trước khi có hiệu lực.
 3. Thành viên không đồng ý với Điều khoản đã sửa đổi có thể đóng tài khoản bất cứ lúc nào.
 4. Công ty ghi lại phiên bản (ngày công bố) của Điều khoản mà thành viên đã đồng ý và của Chính sách quyền riêng tư đã được hiển thị cho thành viên khi đăng ký, cùng với thời điểm.
 
@@ -86,7 +86,7 @@ Hợp đồng vận chuyển và đóng gói cũng như việc ủy quyền khai
 
 ## Điều 9-2 (Danh mục nhà sản xuất chưa đăng ký)
 1. Danh mục nhà sản xuất chưa đăng ký là danh sách các nhà sản xuất Hàn Quốc được lập từ dữ liệu do các cơ quan công quyền công bố (dữ liệu đăng ký nhà máy của Tổng công ty Khu công nghiệp Hàn Quốc và dữ liệu nơi làm việc của Quỹ Hưu trí Quốc gia). Các công ty trong danh mục không phải là thành viên của Dịch vụ và không phải là công ty đã được Công ty xác minh hoặc hợp tác. Công ty không bảo đảm tính chính xác của danh mục cũng như chất lượng hay mức độ tín nhiệm của các công ty đó.
-2. Khi người mua yêu cầu báo giá từ một công ty trong danh mục, người vận hành chuyển yêu cầu đó đến từng công ty một, qua điện thoại, biểu mẫu liên hệ trên trang web của công ty hoặc cách tương tự. Công ty đó có thể trả lời muộn hoặc không trả lời. Người mua có thể gửi tối đa 10 yêu cầu mỗi ngày, và một yêu cầu đến cùng một công ty mỗi 30 ngày.
+2. Khi người mua yêu cầu báo giá từ một công ty trong danh mục, người vận hành chuyển yêu cầu đó đến từng công ty một, qua điện thoại, biểu mẫu liên hệ trên trang web của công ty hoặc cách tương tự. Công ty đó có thể trả lời muộn hoặc không trả lời. Người mua có thể gửi tối đa 10 yêu cầu mỗi ngày. Khi một yêu cầu gửi đến một công ty đang được xử lý, không thể gửi lại cùng yêu cầu đó đến công ty ấy; có thể gửi yêu cầu về các sản phẩm khác, với tổng cộng tối đa 3 yêu cầu đang được xử lý đến công ty đó. Khi yêu cầu đã kết thúc, hoặc sau 30 ngày kể từ khi gửi, người mua có thể yêu cầu lại.
 3. Nếu một công ty trong danh mục yêu cầu được xóa, Công ty sẽ xóa ngay lập tức. Cách yêu cầu được quy định tại Điều 1-2 của Chính sách quyền riêng tư.
 
 ## Điều 10 (Tính năng AI)
@@ -149,3 +149,7 @@ Khoản 5 Điều 11 (cấm thu thập tự động; cấm sử dụng để hu�
 ## Phụ lục (công bố lần thứ ba ngày 2026-12-11)
 1. Sửa câu cuối của khoản 10 Điều 2, và bổ sung câu thứ hai của khoản 1 Điều 4, khoản 5 Điều 4, câu cuối của đoạn thứ hai của Điều 6 và khoản 7 Điều 11. Các nội dung này có hiệu lực vào ngày 2026-12-11, ngày được đăng.
 2. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.vi.md
+
+## Phụ lục (công bố lần thứ tư ngày 2026-12-11)
+1. Bổ sung vào khoản 2 Điều 3 câu về việc thông báo trước 30 ngày đối với các thay đổi bất lợi, và sửa số lượng yêu cầu tại khoản 2 Điều 9-2 cho phù hợp với cách Dịch vụ thực tế vận hành. Các nội dung này có hiệu lực vào ngày 2026-12-11, ngày được đăng.
+2. Điều khoản trước lần thay đổi này: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.vi.md

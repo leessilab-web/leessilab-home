@@ -19,7 +19,7 @@ Jelen Feltételek meghatározzák a LEESSI LAB (이씨연구실, a „Társaság
 
 ## 3. cikk (Hatály és módosítások)
 1. Jelen Feltételek a regisztrációs képernyőn és a weboldalon kerülnek közzétételre, és a tag általi elfogadással lépnek hatályba. Kérésre a Társaság e-mailben megküldi azok egy példányát, és elmagyarázza a lényeges feltételeket.
-2. A Feltételek módosítása esetén a módosított Feltételek az alkalmazásban és a weboldalon történő közzétételük napján lépnek hatályba, és a Társaság a módosításokról e-mailben tájékoztatja a tagokat.
+2. A Feltételek módosítása esetén a módosított Feltételek az alkalmazásban és a weboldalon történő közzétételük napján lépnek hatályba, és a Társaság a módosításokról e-mailben tájékoztatja a tagokat. A tagok számára hátrányos módosításokat azonban a hatálybalépés előtt legalább 30 nappal közzétesszük, és e-mailben értesítjük róluk a tagokat.
 3. Az a tag, aki nem fogadja el a módosított Feltételeket, bármikor megszüntetheti fiókját.
 4. A Társaság nyilvántartja, hogy a tag a regisztrációkor a Feltételek melyik verzióját (közzétételi dátum) fogadta el és az Adatvédelmi Tájékoztató melyik verzióját mutatták meg neki, valamint ennek időpontját.
 
@@ -86,7 +86,7 @@ Az eladó és a partner közötti fuvarozási és csomagolási szerződéseket, 
 
 ## 9-2. cikk (A listázás előtti gyártói jegyzék)
 1. A listázás előtti gyártói jegyzék a közintézmények által közzétett adatokból (a Koreai Ipari Parkok Társasága gyárnyilvántartási adatai és a Nemzeti Nyugdíjszolgálat munkahelyi adatai) összeállított koreai gyártók listája. A jegyzékben szereplő vállalkozások nem tagjai a Szolgáltatásnak, és nem olyan vállalkozások, amelyeket a Társaság ellenőrzött vagy amelyekkel együttműködik. A Társaság nem vállal felelősséget a jegyzék pontosságáért, sem a vállalkozások minőségéért vagy hitelképességéért.
-2. Ha egy vevő a jegyzékben szereplő vállalkozástól kér árajánlatot, az üzemeltető egyenként továbbítja a kérést az adott vállalkozásnak telefonon, a vállalkozás weboldalán lévő megkeresési űrlapon vagy hasonló módon. A vállalkozás késve vagy egyáltalán nem válaszolhat. A vevő naponta legfeljebb 10 kérést küldhet, és ugyanahhoz a vállalkozáshoz 30 naponta egy kérést.
+2. Ha egy vevő a jegyzékben szereplő vállalkozástól kér árajánlatot, az üzemeltető egyenként továbbítja a kérést az adott vállalkozásnak telefonon, a vállalkozás weboldalán lévő megkeresési űrlapon vagy hasonló módon. A vállalkozás késve vagy egyáltalán nem válaszolhat. A vevő naponta legfeljebb 10 kérést küldhet. Amíg egy vállalkozásnak küldött kérés folyamatban van, ugyanaz a kérés nem küldhető el újra ugyanannak a vállalkozásnak; más tételekre vonatkozó kérések küldhetők, az adott vállalkozásnál összesen legfeljebb 3 folyamatban lévő kérésig. Ha a kérés lezárult, vagy az elküldésétől számított 30 nap eltelt, a vevő újra kérhet.
 3. Ha a jegyzékben szereplő vállalkozás kéri a törlését, a Társaság azonnal törli. A kérés módját az Adatvédelmi Tájékoztató 1-2. cikke tartalmazza.
 
 ## 10. cikk (MI-funkciók)
@@ -149,3 +149,7 @@ A 11. cikk 5. pontja (az automatizált gyűjtés tilalma; az MI tanítására va
 ## Záradék (harmadik közzététel: 2026. december 11.)
 1. A 2. cikk 10. pontjának utolsó mondata módosul, és beiktatásra kerül a 4. cikk 1. pontjának második mondata, a 4. cikk 5. pontja, a 6. cikk második bekezdésének utolsó mondata és a 11. cikk 7. pontja. 2026. december 11-én, a közzététel napján lépnek hatályba.
 2. A jelen módosítás előtti Feltételek: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.hu.md
+
+## Záradék (negyedik közzététel: 2026. december 11.)
+1. A 3. cikk 2. pontja kiegészül a hátrányos módosítások hatálybalépés előtt 30 nappal történő közzétételéről szóló mondattal, a 9-2. cikk 2. pontjában a kérések számát pedig a tényleges működéshez igazítjuk. 2026. december 11-én, a közzététel napján lépnek hatályba.
+2. A jelen módosítás előtti Feltételek: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.hu.md

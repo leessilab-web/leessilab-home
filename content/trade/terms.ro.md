@@ -19,7 +19,7 @@ Prezenții Termeni stabilesc condițiile și procedurile de utilizare a serviciu
 
 ## Articolul 3 (Intrarea în vigoare și modificări)
 1. Prezenții Termeni sunt publicați pe ecranul de înregistrare și pe site-ul web și produc efecte în momentul în care membrul îi acceptă. La cerere, Compania trimite o copie prin e-mail și explică clauzele importante.
-2. În cazul modificării Termenilor, Termenii modificați intră în vigoare în ziua în care sunt publicați în aplicație și pe site-ul web, iar Compania informează membrii despre modificări prin e-mail.
+2. În cazul modificării Termenilor, Termenii modificați intră în vigoare în ziua în care sunt publicați în aplicație și pe site-ul web, iar Compania informează membrii despre modificări prin e-mail. Modificările nefavorabile membrilor se publică însă și se comunică prin e-mail cu cel puțin 30 de zile înainte de intrarea lor în vigoare.
 3. Membrul care nu acceptă Termenii modificați își poate închide contul în orice moment.
 4. Compania înregistrează versiunea (data anunțării) Termenilor pe care membrul i-a acceptat și a Politicii de confidențialitate care i-a fost prezentată la înregistrare, precum și momentul acestora.
 
@@ -86,7 +86,7 @@ Contractele de transport și de ambalare și mandatele pentru declarațiile de e
 
 ## Articolul 9-2 (Registrul producătorilor neînscriși)
 1. Registrul producătorilor neînscriși este o listă de producători coreeni întocmită pe baza datelor publicate de instituții publice (datele privind înregistrarea fabricilor ale Korea Industrial Complex Corporation și datele privind locurile de muncă ale National Pension Service). Întreprinderile din acesta nu sunt membri ai Serviciului și nu sunt întreprinderi verificate de Companie sau partenere ale acesteia. Compania nu garantează exactitatea registrului și nici calitatea sau bonitatea acestor întreprinderi.
-2. Atunci când un cumpărător solicită o ofertă unei întreprinderi din registru, un operator transmite solicitarea întreprinderii respective, una câte una, prin telefon, prin formularul de contact de pe site-ul web al întreprinderii sau prin mijloace similare. Întreprinderea poate răspunde cu întârziere sau poate să nu răspundă deloc. Un cumpărător poate trimite cel mult 10 solicitări pe zi și o singură solicitare către aceeași întreprindere la fiecare 30 de zile.
+2. Atunci când un cumpărător solicită o ofertă unei întreprinderi din registru, un operator transmite solicitarea întreprinderii respective, una câte una, prin telefon, prin formularul de contact de pe site-ul web al întreprinderii sau prin mijloace similare. Întreprinderea poate răspunde cu întârziere sau poate să nu răspundă deloc. Un cumpărător poate trimite cel mult 10 solicitări pe zi. Cât timp o solicitare către o întreprindere este în curs, aceeași solicitare nu poate fi trimisă din nou acelei întreprinderi; solicitările pentru alte produse pot fi trimise, în total cel mult 3 solicitări în curs către acea întreprindere. După încheierea solicitării sau la 30 de zile de la trimiterea ei, cumpărătorul poate solicita din nou.
 3. Dacă o întreprindere din registru solicită eliminarea, Compania o elimină imediat. Modul de formulare a solicitării este prevăzut la articolul 1-2 din Politica de confidențialitate.
 
 ## Articolul 10 (Funcții IA)
@@ -149,3 +149,7 @@ Articolul 11 alineatul 5 (interzicerea colectării automatizate; interzicerea ut
 ## Dispoziție suplimentară (a treia anunțare din 11 decembrie 2026)
 1. Se modifică ultima propoziție a articolului 2 punctul 10 și se adaugă a doua propoziție a articolului 4 punctul 1, articolul 4 punctul 5, ultima propoziție a celui de-al doilea alineat al articolului 6 și articolul 11 punctul 7. Acestea intră în vigoare la 11 decembrie 2026, ziua publicării lor.
 2. Termenii anteriori acestei modificări: https://github.com/leessilab-web/leessilab-home/blob/b8a6604/content/trade/terms.ro.md
+
+## Dispoziție suplimentară (a patra anunțare din 11 decembrie 2026)
+1. La articolul 3 punctul 2 se adaugă o propoziție privind anunțarea modificărilor nefavorabile cu 30 de zile înainte de intrarea în vigoare, iar numărul de solicitări de la articolul 9-2 punctul 2 se corectează pentru a corespunde funcționării reale. Acestea intră în vigoare la 11 decembrie 2026, ziua publicării lor.
+2. Termenii anteriori acestei modificări: https://github.com/leessilab-web/leessilab-home/blob/52d6d61/content/trade/terms.ro.md
