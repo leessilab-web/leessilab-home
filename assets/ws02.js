@@ -299,7 +299,7 @@ export class Desk {
     for (let t = 0; t < 10; t++) this.after(2050 + t * 31, () => { this.mode = "tube"; this.tube = t; this.draw(); }); this.after(2950, () => { this.mode = "off"; this.tube = -1; this.draw(); if (again) this.boot(); else this.onoff?.(false); });
   }
   cancel() { if (this.mode !== "down") return; this.stop(); try { this.down?.stop(); } catch {} this.mode = "on"; this.draw(); }
-  boot() { this.stop(); this.onoff?.(true); this.mode = "load"; this.what = "Loading System ..."; this.cells = 0; this.snap = null; this.draw(); this.sound.event("start"); for (let i = 1; i <= 18; i++) this.after(250 + i * 120, () => { this.cells = i; this.sound.cell?.(); this.draw(); }); this.after(2850, () => { this.mode = "on"; this.order = []; this.reset(); this.sound.event("ready"); this.draw(); }); }
+  boot() { this.stop(); this.onoff?.(true); this.mode = "load"; this.what = "Loading System ..."; this.cells = 0; this.snap = null; this.draw(); this.sound.event("start"); for (let i = 1; i <= 18; i++) this.after((this.bare ? 240 : 250) + i * 120, () => { this.cells = i; this.sound.cell?.(); this.draw(); }); this.after(this.bare ? 2880 : 2850, () => { this.mode = "on"; this.order = []; this.reset(); this.sound.event("ready"); this.draw(); }); }
   draw() { if (this.due || !this.c) return; this.due = true; requestAnimationFrame(() => { this.due = false; this.paint(); }); }
   paint() {
     const c = this.c, g = c.g, at = (x, y, f) => { g.save(); g.translate(x, y); f(); g.restore(); }; this.cv.dataset.mode = this.mode; if (this.mode === "off") return c.box(0, 0, this.W, this.H, "#000"); if (this.mode === "tube") return this.paintTube(c); if (this.mode !== "on") return this.paintPlate(c, this.what, this.mode === "down" ? "Esc  Cancel" : "");

@@ -147,3 +147,18 @@ canvas.field,canvas.lens,canvas.score{opacity:0;transition:opacity 1s}canvas.see
 .ghost[hidden]{display:none}.cine .wave{height:54px;margin:2px 0 -6px}.bar{margin-top:0}
 
 .last{bottom:88px}@media(max-width:760px){.last{bottom:92px}}
+
+/* 상영: 3D 카메라, 층층이 띄운 창, 크게 뜨는 소리 이름, 박자 표시 */
+.stagebox{position:relative;perspective:1500px}.screen{will-change:transform}
+.layers{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none}.layers[hidden]{display:none}
+.plane{position:absolute;left:0;top:0;width:1040px;height:650px;transform-origin:0 0;transform-style:preserve-3d}
+.plane canvas,.plane img{position:absolute;left:0;top:0}.plane canvas+canvas{box-shadow:0 0 0 1px rgba(0,0,0,.4),0 36px 80px rgba(0,0,0,.5)}.plane [hidden]{display:none}
+.kin{position:absolute;left:-.04em;bottom:-.34em;overflow:hidden;padding:.12em .06em .16em;font-size:clamp(38px,8.4vw,124px);font-weight:200;letter-spacing:-.06em;line-height:1;white-space:nowrap;color:#f0ede8;mix-blend-mode:difference;pointer-events:none}
+.kin span{display:inline-block;animation:kin .96s cubic-bezier(.2,.8,.2,1) both}@keyframes kin{0%{transform:translateY(110%)}14%{transform:none;opacity:1}70%{opacity:1}100%{opacity:0}}
+.beat{display:inline-flex;gap:3px;margin-right:10px;vertical-align:1px}.beat i{width:5px;height:5px;background:#3a3a3a}.beat i.on{background:#da8c52}.bars{margin-right:10px;font-variant-numeric:tabular-nums}.bars:empty{display:none}
+
+/* 큰 소리 이름은 화면 왼쪽 아래에 방 색 판을 깔고 올린다(화면 글씨와 섞이지 않게) */
+.kin{left:0;bottom:0;padding:0;font-size:clamp(26px,5.2vw,78px);mix-blend-mode:normal}.kin span{display:block;padding:.22em .36em .1em 0;background:#141414}
+@keyframes kin{0%{transform:translateY(102%)}12%{transform:none}78%{transform:none}100%{transform:translateY(102%)}}
+
+.about{white-space:nowrap}@media(max-width:760px){.bars:not(:empty)~.what{display:none}.dive .dim .bar .cue{font-size:12px}}
