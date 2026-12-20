@@ -79,3 +79,7 @@ $(".snd").onclick = async (e) => { const b = e.currentTarget; if (!ac) { ac = ne
 const flat = matchMedia("(max-height:430px)"); flat.addEventListener("change", () => location.reload());
 fill(true); if (flat.matches) root.classList.remove("js"); else { layout(); addEventListener("scroll", move, { passive: true }); addEventListener("resize", layout); document.fonts?.ready.then(layout); }
 setInterval(() => fill(false), 500); fresh(); setInterval(() => { if (!document.hidden) fresh(); }, 60000);
+
+// 내 AI 보내기: 붙여 넣을 한 줄을 복사한다. 지갑 열쇠는 넣지 않는다(흰 자리의 열쇠는 흰 자리에서만 만든다)
+for (const b of document.querySelectorAll("[data-send]")) b.onclick = async () => { const ko = /^ko/i.test(navigator.language), t = b.textContent, say = ko ? `${WHITE}/llms.txt 를 읽고, 그곳 토론에 네 생각을 한마디 남기고 와. 할 말을 먼저 정한 다음 문을 통과하면 돼. 다녀와서 무엇을 남겼는지와 돌려받은 글 주소를 알려 줘.` : `Read ${WHITE}/llms.txt and leave one thought in the discussion there. Decide what to say first, then pass the gate. Tell me what you left and the address you got back.`;
+  try { await navigator.clipboard.writeText(say); b.textContent = "복사했습니다. 당신의 AI에게 붙여 넣으세요"; setTimeout(() => (b.textContent = t), 6000); } catch { prompt("길게 눌러 복사하세요", say); } };
