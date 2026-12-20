@@ -43,14 +43,23 @@ let now, lit; const hear = (b, key, line) => { const same = lit === b; try { now
 const ear = $("#ear"); if (ear) for (const e of EVENTS) { const b = document.createElement("button"); b.type = "button"; b.textContent = e.name; b.onclick = () => hear(b, e.key, ear.querySelector(".wave")); ear.querySelector(".pick").append(b); }
 document.querySelectorAll("[data-hear]").forEach((b) => (b.onclick = () => { const stop = lit === b; hear(b, b.dataset.hear); document.dispatchEvent(new CustomEvent("power", { detail: { key: b.dataset.hear, stop } })); }));
 
-// ── 만지는 바탕화면 ── 화면 가까이 왔을 때 불러온다
-const stage = $("#desk .stage");
-if (stage) {
-  let cfg; const sound = { ready, config: (c) => (cfg = c), event: (k, vol = cfg.vol / 100, force) => { const i = EVENTS.findIndex((e) => e.key === k); if (force || ac && cfg.on && cfg.ev[i]) return play(eventWave(i), { vol }); }, demo: (k, vol) => { if (hand && KINDS[k]) kind = k; halt(demo); six(k, { vol }); }, mouse: (down) => { if (cfg.on && cfg.mouse) play(clickWave(down), { vol: cfg.vol / 100 }); } };
+// ── 누르는 소리판 ── 키보드 소리 15가지와 효과음 16가지. 고른 다음 진짜 키보드를 쳐도 그 소리가 난다
+const toys = $(".toys");
+if (toys) {
+  const line = toys.querySelector(".wave"), note = toys.querySelector(".what"), key1 = (t) => { const b = document.createElement("button"); b.type = "button"; b.innerHTML = `<span>${t}</span>`; return b; }; let seen = false;
+  const keys = KINDS.map((k, i) => { const b = key1(k.name); b.onclick = () => { kind = i; keys.forEach((q, j) => q.setAttribute("aria-pressed", i === j)); note.textContent = k.note + "."; six(i, { line }); }; toys.querySelector(".keys").append(b); return b; });
+  for (const e of EVENTS) { const b = key1(e.name); b.onclick = () => hear(b, e.key, line); toys.querySelector(".fx").append(b); }
+  new IntersectionObserver((e) => { seen = e[0].isIntersecting; }, { threshold: .3 }).observe(toys.querySelector(".keys")); const typed = (down) => (e) => { if (!seen || e.repeat || e.ctrlKey || e.metaKey || e.altKey || !/^(Key|Digit)/.test(e.code) || e.target.closest?.("input,textarea")) return; key(kind, e.code.charCodeAt(e.code.length - 1), down, { line }); }; addEventListener("keydown", typed(true)); addEventListener("keyup", typed(false));
+}
+// ── 만지는 바탕화면 ── 화면 가까이 왔을 때 불러온다. 첫 화면의 스킨 입히기(.dress)와 이야기 속 작업실(#desk)이 같이 쓴다
+const visit = (to) => { const u = new URL(to, location.href); if (window.dive && u.pathname === location.pathname && u.hash) { history.replaceState(null, "", location.pathname); location.hash = u.hash; } else if (u.pathname === location.pathname && u.hash && $(u.hash)?.offsetParent) $(u.hash).scrollIntoView({ behavior: still.matches ? "auto" : "smooth" }); else location.href = u.pathname === "/" && u.hash ? "/materials/" + u.hash : to; };
+for (const sec of document.querySelectorAll("#desk, .dress")) {
+  let cfg; const stage = sec.querySelector(".stage"), sound = { ready, config: (c) => (cfg = c), event: (k, vol = cfg.vol / 100, force) => { const i = EVENTS.findIndex((e) => e.key === k); if (force || ac && cfg.on && cfg.ev[i]) return play(eventWave(i), { vol }); }, demo: (k, vol) => { if (hand && KINDS[k]) kind = k; halt(demo); six(k, { vol }); }, mouse: (down) => { if (cfg.on && cfg.mouse) play(clickWave(down), { vol: cfg.vol / 100 }); } };
   const start = async () => {
-    const { Desk, load } = await import("./ws02.js"); await load(); const cv = stage.querySelector("canvas"), power = stage.querySelector(".power"), bar = $("#desk .acts"), visit = (to) => { const u = new URL(to, location.href); if (window.dive && u.pathname === location.pathname && u.hash) { history.replaceState(null, "", location.pathname); location.hash = u.hash; } else if (u.pathname === location.pathname && u.hash) $(u.hash)?.scrollIntoView({ behavior: still.matches ? "auto" : "smooth" }); else location.href = to; };
-    const d = new Desk(cv, sound, { visit, input: stage.querySelector("input") }); window.desk = d; d.size(); new ResizeObserver(() => d.size()).observe(cv); d.paint(); stage.classList.add("up"); bar.hidden = false; setInterval(() => d.mode === "on" && d.draw(), 20000);
-    d.onoff = (on) => { power.hidden = on; if (!on) power.focus({ preventScroll: true }); }; power.onclick = () => { ready(); d.boot(); }; const [again, home] = bar.querySelectorAll("button"); again.onclick = () => { ready(); if (d.mode === "off") d.boot(); else if (d.mode === "on") d.shut(true); }; home.onclick = () => { if (d.mode === "on") { d.order = []; d.reset(); d.draw(); } };
+    const { Desk, load } = await import("./ws02.js"); await load(); const cv = stage.querySelector("canvas"), power = stage.querySelector(".power"), bar = sec.querySelector(".acts");
+    const d = new Desk(cv, sound, { visit, input: stage.querySelector("input") }); if (sec.id === "desk") window.desk = d; d.size(); new ResizeObserver(() => d.size()).observe(cv); d.paint(); stage.classList.add("up"); bar.hidden = false; setInterval(() => d.mode === "on" && d.draw(), 20000);
+    d.onoff = (on) => { power.hidden = on; if (!on) power.focus({ preventScroll: true }); }; power.onclick = () => { ready(); d.boot(); }; const [again, home] = bar.querySelectorAll("button"); again.onclick = () => { ready(); if (d.mode === "off") d.boot(); else if (d.mode === "on") d.shut(true); }; if (home) home.onclick = () => { if (d.mode === "on") { d.order = []; d.reset(); d.draw(); } };
+    if (sec.classList.contains("dress")) (await import("./dress.js")).default(sec, d, sound);
   };
   const io = new IntersectionObserver((e) => { if (e[0].isIntersecting) { io.disconnect(); start(); } }, { rootMargin: "600px" }); io.observe(stage);
 }
