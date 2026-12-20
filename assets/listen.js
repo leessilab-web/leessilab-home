@@ -1,5 +1,5 @@
 // 소리 내는 곳 하나와, 그것을 쓰는 자리들: 만지는 바탕화면(#desk), 쳐 보기(#hand), 들어 보기(#ear), 켤 때·끌 때 단추
-import { KINDS, EVENTS, VK, SR, keyWave, eventWave, clickWave } from "./sound.js";
+import { KINDS, EVENTS, VK, SR, keyWave, eventWave, clickWave, cellWave } from "./sound.js";
 const $ = (s) => document.querySelector(s), live = new Set(), still = matchMedia("(prefers-reduced-motion: reduce)"), data = new Float32Array(2048); let ac, out, an, kind = 0, demo = [];
 function ready() { // 소리 장치는 처음 누를 때 연다. 저절로 나는 소리는 없다
   if (!ac) {
@@ -25,6 +25,7 @@ function rule(c, d) {
 function wave(c) { if (at && c !== at) rule(at); at = c; rest = 0; if (run || still.matches) return; run = true; requestAnimationFrame(function f() { an.getFloatTimeDomainData(data); rest = live.size ? 0 : rest + 1; if (rest > 4) { run = false; return rule(at); } rule(at, data); requestAnimationFrame(f); }); }
 const lines = document.querySelectorAll(".wave"), flat = () => lines.forEach((c) => rule(c)); flat(); addEventListener("resize", flat);
 
+document.addEventListener("cell", () => { if (ac?.state === "running") play(cellWave(), { vol: 1 }); }); // 칸이 하나 찰 때. 소리 장치가 이미 열려 있을 때만
 // ── 쳐 보기 ──
 const hand = $("#hand");
 if (hand) {
@@ -45,7 +46,7 @@ const stage = $("#desk .stage");
 if (stage) {
   let cfg; const sound = { ready, config: (c) => (cfg = c), event: (k, vol = cfg.vol / 100, force) => { const i = EVENTS.findIndex((e) => e.key === k); if (force || ac && cfg.on && cfg.ev[i]) return play(eventWave(i), { vol }); }, demo: (k, vol) => { if (hand && KINDS[k]) kind = k; halt(demo); six(k, { vol }); }, mouse: (down) => { if (cfg.on && cfg.mouse) play(clickWave(down), { vol: cfg.vol / 100 }); } };
   const start = async () => {
-    const { Desk, load } = await import("./ws02.js"); await load(); const cv = stage.querySelector("canvas"), power = stage.querySelector(".power"), bar = $("#desk .acts"), visit = (to) => { const u = new URL(to, location.href); if (u.pathname === location.pathname && u.hash) $(u.hash)?.scrollIntoView({ behavior: still.matches ? "auto" : "smooth" }); else location.href = to; };
+    const { Desk, load } = await import("./ws02.js"); await load(); const cv = stage.querySelector("canvas"), power = stage.querySelector(".power"), bar = $("#desk .acts"), visit = (to) => { const u = new URL(to, location.href); if (window.dive && u.pathname === location.pathname && u.hash) { history.replaceState(null, "", location.pathname); location.hash = u.hash; } else if (u.pathname === location.pathname && u.hash) $(u.hash)?.scrollIntoView({ behavior: still.matches ? "auto" : "smooth" }); else location.href = to; };
     const d = new Desk(cv, sound, { visit, input: stage.querySelector("input") }); window.desk = d; d.size(); new ResizeObserver(() => d.size()).observe(cv); d.paint(); stage.classList.add("up"); bar.hidden = false; setInterval(() => d.mode === "on" && d.draw(), 20000);
     d.onoff = (on) => { power.hidden = on; if (!on) power.focus({ preventScroll: true }); }; power.onclick = () => { ready(); d.boot(); }; const [again, home] = bar.querySelectorAll("button"); again.onclick = () => { ready(); if (d.mode === "off") d.boot(); else if (d.mode === "on") d.shut(true); }; home.onclick = () => { if (d.mode === "on") { d.order = []; d.reset(); d.draw(); } };
   };

@@ -107,3 +107,4 @@ export const EVENTS = [
 ];
 export function eventWave(i) { const e = EVENTS[i], p = new Pad(e.sec); e.make(p); return p.done(e.db, e.drive); }
 export function clickWave(down) { const p = new Pad(.04), k = p.n(.05) * (down ? 1 : 1.2); p.hit(0, 4200 * k, 1.5, .0025, .8).ring(0, 2600 * k, .006, .5).hit(.001, 1500 * k, 1, .006, .4); return p.done(down ? -27 : -33, 0); }
+export function cellWave() { const p = new Pad(.04); p.seek(0, .7, p.n(.12)); return p.done(-25, 0); }
