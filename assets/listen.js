@@ -43,13 +43,10 @@ let now, lit; const hear = (b, key, line) => { const same = lit === b; try { now
 const ear = $("#ear"); if (ear) for (const e of EVENTS) { const b = document.createElement("button"); b.type = "button"; b.textContent = e.name; b.onclick = () => hear(b, e.key, ear.querySelector(".wave")); ear.querySelector(".pick").append(b); }
 document.querySelectorAll("[data-hear]").forEach((b) => (b.onclick = () => { const stop = lit === b; hear(b, b.dataset.hear); document.dispatchEvent(new CustomEvent("power", { detail: { key: b.dataset.hear, stop } })); }));
 
-// 바탕화면이 쓰는 소리 묶음. boost 는 상영실처럼 작은 소리(마우스 누름, 칸)를 또렷하게 들려줄 때
-const EW = [], mkSound = (boost = 1, line) => { let cfg; return { ready, warm: () => EVENTS.forEach((_, i) => (EW[i] ||= eventWave(i))), hush: () => halt(demo), config: (c) => (cfg = c), event: (k, vol = cfg.vol / 100, force) => { const i = EVENTS.findIndex((e) => e.key === k); if (force || ac && cfg.on && cfg.ev[i]) return play(boost > 1 ? (EW[i] ||= eventWave(i)) : eventWave(i), { vol: boost > 1 ? Math.min(1, vol * 1.25) : vol, line }); }, demo: (k, vol) => { if (hand && KINDS[k] && boost === 1) kind = k; halt(demo); six(k, { vol: boost > 1 ? vol * 1.45 : vol, line }); }, mouse: (down) => { if (cfg.on && cfg.mouse) play(clickWave(down), { vol: cfg.vol / 100 * boost, line }); }, cell: () => { if (ac?.state === "running") play(cellWave(), { vol: boost, line }); } }; };
-window.ws = { ready, play, key, halt, mkSound };
 // ── 만지는 바탕화면 ── 화면 가까이 왔을 때 불러온다
 const stage = $("#desk .stage");
 if (stage) {
-  const sound = mkSound();
+  let cfg; const sound = { ready, config: (c) => (cfg = c), event: (k, vol = cfg.vol / 100, force) => { const i = EVENTS.findIndex((e) => e.key === k); if (force || ac && cfg.on && cfg.ev[i]) return play(eventWave(i), { vol }); }, demo: (k, vol) => { if (hand && KINDS[k]) kind = k; halt(demo); six(k, { vol }); }, mouse: (down) => { if (cfg.on && cfg.mouse) play(clickWave(down), { vol: cfg.vol / 100 }); } };
   const start = async () => {
     const { Desk, load } = await import("./ws02.js"); await load(); const cv = stage.querySelector("canvas"), power = stage.querySelector(".power"), bar = $("#desk .acts"), visit = (to) => { const u = new URL(to, location.href); if (window.dive && u.pathname === location.pathname && u.hash) { history.replaceState(null, "", location.pathname); location.hash = u.hash; } else if (u.pathname === location.pathname && u.hash) $(u.hash)?.scrollIntoView({ behavior: still.matches ? "auto" : "smooth" }); else location.href = to; };
     const d = new Desk(cv, sound, { visit, input: stage.querySelector("input") }); window.desk = d; d.size(); new ResizeObserver(() => d.size()).observe(cv); d.paint(); stage.classList.add("up"); bar.hidden = false; setInterval(() => d.mode === "on" && d.draw(), 20000);

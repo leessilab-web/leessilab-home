@@ -130,35 +130,30 @@ canvas.field,canvas.lens,canvas.score{opacity:0;transition:opacity 1s}canvas.see
 .year{position:absolute;right:var(--m);top:84px;margin:0!important;font-size:var(--wall);font-weight:300;letter-spacing:-.055em;line-height:1;color:var(--ink)!important;font-variant-numeric:tabular-nums}
 @media(max-width:760px){.read .deeper{margin-top:26px}.dive .tale p{font-size:14px;margin-top:14px}.year{position:static;margin-bottom:10px!important}#years .hang{width:calc(var(--vh,100svh)*.2*var(--ar,.46))}}
 
-/* 상영실 */
-.cine{grid-column:1/13;justify-self:center;width:min(1040px,100%,(var(--vh,100vh) - 330px)*1.6)}
-.screen{position:relative;overflow:hidden;background:#000;aspect-ratio:1040/650}.cam{position:absolute;left:0;top:0;width:1040px;height:650px;transform-origin:0 0;will-change:transform}.cam canvas{display:block;width:1040px;height:650px;pointer-events:none}
-.cam input{position:absolute;border:0;outline:0;background:none;padding:0;font-family:'Pretendard Variable',sans-serif;color:#1b1b1c;-webkit-text-fill-color:#1b1b1c;opacity:1}.ghost{position:absolute;left:0;top:0;width:32px;height:32px;pointer-events:none}
-.play{position:absolute;inset:0;margin:auto;width:160px;height:56px;text-align:center;font-size:21px;font-weight:300;color:#f0ede8!important;border-bottom:1px solid #f0ede8}.play:hover{color:#da8c52!important;border-color:#da8c52}.play[hidden]{display:none}
-.bar{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:12px;line-height:1.6}.dive .dim .bar p{margin:0;color:#8f8f8f}.dive .dim .bar .cue{color:#da8c52;font-size:14px;min-height:1.6em}.cue.hit{animation:hit .5s}@keyframes hit{from{color:#fff}}
-.led{display:inline-block;width:10px;height:6px;margin-left:12px;background:#cb722f;vertical-align:1px}.deep .led{background:none}
-.subs{position:relative;margin-top:16px;min-height:2.9em}.dive .dim .sub{margin:0;font-size:clamp(19px,2vw,27px);font-weight:300;line-height:1.45;letter-spacing:-.03em;color:#f0ede8;text-align:center}.sub i{display:inline-block;width:1px;height:1em;margin-left:3px;background:#da8c52;vertical-align:-.12em}.sub mark{background:#da8c52;color:#1b1b1c}
-.ib{position:absolute;left:0;top:0;width:32px;height:32px;filter:invert(1)}.ib[hidden]{display:none}
-.dive .dim .note{margin:6px 0 0;font-size:12px;color:#7d7d7d;text-align:center}
-.depth .size{position:absolute;right:0;bottom:2em;font-style:normal;font-size:12px;white-space:nowrap;opacity:.8}
-.say-sub.two{margin-top:16px}#enter .say-sub.two{display:none}
-@media(max-width:760px){.cine{width:100%}.bar{font-size:11px}.subs{min-height:3.4em}.depth .size{font-size:11px;bottom:2.3em}}
+/* 내려갈수록 붙는 글: 마침표의 크기 */
+.depth .size{position:absolute;right:0;bottom:2em;font-style:normal;font-size:12px;white-space:nowrap;opacity:.8}.say-sub.two{margin-top:16px}#enter .say-sub.two{display:none}.last{bottom:88px}
+@media(max-width:760px){.depth .size{font-size:11px;bottom:2.3em}.last{bottom:92px}}
 
-.ghost[hidden]{display:none}.cine .wave{height:54px;margin:2px 0 -6px}.bar{margin-top:0}
+/* 한 해의 방: 막대를 밀면 화면 앞에서 보내는 날이 바뀐다 */
+.hours{display:block;width:100%;max-width:440px;margin:30px 0 4px;height:44px;-webkit-appearance:none;appearance:none;background:linear-gradient(#8fa0b8,#8fa0b8) 0 50%/100% 1px no-repeat;touch-action:pan-y}
+.hours::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:30px;background:#da8c52;border:0;border-radius:0}.hours::-moz-range-thumb{width:22px;height:30px;background:#da8c52;border:0;border-radius:0}.hours:focus-visible{outline:1px solid #da8c52;outline-offset:4px}
+.inside .hours{cursor:url(/assets/ws02/c_we-32.png) 16 16,ew-resize}#hours .tale h2{font-variant-numeric:tabular-nums}
 
-.last{bottom:88px}@media(max-width:760px){.last{bottom:92px}}
+/* 정한 것의 방: 앞 문장은 줄이 그어지고 뒤 문장이 남는다 */
+.vows{grid-column:1/11;font-size:clamp(17px,min(16px + 1.4vw,(var(--vh,100vh) - 310px)/14),44px);font-weight:300;line-height:1.34;letter-spacing:-.045em;color:#1d1d1d}.vows h2{font-size:14px;font-weight:500;letter-spacing:-.015em;line-height:1.7;margin-bottom:22px}.vows li{margin-bottom:.82em}
+.vows s{text-decoration:none;color:#5d3714;background:linear-gradient(#1d1d1d,#1d1d1d) 0 56%/calc(var(--p,1)*100%) 1px no-repeat}.vows b{display:block;font-weight:300;opacity:var(--p,1)}.dive .vows .deeper{font-size:15px;line-height:1.6;letter-spacing:-.015em;font-weight:400;margin-top:30px;color:#1d1d1d}
 
-/* 상영: 3D 카메라, 층층이 띄운 창, 크게 뜨는 소리 이름, 박자 표시 */
-.stagebox{position:relative;perspective:1500px}.screen{will-change:transform}
-.layers{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none}.layers[hidden]{display:none}
-.plane{position:absolute;left:0;top:0;width:1040px;height:650px;transform-origin:0 0;transform-style:preserve-3d}
-.plane canvas,.plane img{position:absolute;left:0;top:0}.plane canvas+canvas{box-shadow:0 0 0 1px rgba(0,0,0,.4),0 36px 80px rgba(0,0,0,.5)}.plane [hidden]{display:none}
-.kin{position:absolute;left:-.04em;bottom:-.34em;overflow:hidden;padding:.12em .06em .16em;font-size:clamp(38px,8.4vw,124px);font-weight:200;letter-spacing:-.06em;line-height:1;white-space:nowrap;color:#f0ede8;mix-blend-mode:difference;pointer-events:none}
-.kin span{display:inline-block;animation:kin .96s cubic-bezier(.2,.8,.2,1) both}@keyframes kin{0%{transform:translateY(110%)}14%{transform:none;opacity:1}70%{opacity:1}100%{opacity:0}}
-.beat{display:inline-flex;gap:3px;margin-right:10px;vertical-align:1px}.beat i{width:5px;height:5px;background:#3a3a3a}.beat i.on{background:#da8c52}.bars{margin-right:10px;font-variant-numeric:tabular-nums}.bars:empty{display:none}
-
-/* 큰 소리 이름은 화면 왼쪽 아래에 방 색 판을 깔고 올린다(화면 글씨와 섞이지 않게) */
-.kin{left:0;bottom:0;padding:0;font-size:clamp(26px,5.2vw,78px);mix-blend-mode:normal}.kin span{display:block;padding:.22em .36em .1em 0;background:#141414}
-@keyframes kin{0%{transform:translateY(102%)}12%{transform:none}78%{transform:none}100%{transform:translateY(102%)}}
-
-.about{white-space:nowrap}@media(max-width:760px){.bars:not(:empty)~.what{display:none}.dive .dim .bar .cue{font-size:12px}}
+/* 구매 창: WS-02 의 창 그대로. 제목 줄 27, 테두리 두 겹, 종이색 안쪽 */
+.win{background:#c1bdba;color:#1b1b1c;border:1px solid #dedbd6;box-shadow:0 0 0 1px #45433f;font-size:14px;line-height:1.7}
+.win-t{display:flex;align-items:center;height:27px;padding:0 5px 0 10px;background:#303d52;color:#e6e3df;font:13px/27px "WS02 T","Pretendard Variable",sans-serif}.win-t span{flex:1}.win-t i{width:17px;height:15px;margin-left:1px;background:#c1bdba;border:1px solid;border-color:#e6e3df #45433f #45433f #e6e3df}
+.win-in{margin:6px;padding:24px 26px 26px;background:#dad9d5;border:1px solid;border-color:#45433f #e6e3df #e6e3df #45433f}.win-s{display:flex;justify-content:space-between;align-items:center;padding:0 12px 6px;font:12px/1.6 "WS02 T","Pretendard Variable",sans-serif;color:#1b1b1c}
+.win h2,.win .what{font-size:14px;font-weight:500;line-height:1.7;letter-spacing:-.015em}.win .price{font-size:clamp(40px,4.3vw,64px);font-weight:200;letter-spacing:-.06em;line-height:1.15;margin:4px 0 12px}.win .price small{font-size:14px;font-weight:400;letter-spacing:-.015em;margin-left:10px}
+.win p,.dive .dim .win p{color:#1b1b1c}.win .ico{float:right;width:64px;height:64px;image-rendering:pixelated;background:url(/assets/ws02/icons.webp) no-repeat}
+.win .go{display:block;width:100%;min-height:46px;margin-top:18px;text-align:center;font:500 15px/44px 'Pretendard Variable',sans-serif;background:#da8c52;color:#1b1b1c!important;border:1px solid;border-color:#f3c9a6 #6b3f1d #6b3f1d #f3c9a6}.win .go:hover{background:#e29a63}.win .go:active{border-color:#6b3f1d #f3c9a6 #f3c9a6 #6b3f1d}.win .go:disabled{background:#c1bdba;border-color:#e6e3df #45433f #45433f #e6e3df;color:#45433f!important;cursor:default}.win .go[hidden]{display:none}
+.win label{display:block;margin-top:14px}.win label span{display:block;font-size:13px}.win input[type=email],.win input[type=tel]{display:block;width:100%;height:44px;padding:0 12px;font:400 16px/1 'Pretendard Variable',sans-serif;color:#1b1b1c;background:#f0ede8;border:1px solid;border-color:#45433f #e6e3df #e6e3df #45433f;border-radius:0}.win input:focus-visible{outline:2px solid #b4601f;outline-offset:1px}
+.win .ok{display:flex;gap:12px;align-items:flex-start;margin-top:20px}.win .ok span{font-size:13px;line-height:1.7}.win .ok input{flex:none;width:20px;height:20px;margin-top:1px;accent-color:#b4601f}.win a:not(.go){border-bottom:1px solid #6b6b6b}.win .tip{font-size:13px;line-height:1.7;margin-top:12px}.win .tip:empty{display:none}.win .bad{color:#8a2d12!important}
+.led{display:inline-block;width:10px;height:6px;background:#cb722f}
+#buy .say-big{grid-column:1/8;grid-row:1}#buy .say-sub{grid-column:1/6;grid-row:2;text-wrap:balance}#buy .win{grid-column:8/13;grid-row:1/4;align-self:start;margin-top:2vh}
+.buying .win{grid-column:4/10}.buying .lab p{color:var(--sub)}
+@media(max-width:760px){.hours{margin-top:14px}.vows{grid-column:1/13}.vows h2{margin-bottom:14px}#buy .say-big,#buy .say-sub,#buy .win{grid-column:1/13;grid-row:auto}#buy .say-sub{margin-top:14px;font-size:15px}#buy .win{margin-top:20px}.win-in{padding:18px 18px 20px}.buying .win{width:100%}}
+@media(max-width:760px) and (max-height:720px){#buy .say-big{font-size:36px!important}#buy .win .what+.price{margin-bottom:6px}#buy .win-in p:not(.price):nth-last-of-type(1){display:none}#buy .win .go{margin-top:12px}}
