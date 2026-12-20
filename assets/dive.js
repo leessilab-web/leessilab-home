@@ -98,5 +98,7 @@ async function start() {
   root.classList.add("deep"); size(); window.dive = { R, go: (i) => scrollTo({ top: root.offsetTop + R[i].y0 + R[i].rest * H * .5, behavior: "smooth" }), get pos() { return pos; }, get total() { return total; } };
   root.addEventListener("focusin", (e) => { const i = els.indexOf(e.target.closest(".room")); if (i >= 0 && !els[i].classList.contains("now")) scrollTo(0, root.offsetTop + R[i].y0 + R[i].rest * H * .5); }); // 글쇠(Tab)로 다녀도 그 방으로 데려간다
   const jump = () => { const i = els.findIndex((e) => "#" + e.id === location.hash); if (location.hash && i >= 0) { scrollTo(0, root.offsetTop + R[i].y0 + R[i].rest * H * (phone ? .88 : .5)); pos = scrollY; } }; jump(); addEventListener("hashchange", jump); document.addEventListener("click", (e) => { const a = e.target.closest?.('a[href*="#"]'); if (a && a.hash === location.hash) jump(); }); document.addEventListener("woke", () => { scrollTo(0, 0); pos = 0; lap = 1; });
+  // 뒤로·앞으로 왔을 때 보던 자리로. 쪽의 높이가 그림을 다 받은 뒤에야 생겨서 브라우저가 스스로는 못 돌려놓는다
+  addEventListener("pagehide", () => history.replaceState({ y: scrollY }, "")); if (history.state?.y != null) { scrollTo(0, history.state.y); pos = scrollY; }
   requestAnimationFrame(frame);
 }
