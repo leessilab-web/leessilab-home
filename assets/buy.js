@@ -4,7 +4,7 @@ const ask = async (path, body) => { const r = await fetch(API + path, body ? { m
 const form = document.querySelector("#buy"), done = document.querySelector("#done");
 if (form) {
   const go = form.querySelector(".go"), say = form.querySelector(".say"), tell = (t, bad) => { say.textContent = t; say.classList.toggle("bad", !!bad); }, ready = () => { go.disabled = false; go.textContent = "9,900원 결제하기"; };
-  ask("/status").then((v) => { if (v.open) ready(); else tell("설치 파일을 마무리하고 있습니다. 다 되면 이 단추가 열립니다."); }).catch(() => tell("지금은 구매 창을 열 수 없습니다. 잠시 뒤에 다시 들러 주십시오."));
+  ask("/status").then((v) => { if (v.open) ready(); else tell("아직 설치 파일을 만들고 있어 판매 전입니다. 다 되면 여기서 바로 살 수 있습니다."); }).catch(() => tell("지금은 결제를 받을 수 없습니다. 잠시 뒤에 다시 들러 주십시오."));
   form.onsubmit = async (e) => {
     e.preventDefault(); if (go.disabled) return; go.disabled = true; go.textContent = "결제창을 여는 중"; tell("");
     try { const v = await ask("/order", { email: form.email.value, phone: form.phone.value, agree: form.agree.checked }); location.href = v.url; }
