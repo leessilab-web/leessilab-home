@@ -61,3 +61,7 @@ main{width:calc(100% - 48px);padding-top:56px}section{width:100%}.near{margin-bo
 .icons{grid-template-columns:repeat(6,1fr);gap:8px 0}.plan text{font-size:40px}.big i{width:160px;height:160px;background-size:26880px 1220px;background-position-y:-300px}.curs{grid-template-columns:repeat(3,1fr)}
 footer{display:block;padding:24px}.law{margin-top:16px!important}.law a{margin:0 18px 0 0;display:inline-block;padding:8px 0}}
 @media(hover:none){.mouse{display:none}}@media(hover:hover){.touch{display:none}}
+
+/* 약관 */
+.law-text{width:520px}.law-text h3{margin-top:34px}.law-text a{color:inherit}.law-row{border-top:1px solid var(--thin);padding:12px 0;margin:0;row-gap:2px}.law-row:last-of-type{border-bottom:1px solid var(--thin);margin-bottom:18px}h3+.law-row{margin-top:10px}.dots{margin-bottom:16px}.dots li{position:relative;padding-left:14px;color:var(--sub)}.dots li::before{content:"";position:absolute;left:0;top:13px;width:5px;height:1px;background:var(--line)}
+@media(max-width:700px){.law-text{width:100%}}

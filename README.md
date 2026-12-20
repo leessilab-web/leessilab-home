@@ -1,32 +1,10 @@
-# 이씨연구실 홈페이지 — www.leessilab.com
+# 이씨연구실 홈페이지 (www.leessilab.com)
 
-정적 사이트(HTML/CSS). 기획은 [PLAN.md](PLAN.md).
+정적 쪽(HTML, CSS, 자바스크립트). 틀이나 라이브러리를 쓰지 않는다.
 
-## 고치는 법
-
-- 문구·프로젝트·연락처: `tools/build.mjs` 위쪽의 `INFO`, `PROJECTS`를 고친 뒤
-  ```
-  node tools/build.mjs
-  ```
-- 디자인: `assets/site.css`
-- 미리보기: `node tools/serve.mjs` → http://localhost:4173
-
-새 프로젝트 추가 = `PROJECTS`에 항목 하나 추가 → 빌드. 목록·상세 페이지·사이트맵이 함께 생깁니다.
-
-## 배포 (GitHub Pages + www.leessilab.com)
-
-1. GitHub `leessilab-web` 조직에 공개 저장소 `leessilab-home` 생성 → 이 폴더를 push
-2. 저장소 Settings → Pages → Source: `Deploy from a branch`, Branch: `main` / `(root)`
-3. Custom domain: `www.leessilab.com` (저장소의 `CNAME` 파일과 같음)
-4. 도메인 업체(가비아·후이즈·Cloudflare 등) DNS 설정
-
-   | 타입 | 호스트 | 값 |
-   |---|---|---|
-   | CNAME | www | leessilab-web.github.io |
-   | A | @ | 185.199.108.153 |
-   | A | @ | 185.199.109.153 |
-   | A | @ | 185.199.110.153 |
-   | A | @ | 185.199.111.153 |
-
-5. DNS 반영(보통 10분~몇 시간) 후 Pages 설정에서 **Enforce HTTPS** 체크
-6. `leessilab.com`(www 없이)으로 들어와도 자동으로 `www.leessilab.com`으로 이동합니다.
+- 글과 쪽 고치기: `tools/studio.mjs` 를 고치고 `node tools/studio.mjs`. 약관은 `tools/legal.md`
+- 모양: `assets/studio.css`
+- 만지는 WS-02 바탕화면: `assets/ws02.js`. 아이콘·커서·글꼴은 `python tools/ws02.py` 로 원본에서 꺼낸다
+- 소리: `assets/sound.js`(계산), `assets/listen.js`(누르고 듣는 자리)
+- `main` 가지에 올리는 순간 실제 홈페이지가 바뀐다. 개편 전 모습은 꼬리표 `before-studio`
+- WS-02 글꼴은 Monoplex KR 을 고친 것이다(SIL OFL 1.1, `assets/ws02/LICENSE-font.md`)

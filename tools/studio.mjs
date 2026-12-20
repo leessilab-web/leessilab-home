@@ -104,5 +104,16 @@ page("/projects/ws-02/", "워크스테이션 WS-02 | 이씨연구실", DESC, ws0
 page("/materials/", "자재 | 이씨연구실", "워크스테이션에 쓴 아이콘과 커서, 소리를 모았다. 모두 이씨연구실에서 만들었다.", materials, { sound: true });
 page("/studio/", "스튜디오 | 이씨연구실", "이씨연구실은 컴퓨터의 안쪽을 설계하는 디지털 인테리어 스튜디오다.", studio);
 page("/contact/", "문의 | 이씨연구실", "설계에 관해 궁금한 점이 있으면 메일이나 전화로 연락 주십시오.", contactPage);
+// 약관·방침·환불: tools/legal.md 를 쪽으로 바꾼다. 시행일(LAW_DATE)은 올리는 날에 적는다. 비어 있으면 초안이라고 보인다
+const LAW_DATE = "", line = (s) => s.replace(/(www\.[\w.]+|privacy\.kisa\.or\.kr|ecrm\.police\.go\.kr)/g, '<a href="https://$1" target="_blank" rel="noopener"><u>$1</u></a>').replace(/WS-02/g, WS);
+for (const part of readFileSync(join(ROOT, "tools/legal.md"), "utf8").replace(/\r/g, "").split(/^## /m).slice(1)) {
+  const [, title, path] = /^(.+?) `(.+?)`/.exec(part), body = part.slice(part.indexOf("\n")).replace("[시행일]", LAW_DATE || "초안. 올리는 날에 적습니다").trim().split(/\n{2,}/).map((b) => {
+    const v = b.split("\n"), out = []; if (v[0].startsWith("### ")) out.push(`<h3>${v.shift().slice(4)}</h3>`); if (!v.length) return out.join("");
+    if (v[0].startsWith("|")) { const [head, , ...rows] = v.map((r) => r.split("|").slice(1, -1).map((c) => c.trim())); out.push(...rows.map((r) => `<dl class="law-row">${r.map((c, i) => `<dt>${head[i]}</dt><dd>${line(c)}</dd>`).join("")}</dl>`)); }
+    else if (v[0].startsWith("- ")) out.push(`<ul class="dots">${v.map((l) => `<li>${line(l.slice(2))}</li>`).join("")}</ul>`); else out.push(`<p>${v.map(line).join("<br>")}</p>`); return out.join("");
+  }).join("\n");
+  page(path, `${title} | 이씨연구실`, `이씨연구실 홈페이지의 ${title}.`, sec("near", `<h1>${title}</h1>`) + sec("r law-text", body));
+}
+for (const old of ["about", "lab"]) { mkdirSync(join(ROOT, old), { recursive: true }); writeFileSync(join(ROOT, old, "index.html"), `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>스튜디오 | 이씨연구실</title><link rel="canonical" href="${SITE}/studio/"><meta http-equiv="refresh" content="0; url=/studio/"></head><body><a href="/studio/">스튜디오</a></body></html>\n`); }
 writeFileSync(join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["/", "/projects/", "/projects/ws-02/", "/materials/", "/studio/", "/contact/", "/terms/", "/privacy/", "/refund/"].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 page("/404.html", "없는 쪽 | 이씨연구실", "도면에 없는 방입니다.", lost);
