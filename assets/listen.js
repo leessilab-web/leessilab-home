@@ -13,7 +13,7 @@ function play(w, { vol = .7, after = 0, line, end } = {}) {
   s.onended = () => { live.delete(s); end?.(); }; live.add(s); (window.played ||= []).push(w.length); if (line) wave(line); return s;
 }
 const halt = (v) => { v.forEach((s) => { try { s?.stop(); } catch {} }); v.length = 0; };
-const key = (k, vk, down, o) => play(keyWave(k, vk, down), { vol: .6 * (.86 + Math.random() * .14), ...o });
+const key = (k, vk, down, o = {}) => { const w = keyWave(k, vk, down); if (down && o.draw) document.dispatchEvent(new CustomEvent("keysound", { detail: { wave: w, vk, kind: k, after: o.after } })); return play(w, { vol: .6 * (.86 + Math.random() * .14), ...o }); };
 const six = (k, o) => { halt(demo); for (const [vk, t] of [[65, 0], [83, .12], [68, .23], [70, .35], [32, .53], [13, .8]]) demo.push(key(k, vk, true, { ...o, after: t }), key(k, vk, false, { ...o, after: t + .075 })); }; // 프로그램의 [들어 보기]와 같은 여섯 글쇠
 
 // ── 제목 아래 가는 선: 소리가 나면 그 소리의 모양으로 떨린다 ──
@@ -30,15 +30,15 @@ const hand = $("#hand");
 if (hand) {
   const box = hand.querySelector("textarea"), line = hand.querySelector(".wave"), note = hand.querySelector(".say"), list = hand.querySelector(".pick"); let real = -1e4;
   const vkOf = (e) => ({ Space: 32, Enter: 13, NumpadEnter: 13, Backspace: 8, ShiftLeft: 16, ShiftRight: 16, Tab: 9, CapsLock: 20 })[e.code] || (/^Key|^Digit/.test(e.code) ? e.code.charCodeAt(e.code.length - 1) : e.keyCode || 65), known = (e) => e.code && e.code !== "Unidentified";
-  box.addEventListener("pointerdown", ready); box.addEventListener("keydown", (e) => { if (!known(e)) return; real = performance.now(); if (!e.repeat) { halt(demo); key(kind, vkOf(e), true, { line }); } }); box.addEventListener("keyup", (e) => { if (known(e)) key(kind, vkOf(e), false, { line }); });
+  box.addEventListener("pointerdown", ready); box.addEventListener("keydown", (e) => { if (!known(e)) return; real = performance.now(); if (!e.repeat) { halt(demo); key(kind, vkOf(e), true, { line, draw: true }); } }); box.addEventListener("keyup", (e) => { if (known(e)) key(kind, vkOf(e), false, { line }); });
   box.addEventListener("input", (e) => { // 휴대폰 자판은 어느 글쇠인지 알려 주지 않아 글이 바뀐 것을 보고 소리를 낸다
-    box.scrollTop = box.scrollHeight; if (performance.now() - real < 1000) return; const t = e.inputType || "", vk = t.startsWith("delete") ? VK.BACK : t === "insertLineBreak" ? VK.ENTER : e.data?.endsWith(" ") ? VK.SPACE : 65 + Math.floor(Math.random() * 26); key(kind, vk, true, { line }); key(kind, vk, false, { line, after: .07 }); });
-  const all = KINDS.map((k, i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = k.name; b.onclick = () => { pick(i); six(i, { line }); }; list.append(b); return b; }), pick = (i) => { kind = i; all.forEach((b, j) => b.setAttribute("aria-pressed", i === j)); note.textContent = KINDS[i].note; }; pick(0);
+    box.scrollTop = box.scrollHeight; if (performance.now() - real < 1000) return; const t = e.inputType || "", vk = t.startsWith("delete") ? VK.BACK : t === "insertLineBreak" ? VK.ENTER : e.data?.endsWith(" ") ? VK.SPACE : 65 + Math.floor(Math.random() * 26); key(kind, vk, true, { line, draw: true }); key(kind, vk, false, { line, after: .07 }); });
+  const all = KINDS.map((k, i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = k.name; b.onclick = () => { pick(i); six(i, { line, draw: true }); }; list.append(b); return b; }), pick = (i) => { kind = i; all.forEach((b, j) => b.setAttribute("aria-pressed", i === j)); note.textContent = KINDS[i].note; }; pick(0);
 }
 // ── 들어 보기 ── 누르면 한 번 나고, 나는 동안 다시 누르면 멈춘다
 let now, lit; const hear = (b, key, line) => { const same = lit === b; try { now?.stop(); } catch {} lit?.classList.remove("on"); lit = now = null; if (same) return; b.classList.add("on"); lit = b; const s = now = play(eventWave(EVENTS.findIndex((e) => e.key === key)), { line, end: () => { if (now === s) { b.classList.remove("on"); lit = now = null; } } }); };
 const ear = $("#ear"); if (ear) for (const e of EVENTS) { const b = document.createElement("button"); b.type = "button"; b.textContent = e.name; b.onclick = () => hear(b, e.key, ear.querySelector(".wave")); ear.querySelector(".pick").append(b); }
-document.querySelectorAll("[data-hear]").forEach((b) => (b.onclick = () => hear(b, b.dataset.hear, b.closest("section").querySelector(".wave"))));
+document.querySelectorAll("[data-hear]").forEach((b) => (b.onclick = () => { const stop = lit === b; hear(b, b.dataset.hear); document.dispatchEvent(new CustomEvent("power", { detail: { key: b.dataset.hear, stop } })); }));
 
 // ── 만지는 바탕화면 ── 화면 가까이 왔을 때 불러온다
 const stage = $("#desk .stage");

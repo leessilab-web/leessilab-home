@@ -12,7 +12,7 @@ const INFO = { // tools/build.mjs 의 INFO 를 그대로 옮김 (무역업고유
 const TITLE = "이씨연구실 | 컴퓨터의 안쪽을 설계하는 디지털 인테리어 스튜디오", DESC = "첫 번째 프로젝트, 워크스테이션 WS-02. 1990년대의 공학용 컴퓨터를 원형으로 삼아 컴퓨터 안에 작업실을 지었다.";
 const WS = '<span class="nw">WS-02</span>', ver = Date.now().toString(36);
 // 이름표: 이름, 재료와 크기, 연도 [새 글]. 작품은 art, 이름표를 오른쪽에 두려면 flip
-const lab = (name, what, rest = "", tag = "h2") => `<div class="lab"><${tag}>${name}</${tag}>${what}<br>2026${rest}</div>`, art = (body) => `<div class="art fade">${body}</div>`;
+const lab = (name, what, rest = "", tag = "h2") => `<div class="lab"><div><${tag}>${name}</${tag}>${what}<br>2026</div><div>${rest}</div></div>`, art = (body) => `<div class="art fade">${body}</div>`;
 const sec = (cls, body, id) => `<section class="g ${cls}"${id ? ` id="${id}"` : ""}>${body}</section>\n`;
 const img = (n, w, h, alt, lazy = true) => `<img src="/assets/studio/${n}.webp" width="${w}" height="${h}" alt="${alt}"${lazy ? ' loading="lazy"' : ""}>`;
 
@@ -22,21 +22,26 @@ const matText = "바탕은 회청색, 손이 닿는 판은 따뜻한 회색, 글
 const offText = "나가는 길은 들어온 길을 거꾸로 밟는다. 세 음이 내려가고, 칸이 하나씩 줄고, 화면이 한 줄로 모였다가 꺼진다.";
 const chips = `<ul class="chips">${[["바탕", "3D4E66"], ["제목", "303D52"], ["판", "C1BDBA"], ["도구 줄", "C4C2BE"], ["종이", "DAD9D5"], ["선택", "DA8C52"], ["포인트", "CB722F"], ["밤", "243043"]].map(([n, c]) => `<li><i style="background:#${c}"></i>${n}<span>${c}</span></li>`).join("")}</ul>`;
 const plan = `<svg class="plan" viewBox="-110 -110 2160 1210" role="img" aria-label="WS-02 바탕화면 평면도. 화면 1920 × 1080, 위 메뉴 28, 작업 막대 38, 창 제목 27, 아이콘 32 픽셀">
-<g fill="none" stroke="#8b8881" stroke-width="1.8"><rect width="1920" height="1080"/><path d="M0 28H1920M0 1042H1920"/><rect x="620" y="210" width="860" height="560"/><path d="M620 237H1480M820 237V770"/><g stroke-width="1.4"><path d="M38 44h32v32h-32zM38 122h32v32h-32zM38 200h32v32h-32zM38 278h32v32h-32z"/><rect x="1600" y="48" width="304" height="180"/><path d="M1600 75H1904"/></g></g>
-<g fill="none" stroke="#cb722f" stroke-width="1.8"><path d="M0 -50H1920M0 -62V-38M1920 -62V-38M-60 0V1080M-72 0H-48M-72 1080H-48M1950 0V28M1940 0H1990M1940 28H1990M1950 1042V1080M1940 1042H1990M1940 1080H1990M1500 210V237M1490 210H1540M1490 237H1540M38 345H70M38 338V420M70 338V420"/></g>
+<g fill="none" stroke="#8b8881" stroke-width="1.8"><rect pathLength="1" width="1920" height="1080"/><path pathLength="1" d="M0 28H1920M0 1042H1920"/><rect pathLength="1" x="620" y="210" width="860" height="560"/><path pathLength="1" d="M620 237H1480M820 237V770"/><g stroke-width="1.4"><path pathLength="1" d="M38 44h32v32h-32zM38 122h32v32h-32zM38 200h32v32h-32zM38 278h32v32h-32z"/><rect pathLength="1" x="1600" y="48" width="304" height="180"/><path pathLength="1" d="M1600 75H1904"/></g></g>
+<g fill="none" stroke="#cb722f" stroke-width="1.8"><path pathLength="1" d="M0 -50H1920M0 -62V-38M1920 -62V-38M-60 0V1080M-72 0H-48M-72 1080H-48M1950 0V28M1940 0H1990M1940 28H1990M1950 1042V1080M1940 1042H1990M1940 1080H1990M1500 210V237M1490 210H1540M1490 237H1540M38 345H70M38 338V420M70 338V420"/></g>
 <g><text x="925" y="-68">1920</text><text x="-84" y="560" transform="rotate(-90 -84 560)">1080</text><text x="2002" y="24">28</text><text x="2002" y="1068">38</text><text x="1552" y="231">27</text><text x="80" y="418">32</text></g></svg>`;
 const wave = '<canvas class="wave" aria-hidden="true"></canvas>';
-const hand = (flip) => sec(`live ${flip}`, art(`<textarea aria-label="쳐 보기" placeholder="여기를 누르고 아무 글이나 쳐 보십시오." spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>${wave}<div class="pick" role="group" aria-label="키보드 소리 고르기"></div>`) +
-  lab("키보드 소리", "15가지, 계산으로 만든 소리", `<p class="say" aria-live="polite"></p><p>글쇠마다 높낮이가 조금씩 달라, 이어서 쳐도 같은 소리가 되풀이되지 않는다.</p><p>친 글은 저장하지도 보내지도 않습니다.</p>`), "hand"); // [새 글]
+const hand = (flip) => sec(`live ${flip}`, art(`<textarea aria-label="쳐 보기" placeholder="여기를 누르고 아무 글이나 쳐 보십시오." spellcheck="false" autocomplete="off" autocapitalize="off"></textarea><canvas class="score" aria-hidden="true"></canvas><div class="pick" role="group" aria-label="키보드 소리 고르기"></div>`) +
+  lab("키보드 소리", "15가지, 계산으로 만든 소리", `<p>글쇠 하나의 소리가 그림 하나가 된다. 치는 차례대로 벽에 걸린다.</p><p class="say" aria-live="polite"></p><p>글쇠마다 높낮이가 조금씩 달라, 이어서 쳐도 같은 소리가 되풀이되지 않는다.</p><p>친 글은 저장하지도 보내지도 않습니다.</p>`), "hand"); // [새 글]
 const iconGrid = (tag) => NAMES.map((n, i) => `<${tag}${tag === "button" ? ` aria-label="아이콘 ${i + 1}"${i ? ' tabindex="-1"' : ""}` : ""}><i style="background-position-x:${-64 * i}px"></i></${tag}>`).join("");
-const home = sec("front", `<p class="lead">이씨연구실은 컴퓨터의 안쪽을 설계하는 디지털 인테리어 스튜디오다. 첫 번째 프로젝트는 1990년대의 공학용 컴퓨터를 원형으로 삼은 워크스테이션, ${WS}다.</p><h1 class="wall">컴퓨터 안에<br>작업실을 지었다.</h1>`) +
+// 색이 실제로 차지하는 넓이: 1920 × 1080 바탕화면에 폴더 창 하나를 열고 점을 모두 센 값(%)
+const AREA = [["바탕", "3D4E66", 51.564], ["선택", "DA8C52", .026], ["종이", "DAD9D5", 34.571], ["포인트", "CB722F", .005], ["판", "C1BDBA", 9.034], ["제목", "303D52", 1.466], ["도구 줄", "C4C2BE", .208], ["밤", "243043", 0]];
+const tones = `<button class="tones" aria-label="여덟 색. 누르면 같은 폭과 실제 넓이가 서로 바뀐다">${AREA.map(([, c, a]) => `<i style="background:#${c};--a:${a};${a ? "" : "min-width:0"}"></i>`).join("")}</button><ul class="names">${AREA.map(([n, c, a]) => `<li>${n}<span>${c}<br>${a}%</span></li>`).join("")}</ul>`;
+const power = `<div class="cells" aria-hidden="true">${"<i></i>".repeat(18)}</div><div class="duo"><button data-hear="ready">켜짐</button><button data-hear="down">꺼짐</button></div>`;
+const bleed = (body, label, id) => sec("bleed", `<div class="wide">${body}</div>${label}`, id); // 벽 끝에서 끝까지 거는 작품
+const home = sec("front", `<p class="lead">이씨연구실은 컴퓨터의 안쪽을 설계하는 디지털 인테리어 스튜디오다. 첫 번째 프로젝트는 1990년대의 공학용 컴퓨터를 원형으로 삼은 워크스테이션, ${WS}다.</p><canvas class="field" role="img" aria-label="${WS.replace(/<[^>]+>/g, "")}의 커서 네 개가 벽을 채우고 마우스가 있는 쪽을 가리킨다"></canvas><h1 class="wall">컴퓨터 안에<br>작업실을 지었다.</h1>`).replace("<section", "<section data-zone") +
 sec("", `${lab(`워크스테이션 ${WS}`, "바탕화면, 1920 × 1080픽셀 기준", `<p class="mouse">만져 볼 수 있다. 창을 끌고, 폴더를 두 번 눌러 연다. 누르면 소리가 난다.</p><p class="touch">만져 볼 수 있다. 폴더를 누르면 열리고 소리가 난다.</p><p class="acts" hidden><button>껐다 켜기</button><button>제자리로</button></p>`)}<div class="art"><div class="stage"><picture><source media="(max-width:760px)" srcset="/assets/studio/desk-m.webp"><img class="still" src="/assets/studio/desk.webp" width="1040" height="620" alt="WS-02 바탕화면. 폴더 창이 열려 있다"></picture><canvas role="img" aria-label="만져 볼 수 있는 WS-02 바탕화면"></canvas><input hidden aria-label="프로그램 찾기" spellcheck="false" autocomplete="off"><button class="power" hidden>전원 켜기</button></div></div>`, "desk") + // [새 글]
 sec("text", `<div class="lab"><h2>왜 워크스테이션인가</h2></div><div class="body"><p>1990년대의 연구소와 설계실에는 워크스테이션이라 불리는 컴퓨터가 있었다. 건물과 기계의 도면을 그리던, 일하는 사람을 위한 컴퓨터다.</p><p>우리는 하루의 많은 시간을 화면 앞에서 보낸다. 책상과 의자는 오래 고르면서 화면 안은 처음 받은 그대로 쓴다. 그 안쪽을 설계하는 첫 작업으로, 우리가 매일 앉는 자리인 작업실을 골랐다. 그 원형은 오래 앉아 일하는 사람을 위해 만들어진 워크스테이션에서 찾았다.</p><a class="more" href="/projects/ws-02/">설계 설명 읽기</a></div>`) +
 hand("flip") +
-sec("", lab("아이콘", "84개, 32 × 32픽셀", `<p>${storeText}</p><a class="more" href="/materials/">자재 모두 보기</a>`) + art(`<div class="icons" role="img" aria-label="새로 그린 아이콘 84개">${iconGrid("span")}</div>`)) +
+bleed(`<canvas class="lens" role="img" aria-label="새로 그린 아이콘 84개. 가까이 가면 커진다"></canvas>`, lab("아이콘", "84개, 32 × 32픽셀", `<p>${storeText}</p><a class="more" href="/materials/">자재 모두 보기</a>`)) +
 sec("flip", art(plan) + lab("평면도", "바탕화면, 단위 픽셀", `<p>${floorText}</p>`)) +
-sec("", lab("켜짐과 꺼짐", "세 음, 587 · 880 · 1175Hz", "<p>세 음이 올라가면 켜지고, 내려가면 꺼진다.</p>") + art(`<div class="duo"><button data-hear="ready">켜짐</button><button data-hear="down">꺼짐</button></div>${wave}`)) +
-sec("flip", art(chips) + lab("재료", "색 8가지", `<p>${matText}</p>`)) +
+bleed(tones, lab("여덟 색의 넓이", "1920 × 1080픽셀", "<p>바탕화면에 폴더 창 하나를 열고, 점을 모두 세어 색마다 차지한 넓이로 벽을 나누었다. 주황 두 가지를 더해도 화면의 0.03%다.</p><p>1픽셀보다 가는 색은 1픽셀로 그렸다. 밤은 켜지고 꺼지는 화면에만 나온다.</p>")) +
+bleed(power, lab("켜짐과 꺼짐", "18칸, 세 음, 587 · 880 · 1175Hz", "<p>꺼짐을 누르면 이 홈페이지가 꺼진다. 칸이 하나씩 줄고, 화면이 한 줄로 모였다가 사라진다.</p>")) +
 sec("", `<p class="wall full">다음 공간을<br>설계하고 있다.</p>`);
 
 const head = (t, p = "") => sec("head", `<h1>${t}</h1>${p ? `<p>${p}</p>` : ""}`);
@@ -68,7 +73,7 @@ const rooms = [["진입", `<p>전원을 누르고 자리에 앉기까지를 하�
 const ws02 = head("워크스테이션", `${WS}, 컴퓨터 안의 작업실`) + sec("", `<div class="lab"><h2>설계 개요</h2></div><div class="rows">${table.map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join("")}</div>`) +
 sec("", `<div class="lab"><h2>왜 워크스테이션인가</h2></div><ul class="rooms">${why.map(([a, b]) => `<li><h3>${a}</h3><div><p>${b}</p></div></li>`).join("")}</ul>`, "why") +
 sec("", `<div class="lab"><h2>공간 설명</h2>켜는 순간부터 끄는 순간까지</div><ul class="rooms">${rooms.map(([a, b]) => `<li><h3>${a}</h3><div>${b}</div></li>`).join("")}</ul>`) +
-sec("", lab("켜짐과 꺼짐", "세 음, 587 · 880 · 1175Hz") + art(`<div class="duo"><button data-hear="ready">켜짐</button><button data-hear="down">꺼짐</button></div>${wave}`)) +
+bleed(power, lab("켜짐과 꺼짐", "18칸, 세 음, 587 · 880 · 1175Hz")) +
 sec("flip", art(plan) + lab("평면도", "바탕화면, 단위 픽셀", `<p>${floorText}</p>`), "plan") + sec("", lab("재료", "색 8가지", `<p>${matText}</p>`) + art(chips)) +
 sec("", `<h2 style="grid-column:4/13">계산서</h2><p style="grid-column:4/10;margin:26px 0 80px">1990년대 워크스테이션의 모습에서 출발해 값을 정했고, 써 보며 고쳤고, 그 값이 사람에게 맞는지 계산했다. 시간은 계산으로 얻은 추정값이며 사용자 실험을 한 것은 아니다.</p><ul class="calc">${calc.map(([n, v, t, c, s]) => `<li><h3>${n}</h3><strong>${v}</strong><div><p>${t}</p>${c ? `<small>계산: ${c}</small>` : ""}${s ? `<small>근거: ${s}</small>` : ""}</div></li>`).join("")}</ul><p class="foot">계산에 쓴 가정: 24인치 1920 × 1080 화면은 1픽셀이 0.277mm, 눈과 화면의 거리는 67.6cm, 마우스 처리량은 초당 4.5비트.</p>`, "calc");
 
@@ -87,7 +92,7 @@ const lost = head("도면에 없는 방입니다.", '<a class="more" href="/">�
 const page = (path, title, desc, body, { sound } = {}) => {
   const nav = [["/projects/", "프로젝트"], ["/materials/", "자재"], ["/studio/", "스튜디오"], ["/contact/", "문의"]].map(([u, t]) => `<a href="${u}"${path.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("");
   const html = `<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ko"><head><script>document.documentElement.className="js"</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="naver-site-verification" content="ed1883bafda49ec1aa89f8574a900bd857cddfed">
 <title>${title}</title><meta name="description" content="${desc}">${path === "/404.html" ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${path}">`}
 <meta property="og:type" content="website"><meta property="og:site_name" content="${INFO.name}"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:url" content="${SITE}${path}"><meta property="og:image" content="${SITE}/assets/og-studio.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
@@ -97,7 +102,7 @@ const page = (path, title, desc, body, { sound } = {}) => {
 <footer><p class="who">${INFO.name} ${INFO.en}</p><p class="biz">대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo}<br>통신판매업신고 ${INFO.mailOrderNo} <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener"><u>사업자정보 확인</u></a><br>${INFO.address}<br>${INFO.tel} · ${INFO.email} · 개인정보 보호책임자 ${INFO.privacyOfficer}</p><p class="law"><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a><a href="/refund/">환불정책</a></p></footer>
 <script>// 작품이 벽에 들어올 때 서서히 나타난다. 스크립트가 없으면 처음부터 보인다
 if("IntersectionObserver"in window){const o=new IntersectionObserver(v=>v.forEach(e=>{if(e.isIntersecting){e.target.classList.add("seen");o.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll(".fade").forEach(e=>o.observe(e))}else document.querySelectorAll(".fade").forEach(e=>e.classList.add("seen"))</script>
-${sound ? `<script type="module" src="/assets/listen.js?${ver}"></script>` : ""}</body></html>\n`;
+${sound ? `<script type="module" src="/assets/listen.js?${ver}"></script><script type="module" src="/assets/works.js?${ver}"></script>` : ""}</body></html>\n`;
   const out = path.endsWith("/") ? join(ROOT, path, "index.html") : join(ROOT, path); mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html); console.log(path);
 };
 page("/", TITLE, DESC, home, { sound: true });
