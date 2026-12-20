@@ -53,19 +53,19 @@ const home = `
   <figure class="big">${pic("sound", 1600, 1091, "설정 창의 소리 쪽. 시스템 시작과 부팅 완료 같은 때마다 나는 소리 목록", { m: "sound-m", sizes: "(max-width:760px) 100vw, 56vw" })}${cap("진입", "켜질 때 나는 소리, 설정 창")}</figure>
   <div class="side">
     <div class="txt"><h2>진입</h2><p>전원을 누르고 자리에 앉기까지를 하나의 진입로로 보았다. 부품을 하나씩 점검하고, 칸이 차오르고, 세 음이 올라가면 도착이다.</p></div>
-    <figure>${pic("loading", 576, 720, "남색 바탕에 칸이 차오르는 불러오는 화면", { one: true })}${cap("진입", "컴퓨터가 켜지는 화면")}</figure>
+    <figure>${pic("loading", 960, 1200, "남색 바탕에 칸이 차오르는 불러오는 화면", { one: true })}${cap("진입", "컴퓨터가 켜지는 화면")}</figure>
   </div>
 </section>
 
 <section class="g store">
   <div class="txt"><h2>수납</h2><p>폴더와 파일 아이콘을 모두 새로 그렸다. 가로세로 32픽셀의 같은 칸 안에서 그려, 종류가 달라도 한 벌로 읽힌다.</p></div>
-  <figure>${pic("list", 806, 1008, "폴더 창 목록 보기. 고른 폴더가 주황색으로 표시되어 있다", { one: true })}${cap("수납", "폴더와 파일")}</figure>
+  <figure>${pic("list", 960, 1200, "폴더 창 목록 보기. 고른 폴더가 주황색으로 표시되어 있다", { one: true })}${cap("수납", "폴더와 파일")}</figure>
 </section>
 
 <section class="g ctl">
   <div class="txt"><h2>조작</h2><p>누르는 것은 튀어나오고, 고른 것은 주황으로 바뀐다. 설명을 읽지 않아도 무엇을 누를 수 있는지 알아보게 했다.</p></div>
   <figure class="big">${pic("keys", 1600, 1091, "설정 창의 키보드 쪽. 소리 종류 목록과 크기 조절 막대", { m: "keys-m", sizes: "(max-width:760px) 100vw, 64vw" })}${cap("조작", "설정 창")}</figure>
-  <figure class="zoom">${pic("keys-zoom", 960, 137, "크기 조절 미끄럼 막대와 들어 보기 단추를 크게 본 것", { one: true })}</figure>
+  <figure class="zoom">${pic("keys-zoom", 960, 336, "크기 조절 미끄럼 막대와 들어 보기 단추를 크게 본 것", { one: true })}</figure>
 </section>
 
 <section class="g floor">
