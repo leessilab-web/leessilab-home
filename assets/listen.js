@@ -27,7 +27,7 @@ const lines = document.querySelectorAll(".wave"), flat = () => lines.forEach((c)
 
 document.addEventListener("cell", () => { if (ac?.state === "running") play(cellWave(), { vol: 1 }); }); // 칸이 하나 찰 때. 소리 장치가 이미 열려 있을 때만
 // 방에 닿을 때: 화면 안에서는 전원 소리, 작업실에서는 세 음, 폴더 안에서는 폴더 여는 소리. 손으로 한 번이라도 누른 뒤에만 난다
-document.addEventListener("room", (e) => { const k = { 2: "start", 4: "ready", 5: "folder" }[e.detail]; if (k && ac?.state === "running") play(eventWave(EVENTS.findIndex((x) => x.key === k)), { vol: .55 }); }); document.addEventListener("unlock", ready);
+document.addEventListener("room", (e) => { const k = { enter: "start", desk: "ready", store: "folder" }[e.detail]; if (k && ac?.state === "running") play(eventWave(EVENTS.findIndex((x) => x.key === k)), { vol: .55 }); }); document.addEventListener("unlock", ready);
 // ── 쳐 보기 ──
 const hand = $("#hand");
 if (hand) {

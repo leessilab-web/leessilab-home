@@ -122,3 +122,10 @@ canvas.field,canvas.lens,canvas.score{opacity:0;transition:opacity 1s}canvas.see
 .deep.door .room.now,.deep.door .room.now :is(h1,h2,p,span,div,canvas){cursor:url(/assets/ws02/c_hand-32.png) 12 3,pointer}
 #end .wall{grid-column:1/9;grid-row:1}.tag{grid-column:9/13;grid-row:1;padding-top:12px;font-size:12px;line-height:1.85;color:var(--sub)}.tag b{display:block;font-weight:500;font-size:14px;color:var(--ink);margin-bottom:8px}.tag a{border-bottom:1px solid #bbb}.tag span{display:block;margin-top:12px}.tag span a{margin-right:14px}
 @media(max-width:760px){.tag{margin-top:26px;padding:0}.tag span a{display:inline-block;padding:6px 0}}
+
+/* 1990년대의 사연 세 방 */
+.read .deeper{font-size:15px;line-height:1.6;margin:46px 0 0;letter-spacing:-.015em;font-weight:400}.sq{display:inline-block;width:.62em;height:.62em;margin-right:.6em;background:var(--ink)}.deep .sq{background:none}
+.tale{grid-column:1/6}.dive .tale p{font-size:15px;line-height:1.8;margin-top:20px;max-width:440px;color:#3a3a3a}.dive .dim .tale p{color:#c9cfd9}.dive .tale .hint{font-size:13px;opacity:.8}.dive .tale .src{font-size:12px;margin-top:14px;opacity:.8}.tale .src a{border-bottom:1px solid currentColor}
+.grab{position:absolute;touch-action:none;cursor:url(/assets/ws02/c_all-32.png) 16 16,move!important}
+.year{position:absolute;right:var(--m);top:84px;margin:0!important;font-size:var(--wall);font-weight:300;letter-spacing:-.055em;line-height:1;color:var(--ink)!important;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.read .deeper{margin-top:26px}.dive .tale p{font-size:14px;margin-top:14px}.year{position:static;margin-bottom:10px!important}#years .hang{width:calc(var(--vh,100svh)*.2*var(--ar,.46))}}
