@@ -7,6 +7,7 @@
   - 홈에 보이는 그림과 토론 문장은 `tools/lab-data.mjs` 의 IDS·QUOTE 에 사람이 고른 것만(토론은 거르지 않는 곳이라 본문을 저절로 가져오지 않는다. 원문 그대로만)
   - 땅과 물건은 공 가까이에만 그려지고 지나가면 지워진다. 손짓 수와 받은 글자 수는 화면 안에서만 세고 보내지 않는다(대표가 준 영상의 시뮬레이션·속도 이야기에서 얻은 생각)
   - 그때까지 홈이던 WS-02(마침표 속으로 들어가는 방 15개)는 모양 그대로 `/projects/ws-02/inside/` 로 옮겼다. 바꾸기 전 모습은 꼬리표 `before-lab`
+  - 안쪽 쪽(2026-12-21): 위 메뉴는 프로젝트·흰 자리·연구실·문의(`NAV`). 연구실 소개는 `/lab/`(옛 `/studio/`, `/about/` 은 거기로 넘어간다). 자재와 구매는 메뉴에서 빼고, WS-02 에 딸린 쪽들의 제목 위 줄(`FAM`)로 오간다
 - 내 PC 에서 보기: `node tools/serve.mjs` → localhost:4176 (미리보기 이름 `lab-home`)
 - 글과 쪽 고치기: `tools/studio.mjs` 를 고치고 `node tools/studio.mjs`. 약관은 `tools/legal.md`
 - 모양: `assets/studio.css`
