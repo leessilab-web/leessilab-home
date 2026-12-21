@@ -24,7 +24,7 @@ const vkOf = (e) => { const c = e.code || ""; return c === "Space" ? VK.SPACE : 
 const held = new Set(); let keyAt = 0;
 const keyDown = (code, saving) => { unlocked = true; idle(); if (!code) return; keyAt = performance.now(); if (held.has(code)) return; held.add(code); if (C.keys) key(vkOf({ code }), true); if (code === "KeyS" && saving) ev("save"); }; // 누르고 있으면 되풀이해서 온다: 처음 한 번만
 const keyUp = (code) => { if (held.delete(code) && C.keys && C.up) key(vkOf({ code }), false); };
-addEventListener("keydown", (e) => { keyDown(e.code, (e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey); if (e.code === "Escape") closeMenu(); }, true);
+addEventListener("keydown", (e) => { keyDown(e.code, (e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey); if (e.code === "Escape") closeMenu(); autoFull(e); deskKey(e); }, true);
 addEventListener("keyup", (e) => keyUp(e.code), true);
 // AI 가 올린 화면 조각(모래 상자 iframe) 안의 손짓은 여기까지 오지 않는다: 조각에 든 in.js 가 알려 주면 같은 소리를 낸다
 const frames = () => [...D.querySelectorAll("iframe")].map((f) => f.contentWindow), tell = (w) => { try { w.postMessage({ ws02: 1, on: !C.off }, "*"); } catch { } };
@@ -37,12 +37,12 @@ let pd = false, px = 0, py = 0, left = 0, steps = 0, last = 0;
 const down = (x, y) => { unlocked = true; idle(); pd = true; px = x; py = y; left = 0; steps = 0; if (C.mouse) play(clickWave(true), C.vol / 100); };
 const move = (x, y) => { idle(); if (!pd) return; const dx = x - px, dy = y - py, d = Math.hypot(dx, dy); px = x; py = y; if (!d) return; left += d; const now = performance.now(); if (left >= 14 && now - last >= 28) { left %= 14; last = now; steps++; if (C.mouse) play(dragWave(Math.min(1.7, Math.max(.8, .8 + d / 60)), dx < 0 || (!dx && dy < 0)), C.vol / 100); } };
 const up = () => { if (!pd) return; pd = false; if (!C.mouse) return; play(clickWave(false), C.vol / 100); if (steps >= 3) play(dragEndWave(steps), C.vol / 100); };
-addEventListener("pointerdown", (e) => { if (e.pointerType !== "touch") down(e.clientX, e.clientY); }, true);
+addEventListener("pointerdown", (e) => { if (e.pointerType !== "touch") { down(e.clientX, e.clientY); autoFull(e); } if (sel.size && !e.composedPath().some((n) => n === dk || n.classList?.contains("menu"))) { sel.clear(); mark(); } }, true);
 addEventListener("pointermove", (e) => { if (e.pointerType !== "touch") { if (pd && !(e.buttons & 7)) up(); else move(e.clientX, e.clientY); } }, { capture: true, passive: true });
 addEventListener("pointerup", (e) => { if (e.pointerType !== "touch") up(); }, true);
 addEventListener("touchstart", (e) => down(e.touches[0].clientX, e.touches[0].clientY), { capture: true, passive: true });
 addEventListener("touchmove", (e) => move(e.touches[0].clientX, e.touches[0].clientY), { capture: true, passive: true });
-addEventListener("touchend", () => { unlocked = true; up(); }, { capture: true, passive: true });
+addEventListener("touchend", (e) => { unlocked = true; up(); autoFull(e); }, { capture: true, passive: true });
 addEventListener("touchcancel", up, { capture: true, passive: true });
 // 쪽이 손가락·잡는 손·글 커서로 정해 둔 곳에는 WS-02 포인터를 준다
 const CUR = { pointer: "hand", grab: "all", grabbing: "all", move: "all", "all-scroll": "all", text: "ibeam" };
@@ -70,28 +70,33 @@ const CSS = `
 :host{position:fixed;inset:0;z-index:2147483000;display:block;pointer-events:none;font:13px/1 "WS02 M","Noto Sans KR",sans-serif;color:#1B1B1C;text-align:left;letter-spacing:0;word-break:keep-all;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;cursor:url(${BASE}c_arrow-32.png) 1 1,default}
 *{box-sizing:border-box;margin:0;padding:0;border-radius:0}
 button{font:inherit;color:inherit;background:none;border:0;text-align:left;cursor:inherit}
-.top,.task,.cap,.sb,.desk,.win,.menu,.boot,.saver,.strip,.back{pointer-events:auto}
+.top,.task,.cap,.sb,.desk,.win,.menu,.boot,.saver,.rz,.back{pointer-events:auto}
 .r{background:#C1BDBA;border:1px solid;border-color:#E6E3DF #45433F #45433F #E6E3DF;box-shadow:inset -1px -1px #8C8883}
 .r:active,.r.on{border-color:#45433F #E6E3DF #E6E3DF #45433F;box-shadow:inset 1px 1px #8C8883;background:#D0CDC9}
 .f{background:#E3E1DD;border:1px solid;border-color:#45433F #E6E3DF #E6E3DF #45433F;box-shadow:inset 1px 1px #8C8883}
 .ic{display:inline-block;flex:none;width:16px;height:16px;background:url(${BASE}icons.webp) no-repeat;image-rendering:pixelated}.ic.b{width:32px;height:32px}
 svg{display:block;width:9px;height:9px;fill:#1B1B1C}
-.strip{position:absolute;background:#3D4E66}
-.s1{left:0;right:0;top:var(--ws-top);height:var(--ws-my)}.s2{left:0;right:0;bottom:var(--ws-task);height:var(--ws-my)}
-.s3{left:0;top:var(--ws-top);bottom:var(--ws-task);width:var(--ws-mx)}.s4{right:0;top:var(--ws-top);bottom:var(--ws-task);width:var(--ws-mx)}
-.edge{position:absolute;left:var(--ws-mx);right:var(--ws-mx);top:calc(var(--ws-top) + var(--ws-my));bottom:calc(var(--ws-task) + var(--ws-my));border:var(--ws-bd) solid #45433F}
+.ghost{position:absolute;display:none;border:2px dotted #E6E3DF;mix-blend-mode:difference;pointer-events:none}.band{position:absolute;display:none;border:1px solid #DA8C52;pointer-events:none}
+.rz{position:absolute;display:none}:host(.win) .rz{display:block}:host(.away) :is(.cap.main,.sb,.edge,.rz){display:none}
+.rz.e{right:calc(var(--ws-ir) - 5px);width:6px;top:calc(var(--ws-top) + var(--ws-it));bottom:calc(var(--ws-task) + var(--ws-ib));cursor:url(${BASE}c_we-32.png) 16 16,ew-resize}
+.rz.s{bottom:calc(var(--ws-task) + var(--ws-ib) - 5px);height:6px;left:var(--ws-il);right:var(--ws-ir);cursor:url(${BASE}c_ns-32.png) 16 16,ns-resize}
+.rz.se{right:calc(var(--ws-ir) - 5px);bottom:calc(var(--ws-task) + var(--ws-ib) - 5px);width:12px;height:12px;cursor:url(${BASE}c_nwse-32.png) 16 16,nwse-resize}
+.edge{position:absolute;left:var(--ws-il);right:var(--ws-ir);top:calc(var(--ws-top) + var(--ws-it));bottom:calc(var(--ws-task) + var(--ws-ib));border:var(--ws-bd) solid #45433F}
 .cap{height:27px;flex:none;background:#303D52;color:#E6E3DF;font-family:"WS02 T","Noto Sans KR",sans-serif;display:flex;align-items:center;gap:7px;padding:0 4px 0 7px;white-space:nowrap;overflow:hidden}
 .cap.off{background:#7C828C}
-.cap.main{position:absolute;left:var(--ws-mx);right:var(--ws-mx);top:calc(var(--ws-top) + var(--ws-my))}
+.cap.main{position:absolute;left:var(--ws-il);right:var(--ws-ir);top:calc(var(--ws-top) + var(--ws-it))}
 .cap span{flex:1;overflow:hidden;text-overflow:ellipsis;line-height:27px}
 .cb{width:21px;height:19px;flex:none;display:grid;place-items:center;margin-left:-5px}
-.sb{position:absolute;right:calc(var(--ws-mx) + var(--ws-bd));top:var(--wst);bottom:var(--wsb);width:16px;background:#B5B1AB;box-shadow:inset 1px 0 #8C8883;display:flex;flex-direction:column}
+.sb{position:absolute;right:calc(var(--ws-ir) + var(--ws-bd));top:var(--wst);bottom:var(--wsb);width:16px;background:#B5B1AB;box-shadow:inset 1px 0 #8C8883;display:flex;flex-direction:column}
 .sa{height:16px;flex:none;display:grid;place-items:center}.trk{flex:1;position:relative;min-height:0}.thumb{position:absolute;left:0;right:0}
 .sb.none svg{fill:#8C8883}.sb.none .thumb{display:none}
-.desk{position:absolute;left:0;right:0;top:var(--ws-top);bottom:var(--ws-task);background:#3D4E66;display:none;flex-flow:column wrap;align-content:flex-start;gap:6px 10px;padding:16px 12px}
-:host(.away) .desk{display:flex}
-.di{width:92px;display:flex;flex-direction:column;align-items:center;gap:7px;padding:6px 2px;color:#E6E3DF;font:12px/1.3 "WS02 T","Noto Sans KR",sans-serif;text-align:center}
-.di span{padding:1px 4px}.di.on span,.di:focus-visible span{background:#DA8C52;color:#1B1B1C}
+.desk{position:absolute;left:0;right:0;top:var(--ws-top);bottom:var(--ws-task);background:#3D4E66;display:none;overflow:hidden;touch-action:none}
+:host(.away) .desk,:host(.win) .desk{display:block}
+.di{position:absolute;width:92px;height:78px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 2px 0;color:#E6E3DF;font:12px/1.25 "WS02 T","Noto Sans KR",sans-serif;text-align:center;outline:0}
+.di span{padding:1px 4px;max-width:90px;max-height:2.6em;overflow:hidden;overflow-wrap:anywhere}.di.on span{background:#DA8C52;color:#1B1B1C}.di.drag{opacity:.8;z-index:2}
+.di input{width:90px;height:17px;font:inherit;text-align:center;border:1px solid #1B1B1C;background:#E3E1DD;color:#1B1B1C;outline:0;user-select:text;-webkit-user-select:text}
+.grid{flex:1;min-height:0;overflow:auto;display:flex;flex-wrap:wrap;align-content:flex-start;padding:4px;scrollbar-width:thin}.grid .di{position:static;color:#1B1B1C}.grid .none{padding:10px;color:#45433F}
+.btn{height:25px;padding:0 14px;align-self:flex-end;text-align:center}.msg{display:flex;gap:14px;align-items:center;line-height:1.5;white-space:normal;flex:1}.msg dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
 .top{position:absolute;left:0;right:0;top:0;height:var(--ws-top);background:#C1BDBA;border-bottom:1px solid #45433F;box-shadow:inset 0 1px #E6E3DF,inset 0 -1px #8C8883;display:flex;align-items:center;padding:0 6px;white-space:nowrap}
 .brand{display:flex;align-items:center;gap:8px;height:22px;padding:0 12px 0 4px;margin-right:6px;border-right:1px solid #8C8883;box-shadow:1px 0 #E6E3DF}
 .mt{height:22px;padding:0 9px;display:flex;align-items:center}.mt:hover{background:#D0CDC9}.mt.on,.brand.on{background:#303D52;color:#E6E3DF}
@@ -133,15 +138,15 @@ input[type=range]::-moz-range-thumb{width:9px;height:17px;border-radius:0;backgr
 :host(.off)>*{display:none!important}:host(.off)>.back{display:block!important}
 @media(max-width:1020px){.tr i{display:none}.tr b{display:inline}}
 @media(max-width:760px){.tr{display:none}.mt{padding:0 6px}}
-@media(pointer:coarse),(max-width:560px){.cap.main,.sb,.mt{display:none}.brand{border:0;box-shadow:none}.tr{display:block}.tr i,.tr b{display:none}.tr u{display:inline}.tb{flex-basis:132px}.pg{width:102px}.win{left:4px!important;right:4px;width:auto!important}}
+@media(pointer:coarse),(max-width:560px){.cap.main,.sb,.mt,.rz{display:none!important}.desk{display:none!important}:host(.away) .desk{display:block!important}.brand{border:0;box-shadow:none}.tr{display:block}.tr i,.tr b{display:none}.tr u{display:inline}.tb{flex-basis:132px}.pg{width:102px}.win{left:4px!important;right:4px;width:auto!important}}
 `;
 
 // ── 틀 ───────────────────────────────────────────────────────────────
 const host = el("ws-shell"), root = host.attachShadow({ mode: "open" });
-root.innerHTML = `<style>${CSS}</style><div class="strip s1"></div><div class="strip s2"></div><div class="strip s3"></div><div class="strip s4"></div><div class="edge"></div>
+root.innerHTML = `<style>${CSS}</style><div class="desk"></div><div class="edge"></div>
 <div class="cap main">${ic(cur[3])}<span>${TITLE}</span><button class="cb r" data-a="min" aria-label="최소화">${g("min")}</button><button class="cb r" data-a="max" aria-label="최대화"></button><button class="cb r" data-a="close" aria-label="닫기">${g("x")}</button></div>
 <div class="sb"><button class="sa r" data-s="-1" aria-label="위로">${g("up")}</button><div class="trk"><div class="thumb r"></div></div><button class="sa r" data-s="1" aria-label="아래로">${g("dn")}</button></div>
-<div class="desk"></div><div class="wins"></div>
+<div class="rz e"></div><div class="rz s"></div><div class="rz se"></div><div class="ghost"></div><div class="wins"></div>
 <div class="top"><button class="brand">${ic("apps")}WHITE WS-02</button>${["System", "Workstation", "Tools", "Window", "Mode", "Help"].map((m) => `<button class="mt" data-m="${m}">${m}</button>`).join("")}<span class="tr"><i>Engineering Workstation / WHITE TYPE 02</i><b>WHITE TYPE 02</b><u></u></span></div>
 <div class="task"><button class="pg r">${ic("program")}Program<b></b></button><div class="tbs"></div><div class="tray f"><button aria-label="소리">${ic("speaker")}</button><span class="clock"></span></div></div>
 <div class="pop"></div><button class="back">WS-02</button>`;
@@ -150,18 +155,21 @@ const $ = (s) => root.querySelector(s), $$ = (s) => [...root.querySelectorAll(s)
 // 메뉴
 let openM = null;
 function closeMenu() { $(".pop").innerHTML = ""; openM?.classList.remove("on"); openM = null; }
-function menu(anchor, items, upward) {
-  const was = openM === anchor; closeMenu(); if (was) return; openM = anchor; anchor.classList.add("on"); ev("menu");
+function menu(anchor, items, upward, at) {
+  const was = openM === anchor && !at; closeMenu(); if (was) return; openM = at ? el("i") : anchor; openM.classList.add("on"); ev("menu");
   const m = el("div", "menu"); m.setAttribute("role", "menu");
   for (const it of items) {
     if (!it) m.append(el("hr")); else if (typeof it === "string") m.append(el("div", "mh", it));
     else { const [label, fn, o = {}] = it, b = el("button", "mi", `<i class="ck${o.on ? " on" : ""}"></i>${o.ic ? ic(o.ic) : ""}<span>${label}</span>${o.k ? `<kbd>${o.k}</kbd>` : ""}`); b.setAttribute("role", "menuitem"); b.onclick = () => { closeMenu(); fn(); }; m.append(b); }
   }
-  $(".pop").append(m); const r = anchor.getBoundingClientRect(); m.style.left = Math.max(2, Math.min(r.left, innerWidth - m.offsetWidth - 4)) + "px"; if (upward) m.style.bottom = innerHeight - r.top + 1 + "px"; else m.style.top = r.bottom + "px";
+  $(".pop").append(m); const r = anchor.getBoundingClientRect(); if (at) { m.style.left = Math.max(2, Math.min(at[0], innerWidth - m.offsetWidth - 4)) + "px"; m.style.top = Math.max(30, Math.min(at[1], innerHeight - m.offsetHeight - 42)) + "px"; return; }
+  m.style.left = Math.max(2, Math.min(r.left, innerWidth - m.offsetWidth - 4)) + "px"; if (upward) m.style.bottom = innerHeight - r.top + 1 + "px"; else m.style.top = r.bottom + "px";
 }
 addEventListener("pointerdown", (e) => { if (openM && !e.composedPath().some((n) => n === openM || n.classList?.contains("menu"))) closeMenu(); }, true);
 const pageItems = (s) => [SITE[s][2] === "흰 자리" ? "흰 자리  white.leessilab.com" : "이씨연구실  www.leessilab.com", ...PAGES.filter((p) => p[0] === s).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }])];
-const full = () => (D.fullscreenElement ? D.exitFullscreen() : H.requestFullscreen?.())?.catch?.(() => { });
+let leaving = false; for (const n of ["pagehide", "beforeunload"]) addEventListener(n, () => { leaving = true; });
+const full = () => { if (D.fullscreenElement) return D.exitFullscreen().catch(() => { }); S.nofull = false; save(); H.requestFullscreen?.({ navigationUI: "hide" })?.catch?.(() => { }); };
+function autoFull(e) { if (C.off || S.nofull || D.fullscreenElement || !D.fullscreenEnabled || !H.requestFullscreen) return; if (e.target?.closest?.("a[href]") || /^(Escape|F\d+|Tab|Shift|Control|Alt|Meta)/.test(e.code || "")) return; H.requestFullscreen({ navigationUI: "hide" }).catch(() => { }); }
 const MENUS = {
   System: () => [["WHITE WS-02 정보", about, { ic: "info" }], null, ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }], ["화면 보호기", saver, { ic: "eye" }], ["다시 켜기", () => boot(true), { ic: "system" }], null, ["WHITE 벗기", () => power(false), { ic: "up" }]],
   Workstation: () => [...pageItems("w"), null, ...pageItems("l")],
@@ -181,8 +189,8 @@ let active = "main";
 function main(to, quiet) {
   if (to && to !== S.main && !quiet) ev(to === "off" ? "quit" : S.main === "off" ? "run" : "folder");
   if (to) S.main = to; save(); const away = S.main === "min" || S.main === "off";
-  H.classList.toggle("ws-win", S.main === "win"); host.classList.toggle("away", away); if (!away) focus("main");
-  $('[data-a="max"]').innerHTML = g(S.main === "win" ? "max" : "win"); $('[data-a="max"]').setAttribute("aria-label", S.main === "win" ? "최대화" : "이전 크기로"); tasks(); requestAnimationFrame(() => { bar(); if (to) dispatchEvent(new Event("resize")); }); // 창 크기가 바뀌면 쪽도 다시 재게
+  H.classList.toggle("ws-win", S.main === "win"); host.classList.toggle("away", away); host.classList.toggle("win", S.main === "win"); applyBox(); if (!away) focus("main");
+  $('[data-a="max"]').innerHTML = g(S.main === "win" ? "max" : "win"); $('[data-a="max"]').setAttribute("aria-label", S.main === "win" ? "최대화" : "이전 크기로"); tasks(); requestAnimationFrame(() => { bar(); draw(); if (to) dispatchEvent(new Event("resize")); }); // 창 크기가 바뀌면 쪽도 다시 재게
 }
 function focus(id) { active = id; $(".cap.main").classList.toggle("off", id !== "main"); for (const k in wins) wins[k].el.querySelector(".cap").classList.toggle("off", k !== id); tasks(); }
 $(".cap.main").onclick = (e) => { const a = e.target.closest("[data-a]")?.dataset.a; if (a === "min") main("min"); else if (a === "max") main(S.main === "max" ? "win" : "max"); else if (a === "close") main("off"); else focus("main"); };
@@ -193,7 +201,7 @@ const wins = {}; let zTop = 1;
 function win(id, title, icon, w, h, build, quiet) {
   if (wins[id]) return wins[id].show();
   const st = S.wins[id] ||= { x: Math.max(8, Math.round((innerWidth - w) / 2 + Object.keys(wins).length * 26)), y: Math.max(40, Math.round((innerHeight - h) / 2.4 + Object.keys(wins).length * 26)) }, e = el("div", "win", `<div class="cap">${ic(icon)}<span>${title}</span><button class="cb r" data-a="min" aria-label="최소화">${g("min")}</button><button class="cb r" data-a="close" aria-label="닫기">${g("x")}</button></div><div class="body"></div>`);
-  const me = wins[id] = { id, title, icon, el: e, show() { st.min = false; e.style.display = ""; e.style.zIndex = ++zTop; focus(id); save(); return me; }, min(q) { st.min = true; e.style.display = "none"; if (active === id) focus("main"); save(); if (!q) ev("folder"); }, close() { ev("quit"); e.remove(); delete wins[id]; delete S.wins[id]; focus("main"); save(); } };
+  const me = wins[id] = { id, title, icon, el: e, show() { st.min = false; e.style.display = ""; e.style.zIndex = ++zTop; focus(id); save(); return me; }, min(q) { st.min = true; e.style.display = "none"; if (active === id) focus("main"); save(); if (!q) ev("folder"); }, close(q) { if (q !== true) ev("quit"); e.remove(); delete wins[id]; delete S.wins[id]; focus("main"); save(); } };
   const place = () => { st.x = Math.max(4 - w + 60, Math.min(st.x, innerWidth - 60)); st.y = Math.max(28, Math.min(st.y, innerHeight - 38 - 27)); e.style.left = st.x + "px"; e.style.top = st.y + "px"; };
   e.style.width = w + "px"; e.style.height = h + "px"; place(); build(e.querySelector(".body"), me); $(".wins").append(e);
   const cap = e.querySelector(".cap"); let grab = null;
@@ -216,7 +224,7 @@ function sound(quiet) {
   }, quiet === true);
 }
 function about(quiet) { win("about", "WHITE WS-02 정보", "info", 340, 214, (b) => { b.classList.add("about"); b.innerHTML = `<h1>WHITE WS-02</h1><div>Engineering Workstation / WHITE TYPE 02</div><div class="bar"></div><p>이 화면은 브라우저 안에만 그려집니다. PC 에는 아무것도 남지 않습니다.</p><div>이씨연구실 LEESSI LAB</div>`; }, quiet === true); }
-const OPEN = { note, sound, about };
+const OPEN = { note, sound, about, trash: (q) => trashWin(q) };
 
 // 작업 표시줄, 바탕 화면
 function tasks() {
@@ -228,14 +236,104 @@ const tray = () => $(".tray button").classList.toggle("mute", !C.snd);
 $(".tray button").onclick = () => { C.snd = !C.snd; save(); tray(); if (C.snd) ev("note"); };
 const p2 = (n) => String(n).padStart(2, "0"), clock = () => { const d = new Date(), hm = `${p2(d.getHours())}:${p2(d.getMinutes())}`; $(".clock").textContent = (coarse.matches ? "" : `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}   `) + hm; $(".tr u").textContent = hm; };
 setInterval(clock, 5000);
-{ const dk = $(".desk"), items = [...PAGES.map((p) => [p[2], p[3], () => p === cur ? main("max") : go(p)]), ["메모장", "pencil", () => note()], ["키보드 소리", "keyboard", () => sound()]];
-  for (const [t, i, fn] of items) { const b = el("button", "di", `${ic(i, true)}<span>${t}</span>`); b.onclick = () => { if (coarse.matches || b.classList.contains("on")) fn(); else { dk.querySelectorAll(".on").forEach((x) => x.classList.remove("on")); b.classList.add("on"); } }; b.ondblclick = fn; dk.append(b); }
-  dk.onclick = (e) => { if (e.target === dk) dk.querySelectorAll(".on").forEach((x) => x.classList.remove("on")); }; }
+// ── 큰 창의 자리(작게 했을 때): 위 막대 아래에서 잰 l t w h. 바탕 화면은 창 자리만 뚫어 둘레에 보인다
+let box = null; const TOP = 28, workH = () => innerHeight - TOP - $(".task").offsetHeight;
+function applyBox() {
+  const st = H.style, d = $(".desk");
+  if (S.main !== "win" || C.off || coarse.matches) { for (const k of ["il", "it", "ir", "ib"]) st.removeProperty("--ws-" + k); d.style.clipPath = ""; return; }
+  const W = innerWidth, Hh = workH(), b = box = S.box || { l: Math.round(W * .05), t: Math.round(Hh * .04), w: Math.round(W * .9), h: Math.round(Hh * .92) };
+  b.w = Math.max(320, Math.min(b.w, W)); b.h = Math.max(200, Math.min(b.h, Hh)); b.l = Math.max(0, Math.min(b.l, W - b.w)); b.t = Math.max(0, Math.min(b.t, Hh - b.h));
+  st.setProperty("--ws-il", b.l + "px"); st.setProperty("--ws-it", b.t + "px"); st.setProperty("--ws-ir", W - b.l - b.w + "px"); st.setProperty("--ws-ib", Hh - b.t - b.h + "px");
+  d.style.clipPath = `polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,${b.l}px ${b.t}px,${b.l + b.w}px ${b.t}px,${b.l + b.w}px ${b.t + b.h}px,${b.l}px ${b.t + b.h}px,${b.l}px ${b.t}px)`;
+}
+{ const ghost = $(".ghost"); let gd = null;
+  const moveG = (e) => { if (!gd) return; const dx = e.clientX - gd.x, dy = e.clientY - gd.y, W = innerWidth, Hh = workH(), n = gd.n, b = gd.b; if (!gd.go && Math.abs(dx) + Math.abs(dy) < 4) return; gd.go = 1;
+    if (gd.mode === "m") { n.l = Math.max(0, Math.min(b.l + dx, W - b.w)); n.t = Math.max(0, Math.min(b.t + dy, Hh - b.h)); } else { if (gd.mode !== "s") n.w = Math.max(320, Math.min(b.w + dx, W - b.l)); if (gd.mode !== "e") n.h = Math.max(200, Math.min(b.h + dy, Hh - b.t)); }
+    Object.assign(ghost.style, { display: "block", left: n.l + "px", top: TOP + n.t + "px", width: n.w + "px", height: n.h + "px" }); };
+  const endG = () => { if (!gd) return; const g1 = gd; gd = null; ghost.style.display = "none"; if (g1.go) { S.box = g1.n; save(); applyBox(); requestAnimationFrame(() => dispatchEvent(new Event("resize"))); } };
+  for (const [q, mode] of [[".cap.main", "m"], [".rz.e", "e"], [".rz.s", "s"], [".rz.se", "se"]]) { const x = $(q);
+    x.addEventListener("pointerdown", (e) => { if (S.main !== "win" || coarse.matches || e.button || !box || e.target.closest("[data-a]")) return; gd = { mode, x: e.clientX, y: e.clientY, b: { ...box }, n: { ...box } }; x.setPointerCapture(e.pointerId); });
+    x.addEventListener("pointermove", moveG); x.addEventListener("pointerup", endG); x.addEventListener("pointercancel", endG); } }
+
+// ── 바탕 화면: PC 의 WS-02 처럼 한 칸 92x78 에 앉는다. 빈 곳을 끌면 고르는 틀, 아이콘을 끌면 다른 칸·폴더·휴지통으로 옮겨진다.
+// 만든 폴더와 글 문서, 아이콘 자리는 이 브라우저(localStorage)에만 남는다
+const CW = 92, CH = 78, MX = 8, MY = 14, dk = $(".desk"), band = el("div", "band"), sel = new Set(), views = {}; dk.append(band);
+const DK = C.desk ||= { pos: {}, files: [], n: 0 }, esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const BUILT = [...PAGES.map((p, i) => ({ id: "p" + i, t: p[2], ic: p[3], page: p })), { id: "note", t: "메모장", ic: "pencil" }, { id: "sound", t: "키보드 소리", ic: "keyboard" }, { id: "trash", t: "휴지통", ic: "trash" }];
+const fileOf = (id) => DK.files.find((f) => f.id === id), fileIc = (f) => f.kind === "dir" ? "folder" : "f_txt", asItem = (f) => ({ id: f.id, t: f.t, ic: fileIc(f), file: f });
+const items = () => [...BUILT.map((b) => b.id === "trash" && DK.files.some((f) => f.in === "trash") ? { ...b, ic: "trash_full" } : b), ...DK.files.filter((f) => !f.in).map(asItem)];
+const byId = (id) => items().find((x) => x.id === id), node = (id) => dk.querySelector(`.di[data-id="${id}"]`), mark = () => dk.querySelectorAll(".di").forEach((x) => x.classList.toggle("on", sel.has(x.dataset.id)));
+const rows = () => Math.max(1, Math.floor((dk.clientHeight - MY) / CH)), cols = () => Math.max(1, Math.floor((dk.clientWidth - MX) / CW)), ck = (c, r) => c + "," + r;
+const tile = (it) => { const d = el("div", "di", ic(it.ic, true) + "<span></span>"); d.lastChild.textContent = it.t; d.dataset.id = it.id; d.setAttribute("role", "button"); return d; };
+let shown = {}, rn = null;
+function draw() { // 정해 둔 자리에 앉히고, 자리가 없거나 화면 밖이면 왼쪽 위부터 아래로 채운다
+  if (!dk.clientHeight || rn) return; const R = rows(), N = cols(), used = new Set(), its = items(); shown = {};
+  for (const it of its) { const p = DK.pos[it.id]; if (p && p[0] < N && p[1] < R && !used.has(ck(p[0], p[1]))) { shown[it.id] = p; used.add(ck(p[0], p[1])); } }
+  for (const it of its) if (!shown[it.id]) { let p; find: for (let c = 0; ; c++) for (let r = 0; r < R; r++) if (!used.has(ck(c, r))) { p = [c, r]; break find; } shown[it.id] = p; used.add(ck(p[0], p[1])); if (!DK.pos[it.id]) DK.pos[it.id] = p; }
+  dk.querySelectorAll(".di").forEach((x) => x.remove()); for (const id of [...sel]) if (!shown[id]) sel.delete(id);
+  for (const it of its) { const d = tile(it), [c, r] = shown[it.id]; if (sel.has(it.id)) d.classList.add("on"); d.style.left = MX + c * CW + "px"; d.style.top = MY + r * CH + "px"; dk.append(d); }
+}
+const refresh = () => { draw(); for (const id in views) if (wins[id]) views[id](); else delete views[id]; };
+function open1(it) {
+  if (!it) return; if (it.page) return it.page === cur ? main(S.main === "min" || S.main === "off" ? (S.wasWin ? "win" : "max") : S.main) : go(it.page);
+  if (it.id === "note") return note(); if (it.id === "sound") return sound(); if (it.id === "trash") return trashWin(); const f = it.file || it; (f.kind === "dir" ? dirWin : fileWin)(f);
+}
+function alertWin(msg) { wins.alert?.close(true); ev("error"); win("alert", "WHITE WS-02", "warning", 320, 140, (b, me) => { b.innerHTML = `<div class="msg">${ic("warning", true)}<span>${msg}</span></div>`; const ok = el("button", "btn r", "확인"); ok.onclick = () => me.close(); b.append(ok); }, true); }
+function propsWin(it) { wins.prop?.close(true); const f = it.file, kind = it.page ? "바로 가기" : f ? (f.kind === "dir" ? "폴더" : "글 문서") : "프로그램", more = it.page ? ["주소", SITE[it.page[0]][1] + it.page[1]] : f ? (f.kind === "dir" ? ["안에 든 것", DK.files.filter((x) => x.in === f.id).length + "개"] : ["글자 수", (f.text || "").length + "자"]) : ["자리", "WHITE WS-02"];
+  win("prop", "속성", "info", 320, 168, (b, me) => { b.innerHTML = `<div class="msg">${ic(it.ic, true)}<dl><dt>이름</dt><dd>${esc(it.t)}</dd><dt>종류</dt><dd>${kind}</dd><dt>${more[0]}</dt><dd>${esc(more[1])}</dd></dl></div>`; const ok = el("button", "btn r", "확인"); ok.onclick = () => me.close(); b.append(ok); }); }
+function newFile(kind, x, y) {
+  if (DK.files.length >= 40) return alertWin("더 만들 수 없습니다."); const base = kind === "dir" ? "새 폴더" : "새 텍스트 문서", names = new Set(DK.files.filter((f) => !f.in).map((f) => f.t)); let t = base, n = 2; while (names.has(t)) t = `${base} (${n++})`;
+  const f = { id: "f" + (++DK.n), t, kind, in: null, text: "" }, c = Math.max(0, Math.min(cols() - 1, Math.floor((x - MX) / CW))), r = Math.max(0, Math.min(rows() - 1, Math.floor((y - MY) / CH)));
+  DK.files.push(f); if (!Object.values(shown).some((p) => p[0] === c && p[1] === r)) DK.pos[f.id] = [c, r]; sel.clear(); sel.add(f.id); save(); draw(); rename(f.id);
+}
+function closeRename(keep = true) { if (!rn) return; const { f, inp } = rn; rn = null; const v = inp.value.trim().slice(0, 40); if (keep && v) f.t = v; save(); refresh(); const w = wins["f" + f.id]; if (w) { w.title = f.t; w.el.querySelector(".cap span").textContent = f.t; tasks(); } }
+function rename(id) { const f = fileOf(id), n = node(id); if (!f) return alertWin("이 항목은 이름을 바꿀 수 없습니다."); if (!n) return; closeRename(); const inp = el("input"); inp.value = f.t; inp.maxLength = 40; inp.setAttribute("aria-label", "이름"); n.lastChild.replaceWith(inp); rn = { f, inp }; inp.focus(); inp.select();
+  inp.onkeydown = (e) => { if (e.code === "Enter" || e.code === "NumpadEnter") closeRename(); else if (e.code === "Escape") closeRename(false); }; inp.onblur = () => closeRename(); }
+function remove(ids) { const fs = ids.map(fileOf).filter(Boolean); if (fs.length < ids.length) { alertWin("이 항목은 지울 수 없습니다."); if (!fs.length) return draw(); } for (const f of fs) { f.in = "trash"; delete DK.pos[f.id]; wins["f" + f.id]?.close(true); } sel.clear(); ev("folder"); save(); refresh(); }
+function into(ids, dir) { const fs = ids.map(fileOf).filter((f) => f && f !== dir); if (fs.length < ids.length) alertWin("이 항목은 폴더에 넣을 수 없습니다."); for (const f of fs) { f.in = dir.id; delete DK.pos[f.id]; } sel.clear(); if (fs.length) ev("copy"); save(); refresh(); }
+function emptyTrash() { const dead = new Set(DK.files.filter((f) => f.in === "trash").map((f) => f.id)); if (!dead.size) return; for (let more = true; more;) { more = false; for (const f of DK.files) if (!dead.has(f.id) && dead.has(f.in)) { dead.add(f.id); more = true; } }
+  DK.files = DK.files.filter((f) => !dead.has(f.id)); for (const id of dead) { delete DK.pos[id]; wins["f" + id]?.close(true); } ev("trash"); save(); refresh(); }
+function fileWin(f, quiet) { win("f" + f.id, esc(f.t), "f_txt", 420, 300, (b) => { const t = el("textarea", "f"); t.value = f.text || ""; t.spellcheck = false; t.setAttribute("aria-label", f.t); t.oninput = () => { f.text = t.value.slice(0, 20000); save(); }; b.append(t); if (quiet !== true) setTimeout(() => t.focus(), 0); }, quiet === true); }
+function gridWin(id, title, icon, list, acts, foot, quiet) { // 폴더·휴지통 창: 안에 든 것을 아이콘으로 보여 준다
+  win(id, title, icon, 392, 300, (b) => { const g = el("div", "grid f"); b.append(g); if (foot) b.append(foot());
+    (views[id] = () => { g.innerHTML = ""; for (const x of list()) { const d = tile(asItem(x)), m = acts(x); d.ondblclick = m[0][1]; d.onclick = () => { if (coarse.matches) m[0][1](); else { g.querySelectorAll(".on").forEach((o) => o.classList.remove("on")); d.classList.add("on"); } }; d.oncontextmenu = (e) => { e.preventDefault(); d.click(); menu(d, m, false, [e.clientX, e.clientY]); }; g.append(d); } if (!g.children.length) g.innerHTML = `<p class="none">비어 있음</p>`; })(); }, quiet === true); }
+const back = (x) => { x.in = null; save(); refresh(); }, bin = (x) => { x.in = "trash"; wins["f" + x.id]?.close(true); ev("folder"); save(); refresh(); };
+function dirWin(f, quiet) { gridWin("f" + f.id, esc(f.t), "folder_open", () => DK.files.filter((x) => x.in === f.id), (x) => [["열기", () => open1(x)], null, ["바탕 화면으로 꺼내기", () => back(x)], ["삭제", () => bin(x)]], null, quiet); }
+function trashWin(quiet) { gridWin("trash", "휴지통", "trash", () => DK.files.filter((x) => x.in === "trash"), (x) => [["되돌리기", () => back(x)]], () => { const e = el("button", "btn r", "휴지통 비우기"); e.onclick = emptyTrash; return e; }, quiet); }
+const iconMenu = (it) => { const ids = [...sel]; return [["열기", () => ids.map(byId).forEach(open1), { k: "Enter" }], null, ...(it.id === "trash" ? [["휴지통 비우기", emptyTrash, { ic: "trash" }]] : [["이름 바꾸기", () => rename(it.id), { k: "F2" }], ["삭제", () => remove(ids), { k: "Del" }]]), null, ["속성", () => propsWin(it)]]; };
+const deskMenu = (x, y) => [["새로 고침", () => { play(cellWave(), C.vol / 100); draw(); }, { k: "F5" }], ["아이콘 줄 맞추기", () => { DK.pos = {}; save(); draw(); }], null, ["새 폴더", () => newFile("dir", x, y), { ic: "folder" }], ["새 텍스트 문서", () => newFile("txt", x, y), { ic: "f_txt" }], null, ["키보드 소리", sound, { ic: "keyboard" }], ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }]];
+{ let dg = null, lastHit = ["", 0];
+  dk.addEventListener("pointerdown", (e) => { if (e.target.closest("input") || (e.button && e.button !== 2)) return; closeRename(); const b = e.target.closest(".di"), r = dk.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, ctrl = e.ctrlKey || e.metaKey, id = b?.dataset.id;
+    if (e.button === 2) { if (b && !sel.has(id)) { sel.clear(); sel.add(id); } else if (!b) sel.clear(); return mark(); }
+    if (b && (coarse.matches || (lastHit[0] === id && e.timeStamp - lastHit[1] < 450))) { lastHit = ["", 0]; sel.clear(); sel.add(id); mark(); return open1(byId(id)); } // 두 번 누르면 연다(휴대폰은 한 번)
+    lastHit = [id || "", e.timeStamp];
+    if (!b) { if (!ctrl) sel.clear(); mark(); dg = { band: 1, x, y, keep: new Set(sel) }; } else { const was = sel.has(id); if (ctrl) was ? sel.delete(id) : sel.add(id); else if (!was) { sel.clear(); sel.add(id); } mark(); dg = { id, was, ctrl, x, y }; }
+    dk.setPointerCapture(e.pointerId); });
+  dk.addEventListener("pointermove", (e) => { if (!dg) return; const r = dk.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    if (dg.band) { const l = Math.min(dg.x, x), t = Math.min(dg.y, y), w = Math.abs(x - dg.x), h = Math.abs(y - dg.y); Object.assign(band.style, { display: "block", left: l + "px", top: t + "px", width: w + "px", height: h + "px" }); sel.clear(); dg.keep.forEach((k) => sel.add(k));
+      for (const id in shown) { const L = MX + shown[id][0] * CW + 16, T = MY + shown[id][1] * CH + 8; if (L < l + w && L + CW - 32 > l && T < t + h && T + CH - 16 > t) sel.add(id); } return mark(); }
+    const dx = x - dg.x, dy = y - dg.y; if ((!dg.go && Math.hypot(dx, dy) < 5) || !sel.has(dg.id)) return; dg.go = 1; dg.dx = dx; dg.dy = dy; dg.px = x; dg.py = y; for (const id of sel) { const n = node(id); if (n) { n.classList.add("drag"); n.style.transform = `translate(${dx}px,${dy}px)`; } } });
+  const drop = () => { if (!dg) return; const d = dg; dg = null; band.style.display = "none"; if (d.band) return; if (!d.go) { if (d.was && !d.ctrl) { sel.clear(); sel.add(d.id); mark(); } return; }
+    const on = Object.keys(shown).find((id) => { if (sel.has(id)) return false; const L = MX + shown[id][0] * CW, T = MY + shown[id][1] * CH; return d.px > L + 14 && d.px < L + CW - 14 && d.py > T + 2 && d.py < T + CH - 12; }), tgt = on && byId(on);
+    if (tgt && tgt.id === "trash") return remove([...sel]); if (tgt && tgt.file?.kind === "dir") return into([...sel], tgt.file); // 휴지통·폴더 위에 놓으면 그 안으로
+    const R = rows(), N = cols(), used = new Set(Object.keys(shown).filter((id) => !sel.has(id)).map((id) => ck(shown[id][0], shown[id][1])));
+    for (const id of sel) { let c = Math.max(0, Math.min(N - 1, shown[id][0] + Math.round(d.dx / CW))), r = Math.max(0, Math.min(R - 1, shown[id][1] + Math.round(d.dy / CH)));
+      if (used.has(ck(c, r))) { let best = shown[id], far = 1e9; for (let cc = 0; cc < N; cc++) for (let rr = 0; rr < R; rr++) if (!used.has(ck(cc, rr))) { const q = (cc - c) ** 2 + (rr - r) ** 2; if (q < far) { far = q; best = [cc, rr]; } } [c, r] = best; }
+      used.add(ck(c, r)); DK.pos[id] = [c, r]; }
+    save(); draw(); };
+  dk.addEventListener("pointerup", drop); dk.addEventListener("pointercancel", drop);
+  dk.addEventListener("contextmenu", (e) => { e.preventDefault(); const b = e.target.closest(".di"), r = dk.getBoundingClientRect(); menu(dk, b ? iconMenu(byId(b.dataset.id)) : deskMenu(e.clientX - r.left, e.clientY - r.top), false, [e.clientX, e.clientY]); }); }
+function deskKey(e) { // 아이콘을 골라 둔 동안의 글쇠: Enter 열기, Del 지우기, F2 이름 바꾸기. 바탕 화면만 보일 때는 F5 새로 고침, Ctrl+A 모두 고르기
+  if (C.off || rn || !host.matches(".away,.win") || root.activeElement?.matches?.("textarea,input") || D.activeElement?.matches?.("input,textarea,select,[contenteditable]")) return; const away = host.classList.contains("away"), k = e.code;
+  if (away && k === "F5") { e.preventDefault(); play(cellWave(), C.vol / 100); return draw(); } if (away && k === "KeyA" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); Object.keys(shown).forEach((id) => sel.add(id)); return mark(); }
+  if (!sel.size) return; const ids = [...sel];
+  if (k === "Enter" || k === "NumpadEnter") { e.preventDefault(); ids.map(byId).forEach(open1); } else if (k === "Delete") remove(ids); else if (k === "F2") { e.preventDefault(); rename(ids[0]); } else if (k === "Escape") { sel.clear(); mark(); }
+}
 
 // 스크롤 막대(창 안에 그린다. 브라우저의 것은 감춘다)
 const sb = $(".sb"), trk = $(".trk"), thumb = $(".thumb"); let sbMax = 0, sbRoom = 0;
 function bar() { sbMax = H.scrollHeight - innerHeight; const T = trk.clientHeight; if (sbMax < 2 || !T) return sb.classList.add("none"); sb.classList.remove("none"); const h = Math.max(22, Math.round(T * innerHeight / H.scrollHeight)); sbRoom = T - h; thumb.style.height = h + "px"; thumb.style.top = Math.round(sbRoom * Math.min(1, scrollY / sbMax)) + "px"; }
-addEventListener("scroll", bar, { passive: true }); addEventListener("resize", () => { bar(); clock(); });
+addEventListener("scroll", bar, { passive: true }); addEventListener("resize", () => { applyBox(); bar(); clock(); draw(); });
 new ResizeObserver(bar).observe(D.body);
 { let g0 = null; thumb.onpointerdown = (e) => { g0 = [e.clientY, scrollY]; thumb.setPointerCapture(e.pointerId); e.stopPropagation(); };
   thumb.onpointermove = (e) => { if (g0 && sbRoom > 0) scrollTo(0, g0[1] + (e.clientY - g0[0]) * sbMax / sbRoom); }; thumb.onpointerup = thumb.onpointercancel = () => { g0 = null; };
@@ -244,18 +342,18 @@ new ResizeObserver(bar).observe(D.body);
   for (const a of $$(".sa")) a.onpointerdown = () => hold(() => scrollBy(0, a.dataset.s * 48)); }
 
 // 켜는 화면(이 탭에서 한 번), 화면 보호기
-function boot(loud) {
-  if ($(".boot")) return; S.boot = 1; save(); if (loud) ev("start");
+function boot(again) { // 점검 → 아무 글쇠나 누르기를 기다림(그 손짓으로 전체 화면과 켜는 소리가 허락된다) → 불러오기. again: 메뉴에서 다시 켤 때는 기다리지 않는다
+  if ($(".boot")) return; S.boot = 1; save();
   const d = new Date(), b = el("div", "boot"), L = [["SCREEN", `${innerWidth} x ${innerHeight}`], ["CLOCK", `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}  ${p2(d.getHours())}:${p2(d.getMinutes())}`], ["SOUND", `${KINDS.length} KEYBOARDS`], ["FONT", "MONOPLEX KR"], ["LINK", SITE[HERE][1]]];
-  b.innerHTML = `<div class="post"><div class="hd"><div><h1>WHITE WS-02</h1>Power-On Self Test</div><div class="run">RUN</div></div><div class="lines"></div><div class="wait"></div></div><div class="keys"><span>Esc Skip</span><span>F8 Start without WHITE</span></div>
+  b.innerHTML = `<div class="post"><div class="hd"><div><h1>WHITE WS-02</h1>Power-On Self Test</div><div class="run">RUN</div></div><div class="lines"></div><div class="wait"></div></div><div class="keys"><span>Esc Skip</span><span>F8 Start without WHITE</span><span>아무 곳이나 누르면 켜집니다</span></div>
 <div class="load"><div class="id">${ic("display", true)}<div><h1>WHITE WS-02</h1>Engineering Workstation</div></div><div><div>Loading System ...</div><div class="pbar">${"<i></i>".repeat(18)}</div></div></div>`;
-  root.append(b); const lines = b.querySelector(".lines"), T = [], at = (ms, fn) => T.push(setTimeout(fn, still ? 0 : ms));
-  const end = () => { T.forEach(clearTimeout); b.remove(); removeEventListener("keydown", onKey, true); if (loud) ev("ready"); };
-  const onKey = (e) => { if (e.code === "F8") { e.preventDefault(); end(); power(false); } else if (e.code === "Escape") end(); };
-  addEventListener("keydown", onKey, true); b.onclick = end;
-  L.forEach(([k, v], i) => at(120 + i * 130, () => { lines.append(el("div", "ln", `<span>${k.padEnd(7)}:  ${v}</span><span><span class="dim">....   </span>OK</span>`)); play(cellWave(), C.vol / 100); }));
-  at(120 + L.length * 130, () => { b.querySelector(".wait").innerHTML = `\nWAIT <i class="caret"></i>`; });
-  at(1150, () => { b.querySelector(".load").style.display = "flex"; b.querySelectorAll(".pbar i").forEach((x, i) => at(40 + i * 42, () => x.classList.add("on"))); at(40 + 18 * 42 + 160, end); });
+  root.append(b); const lines = b.querySelector(".lines"), T = [], at = (ms, fn) => T.push(setTimeout(fn, still ? 0 : ms)); let phase = 0;
+  const end = () => { T.forEach(clearTimeout); b.remove(); removeEventListener("keydown", onKey, true); };
+  const load = (loud) => { if (phase === 2) return; phase = 2; if (loud) ev("start"); b.querySelector(".load").style.display = "flex"; b.querySelectorAll(".pbar i").forEach((x, i) => at(60 + i * 75, () => x.classList.add("on"))); at(60 + 18 * 75 + 240, end); };
+  const onKey = (e) => { if (e.code === "F8") { e.preventDefault(); end(); power(false); } else if (e.code === "Escape") end(); else if (!/^(Shift|Control|Alt|Meta)/.test(e.code)) load(true); };
+  addEventListener("keydown", onKey, true); b.onclick = () => load(true);
+  L.forEach(([k, v], i) => at(120 + i * 130, () => { lines.append(el("div", "ln", `<span>${k.padEnd(7)}:  ${v}</span><span>${innerWidth < 560 ? "" : '<span class="dim">....   </span>'}OK</span>`)); play(cellWave(), C.vol / 100); }));
+  at(120 + L.length * 130, () => { if (phase) return; phase = 1; b.querySelector(".wait").innerHTML = `\n${again ? "WAIT" : "PRESS ANY KEY"} <i class="caret"></i>`; at(again ? 300 : 9000, () => load(again)); }); // 아무도 누르지 않으면 9초 뒤 소리 없이 넘어간다
 }
 let idleT = 0, sv = null;
 function idle() { if (sv) { sv.stop(); } clearTimeout(idleT); if (!C.off && !still) idleT = setTimeout(saver, 180000); }
@@ -267,11 +365,11 @@ function saver() {
 }
 
 // 켜고 끄기
-function power(on) { C.off = !on; save(); closeMenu(); frames().forEach(tell); host.classList.toggle("off", !on); H.classList.toggle("ws", on); if (on) { main(null, true); idle(); ev("ready"); } else { H.classList.remove("ws-win"); clearTimeout(idleT); } }
+function power(on) { C.off = !on; save(); closeMenu(); frames().forEach(tell); host.classList.toggle("off", !on); H.classList.toggle("ws", on); if (on) { main(null, true); idle(); ev("ready"); } else { H.classList.remove("ws-win"); applyBox(); clearTimeout(idleT); if (D.fullscreenElement) D.exitFullscreen().catch(() => { }); } }
 $(".back").onclick = () => { unlocked = true; power(true); };
-D.addEventListener("fullscreenchange", () => closeMenu());
+D.addEventListener("fullscreenchange", () => { closeMenu(); if (!D.fullscreenElement && !leaving) { S.nofull = true; save(); } });
 
 D.body.append(host); host.classList.toggle("off", C.off); clock(); tray();
-for (const id in S.wins) OPEN[id]?.(true); // 앞 쪽에서 열어 둔 창을 다시 연다(소리 없이)
+for (const id in S.wins) { const f = id[0] === "f" && fileOf(id.slice(1)); if (OPEN[id]) OPEN[id](true); else if (f && f.in !== "trash") (f.kind === "dir" ? dirWin : fileWin)(f, true); else delete S.wins[id]; } // 앞 쪽에서 열어 둔 창을 다시 연다(소리 없이)
 main(null, true); bar(); idle();
 if (!C.off && !S.boot && !still) boot(false); else { S.boot = 1; save(); }

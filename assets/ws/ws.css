@@ -1,11 +1,11 @@
 /* WHITE WS-02 를 사이트 안에 그릴 때 쪽이 비켜 줄 자리와 색. 막대·창·메뉴는 ws.js 가 그린다. html.ws 일 때만 먹는다(끄면 원래 사이트) */
 @font-face{font-family:"WS02 M";src:url(ws02-m.woff2) format("woff2");font-display:block}
 @font-face{font-family:"WS02 T";src:url(ws02-t.woff2) format("woff2");font-display:block}
-html.ws{--ws-top:28px;--ws-task:calc(38px + env(safe-area-inset-bottom,0px));--ws-cap:27px;--ws-sb:16px;--ws-mx:0px;--ws-my:0px;--ws-bd:0px;
---wst:calc(var(--ws-top) + var(--ws-my) + var(--ws-cap));--wsb:calc(var(--ws-task) + var(--ws-my) + var(--ws-bd));--wsl:calc(var(--ws-mx) + var(--ws-bd));--wsr:calc(var(--ws-mx) + var(--ws-bd) + var(--ws-sb));
+html.ws{--ws-top:28px;--ws-task:calc(38px + env(safe-area-inset-bottom,0px));--ws-cap:27px;--ws-sb:16px;--ws-il:0px;--ws-it:0px;--ws-ir:0px;--ws-ib:0px;--ws-bd:0px;
+--wst:calc(var(--ws-top) + var(--ws-it) + var(--ws-cap));--wsb:calc(var(--ws-task) + var(--ws-ib) + var(--ws-bd));--wsl:calc(var(--ws-il) + var(--ws-bd));--wsr:calc(var(--ws-ir) + var(--ws-bd) + var(--ws-sb));
 --red:#334462;box-sizing:border-box;padding:var(--wst) var(--wsr) var(--wsb) var(--wsl)!important;scrollbar-width:none;scroll-padding-top:var(--wst);cursor:url(c_arrow-32.png) 1 1,auto}
-html.ws.ws-win{--ws-mx:5vw;--ws-my:4vh;--ws-bd:1px}
-@media(pointer:coarse),(max-width:560px){html.ws,html.ws.ws-win{--ws-cap:0px;--ws-sb:0px;--ws-mx:0px;--ws-my:0px;--ws-bd:0px}}
+html.ws.ws-win{--ws-il:5vw;--ws-ir:5vw;--ws-it:4vh;--ws-ib:4vh;--ws-bd:1px}
+@media(pointer:coarse),(max-width:560px){html.ws,html.ws.ws-win{--ws-cap:0px;--ws-sb:0px;--ws-il:0px!important;--ws-it:0px!important;--ws-ir:0px!important;--ws-ib:0px!important;--ws-bd:0px}}
 html.ws::-webkit-scrollbar{display:none}
 html.ws body{min-height:calc(100vh - var(--wst) - var(--wsb))}
 /* ws.js 가 오기 전에도 막대 자리와 색유리가 먼저 보인다 */
