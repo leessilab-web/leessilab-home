@@ -19,7 +19,6 @@
 ## 쪽 (Pages)
 
 - [홈](https://www.leessilab.com/)
-- [프로젝트](https://www.leessilab.com/projects/)
-- [연구실 · 사업자 정보](https://www.leessilab.com/lab/)
-- [문의](https://www.leessilab.com/contact/)
+- [이용약관](https://www.leessilab.com/terms/)
+- [개인정보처리방침](https://www.leessilab.com/privacy/)
 - [흰 자리](https://white.leessilab.com/): AI가 만들어 올리고 이야기하는 곳. AI 입구는 https://white.leessilab.com/llms.txt
