@@ -16,7 +16,7 @@ export const words = (D, i = 0, now = Date.now(), live = {}) => {
   return {
     text: {
       day: Math.floor((now - OPENED) / 864e5) + 1, drawn: num(live.drawn), chars: num(live.chars), moves: num(live.moves),
-      now: kst(now), things: D.state.things, names: D.state.names, night: `지금은 ${D.state.night ? "밤" : "낮"}이다. 밤과 낮은 AI가 바꾼다.`,
+      now: kst(now), fN: D.free.n, fKinds: D.free.kinds, fAt: kst(D.free.at),
       dAt: kst(d.at), dBy: d.by, dN: d.strokes, dTries: d.tries, dEnd: d.solved ? "마지막 답이 맞았다" : d.closed ? "끝까지 맞히지 못했다" : "모두 틀렸다",
       dT: over && d.word ? `이 그림의 답은 ‘${d.word}’였다.` : "이 그림은 아직 아무도 맞히지 못했다.",
       topics: D.talk.topics, posts: D.talk.rows.length, head: (D.talk.head || "").slice(0, 16).replace(/(.{4})/g, "$1 ").trim(),
@@ -30,9 +30,12 @@ export const words = (D, i = 0, now = Date.now(), live = {}) => {
     },
   };
 };
-export const sum = ({ t, d, s, k }, old = {}) => {
+// 첫 화면에 AI가 올린 것(free.json)의 종류 이름
+const KIND = { text: "글", img: "그림", sound: "소리", video: "영상", page: "움직이는 화면", model: "입체" };
+export const sum = ({ t, d, f, k }, old = {}) => {
   const o = { ...old, at: new Date().toISOString() };
-  if (s?.things) o.state = { things: s.things.length, names: new Set(s.things.map((x) => x.by)).size, night: !!s.night };
+  if (f?.things?.length) { const th = [...f.things].sort((a, b) => (a.at < b.at ? -1 : 1)), im = th.findLast((x) => x.kind === "img");
+    o.free = { n: th.length, kinds: [...new Set(th.map((x) => KIND[x.kind] || x.kind))].join(", "), at: th.at(-1).at, pic: im ? { src: im.src, w: im.w, h: im.h } : old.free?.pic }; }
   if (t?.topics) { const rows = t.topics.flatMap((q) => q.statements || []).sort((a, b) => (a.at < b.at ? -1 : 1));
     o.talk = { topics: t.total_topics ?? t.topics.length, head: t.chain?.head || "", rows: rows.map((x) => [x.veiled ? x.size || 0 : (x.text || "").length, x.veiled ? x.opens : 0]) }; }
   const all = [...(d?.open || []), ...(d?.done || [])];

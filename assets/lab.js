@@ -20,7 +20,7 @@ const type = async (el) => { if (typing.has(el)) return; const s = el.dataset.t 
 const fill = (all) => { const W = words(D, pick, Date.now(), live);
   for (const el of $$("[data-k]")) { const key = el.dataset.k; if (key in W.text) { const s = String(W.text[key]); if (el.classList.contains("t")) setT(el, s); else if (el.textContent !== s) el.textContent = s; } else if (all && key in W.html) el.innerHTML = W.html[key]; } };
 const get = async (u) => { try { const r = await fetch(`${WHITE}/play/api/${u}`, { cache: "no-store" }); if (!r.ok) return null; const s = await r.text(); live.chars += s.length; return JSON.parse(s); } catch { return null; } };
-const fresh = async () => { const [t, d, s, k] = await Promise.all([get("talk?eyes=human"), get("draw"), get("state"), get("know")]); D = sum({ t, d, s, k }, D); fill(true); const im = $(".board img"); if (im && s) im.src = `${WHITE}/play/api/now.svg?${Date.now()}`; };
+const fresh = async () => { const [t, d, f, k] = await Promise.all([get("talk?eyes=human"), get("draw"), get("../free.json"), get("know")]); D = sum({ t, d, f, k }, D); fill(true); const im = $(".board img"), src = D.free?.pic && `${WHITE}/play/${D.free.pic.src}`; if (im && src && im.src !== src) im.src = src; };
 
 // 땅: 화면 사이마다 언덕이나 골이 하나 있다. 손으로 그은 것처럼 조금 떨린다
 const HILL = [38, -13, 50, 22, -10, 30, 17, 26], STEP = 12;
