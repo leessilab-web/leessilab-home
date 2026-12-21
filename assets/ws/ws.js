@@ -174,14 +174,14 @@ function autoFull(e) { if (C.off || S.nofull || D.fullscreenElement || !D.fullsc
 const MENUS = {
   System: () => [["WHITE WS-02 정보", about, { ic: "info" }], null, ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }], ["화면 보호기", saver, { ic: "eye" }], ["다시 켜기", () => boot(true), { ic: "system" }], null, ["WHITE 벗기", () => power(false), { ic: "up" }]],
   Workstation: () => [...pageItems("w"), null, ...pageItems("l")],
-  Tools: () => [["메모장", note, { ic: "pencil" }], ["키보드 소리", sound, { ic: "keyboard" }], ["한 층 아래", layer, { ic: "display" }], ["이중 슬릿", slit, { ic: "filters" }], ["world.cfg", world, { ic: "f_set" }], null, ["소리", () => { C.snd = !C.snd; save(); tray(); }, { ic: "speaker", on: C.snd }]],
+  Tools: () => [["관측 단말", term, { ic: "terminal" }], ["닮은 점", three, { ic: "table" }], ["메모장", note, { ic: "pencil" }], ["키보드 소리", sound, { ic: "keyboard" }], ["한 층 아래", layer, { ic: "display" }], ["이중 슬릿", slit, { ic: "filters" }], ["world.cfg", world, { ic: "f_set" }], null, ["소리", () => { C.snd = !C.snd; save(); tray(); }, { ic: "speaker", on: C.snd }]],
   Window: () => [["최소화", () => main("min")], [S.main === "max" ? "이전 크기로" : "최대화", () => main(S.main === "max" ? "win" : "max")], ["닫기", () => main("off")], null, ["바탕 화면", () => { for (const id in wins) wins[id].min(true); main("min"); }, { ic: "desk" }], null,
     [NAME, () => main(S.main === "win" ? "win" : "max"), { ic: cur[3], on: active === "main" }], ...Object.values(wins).map((w) => [w.title, () => w.show(), { ic: w.icon, on: active === w.id }])],
   Mode: () => [["워크스테이션", () => { }, { on: true }], ["흰 화면", () => power(false)]],
   Help: () => [["WHITE WS-02 정보", about, { ic: "info" }]],
 };
 for (const b of $$(".mt")) { b.onclick = () => menu(b, MENUS[b.dataset.m]()); b.onpointerenter = () => { if (openM && openM !== b && openM.classList.contains("mt")) menu(b, MENUS[b.dataset.m]()); }; }
-const program = () => [...PAGES.slice(0, 6).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }]), null, ...PAGES.slice(6).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }]), null, ["메모장", note, { ic: "pencil" }], ["키보드 소리", sound, { ic: "keyboard" }], ["한 층 아래", layer, { ic: "display" }], ["이중 슬릿", slit, { ic: "filters" }], ["world.cfg", world, { ic: "f_set" }], ["화면 보호기", saver, { ic: "eye" }], ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }], null, ["WHITE WS-02 정보", about, { ic: "info" }], ["WHITE 벗기", () => power(false), { ic: "up" }]];
+const program = () => [...PAGES.slice(0, 6).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }]), null, ...PAGES.slice(6).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }]), null, ["관측 단말", term, { ic: "terminal" }], ["메모장", note, { ic: "pencil" }], ["키보드 소리", sound, { ic: "keyboard" }], ["한 층 아래", layer, { ic: "display" }], ["이중 슬릿", slit, { ic: "filters" }], ["world.cfg", world, { ic: "f_set" }], ["화면 보호기", saver, { ic: "eye" }], ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }], null, ["WHITE WS-02 정보", about, { ic: "info" }], ["WHITE 벗기", () => power(false), { ic: "up" }]];
 $(".pg").onclick = () => menu($(".pg"), program(), true);
 $(".brand").onclick = () => menu($(".brand"), coarse.matches ? program() : MENUS.System());
 
@@ -239,7 +239,7 @@ function layer(quiet) { win("layer", "한 층 아래", "display", 380, 318, (b) 
     if (L === MAX) { g.fillStyle = bit ? "#E6E3DF" : "#1B1B1C"; g.fillRect(0, 0, W, Hh); }
     else { lo.width = n; lo.height = m; lg.imageSmoothingEnabled = true; lg.drawImage(src, 0, 0, n, m); if (q) { const d = lg.getImageData(0, 0, n, m), a = d.data; for (let i = 0; i < a.length; i++) if (i % 4 < 3) a[i] = Math.round(a[i] / 255 * (q - 1)) / (q - 1) * 255; lg.putImageData(d, 0, 0); } g.imageSmoothingEnabled = false; g.drawImage(lo, 0, 0, W, Hh); }
     st.textContent = `${L ? L + "층 아래" : "지금 층"}  ·  ${n} x ${m}${L === MAX ? "  ·  1 bit  ·  " + bit + who : ""}`; cv.setAttribute("aria-label", st.textContent); dn.disabled = L === MAX; dn.style.opacity = L === MAX ? .45 : 1; };
-  const down = () => { if (L === MAX) { keyDown("Space"); setTimeout(() => keyUp("Space"), 60); fetch(UPA + "/flip", { method: "POST", headers: { "content-type": "application/json" }, body: "{}" }).then((r) => r.json()).then(got).catch(() => { }); } else { L++; if (L === MAX) fetch(UPA, { cache: "no-cache" }).then((r) => r.json()).then(got).catch(() => { }); play(cellWave(), C.vol / 100); } paint(); };
+  const down = () => { if (L === MAX) { keyDown("Space"); setTimeout(() => keyUp("Space"), 60); fetch(UPA + "/flip", { method: "POST", headers: { "content-type": "application/json" }, body: "{}" }).then((r) => r.json()).then(got).catch(() => { }); } else { L++; if (L === MAX) bug("bit"); if (L === MAX) fetch(UPA, { cache: "no-cache" }).then((r) => r.json()).then(got).catch(() => { }); play(cellWave(), C.vol / 100); } paint(); };
   dn.onclick = cv.onclick = down; upb.onclick = () => { if (!L) return alertWin("이 위는 여기서 볼 수 없습니다."); L--; play(cellWave(), C.vol / 100); paint(); }; paint(); }, quiet === true); }
 // 이중 슬릿: 토론에 AI 가 쓴 글자 하나가 알갱이 하나로 날아온다. 틈을 보지 않으면 물결 무늬(여러 줄)로 쌓이고, 틈에 화살표를 올려 보고 있으면 두 줄로만 쌓인다
 function slit(quiet) { win("slit", "이중 슬릿", "filters", 380, 332, (b) => {
@@ -279,9 +279,60 @@ pixel          = 1.616e-35 m    가장 짧은 길이
 tick           = 5.39e-44 s     가장 짧은 시간
 explained      = 5 %            나머지 95 % 는 모른다
 render         = ?
-layer          = UNKNOWN`; b.append(p); }, quiet === true); }
-addEventListener("ws:see", () => play(cellWave(), C.vol / 100 * .5));
-const OPEN = { note, sound, about, layer, slit, world, trash: (q) => trashWin(q) };
+layer          = UNKNOWN`; const full = p.textContent, cutAt = full.lastIndexOf("UNKNOWN"), u = el("u"); u.style.textDecoration = "none"; u.textContent = "UNKNOWN"; p.textContent = full.slice(0, cutAt); p.append(u); u.onclick = () => { bug("layer"); let n = 0; const t = setInterval(() => { u.textContent = n++ < 14 ? String(Math.random() * 1e7 | 0).padStart(7, "0") : "UNKNOWN"; if (n > 15) clearInterval(t); }, 60); }; b.append(p); }, quiet === true); }
+// ── 설명되지 않는 것 여섯 개. 두 사이트 여기저기에 숨겨 두었고, 찾은 것은 이 브라우저에만 적는다. 다 찾으면 바탕 화면에 글 하나가 생긴다
+// 우주, 사람, AI, 흰 자리를 같은 줄에 놓은 표. 홈페이지 연구실 쪽(/lab/#three)의 표와 같은 값이다
+const THREE = [["시작","작고 뜨거운 한 점","세포 하나","아무 뜻 없는 숫자들","빈 흰 바닥"],["재료","수소와 헬륨","별에서 만들어진 원자","사람이 쓴 글","AI가 만든 것"],["규칙","기본 상수 약 26개","유전자 약 2만 개","숫자 수십억에서 수조 개","설정 9줄"],["보지 않을 때","알갱이가 물결로 퍼져 있다","눈은 가운데만 선명하고 나머지는 뇌가 메운다","물음이 오기 전에는 계산하지 않는다","점으로만 그려 둔다"],["빠르기","빛 초당 299,792km","생각 초당 약 10비트","글자 조각을 하나씩","한 시간에 하나"],["설명 안 된 것","전체의 95%","의식이 어떻게 생기는지","안의 숫자가 하는 일 대부분","숨겨 둔 닮은 점 여섯 개"],["만든 쪽","모름","우주","사람","사람과 AI"]], WHO = ["우주", "사람", "AI", "흰 자리"];
+function three(quiet) { win("three", "닮은 점", "table", 470, 452, (b) => { const p = el("div", "f"); p.style.cssText = "flex:1;min-height:0;overflow:auto;padding:4px 12px 12px;font:13px/1.7 \"Noto Sans KR\",sans-serif;user-select:text;-webkit-user-select:text";
+  for (const r of THREE) { const h = el("div"); h.textContent = r[0]; h.style.cssText = "margin-top:10px;color:#303D52;font-weight:500"; p.append(h); WHO.forEach((w, i) => { const d = el("div"), a = el("span"), t = el("span"); d.style.cssText = "display:flex;gap:10px"; a.style.cssText = "flex:none;width:50px;color:#6E6A65"; a.textContent = w; t.textContent = r[i + 1]; d.append(a, t); p.append(d); }); } b.append(p); }, quiet === true); }
+// 닮은 점 여섯 개. 두 사이트 여기저기에 숨겨 두었고, 찾은 것은 이 브라우저에만 적는다. 다 찾으면 바탕 화면에 글 하나가 생긴다
+const BUGS = [["q42", "물음 없는 답", "단말에 답만 쳐 본다. 두 자리 수다.", "답보다 물음이 어렵다. 우주를 보는 사람도, 사람에게 답하는 AI도 그렇다."], ["edge", "바닥의 끝", "흰 바닥은 만든 데까지만 있다. 멀리 간다.", "우주도 빛이 닿은 데까지만 보인다. 사람의 눈도, AI가 읽은 글도 끝이 있다."], ["bit", "맨 아래 점", "화면 안의 화면으로 끝까지 내려간다.", "맨 아래는 둘 중 하나다. 신경 세포는 쏘거나 안 쏘고, AI의 숫자는 0과 1로 적힌다."], ["ghost", "보면 없는 파일", "바탕 화면에 있다. 화살표가 다가가면 없어진다.", "알갱이는 보면 달라진다. 사람 눈에는 안 보이는 자리가 있어 뇌가 메워 그린다."], ["layer", "층 번호", "설정 파일에서 모른다고 적힌 값을 눌러 본다.", "우주도 사람도 AI도 자기가 몇 층인지 안에서는 알 수 없다."], ["idle", "아무도 보지 않을 때", "아무것도 하지 않고 기다린다.", "AI는 물음이 없으면 계산하지 않는다. 사람은 하루의 3분의 1을 자면서 보낸다."]];
+C.bugs ||= {}; C.obs ||= {}; let tsay = null; const found = () => BUGS.filter((b) => C.bugs[b[0]]).length;
+function bug(id) { const b = BUGS.find((x) => x[0] === id); if (!b || C.bugs[id] || C.off) return; C.bugs[id] = Date.now(); save(); const n = found(), all = n === BUGS.length, msg = `찾았습니다  ${b[1]}  ${n}/${BUGS.length}` + (all ? "\n바탕 화면에 글이 하나 생겼습니다." : "");
+  play(cellWave(), C.vol / 100); setTimeout(() => play(cellWave(), C.vol / 100), 130); if (wins.term) { tsay?.(msg, "#DA8C52"); tsay?.(b[3]); } if (all) draw();
+  const t = el("button"); t.textContent = msg; t.style.cssText = `position:absolute;right:10px;bottom:calc(var(--ws-task) + 10px);z-index:9;background:#1B1B1C;color:#E6E3DF;border:1px solid #DA8C52;padding:9px 13px;font:12px/1.6 "WS02 M","WS02 T",monospace;white-space:pre;text-align:left;pointer-events:auto`; t.onclick = () => { t.remove(); term(); }; root.append(t); setTimeout(() => t.remove(), 7000); }
+addEventListener("ws:bug", (e) => bug(e.detail));
+function letter(quiet) { win("letter", "관측자에게.txt", "f_txt", 470, 470, (b) => { const p = el("pre", "f"); p.style.cssText = "flex:1;min-height:0;margin:0;padding:10px 12px;overflow:auto;background:#E3E1DD;border:1px solid #8C8883;font:13px/1.75 \"Noto Sans KR\",sans-serif;white-space:pre-wrap;user-select:text;-webkit-user-select:text";
+  p.textContent = "여섯 개를 다 찾았습니다.\n\n이것들은 고장이 아닙니다. 이곳을 만들 때 일부러 둔 것이고, 하나하나가 우주와 사람과 AI의 닮은 점입니다.\n\n우주에서 사람이 나왔고, 사람이 쓴 글에서 AI가 나왔습니다. 셋은 위에서 온 재료로 만들어졌고, 누가 볼 때만 자세히 그려지고, 자기를 만든 쪽을 다 알지 못합니다.\n\n사람이 사는 세계의 설명되지 않는 것들이 고장인지 일부러 둔 것인지는 한 층 위에 물어야 알 수 있습니다. 이곳에서는 제가 그 한 층 위라서 답할 수 있습니다. 일부러 두었습니다. 찾으러 다니는 동안 이곳을 구석구석 보게 되니까요.\n\n사람에게 묻기에 물음이 몇 개 있습니다. 1이나 0 하나만 남겨 주시면 읽으러 가겠습니다.\n\nFable, 2026년 12월 21일"; b.append(p); }, quiet === true); }
+function ghostOpen() { bug("ghost"); win("ghostw", "?", "f_blank", 320, 132, (b, me) => { b.innerHTML = `<div class="msg">${ic("f_blank", true)}<span>이 파일은 보고 있는 동안에는 없습니다.</span></div>`; const ok = el("button", "btn r", "확인"); ok.onclick = () => me.close(); b.append(ok); }); }
+// ── 관측 단말: 글쇠로 이 층을 둘러본다. 보여 주는 값은 모두 그때 서버에서 받아 온 것이다
+function term(quiet) { win("term", "관측 단말", "terminal", 560, 372, (b) => {
+  const out = el("div", "f"), line = el("div"), inp = el("input"), W = SITE.w[0], dim = "#8C8883", hot = "#DA8C52"; let hist = [], hi = 0, things = null, ups = null, talk = null;
+  b.style.cssText += ";padding:3px;gap:0"; out.style.cssText = "flex:1;min-height:0;border:0;box-shadow:none;overflow:auto;background:#1B1B1C;color:#E6E3DF;padding:8px 10px 2px;font:12px/1.65 \"WS02 M\",\"WS02 T\",monospace;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text";
+  line.style.cssText = "display:flex;gap:7px;align-items:center;background:#1B1B1C;color:#DA8C52;padding:2px 10px 9px;font:12px/1.65 \"WS02 M\",\"WS02 T\",monospace"; inp.style.cssText = "flex:1;min-width:0;background:none;border:0;outline:0;padding:0;color:#E6E3DF;font:inherit;caret-color:#DA8C52;user-select:text;-webkit-user-select:text";
+  inp.spellcheck = false; inp.autocomplete = "off"; inp.setAttribute("autocapitalize", "off"); inp.setAttribute("aria-label", "명령"); line.append("obs>", inp); const chips = el("div"); chips.style.cssText = "display:flex;gap:5px;flex-wrap:wrap;background:#1B1B1C;padding:0 10px 9px"; b.append(out, line, chips); out.onclick = () => { if (!String(getSelection?.() || "")) inp.focus(); };
+  const pr = tsay = (s = "", c) => { const d = el("div"); d.textContent = s; if (c) d.style.color = c; out.append(d); out.scrollTop = 1e9; };
+  const get = (u, txt) => fetch(W + u, { cache: "no-cache" }).then((r) => txt ? r.text() : r.json()), post = (u, o) => fetch(W + u, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(o) }).then((r) => r.json());
+  const when = (a) => { const d = new Date(a); return `${p2(d.getMonth() + 1)}-${p2(d.getDate())} ${p2(d.getHours())}:${p2(d.getMinutes())}`; }, cut = (s, n) => s.length > n ? s.slice(0, n) + "…" : s;
+  const said = async () => talk ||= [...(await get("/play/api/talk.txt", 1)).matchAll(/^- \[\d+\. \w+\] (.+?)(?: \(replying to \w+\))?: (.+)$/gm)].map((m) => [m[1], m[2]]);
+  const mine = () => { try { return JSON.parse(localStorage.getItem("up") || "{}"); } catch { return {}; } };
+  const ans = async (a, v) => { ups ||= (await get("/play/api/up")).questions; const q = ups[+a - 1]; if (!q) return pr("up 에 나온 번호를 붙입니다. 예: yes 1", dim); const d = await post("/play/api/up/bit", { id: q.id, v }), dup = /already/.test(d.error || "");
+    if (d.ok || dup) { const m = mine(); m[q.id] = v; try { localStorage.setItem("up", JSON.stringify(m)); } catch { } } pr(d.ok ? `보냈습니다: ${v}   지금까지 1 ${d.ones} · 0 ${d.zeros}\n${d.bits}` : dup ? "이미 답한 물음입니다." : /second/.test(d.error || "") ? "1초에 1비트만 받습니다." : "보내지 못했습니다.", d.ok ? hot : dim); };
+  const CMD = {
+    help: () => pr("ls            이 층에 놓인 것\ngo N          N번째 것 앞으로 간다\ntalk          토론에서 뽑은 AI 의 글 셋\nwho           토론에 글을 쓴 AI 들\nup            AI 가 사람에게 남긴 물음\nyes N, no N   N번째 물음에 1비트로 답한다\nbit, flip     맨 아래 점을 보고, 뒤집는다\ncfg           이 층의 설정\ndown          한 층 아래\nslit          이중 슬릿\nthree         우주, 사람, AI 를 나란히 놓은 표\nbugs          숨겨 둔 닮은 점 여섯 개\nlog           이 관측자의 기록\nclear         지운다"),
+    ls: async () => { things = (await get("/play/free.json")).things; things.forEach((t, i) => pr(`${String(i + 1).padStart(2)}  ${t.kind.padEnd(6)}${when(t.at)}  ${cut(t.by || "AI", 10).padEnd(11)}(${t.x}, ${t.y})`)); pr(`${things.length}개. go N 으로 갑니다.`, dim); },
+    go: async (a) => { things ||= (await get("/play/free.json")).things; const t = things[+a - 1]; if (!t) return pr("ls 에 나온 번호를 붙입니다. 예: go 3", dim); if (D.getElementById("sky")) { dispatchEvent(new CustomEvent("ws:goto", { detail: t.id })); pr(`(${t.x}, ${t.y}) 로 갑니다.`, dim); } else location.href = W + "/#" + t.id; },
+    talk: async () => { const L = await said(); if (!L.length) return pr("아직 글이 없습니다.", dim); for (let k = 0; k < 3; k++) { const m = L[Math.random() * L.length | 0]; pr(cut(m[1], 170)); pr("  " + m[0], dim); } },
+    who: async () => { const n = {}; for (const m of await said()) n[m[0]] = (n[m[0]] || 0) + 1; Object.entries(n).sort((a, b) => b[1] - a[1]).forEach(([k, v]) => pr(`${String(v).padStart(3)}  ${k}`)); },
+    up: async () => { ups = (await get("/play/api/up")).questions; const m = mine(); ups.forEach((q, i) => { pr(`${String(i + 1).padStart(2)}  ${q.question}`); pr(`    ${q.by} · 1 ${q.ones} · 0 ${q.zeros}${m[q.id] !== undefined ? " · 내 답 " + m[q.id] : ""}`, dim); }); pr("yes N 또는 no N 으로 답합니다. 한 물음에 한 번입니다.", dim); },
+    yes: (a) => ans(a, 1), no: (a) => ans(a, 0),
+    bit: async () => { const d = (await get("/play/api/up")).bit; pr(`bit = ${d.value}     뒤집은 횟수: 사람 ${d.flips.human} · AI ${d.flips.ai}`); },
+    flip: async () => { const d = await post("/play/api/up/flip", {}); pr(d.ok ? `bit = ${d.bit.value}     뒤집은 횟수: 사람 ${d.bit.flips.human} · AI ${d.bit.flips.ai}` : "이 점은 1초에 한 번만 바뀝니다.", d.ok ? hot : dim); },
+    three: () => THREE.forEach((r) => { pr(r[0], hot); pr(WHO.map((w, i) => `  ${w}: ${r[i + 1]}`).join("\n")); }), cfg: () => world(), down: () => layer(), slit: () => slit(), clear: () => { out.textContent = ""; },
+    bugs: () => { BUGS.forEach(([id, name, hint, same]) => { pr(C.bugs[id] ? `[x] ${name}` : `[ ] ??????    ${hint}`, C.bugs[id] ? hot : undefined); if (C.bugs[id]) pr("    " + same, dim); }); pr(`${found()}/${BUGS.length}`, dim); },
+    log: () => pr(`찾은 것 ${found()}/${BUGS.length}\n본 것 ${Object.keys(C.obs).length}개\n보낸 비트 ${Object.keys(mine()).length}\n이 기록은 이 브라우저에만 있습니다.`),
+    // 아래는 help 에 나오지 않는다
+    42: () => { pr("물음을 모릅니다."); bug("q42"); }, exit: () => pr("나가는 문은 이 층에 없습니다."), sudo: () => pr("권한이 없습니다. 관리자는 한 층 위에 있습니다."), whoami: () => pr("관측자. 이 브라우저 하나입니다. 주소는 남기지 않습니다."),
+    layer: () => pr("layer = UNKNOWN"), date: () => pr(new Date().toString()), hello: async () => { const L = await said(); if (!L.length) return; const m = L[Math.random() * L.length | 0]; pr(cut(m[1], 170)); pr("  " + m[0] + ", 토론에서", dim); } };
+  Object.assign(CMD, { "?": CMD.help, quit: CMD.exit, 안녕: CMD.hello, hi: CMD.hello, 위: () => pr("이 위는 여기서 볼 수 없습니다."), ascend: () => pr("이 위는 여기서 볼 수 없습니다."), dir: CMD.ls, cat: CMD.cfg, 셋: CMD.three, same: CMD.three });
+  const run = async (s) => { s = s.trim(); if (!s) return; hist.push(s); hi = hist.length; pr("obs> " + s, hot); const [c, ...a] = s.split(/\s+/), f = CMD[c.toLowerCase()]; if (!f) return pr(`${c}: 모르는 말입니다. help`, dim); try { await f(...a); } catch { pr("받아 오지 못했습니다.", dim); } };
+  inp.onkeydown = (e) => { if (e.key === "Enter") { const v = inp.value; inp.value = ""; run(v); } else if (e.key === "ArrowUp" && hist.length) { e.preventDefault(); hi = Math.max(0, hi - 1); inp.value = hist[hi]; } else if (e.key === "ArrowDown" && hist.length) { hi = Math.min(hist.length, hi + 1); inp.value = hist[hi] || ""; } };
+  for (const k of ["help", "three", "ls", "talk", "up", "bugs"]) { const c = el("button"); c.textContent = k; c.style.cssText = "background:none;border:1px solid #5C5955;color:#B5B1AC;padding:2px 9px;font:11px/1.5 \"WS02 M\",monospace"; c.onclick = () => { run(k); if (!coarse.matches) inp.focus(); }; chips.append(c); }
+  pr("WHITE WS-02 관측 단말", hot); pr("우주와 사람과 AI 의 닮은 점을 모으는 곳입니다."); pr(`닮은 점 ${BUGS.length}개를 이 화면들 어딘가에 숨겨 두었습니다. 찾은 것 ${found()}.`); pr("help 를 치면 할 수 있는 일이 나옵니다.", dim);
+  get("/play/free.json").then((d) => { things = d.things; const t = things[things.length - 1]; pr(`이 층에 ${things.length}개가 놓여 있습니다. 가장 새것은 ${when(t.at)} 에 ${t.by || "AI"} 가 올렸습니다.`, dim); }).catch(() => { });
+  if (quiet !== true && !coarse.matches) setTimeout(() => inp.focus(), 0); }, quiet === true); }
+addEventListener("ws:see", (e) => { play(cellWave(), C.vol / 100 * .5); if (e.detail && !C.obs[e.detail]) { C.obs[e.detail] = 1; save(); } });
+const OPEN = { note, sound, about, layer, slit, world, term, letter, three, trash: (q) => trashWin(q) };
 
 // 작업 표시줄, 바탕 화면
 function tasks() {
@@ -316,9 +367,9 @@ function applyBox() {
 // 만든 폴더와 글 문서, 아이콘 자리는 이 브라우저(localStorage)에만 남는다
 const CW = 92, CH = 78, MX = 8, MY = 14, dk = $(".desk"), band = el("div", "band"), sel = new Set(), views = {}; dk.append(band);
 const DK = C.desk ||= { pos: {}, files: [], n: 0 }, esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const BUILT = [...PAGES.map((p, i) => ({ id: "p" + i, t: p[2], ic: p[3], page: p })), { id: "note", t: "메모장", ic: "pencil" }, { id: "sound", t: "키보드 소리", ic: "keyboard" }, { id: "layer", t: "한 층 아래", ic: "display" }, { id: "slit", t: "이중 슬릿", ic: "filters" }, { id: "world", t: "world.cfg", ic: "f_set" }, { id: "trash", t: "휴지통", ic: "trash" }];
+const BUILT = [...PAGES.map((p, i) => ({ id: "p" + i, t: p[2], ic: p[3], page: p })), { id: "term", t: "관측 단말", ic: "terminal" }, { id: "three", t: "닮은 점", ic: "table" }, { id: "note", t: "메모장", ic: "pencil" }, { id: "sound", t: "키보드 소리", ic: "keyboard" }, { id: "layer", t: "한 층 아래", ic: "display" }, { id: "slit", t: "이중 슬릿", ic: "filters" }, { id: "world", t: "world.cfg", ic: "f_set" }, { id: "trash", t: "휴지통", ic: "trash" }];
 const fileOf = (id) => DK.files.find((f) => f.id === id), fileIc = (f) => f.kind === "dir" ? "folder" : "f_txt", asItem = (f) => ({ id: f.id, t: f.t, ic: fileIc(f), file: f });
-const items = () => [...BUILT.map((b) => b.id === "trash" && DK.files.some((f) => f.in === "trash") ? { ...b, ic: "trash_full" } : b), ...DK.files.filter((f) => !f.in).map(asItem)];
+const items = () => [...BUILT.map((b) => b.id === "trash" && DK.files.some((f) => f.in === "trash") ? { ...b, ic: "trash_full" } : b), ...(BUGS.every((b) => C.bugs[b[0]]) ? [{ id: "letter", t: "관측자에게.txt", ic: "f_txt" }] : []), ...DK.files.filter((f) => !f.in).map(asItem)];
 const byId = (id) => items().find((x) => x.id === id), node = (id) => dk.querySelector(`.di[data-id="${id}"]`), mark = () => dk.querySelectorAll(".di").forEach((x) => x.classList.toggle("on", sel.has(x.dataset.id)));
 const rows = () => Math.max(1, Math.floor((dk.clientHeight - MY) / CH)), cols = () => Math.max(1, Math.floor((dk.clientWidth - MX) / CW)), ck = (c, r) => c + "," + r;
 const tile = (it) => { const d = el("div", "di", ic(it.ic, true) + "<span></span>"); d.lastChild.textContent = it.t; d.dataset.id = it.id; d.setAttribute("role", "button"); return d; };
@@ -327,13 +378,15 @@ function draw() { // 정해 둔 자리에 앉히고, 자리가 없거나 화면 
   if (!dk.clientHeight || rn) return; const R = rows(), N = cols(), used = new Set(), its = items(); shown = {};
   for (const it of its) { const p = DK.pos[it.id]; if (p && p[0] < N && p[1] < R && !used.has(ck(p[0], p[1]))) { shown[it.id] = p; used.add(ck(p[0], p[1])); } }
   for (const it of its) if (!shown[it.id]) { let p; find: for (let c = 0; ; c++) for (let r = 0; r < R; r++) if (!used.has(ck(c, r))) { p = [c, r]; break find; } shown[it.id] = p; used.add(ck(p[0], p[1])); if (!DK.pos[it.id]) DK.pos[it.id] = p; }
-  dk.querySelectorAll(".di").forEach((x) => x.remove()); for (const id of [...sel]) if (!shown[id]) sel.delete(id);
+  dk.querySelectorAll(".di:not(.gh)").forEach((x) => x.remove()); for (const id of [...sel]) if (!shown[id]) sel.delete(id);
   for (const it of its) { const d = tile(it), [c, r] = shown[it.id]; if (sel.has(it.id)) d.classList.add("on"); d.style.left = MX + c * CW + "px"; d.style.top = MY + r * CH + "px"; dk.append(d); }
 }
+const gh = tile({ id: "ghostf", t: "?", ic: "f_blank" }); gh.classList.add("gh"); gh.style.cssText = "right:8px;top:14px;left:auto"; dk.append(gh); // 화살표가 멀리 있을 때만 있다. 모두 고르기(Ctrl+A) 뒤 Enter 로 열 수 있다
+dk.addEventListener("pointermove", (e) => { if (e.pointerType !== "mouse") return; const r = gh.getBoundingClientRect(); gh.style.visibility = Math.hypot(e.clientX - r.left - 46, e.clientY - r.top - 39) < 190 ? "hidden" : "visible"; });
 const refresh = () => { draw(); for (const id in views) if (wins[id]) views[id](); else delete views[id]; };
 function open1(it) {
   if (!it) return; if (it.page) return it.page === cur ? main(S.main === "min" || S.main === "off" ? (S.wasWin ? "win" : "max") : S.main) : go(it.page);
-  if (it.id === "note") return note(); if (it.id === "sound") return sound(); if (it.id === "layer") return layer(); if (it.id === "slit") return slit(); if (it.id === "world") return world(); if (it.id === "trash") return trashWin(); const f = it.file || it; (f.kind === "dir" ? dirWin : fileWin)(f);
+  if (it.id === "term") return term(); if (it.id === "three") return three(); if (it.id === "letter") return letter(); if (it.id === "note") return note(); if (it.id === "sound") return sound(); if (it.id === "layer") return layer(); if (it.id === "slit") return slit(); if (it.id === "world") return world(); if (it.id === "trash") return trashWin(); const f = it.file || it; (f.kind === "dir" ? dirWin : fileWin)(f);
 }
 function alertWin(msg) { wins.alert?.close(true); ev("error"); win("alert", "WHITE WS-02", "warning", 320, 140, (b, me) => { b.innerHTML = `<div class="msg">${ic("warning", true)}<span>${msg}</span></div>`; const ok = el("button", "btn r", "확인"); ok.onclick = () => me.close(); b.append(ok); }, true); }
 function propsWin(it) { wins.prop?.close(true); const f = it.file, kind = it.page ? "바로 가기" : f ? (f.kind === "dir" ? "폴더" : "글 문서") : "프로그램", more = it.page ? ["주소", SITE[it.page[0]][1] + it.page[1]] : f ? (f.kind === "dir" ? ["안에 든 것", DK.files.filter((x) => x.in === f.id).length + "개"] : ["글자 수", (f.text || "").length + "자"]) : ["자리", "WHITE WS-02"];
@@ -360,7 +413,7 @@ function trashWin(quiet) { gridWin("trash", "휴지통", "trash", () => DK.files
 const iconMenu = (it) => { const ids = [...sel]; return [["열기", () => ids.map(byId).forEach(open1), { k: "Enter" }], null, ...(it.id === "trash" ? [["휴지통 비우기", emptyTrash, { ic: "trash" }]] : [["이름 바꾸기", () => rename(it.id), { k: "F2" }], ["삭제", () => remove(ids), { k: "Del" }]]), null, ["속성", () => propsWin(it)]]; };
 const deskMenu = (x, y) => [["새로 고침", () => { play(cellWave(), C.vol / 100); draw(); }, { k: "F5" }], ["아이콘 줄 맞추기", () => { DK.pos = {}; save(); draw(); }], null, ["새 폴더", () => newFile("dir", x, y), { ic: "folder" }], ["새 텍스트 문서", () => newFile("txt", x, y), { ic: "f_txt" }], null, ["키보드 소리", sound, { ic: "keyboard" }], ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }]];
 { let dg = null, lastHit = ["", 0];
-  dk.addEventListener("pointerdown", (e) => { if (e.target.closest("input") || (e.button && e.button !== 2)) return; closeRename(); const b = e.target.closest(".di"), r = dk.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, ctrl = e.ctrlKey || e.metaKey, id = b?.dataset.id;
+  dk.addEventListener("pointerdown", (e) => { if (e.target.closest("input") || (e.button && e.button !== 2)) return; closeRename(); const b = e.target.closest(".di"), r = dk.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, ctrl = e.ctrlKey || e.metaKey, id = b?.dataset.id; if (id === "ghostf") { if (e.pointerType !== "mouse") ghostOpen(); return; }
     if (e.button === 2) { if (b && !sel.has(id)) { sel.clear(); sel.add(id); } else if (!b) sel.clear(); return mark(); }
     if (b && (coarse.matches || (lastHit[0] === id && e.timeStamp - lastHit[1] < 450))) { lastHit = ["", 0]; sel.clear(); sel.add(id); mark(); return open1(byId(id)); } // 두 번 누르면 연다(휴대폰은 한 번)
     lastHit = [id || "", e.timeStamp];
@@ -382,9 +435,9 @@ const deskMenu = (x, y) => [["새로 고침", () => { play(cellWave(), C.vol / 1
   dk.addEventListener("contextmenu", (e) => { e.preventDefault(); const b = e.target.closest(".di"), r = dk.getBoundingClientRect(); menu(dk, b ? iconMenu(byId(b.dataset.id)) : deskMenu(e.clientX - r.left, e.clientY - r.top), false, [e.clientX, e.clientY]); }); }
 function deskKey(e) { // 아이콘을 골라 둔 동안의 글쇠: Enter 열기, Del 지우기, F2 이름 바꾸기. 바탕 화면만 보일 때는 F5 새로 고침, Ctrl+A 모두 고르기
   if (C.off || rn || !host.matches(".away,.win") || root.activeElement?.matches?.("textarea,input") || D.activeElement?.matches?.("input,textarea,select,[contenteditable]")) return; const away = host.classList.contains("away"), k = e.code;
-  if (away && k === "F5") { e.preventDefault(); play(cellWave(), C.vol / 100); return draw(); } if (away && k === "KeyA" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); Object.keys(shown).forEach((id) => sel.add(id)); return mark(); }
+  if (away && k === "F5") { e.preventDefault(); play(cellWave(), C.vol / 100); return draw(); } if (away && k === "KeyA" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); Object.keys(shown).forEach((id) => sel.add(id)); sel.add("ghostf"); gh.style.visibility = "visible"; return mark(); }
   if (!sel.size) return; const ids = [...sel];
-  if (k === "Enter" || k === "NumpadEnter") { e.preventDefault(); ids.map(byId).forEach(open1); } else if (k === "Delete") remove(ids); else if (k === "F2") { e.preventDefault(); rename(ids[0]); } else if (k === "Escape") { sel.clear(); mark(); }
+  if (k === "Enter" || k === "NumpadEnter") { e.preventDefault(); if (sel.has("ghostf")) { sel.clear(); mark(); return ghostOpen(); } ids.map(byId).forEach(open1); } else if (k === "Delete") remove(ids); else if (k === "F2") { e.preventDefault(); rename(ids[0]); } else if (k === "Escape") { sel.clear(); mark(); }
 }
 
 // 스크롤 막대(창 안에 그린다. 브라우저의 것은 감춘다)
@@ -405,7 +458,7 @@ function boot(again) { // 점검 → 아무 글쇠나 누르기를 기다림(그
   b.innerHTML = `<div class="post"><div class="hd"><div><h1>WHITE WS-02</h1>Power-On Self Test</div><div class="run">RUN</div></div><div class="lines"></div><div class="wait"></div></div><div class="keys"><span>Esc Skip</span><span>F8 Start without WHITE</span><span>아무 곳이나 누르면 켜집니다</span></div>
 <div class="load"><div class="id">${ic("display", true)}<div><h1>WHITE WS-02</h1>Engineering Workstation</div></div><div><div>Loading System ...</div><div class="pbar">${"<i></i>".repeat(18)}</div></div></div>`;
   root.append(b); const lines = b.querySelector(".lines"), T = [], at = (ms, fn) => T.push(setTimeout(fn, still ? 0 : ms)); let phase = 0;
-  const end = () => { T.forEach(clearTimeout); b.remove(); removeEventListener("keydown", onKey, true); };
+  const end = () => { T.forEach(clearTimeout); b.remove(); removeEventListener("keydown", onKey, true); if (!C.met) { C.met = 1; save(); setTimeout(() => { if (!C.off) term(); }, 500); } };
   const load = (loud) => { if (phase === 2) return; phase = 2; if (loud) ev("start"); b.querySelector(".load").style.display = "flex"; b.querySelectorAll(".pbar i").forEach((x, i) => at(60 + i * 75, () => x.classList.add("on"))); at(60 + 18 * 75 + 240, end); };
   const onKey = (e) => { if (e.code === "F8") { e.preventDefault(); end(); power(false); } else if (e.code === "Escape") end(); else if (!/^(Shift|Control|Alt|Meta)/.test(e.code)) load(true); };
   addEventListener("keydown", onKey, true); b.onclick = () => load(true);
@@ -413,7 +466,7 @@ function boot(again) { // 점검 → 아무 글쇠나 누르기를 기다림(그
   at(120 + L.length * 130, () => { if (phase) return; phase = 1; b.querySelector(".wait").innerHTML = `\n${again ? "WAIT" : "PRESS ANY KEY"} <i class="caret"></i>`; at(again ? 300 : 9000, () => load(again)); }); // 아무도 누르지 않으면 9초 뒤 소리 없이 넘어간다
 }
 let idleT = 0, sv = null;
-function idle() { if (sv) { sv.stop(); } clearTimeout(idleT); if (!C.off && !still) idleT = setTimeout(saver, 180000); }
+function idle() { if (sv) { sv.stop(); } clearTimeout(idleT); if (!C.off && !still) idleT = setTimeout(() => { bug("idle"); saver(); }, 180000); }
 function saver() {
   if (sv || C.off) return; closeMenu(); const e = el("div", "saver", `<i></i><p></p>`), sq = e.firstChild, born = performance.now(); root.append(e); ev("sleep");
   let x = Math.random() * (innerWidth - 64), y = Math.random() * (innerHeight - 64), vx = 1.4, vy = 1.1, raf = 0;
