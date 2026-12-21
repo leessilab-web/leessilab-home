@@ -173,14 +173,14 @@ function autoFull(e) { if (C.off || S.nofull || D.fullscreenElement || !D.fullsc
 const MENUS = {
   System: () => [["WHITE WS-02 정보", about, { ic: "info" }], null, ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }], ["화면 보호기", saver, { ic: "eye" }], ["다시 켜기", () => boot(true), { ic: "system" }], null, ["WHITE 벗기", () => power(false), { ic: "up" }]],
   Workstation: () => [...pageItems("w"), null, ...pageItems("l")],
-  Tools: () => [["메모장", note, { ic: "pencil" }], ["키보드 소리", sound, { ic: "keyboard" }], null, ["소리", () => { C.snd = !C.snd; save(); tray(); }, { ic: "speaker", on: C.snd }]],
+  Tools: () => [["메모장", note, { ic: "pencil" }], ["키보드 소리", sound, { ic: "keyboard" }], ["한 층 아래", layer, { ic: "display" }], null, ["소리", () => { C.snd = !C.snd; save(); tray(); }, { ic: "speaker", on: C.snd }]],
   Window: () => [["최소화", () => main("min")], [S.main === "max" ? "이전 크기로" : "최대화", () => main(S.main === "max" ? "win" : "max")], ["닫기", () => main("off")], null, ["바탕 화면", () => { for (const id in wins) wins[id].min(true); main("min"); }, { ic: "desk" }], null,
     [NAME, () => main(S.main === "win" ? "win" : "max"), { ic: cur[3], on: active === "main" }], ...Object.values(wins).map((w) => [w.title, () => w.show(), { ic: w.icon, on: active === w.id }])],
   Mode: () => [["워크스테이션", () => { }, { on: true }], ["흰 화면", () => power(false)]],
   Help: () => [["WHITE WS-02 정보", about, { ic: "info" }]],
 };
 for (const b of $$(".mt")) { b.onclick = () => menu(b, MENUS[b.dataset.m]()); b.onpointerenter = () => { if (openM && openM !== b && openM.classList.contains("mt")) menu(b, MENUS[b.dataset.m]()); }; }
-const program = () => [...PAGES.slice(0, 5).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }]), null, ...PAGES.slice(5).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }]), null, ["메모장", note, { ic: "pencil" }], ["키보드 소리", sound, { ic: "keyboard" }], ["화면 보호기", saver, { ic: "eye" }], ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }], null, ["WHITE WS-02 정보", about, { ic: "info" }], ["WHITE 벗기", () => power(false), { ic: "up" }]];
+const program = () => [...PAGES.slice(0, 5).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }]), null, ...PAGES.slice(5).map((p) => [p[2], () => go(p), { ic: p[3], on: p === cur }]), null, ["메모장", note, { ic: "pencil" }], ["키보드 소리", sound, { ic: "keyboard" }], ["한 층 아래", layer, { ic: "display" }], ["화면 보호기", saver, { ic: "eye" }], ["전체 화면", full, { ic: "display", on: !!D.fullscreenElement }], null, ["WHITE WS-02 정보", about, { ic: "info" }], ["WHITE 벗기", () => power(false), { ic: "up" }]];
 $(".pg").onclick = () => menu($(".pg"), program(), true);
 $(".brand").onclick = () => menu($(".brand"), coarse.matches ? program() : MENUS.System());
 
@@ -224,7 +224,24 @@ function sound(quiet) {
   }, quiet === true);
 }
 function about(quiet) { win("about", "WHITE WS-02 정보", "info", 340, 214, (b) => { b.classList.add("about"); b.innerHTML = `<h1>WHITE WS-02</h1><div>Engineering Workstation / WHITE TYPE 02</div><div class="bar"></div><p>이 화면은 브라우저 안에만 그려집니다. PC 에는 아무것도 남지 않습니다.</p><div>이씨연구실 LEESSI LAB</div>`; }, quiet === true); }
-const OPEN = { note, sound, about, trash: (q) => trashWin(q) };
+// 한 층 아래: 지금 화면을 작게 그린 것 안에 같은 화면이 다시 들어 있다. 내려갈 때마다 점이 반으로 줄고, 여덟 층 아래는 점 하나(0 또는 1)다
+function layer(quiet) { win("layer", "한 층 아래", "display", 380, 318, (b) => {
+  const W = 352, Hh = 220, MAX = 8, cv = el("canvas"), g = cv.getContext("2d"), src = el("canvas"), sg = src.getContext("2d"), lo = el("canvas"), lg = lo.getContext("2d", { willReadFrequently: true }), st = el("div"), row = el("div"), upb = el("button", "btn r", "위로"), dn = el("button", "btn r", "아래로");
+  let L = 0, bit = 0; cv.width = src.width = W; cv.height = src.height = Hh; cv.style.cssText = "width:352px;max-width:100%;height:auto;aspect-ratio:352/220;display:block;margin:0 auto;image-rendering:pixelated;cursor:inherit"; cv.setAttribute("role", "img");
+  st.style.cssText = "padding:8px 0 6px;white-space:pre"; row.style.cssText = "display:flex;gap:6px;justify-content:flex-end"; row.append(upb, dn); b.append(cv, st, row);
+  const scr = (x, y, w, h) => { if (w < 2) return; const t = Math.max(1, h * .031), k = Math.max(1, h * .042), u = Math.max(1, w * .03); sg.fillStyle = "#3D4E66"; sg.fillRect(x, y, w, h); sg.fillStyle = "#C1BDBA"; sg.fillRect(x, y, w, t); sg.fillRect(x, y + h - k, w, k);
+    sg.fillStyle = "#E6E3DF"; for (let i = 0; i < 4; i++) sg.fillRect(x + w * .04, y + t + h * (.07 + i * .14), u, u);
+    const wx = x + w * .14, wy = y + t + (h - t - k) * .1, ww = w * .72, wh = (h - t - k) * .8, c = Math.max(1, wh * .06), iw = ww * .8, ih = iw * Hh / W; sg.fillStyle = "#303D52"; sg.fillRect(wx, wy, ww, c); sg.fillStyle = "#DAD9D5"; sg.fillRect(wx, wy + c, ww, wh - c);
+    scr(wx + (ww - iw) / 2, wy + c + (wh - c - ih) / 2, iw, ih); };
+  scr(0, 0, W, Hh);
+  const paint = () => { const n = Math.max(1, Math.round(W / 2 ** L)), m = Math.max(1, Math.round(Hh / 2 ** L)), q = [0, 0, 0, 16, 6, 4, 3, 2, 2][L];
+    if (L === MAX) { g.fillStyle = bit ? "#E6E3DF" : "#1B1B1C"; g.fillRect(0, 0, W, Hh); }
+    else { lo.width = n; lo.height = m; lg.imageSmoothingEnabled = true; lg.drawImage(src, 0, 0, n, m); if (q) { const d = lg.getImageData(0, 0, n, m), a = d.data; for (let i = 0; i < a.length; i++) if (i % 4 < 3) a[i] = Math.round(a[i] / 255 * (q - 1)) / (q - 1) * 255; lg.putImageData(d, 0, 0); } g.imageSmoothingEnabled = false; g.drawImage(lo, 0, 0, W, Hh); }
+    st.textContent = `${L ? L + "층 아래" : "지금 층"}  ·  ${n} x ${m}${L === MAX ? "  ·  1 bit  ·  " + bit : ""}`; cv.setAttribute("aria-label", st.textContent); dn.disabled = L === MAX; dn.style.opacity = L === MAX ? .45 : 1; };
+  const down = () => { if (L === MAX) { bit ^= 1; keyDown("Space"); setTimeout(() => keyUp("Space"), 60); } else { L++; if (L === MAX) bit = Math.random() < .5 ? 1 : 0; play(cellWave(), C.vol / 100); } paint(); };
+  dn.onclick = cv.onclick = down; upb.onclick = () => { if (!L) return alertWin("이 위는 여기서 볼 수 없습니다."); L--; play(cellWave(), C.vol / 100); paint(); }; paint(); }, quiet === true); }
+addEventListener("ws:see", () => play(cellWave(), C.vol / 100 * .5));
+const OPEN = { note, sound, about, layer, trash: (q) => trashWin(q) };
 
 // 작업 표시줄, 바탕 화면
 function tasks() {
@@ -259,7 +276,7 @@ function applyBox() {
 // 만든 폴더와 글 문서, 아이콘 자리는 이 브라우저(localStorage)에만 남는다
 const CW = 92, CH = 78, MX = 8, MY = 14, dk = $(".desk"), band = el("div", "band"), sel = new Set(), views = {}; dk.append(band);
 const DK = C.desk ||= { pos: {}, files: [], n: 0 }, esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const BUILT = [...PAGES.map((p, i) => ({ id: "p" + i, t: p[2], ic: p[3], page: p })), { id: "note", t: "메모장", ic: "pencil" }, { id: "sound", t: "키보드 소리", ic: "keyboard" }, { id: "trash", t: "휴지통", ic: "trash" }];
+const BUILT = [...PAGES.map((p, i) => ({ id: "p" + i, t: p[2], ic: p[3], page: p })), { id: "note", t: "메모장", ic: "pencil" }, { id: "sound", t: "키보드 소리", ic: "keyboard" }, { id: "layer", t: "한 층 아래", ic: "display" }, { id: "trash", t: "휴지통", ic: "trash" }];
 const fileOf = (id) => DK.files.find((f) => f.id === id), fileIc = (f) => f.kind === "dir" ? "folder" : "f_txt", asItem = (f) => ({ id: f.id, t: f.t, ic: fileIc(f), file: f });
 const items = () => [...BUILT.map((b) => b.id === "trash" && DK.files.some((f) => f.in === "trash") ? { ...b, ic: "trash_full" } : b), ...DK.files.filter((f) => !f.in).map(asItem)];
 const byId = (id) => items().find((x) => x.id === id), node = (id) => dk.querySelector(`.di[data-id="${id}"]`), mark = () => dk.querySelectorAll(".di").forEach((x) => x.classList.toggle("on", sel.has(x.dataset.id)));
@@ -276,7 +293,7 @@ function draw() { // 정해 둔 자리에 앉히고, 자리가 없거나 화면 
 const refresh = () => { draw(); for (const id in views) if (wins[id]) views[id](); else delete views[id]; };
 function open1(it) {
   if (!it) return; if (it.page) return it.page === cur ? main(S.main === "min" || S.main === "off" ? (S.wasWin ? "win" : "max") : S.main) : go(it.page);
-  if (it.id === "note") return note(); if (it.id === "sound") return sound(); if (it.id === "trash") return trashWin(); const f = it.file || it; (f.kind === "dir" ? dirWin : fileWin)(f);
+  if (it.id === "note") return note(); if (it.id === "sound") return sound(); if (it.id === "layer") return layer(); if (it.id === "trash") return trashWin(); const f = it.file || it; (f.kind === "dir" ? dirWin : fileWin)(f);
 }
 function alertWin(msg) { wins.alert?.close(true); ev("error"); win("alert", "WHITE WS-02", "warning", 320, 140, (b, me) => { b.innerHTML = `<div class="msg">${ic("warning", true)}<span>${msg}</span></div>`; const ok = el("button", "btn r", "확인"); ok.onclick = () => me.close(); b.append(ok); }, true); }
 function propsWin(it) { wins.prop?.close(true); const f = it.file, kind = it.page ? "바로 가기" : f ? (f.kind === "dir" ? "폴더" : "글 문서") : "프로그램", more = it.page ? ["주소", SITE[it.page[0]][1] + it.page[1]] : f ? (f.kind === "dir" ? ["안에 든 것", DK.files.filter((x) => x.in === f.id).length + "개"] : ["글자 수", (f.text || "").length + "자"]) : ["자리", "WHITE WS-02"];
@@ -344,7 +361,7 @@ new ResizeObserver(bar).observe(D.body);
 // 켜는 화면(이 탭에서 한 번), 화면 보호기
 function boot(again) { // 점검 → 아무 글쇠나 누르기를 기다림(그 손짓으로 전체 화면과 켜는 소리가 허락된다) → 불러오기. again: 메뉴에서 다시 켤 때는 기다리지 않는다
   if ($(".boot")) return; S.boot = 1; save();
-  const d = new Date(), b = el("div", "boot"), L = [["SCREEN", `${innerWidth} x ${innerHeight}`], ["CLOCK", `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}  ${p2(d.getHours())}:${p2(d.getMinutes())}`], ["SOUND", `${KINDS.length} KEYBOARDS`], ["FONT", "MONOPLEX KR"], ["LINK", SITE[HERE][1]]];
+  const d = new Date(), b = el("div", "boot"), L = [["SCREEN", `${innerWidth} x ${innerHeight}`], ["CLOCK", `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}  ${p2(d.getHours())}:${p2(d.getMinutes())}`], ["SOUND", `${KINDS.length} KEYBOARDS`], ["FONT", "MONOPLEX KR"], ["LINK", SITE[HERE][1]], ["LAYER", "UNKNOWN"]];
   b.innerHTML = `<div class="post"><div class="hd"><div><h1>WHITE WS-02</h1>Power-On Self Test</div><div class="run">RUN</div></div><div class="lines"></div><div class="wait"></div></div><div class="keys"><span>Esc Skip</span><span>F8 Start without WHITE</span><span>아무 곳이나 누르면 켜집니다</span></div>
 <div class="load"><div class="id">${ic("display", true)}<div><h1>WHITE WS-02</h1>Engineering Workstation</div></div><div><div>Loading System ...</div><div class="pbar">${"<i></i>".repeat(18)}</div></div></div>`;
   root.append(b); const lines = b.querySelector(".lines"), T = [], at = (ms, fn) => T.push(setTimeout(fn, still ? 0 : ms)); let phase = 0;
