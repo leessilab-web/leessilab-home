@@ -37,7 +37,7 @@ const page = (path, title, desc, body, { hide } = {}) => {
 <meta name="naver-site-verification" content="ed1883bafda49ec1aa89f8574a900bd857cddfed">
 <title>${title}</title><meta name="description" content="${desc}">${path === "/404.html" || hide ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${path}">`}
 <meta property="og:type" content="website"><meta property="og:site_name" content="${INFO.name}"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:url" content="${SITE}${path}"><meta property="og:image" content="${SITE}/assets/og-lab.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/studio/icon.png" type="image/png"><noscript><style>.fade{opacity:1}</style></noscript><link rel="stylesheet" href="/assets/fonts/pretendard.css"><link rel="stylesheet" href="/assets/studio.css?${ver}"></head>
+<link rel="icon" href="/assets/studio/icon.png" type="image/png"><noscript><style>.fade{opacity:1}</style></noscript><link rel="stylesheet" href="/assets/fonts/noto.css"><link rel="stylesheet" href="/assets/studio.css?${ver}"></head>
 <body><header><a class="name" href="/">${INFO.name}</a><nav aria-label="메뉴">${nav}</nav></header>
 <main>${body}</main>
 <footer><p class="who">${INFO.name} ${INFO.en}</p><p class="biz">대표 ${INFO.ceo} · 사업자등록번호 ${INFO.bizNo}<br>통신판매업신고 ${INFO.mailOrderNo} <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener"><u>사업자정보 확인</u></a><br>${INFO.address}<br>${INFO.tel} · ${INFO.email} · 개인정보 보호책임자 ${INFO.privacyOfficer}</p><p class="law"><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a></p></footer>
@@ -71,7 +71,7 @@ writeFileSync(join(ROOT, "index.html"), `<!doctype html>
 <meta name="naver-site-verification" content="ed1883bafda49ec1aa89f8574a900bd857cddfed">
 <title>${LAB_TITLE}</title><meta name="description" content="${LAB_DESC}"><link rel="canonical" href="${SITE}/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="${INFO.name}"><meta property="og:title" content="${LAB_TITLE}"><meta property="og:description" content="${LAB_DESC}"><meta property="og:url" content="${SITE}/"><meta property="og:image" content="${SITE}/assets/og-lab.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/studio/icon.png" type="image/png"><link rel="stylesheet" href="/assets/fonts/pretendard.css"><link rel="stylesheet" href="/assets/lab.css?${ver}"></head>
+<link rel="icon" href="/assets/studio/icon.png" type="image/png"><link rel="stylesheet" href="/assets/fonts/noto.css"><link rel="stylesheet" href="/assets/lab.css?${ver}"></head>
 <body><header><a class="name" href="/">${INFO.name}</a><nav aria-label="메뉴">${NAV.map(([u, t]) => `<a href="${u}">${t}</a>`).join("")}</nav></header>
 <main>${labHome}</main>
 <script type="module" src="/assets/lab.js?${ver}"></script></body></html>\n`); console.log("/");

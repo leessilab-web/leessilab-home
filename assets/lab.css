@@ -1,7 +1,7 @@
 /* 홈(AI 실험연구실). 흰 자리(white.leessilab.com)와 같은 모양: 흰 바탕, 가는 검은 선, 작은 회색 글, 빨간 점 하나. 글은 tools/studio.mjs, 움직임은 lab.js */
 :root{--ink:#111;--mid:#555;--dim:#767676;--red:#e5382a;--pad:8vw}
 *{box-sizing:border-box}[hidden]{display:none!important}
-html{background:#fff;color:var(--ink);font:400 15px/1.75 Pretendard,sans-serif;-webkit-text-size-adjust:100%;transition:filter 2.6s}
+html{background:#fff;color:var(--ink);font:400 15px/1.75 'Noto Sans KR',sans-serif;-webkit-text-size-adjust:100%;transition:filter 2.6s}
 html.night{filter:invert(1) hue-rotate(180deg)} /* 공이 문 안으로 들어가면 흰 자리의 밤처럼 뒤집힌다 */
 body{margin:0;word-break:keep-all;overflow-x:hidden}
 a{color:inherit;text-decoration:none}button{all:unset;cursor:pointer}
