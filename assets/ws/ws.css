@@ -1,0 +1,34 @@
+/* WHITE WS-02 를 사이트 안에 그릴 때 쪽이 비켜 줄 자리와 색. 막대·창·메뉴는 ws.js 가 그린다. html.ws 일 때만 먹는다(끄면 원래 사이트) */
+@font-face{font-family:"WS02 M";src:url(ws02-m.woff2) format("woff2");font-display:block}
+@font-face{font-family:"WS02 T";src:url(ws02-t.woff2) format("woff2");font-display:block}
+html.ws{--ws-top:28px;--ws-task:calc(38px + env(safe-area-inset-bottom,0px));--ws-cap:27px;--ws-sb:16px;--ws-mx:0px;--ws-my:0px;--ws-bd:0px;
+--wst:calc(var(--ws-top) + var(--ws-my) + var(--ws-cap));--wsb:calc(var(--ws-task) + var(--ws-my) + var(--ws-bd));--wsl:calc(var(--ws-mx) + var(--ws-bd));--wsr:calc(var(--ws-mx) + var(--ws-bd) + var(--ws-sb));
+--red:#334462;box-sizing:border-box;padding:var(--wst) var(--wsr) var(--wsb) var(--wsl)!important;scrollbar-width:none;scroll-padding-top:var(--wst);cursor:url(c_arrow-32.png) 1 1,auto}
+html.ws.ws-win{--ws-mx:5vw;--ws-my:4vh;--ws-bd:1px}
+@media(pointer:coarse),(max-width:560px){html.ws,html.ws.ws-win{--ws-cap:0px;--ws-sb:0px;--ws-mx:0px;--ws-my:0px;--ws-bd:0px}}
+html.ws::-webkit-scrollbar{display:none}
+html.ws body{min-height:calc(100vh - var(--wst) - var(--wsb))}
+/* ws.js 가 오기 전에도 막대 자리와 색유리가 먼저 보인다 */
+html.ws::before,html.ws::after{content:"";position:fixed;left:0;right:0;background:#C1BDBA;z-index:2147482990}
+html.ws::before{top:0;height:var(--ws-top);border-bottom:1px solid #45433F}html.ws::after{bottom:0;height:var(--ws-task);border-top:1px solid #45433F}
+html.ws body::after{content:"";position:fixed;inset:0;background:rgba(30,24,0,.165);pointer-events:none;z-index:2147482980}
+/* 색유리(PC 의 WHITE 와 같은 값) 아래에서 흰색은 종이색이 된다. 사진·영상은 유리만큼 밝혀 원래 색에 가깝게 */
+html.ws :is(img,video,model-viewer,iframe){filter:brightness(1.197)}
+html.ws *,html.ws *::before,html.ws *::after{border-radius:0!important}
+html.ws ::selection{background:#ffa362;color:#1b1b1c}
+html.ws ::-webkit-scrollbar{width:16px;height:16px}
+html.ws ::-webkit-scrollbar-track,html.ws ::-webkit-scrollbar-corner{background:#d6d3ce;box-shadow:inset 1px 0 #a5a09a}
+html.ws ::-webkit-scrollbar-thumb{background:#e8e4e2;border:1px solid;border-color:#fff #4d4b46 #4d4b46 #fff;box-shadow:inset -1px -1px #a5a09a}
+/* 화면에 붙어 있던 것들은 창 안으로 */
+html.ws :is(#sky,#door,#view,.tube){inset:var(--wst) var(--wsr) var(--wsb) var(--wsl)!important}
+html.ws :is(body>footer,#human){left:var(--wsl);right:var(--wsr);bottom:var(--wsb)}
+html.ws body>header{top:var(--wst);left:var(--wsl);right:var(--wsr)}
+html.ws.js .view{top:var(--wst);height:calc(100vh - var(--wst) - var(--wsb));height:calc(100svh - var(--wst) - var(--wsb))}
+/* 마우스 포인터 */
+html.ws :is(a,button,summary,select,label,[role=button],input[type=button],input[type=submit],input[type=checkbox],input[type=radio],input[type=range]),html.ws [data-wsc=hand]{cursor:url(c_hand-32.png) 12 3,pointer!important}
+html.ws :is(p,h1,h2,h3,h4,h5,h6,li,blockquote,pre,dd,dt,td,th,figcaption):not(a *,button *,[role=button] *,label *,summary *){cursor:url(c_ibeam-32.png) 16 16,text}
+html.ws :is(input:not([type]),input[type=text],input[type=email],input[type=search],input[type=tel],input[type=number],input[type=url],input[type=password],textarea,[contenteditable]),html.ws [data-wsc=ibeam]{cursor:url(c_ibeam-32.png) 16 16,text!important}
+html.ws [data-wsc=all]{cursor:url(c_all-32.png) 16 16,move!important}
+/* 홈 끝의 밤(화면 뒤집기): html 을 통째로 뒤집으면 막대까지 뒤집히므로 창 안쪽만 뒤집는다 */
+html.ws.night{filter:none}
+html.ws.night body::before{content:"";position:fixed;inset:var(--wst) var(--wsr) var(--wsb) var(--wsl);-webkit-backdrop-filter:invert(1) hue-rotate(180deg);backdrop-filter:invert(1) hue-rotate(180deg);pointer-events:none;z-index:2147482970}
