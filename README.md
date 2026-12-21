@@ -13,3 +13,5 @@
 - 소리: `assets/sound.js`(계산), `assets/listen.js`(누르고 듣는 자리)
 - `main` 가지에 올리는 순간 실제 홈페이지가 바뀐다. 개편 전 모습은 꼬리표 `before-studio`
 - 약관 시행일(`LAW_DATE`)과 주문 서버의 `OPEN_FROM` 은 같은 날로 맞춘다
+
+- 2026-12-21: 워크스테이션 화면(`assets/ws/`, 원본은 white-play/site/ws, 설명은 white-play/README.md)과 사업자 정보(연구실 쪽 `#biz` 칸, 바닥글의 무역업고유번호, 머리의 JSON-LD, `/llms.txt`)를 넣음. 값은 `tools/studio.mjs` 의 INFO 한 곳에서 고친다(사업자등록증 2026-12-21 수원세무서 정정 발급 기준).

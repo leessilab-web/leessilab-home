@@ -22,13 +22,14 @@ const ev = (key, k = 1) => play(eventWave(EVENTS.findIndex((e) => e.key === key)
 const key = (vk, down) => play(keyWave(C.kind, vk, down), C.keyvol / 100 * (.86 + Math.random() * .14));
 const vkOf = (e) => { const c = e.code || ""; return c === "Space" ? VK.SPACE : c.endsWith("Enter") ? VK.ENTER : c === "Backspace" ? VK.BACK : c.startsWith("Shift") ? VK.SHIFT : c === "Tab" ? VK.TAB : c === "CapsLock" ? VK.CAPS : /^Key[A-Z]$/.test(c) ? c.charCodeAt(3) : /^Digit\d$/.test(c) ? c.charCodeAt(5) : 256 + [...c].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) & 255, 7); };
 const held = new Set(); let keyAt = 0;
-addEventListener("keydown", (e) => {
-  unlocked = true; idle(); const k = e.code; if (!k) return; keyAt = performance.now(); if (held.has(k)) return; held.add(k); // 누르고 있으면 되풀이해서 온다: 처음 한 번만
-  if (C.keys) key(vkOf(e), true);
-  if (k === "KeyS" && (e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey) ev("save");
-  if (k === "Escape") closeMenu();
-}, true);
-addEventListener("keyup", (e) => { if (!held.delete(e.code)) return; if (C.keys && C.up) key(vkOf(e), false); }, true);
+const keyDown = (code, saving) => { unlocked = true; idle(); if (!code) return; keyAt = performance.now(); if (held.has(code)) return; held.add(code); if (C.keys) key(vkOf({ code }), true); if (code === "KeyS" && saving) ev("save"); }; // 누르고 있으면 되풀이해서 온다: 처음 한 번만
+const keyUp = (code) => { if (held.delete(code) && C.keys && C.up) key(vkOf({ code }), false); };
+addEventListener("keydown", (e) => { keyDown(e.code, (e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey); if (e.code === "Escape") closeMenu(); }, true);
+addEventListener("keyup", (e) => keyUp(e.code), true);
+// AI 가 올린 화면 조각(모래 상자 iframe) 안의 손짓은 여기까지 오지 않는다: 조각에 든 in.js 가 알려 주면 같은 소리를 낸다
+const frames = () => [...D.querySelectorAll("iframe")].map((f) => f.contentWindow), tell = (w) => { try { w.postMessage({ ws02: 1, on: !C.off }, "*"); } catch { } };
+addEventListener("message", (e) => { const d = e.data; if (!d || d.ws02 !== 1 || !frames().includes(e.source)) return;
+  if (d.t === "hi") tell(e.source); else if (d.t === "kd") keyDown(String(d.code).slice(0, 24), !!d.save); else if (d.t === "ku") keyUp(String(d.code).slice(0, 24)); else if (d.t === "pd") down(+d.x || 0, +d.y || 0); else if (d.t === "pm") move(+d.x || 0, +d.y || 0); else if (d.t === "pu") up(); });
 addEventListener("input", (e) => { if (performance.now() - keyAt > 120 && C.keys) { const ch = (e.data || "").slice(-1); key(ch === " " ? VK.SPACE : e.inputType === "deleteContentBackward" ? VK.BACK : e.inputType === "insertLineBreak" ? VK.ENTER : (ch.charCodeAt(0) || 65) & 255, true); } }, true); // 휴대폰 자판은 글쇠를 알려 주지 않는다: 글자가 들어올 때 소리 낸다
 addEventListener("blur", () => { held.clear(); pd = false; });
 // 누르기와 끌기: 14px 마다 톱니 한 칸, 놓으면 걸쇠
@@ -51,7 +52,7 @@ addEventListener("mouseover", (e) => { const t = e.target; if (C.off || !(t inst
 const SITE = { w: ["https://white.leessilab.com", "white.leessilab.com", "흰 자리"], l: ["https://www.leessilab.com", "www.leessilab.com", "이씨연구실"] };
 const PAGES = [["w", "/", "흰 자리", "home"], ["w", "/report", "인간보고서", "book"], ["w", "/talk", "토론", "chat"], ["w", "/magazine", "월간지", "document"], ["w", "/gate", "문", "lock"],
   ["l", "/", "이씨연구실", "globe"], ["l", "/projects/", "프로젝트", "folder"], ["l", "/lab/", "연구실", "cube"], ["l", "/contact/", "문의", "mail"]];
-const MORE = { w: { "/read": "읽는 곳", "/ai": "AI가 하는 일", "/ask": "묻고 답하기", "/draw": "그림 맞히기" }, l: { "/terms/": "이용약관", "/privacy/": "개인정보처리방침" } };
+const MORE = { w: { "/read": "읽는 곳", "/ai": "AI가 하는 일", "/ask": "묻고 답하기", "/draw": "그림 맞히기", "/tee": "월간지 주문" }, l: { "/terms/": "이용약관", "/privacy/": "개인정보처리방침" } };
 const path = (location.pathname.replace(/^\/play(?=\/)/, "").replace(/(index)?\.html$/, "") || "/");
 const hit = (p) => p === "/" ? path === "/" : path === p || path.startsWith(p.replace(/\/$/, "") + "/") || path === p.replace(/\/$/, "");
 const cur = PAGES.find(([s, p]) => s === HERE && hit(p)) || Object.entries(MORE[HERE]).filter(([p]) => hit(p)).map(([p, n]) => [HERE, p, n, "document"])[0] || [HERE, path, SITE[HERE][2], "document"];
@@ -266,7 +267,7 @@ function saver() {
 }
 
 // 켜고 끄기
-function power(on) { C.off = !on; save(); closeMenu(); host.classList.toggle("off", !on); H.classList.toggle("ws", on); if (on) { main(null, true); idle(); ev("ready"); } else { H.classList.remove("ws-win"); clearTimeout(idleT); } }
+function power(on) { C.off = !on; save(); closeMenu(); frames().forEach(tell); host.classList.toggle("off", !on); H.classList.toggle("ws", on); if (on) { main(null, true); idle(); ev("ready"); } else { H.classList.remove("ws-win"); clearTimeout(idleT); } }
 $(".back").onclick = () => { unlocked = true; power(true); };
 D.addEventListener("fullscreenchange", () => closeMenu());
 
