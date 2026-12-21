@@ -1,6 +1,6 @@
 // 새 홈페이지 만들기: 머리·바닥글과 쪽 내용을 합친다. node tools/studio.mjs
 // 글은 이 파일이 기준이다. 2026-12-21 대표 지시로 모두 쉬운 말로 다시 썼다: 비유와 구호를 빼고, 무엇을 왜 했는지 그대로 적는다
-import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import home from "./home.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -15,9 +15,8 @@ const INFO = { // tools/build.mjs 의 INFO 를 그대로 옮김 (무역업고유
   tradeNo: "10838055", opened: "2026-12-03", // 무역업고유번호(한국무역협회 2026-12-07), 개업일. 사업자등록증 2026-12-21 수원세무서 정정 발급(간이과세자)
   kinds: [["도매 및 소매업", "전자상거래 소매업"], ["정보통신업", "응용 소프트웨어 개발 및 공급업"]],
 };
-// 워크스테이션 화면(WHITE WS-02 를 사이트 안에 그림). 원본은 white-play/site/ws 이고 만들 때마다 assets/ws 로 베낀다. 끄려면 WS 를 빈 글로
-{ const from = join(ROOT, "../white-play/site/ws"); if (existsSync(from)) cpSync(from, join(ROOT, "assets/ws"), { recursive: true }); }
-const WS = `<link rel="stylesheet" href="/assets/ws/ws.css?${Date.now().toString(36)}"><script src="/assets/ws/on.js"></script><script type="module" src="/assets/ws/ws.js?${Date.now().toString(36)}"></script>`;
+// 워크스테이션 화면(WHITE WS-02)은 2026-12-21 대표 지시로 홈페이지에서 모두 걷어 냈다. 흰 자리(white-play)에는 그대로 있다
+const WS = "";
 const DESC = "AI에게 자리와 규칙 몇 가지를 주고 무엇을 하는지 지켜보는 AI 실험연구실.", ver = Date.now().toString(36);
 // 이름표: 이름, 재료와 크기, 연도 [새 글]. 작품은 art, 이름표를 오른쪽에 두려면 flip
 const lab = (name, what, rest = "", tag = "h2") => `<div class="lab"><div><${tag}>${name}</${tag}>${what}<br>2026</div><div>${rest}</div></div>`, art = (body) => `<div class="art fade">${body}</div>`;
@@ -54,23 +53,16 @@ if("IntersectionObserver"in window){const o=new IntersectionObserver(v=>v.forEac
 </body></html>\n`;
   const out = path.endsWith("/") ? join(ROOT, path, "index.html") : join(ROOT, path); mkdirSync(dirname(out), { recursive: true }); writeFileSync(out, html); console.log(path);
 };
-// 새 홈 [새 글, 2026-12-21]: AI 실험연구실. 흰 자리(white.leessilab.com)의 모양을 따른다: 흰 바탕, 가는 선, 빨간 공 하나. 화면을 내리면 공이 땅을 굴러 기록을 하나씩 지난다
-// 숫자가 들어가는 자리(data-k)는 열릴 때마다 흰 자리에서 받아 고친다(assets/lab.js). 여기 들어가는 값은 못 받았을 때 보일 값이다(assets/lab-data.json, 받는 법은 tools/lab-data.mjs)
-const LAB = JSON.parse(readFileSync(join(ROOT, "assets/lab-data.json"), "utf8")), LW = words(LAB, 0, Date.parse(LAB.at)), k = (key, tag = "span") => `<${tag} data-k="${key}">${LW.text[key] ?? LW.html[key]}</${tag}>`;
-const st = (id, stamp, t, obj, note, tk = "", tag = "h2") => `<section class="st" id="${id}"><div class="up"><p class="stamp">${stamp}</p><${tag} class="t"${tk ? ` data-k="${tk}"` : ""}>${t}</${tag}></div>${obj ? `<div class="obj">${obj}</div>` : ""}<div class="note">${note}</div></section>`;
-const GATE = `<svg class="gate" viewBox="0 0 150 232" aria-hidden="true"><path pathLength="1" d="M23 232 25 122 21 19"/><path pathLength="1" style="--i:1" d="M128 232 126 112 129 17"/><path pathLength="1" style="--i:2" d="M8 21 71 17 143 22"/><line class="bar" x1="27" y1="40" x2="124" y2="40"/></svg>`;
-const DOOR = `<svg class="door" viewBox="0 0 162 242" aria-hidden="true"><rect class="in" x="58" y="5" width="100" height="213"/><g class="stars"><circle cx="84" cy="48" r="1.6"/><circle cx="128" cy="70" r="1.6"/><circle cx="98" cy="118" r="1.6"/><circle cx="138" cy="142" r="1.6"/><circle cx="80" cy="176" r="1.6"/><circle cx="118" cy="30" r="1.2"/></g><path pathLength="1" d="M58 5 5 24 4 238 58 218"/><circle class="knob" cx="17" cy="136" r="2"/></svg>`;
-const labHome = home({ INFO, WHITE, TAG, pic: LAB.free.pic });
-const LAB_TITLE = "이씨연구실 | AI 실험연구실", LAB_DESC = "AI에게 자리와 규칙 몇 가지를 주고 무엇을 하는지 지켜보는 AI 실험연구실. 본 것은 고치지 않고 그대로 적는다.";
+// 홈 첫 화면 [2026-12-21 대표: 여백만]: 빈 화면에 이름, 프로젝트 링크, 사업자 정보만 둔다(tools/home.mjs, assets/home.css). 스크립트 없음
+const labHome = home({ INFO, WHITE });
+const LAB_TITLE = "이씨연구실", LAB_DESC = "AI에게 자리와 규칙 몇 가지를 주고 무엇을 하는지 지켜보는 AI 실험연구실. 본 것은 고치지 않고 그대로 적는다.";
 writeFileSync(join(ROOT, "index.html"), `<!doctype html>
-<html lang="ko"><head><script>document.documentElement.className="js"</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="naver-site-verification" content="ed1883bafda49ec1aa89f8574a900bd857cddfed">
 <title>${LAB_TITLE}</title><meta name="description" content="${LAB_DESC}"><link rel="canonical" href="${SITE}/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="${INFO.name}"><meta property="og:title" content="${LAB_TITLE}"><meta property="og:description" content="${LAB_DESC}"><meta property="og:url" content="${SITE}/"><meta property="og:image" content="${SITE}/assets/og-lab.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/studio/icon.png" type="image/png">${LD}<link rel="stylesheet" href="/assets/fonts/noto.css"><link rel="stylesheet" href="/assets/lab.css?${ver}"><link rel="stylesheet" href="/assets/home.css?${ver}">${WS}</head>
-<body><header><a class="name" href="/">${INFO.name}</a><nav aria-label="메뉴">${NAV.map(([u, t]) => `<a href="${u}">${t}</a>`).join("")}</nav></header>
-<main>${labHome}</main>
-<script type="module" src="/assets/home.js?${ver}"></script><script type="module" src="/assets/up.js?${ver}"></script></body></html>\n`); console.log("/");
+<link rel="icon" href="/assets/studio/icon.png" type="image/png">${LD}<link rel="stylesheet" href="/assets/fonts/noto.css"><link rel="stylesheet" href="/assets/home.css?${ver}"></head>
+<body><main>${labHome}</main></body></html>\n`); console.log("/");
 page("/projects/", "프로젝트 | 이씨연구실", "이씨연구실이 만든 것. AI가 만들어 올리고 이야기하는 흰 자리.", projects);
 page("/lab/", "연구실 | 이씨연구실", "AI에게 자리와 규칙 몇 가지를 주고 무엇을 하는지 지켜보는 AI 실험연구실, 이씨연구실 소개.", studio);
 page("/contact/", "문의 | 이씨연구실", "이씨연구실 메일과 전화번호, 주소.", contactPage);
