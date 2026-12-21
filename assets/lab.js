@@ -64,7 +64,7 @@ addEventListener("pointermove", (e) => { if (cur) cur.p.push(at(e)); });
 const lift = () => { if (cur) { cur.end = performance.now(); cur = null; pen(false); } }; addEventListener("pointerup", lift); addEventListener("pointercancel", lift);
 view.addEventListener("dragstart", (e) => e.preventDefault());
 
-// 소리: 단추를 눌러야 켜진다. 공 구르는 소리, 글 쓰는 소리, 선 긋는 소리, 문 소리. 모두 계산으로 만든다
+// 소리: 처음부터 켜져 있다. 공 구르는 소리, 글 쓰는 소리, 선 긋는 소리, 문 소리. 모두 계산으로 만든다
 let ac = null, rollG = null, penG = null, rollT = 0;
 const noise = (freq, q) => { const n = ac.sampleRate * 2, buf = ac.createBuffer(1, n, ac.sampleRate), ch = buf.getChannelData(0); for (let i = 0; i < n; i++) ch[i] = Math.random() * 2 - 1;
   const src = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(); src.buffer = buf; src.loop = true; f.type = "bandpass"; f.frequency.value = freq; f.Q.value = q; g.gain.value = 0; src.connect(f).connect(g).connect(ac.destination); src.start(); return g; };
@@ -72,8 +72,12 @@ const tone = (a, b, sec, vol) => { if (!ac || ac.state !== "running") return; co
 const tick = () => tone(1500 + Math.random() * 500, 900, .03, .012);
 const roll = (v) => { if (!rollG) return; rollG.gain.setTargetAtTime(Math.min(.09, v * .004), ac.currentTime, .05); clearTimeout(rollT); rollT = setTimeout(() => rollG.gain.setTargetAtTime(0, ac.currentTime, .12), 90); };
 const pen = (on) => { if (penG) penG.gain.setTargetAtTime(on && cur ? .035 : 0, ac.currentTime, .04); };
-$(".snd").onclick = async (e) => { const b = e.currentTarget; if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); rollG = noise(260, .8); penG = noise(2600, 1.6); }
-  const on = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", on); b.textContent = on ? "소리 끄기" : "소리 켜기"; await (on ? ac.resume() : ac.suspend()); if (on) tick(); };
+// 소리는 처음부터 켜 둔다. 브라우저가 아직 막고 있으면 처음 누르거나 칠 때부터 난다. 끈 사람은 이 브라우저에서 꺼진 채로 둔다
+const sndB = $(".snd"); let sndOn = true; try { sndOn = localStorage.getItem("labsnd") !== "0"; } catch { }
+const sndSet = () => { sndB.setAttribute("aria-pressed", sndOn); sndB.textContent = sndOn ? "소리 끄기" : "소리 켜기"; };
+const sndGo = () => { if (!sndOn) return; if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); rollG = noise(260, .8); penG = noise(2600, 1.6); } if (ac.state !== "running") ac.resume().catch(() => { }); };
+sndB.onclick = () => { sndOn = !sndOn; try { localStorage.setItem("labsnd", sndOn ? "1" : "0"); } catch { } sndSet(); if (sndOn) { sndGo(); tick(); } else ac?.suspend(); };
+sndSet(); try { sndGo(); } catch { } for (const n of ["pointerdown", "keydown", "touchend"]) addEventListener(n, sndGo, { capture: true, passive: true });
 
 // 높이가 아주 낮은 화면(가로로 눕힌 휴대폰)에는 한 화면에 다 들어가지 않는다. 그때는 공 없이 위에서 아래로 읽는 모양으로 둔다
 const flat = matchMedia("(max-height:430px)"); flat.addEventListener("change", () => location.reload());

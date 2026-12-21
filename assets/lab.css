@@ -83,3 +83,6 @@ html:not(.js) :is(.hint,.touch,#s7){display:none}html:not(.js) header{position:a
 @media(prefers-reduced-motion:reduce){html,.js .world,.js .st *{transition:none!important;animation:none!important}}
 /* 워크스테이션 화면(html.ws)에서는 빨간 공이 남색 네모로 보인다: 글도 맞춘다 */
 .say-box{display:none}html.ws .say-box{display:inline}html.ws .say-ball{display:none}
+.upq{max-width:520px}.upq .bits{font:12px/1.7 ui-monospace,Consolas,monospace;letter-spacing:.14em;color:#767676;word-break:break-all;margin:0 0 18px}.upq .ans{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0}
+.upq button{width:64px;height:64px;border:1px solid #111;background:none;color:#111;font:inherit;font-size:22px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0;cursor:pointer}.upq button small{font-size:11px;color:#767676}
+.upq button[aria-pressed=true]{background:#111;color:#fff}.upq button[aria-pressed=true] small{color:#ccc}.upq button:disabled{cursor:default}.upq button:disabled:not([aria-pressed=true]){opacity:.28}.upq .meta{font-size:13px;color:#767676;margin-left:8px}
