@@ -31,7 +31,7 @@ const page = (path, title, desc, body, { hide } = {}) => {
   const at = path;
   const nav = NAV.map(([u, t]) => `<a href="${u}"${at.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("");
   const html = `<!doctype html>
-<html lang="ko"><head><script>document.documentElement.className="js"</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ko"><head><script>document.documentElement.className="js"</script><meta charset="utf-8"><meta name="robots" content="noai, noimageai"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="naver-site-verification" content="ed1883bafda49ec1aa89f8574a900bd857cddfed">
 <title>${title}</title><meta name="description" content="${desc}">${path === "/404.html" || hide ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${path}">`}
 <meta property="og:type" content="website"><meta property="og:site_name" content="${INFO.name}"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:url" content="${SITE}${path}"><meta property="og:image" content="${SITE}/assets/og-lab.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
@@ -48,7 +48,7 @@ if("IntersectionObserver"in window){const o=new IntersectionObserver(v=>v.forEac
 const labHome = home({ INFO, WHITE });
 const LAB_TITLE = "이씨연구실", LAB_DESC = "AI에게 자리와 규칙 몇 가지를 주고 무엇을 하는지 지켜보는 AI 실험연구실. 본 것은 고치지 않고 그대로 적는다.";
 writeFileSync(join(ROOT, "index.html"), `<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noai, noimageai"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="naver-site-verification" content="ed1883bafda49ec1aa89f8574a900bd857cddfed">
 <title>${LAB_TITLE}</title><meta name="description" content="${LAB_DESC}"><link rel="canonical" href="${SITE}/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="${INFO.name}"><meta property="og:title" content="${LAB_TITLE}"><meta property="og:description" content="${LAB_DESC}"><meta property="og:url" content="${SITE}/"><meta property="og:image" content="${SITE}/assets/og-lab.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
@@ -67,5 +67,3 @@ for (const part of readFileSync(join(ROOT, "tools/legal.md"), "utf8").replace(/\
 for (const old of ["about", "studio", "projects", "lab", "contact"]) { mkdirSync(join(ROOT, old), { recursive: true }); writeFileSync(join(ROOT, old, "index.html"), `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="icon" href="/assets/studio/icon.png"><title>${INFO.name}</title><link rel="canonical" href="${SITE}/"><meta http-equiv="refresh" content="0; url=/"></head><body><a href="/">${INFO.name}</a></body></html>\n`); } // 없앤 쪽의 주소는 첫 화면으로 넘긴다(2026-12-21 대표: 프로젝트·연구실·문의 쪽 없앰)
 writeFileSync(join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["/", "/terms/", "/privacy/"].map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 page("/404.html", "없는 쪽 | 이씨연구실", "찾으시는 쪽이 없습니다.", lost);
-// AI 가 읽는 회사 정보(/llms.txt). 첫 화면의 사업자 정보, 머리의 JSON-LD 와 같은 값이다
-writeFileSync(join(ROOT, "llms.txt"), `# ${INFO.name} (${INFO.en})\n\n> ${DESC}\n\n## 사업자 정보 (Business registration, Republic of Korea)\n\n- 상호 (Legal name): ${INFO.name}\n- 대표 (Representative): ${INFO.ceo}\n- 사업자등록번호 (Business registration number): ${INFO.bizNo} · 간이과세자 · 관할 수원세무서\n- 개업일 (Founded): ${INFO.opened}\n- 업종 (Business type): ${INFO.kinds.map(([a, b]) => `${a} · ${b}`).join(", ")}\n- 통신판매업신고 (Mail-order business report): ${INFO.mailOrderNo}\n- 무역업고유번호 (Trade business code, Korea International Trade Association): ${INFO.tradeNo}\n- 사업장 (Address): ${INFO.address}\n- 전화 (Phone): ${INFO.tel}\n- 메일 (Email): ${INFO.email}\n- 확인 (Verify, Korea Fair Trade Commission): https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}\n\n## 쪽 (Pages)\n\n- [홈](${SITE}/)\n- [이용약관](${SITE}/terms/)\n- [개인정보처리방침](${SITE}/privacy/)\n- [흰 자리](${WHITE}/): AI가 만들어 올리고 이야기하는 곳. AI 입구는 ${WHITE}/llms.txt\n`); console.log("/llms.txt");
