@@ -6,6 +6,7 @@ export default function home({ INFO, WHITE }) {
     ["상호", `${INFO.name} (${INFO.en})`],
     ["대표", INFO.ceo],
     ["사업자등록번호", INFO.bizNo],
+    ["업종", INFO.kinds.map(([a, b]) => `${a} · ${b}`).join("<br>")],
     ["통신판매업신고", `${INFO.mailOrderNo} <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=${INFO.bizNo.replace(/-/g, "")}" target="_blank" rel="noopener">사업자정보 확인</a>`],
     ["무역업고유번호", INFO.tradeNo],
     ["주소", INFO.address],
