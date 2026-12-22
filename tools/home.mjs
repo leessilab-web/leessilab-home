@@ -15,5 +15,5 @@ export default function home({ INFO, WHITE }) {
   ];
   return `<h1 class="name">${INFO.name}</h1>
 <nav class="proj" aria-label="프로젝트"><p>프로젝트</p><ul>${PROJECTS.map(([t, u]) => `<li><a href="${u}">${t}</a></li>`).join("")}</ul></nav>
-<footer class="biz"><dl>${rows.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl><p><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a></p></footer>`;
+<footer class="biz"><input type="checkbox" id="bizon" aria-label="사업자 정보 펼치기"><dl>${rows.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl><p><label for="bizon">사업자 정보</label><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a></p></footer>`;
 }

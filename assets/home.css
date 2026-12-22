@@ -24,11 +24,24 @@ main{position:relative;min-height:100vh;min-height:100svh;display:grid;grid-temp
 .biz a:hover{color:var(--ink);text-decoration-color:var(--ink)}
 .biz dd a[target]{margin-left:.9em}
 .biz p{margin-top:14px;display:flex;gap:20px}
+.biz input,.biz label{display:none}
 
+/* 휴대폰 [2026-12-22 대표: 모바일에서도 여백의 미가 살아 있게]: 이름 하나, 빈 자리, 링크, 맨 아래 한 줄. 사업자 정보는 눌러서 편다(스크립트 없이 체크 칸으로) */
 @media(max-width:600px){
-  main{grid-template-columns:1fr;padding-top:36px;padding-bottom:28px}
-  .proj{grid-column:1;justify-self:start;text-align:left;padding-bottom:10vh}
-  .biz{grid-column:1}
-  .biz dl>div{grid-template-columns:9.2em minmax(0,1fr)}
+  main{--edge:32px;grid-template-columns:1fr;padding-top:52px;padding-bottom:max(36px,env(safe-area-inset-bottom))}
+  .name{font-size:16px}
+  .proj{grid-column:1;align-self:end;justify-self:start;text-align:left;padding:96px 0 112px}
+  .proj p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .proj li+li{margin-top:14px}
+  .proj a{display:inline-block;font-size:16px;padding:6px 0}
+  .biz{grid-column:1;font-size:11px;line-height:1.9;display:flex;flex-direction:column}
+  .biz p{margin:0;gap:22px}
+  .biz p a,.biz label{display:block;padding:10px 0;text-decoration:none;cursor:pointer}
+  .biz input{display:block;position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  .biz input:focus-visible~p label{outline:1px solid var(--ink);outline-offset:2px}
+  .biz dl{display:none;margin-bottom:28px}
+  .biz input:checked~dl{display:block}
+  .biz input:checked~p label{color:var(--ink)}
+  .biz dl>div{grid-template-columns:9.6em minmax(0,1fr)}
   .biz dd a[target]{display:block;margin-left:0;width:fit-content}
 }
