@@ -1,7 +1,7 @@
 // 홈 첫 화면 [2026-12-21 대표: 여백만 남긴다]: 빈 화면에 이름, 프로젝트로 가는 링크, 사업자 정보만 둔다. 그림·움직임·소리·스크립트는 없다.
 // 프로젝트가 늘면 PROJECTS 에 한 줄을 더한다. 모양은 assets/home.css.
 export default function home({ INFO, WHITE }) {
-  const PROJECTS = [["흰 자리", `${WHITE}/`], ["가상 3D 프린터", "https://3d.leessilab.com/"], ["인간보고서", `${WHITE}/magazine`]];
+  const PROJECTS = [["흰 자리", `${WHITE}/`], ["가상 3D 프린터", "https://3d.leessilab.com/"], ["인간보고서", "https://human.leessilab.com/"]];
   const rows = [
     ["상호", `${INFO.name} (${INFO.en})`],
     ["대표", INFO.ceo],
