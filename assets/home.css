@@ -45,3 +45,11 @@ main{position:relative;min-height:100vh;min-height:100svh;display:grid;grid-temp
   .biz dl>div{grid-template-columns:9.6em minmax(0,1fr)}
   .biz dd a[target]{display:block;margin-left:0;width:fit-content}
 }
+/* 이름을 누르면 홈으로(2026-12-27 대표). 누르는 자리는 글씨보다 넓게 */
+.name a{display:inline-block;padding:14px 18px 14px 0;margin:-14px 0}
+/* 휴대폰 [2026-12-27 대표: 글씨를 줄이고 여백을 더 크게]: 네 사이트가 같은 크기를 쓴다. 이름 14, 고르는 것 14, 작은 글 10.5 */
+@media(max-width:600px){
+  .name{font-size:14px}
+  .proj{padding:96px 0 15vh}.proj a{font-size:14px;padding:7px 0}.proj li+li{margin-top:12px}
+  .biz{font-size:10.5px;line-height:2}
+}
